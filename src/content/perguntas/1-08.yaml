@@ -1,0 +1,95 @@
+perguntas:
+  - id: 1-08-a
+    aula: 1-08
+    uso: aula
+    tipo: numero
+    dificuldade: 1
+    enunciado: Guardas 1 000 € em casa durante um ano com inflação de 3%. Quanto valem no fim, em poder de compra de hoje? Arredonda aos cêntimos.
+    resposta: 970.87
+    tolerancia: 0.02
+    unidade: €
+    resolucao: 1 000 ÷ 1,03 = 970,87 €. As notas são as mesmas, mas compram menos.
+  - id: 1-08-b
+    aula: 1-08
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: "Um depósito rende 2% e a inflação é de 3%. A taxa real é, aproximadamente:"
+    opcoes:
+      - texto: +1%
+        certa: false
+        porque: A inflação é maior do que o juro, por isso perdes poder de compra. O sinal é negativo.
+      - texto: −1%
+        certa: true
+        porque: 1,02 ÷ 1,03 − 1 = −0,97%. Acabas com mais euros, que compram menos.
+      - texto: +5%
+        certa: false
+        porque: Somaste as duas. A inflação retira valor ao juro, não acrescenta.
+  - id: 1-08-c
+    aula: 1-08
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: O teu salário sobe 5% e os preços sobem 2%. Quanto sobe o teu poder de compra, em percentagem, com duas casas?
+    resposta: 2.94
+    tolerancia: 0.011
+    unidade: "%"
+    resolucao: 1,05 ÷ 1,02 = 1,02941, ou seja, 2,94%. O atalho dava 3%.
+  - id: 1-08-d
+    aula: 1-08
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Um depósito tem TANB de 3%. O imposto é de 28% e a inflação é de 2,5%. O que acontece ao teu poder de compra num ano?
+    opcoes:
+      - texto: Sobe cerca de 0,5%
+        certa: false
+        porque: É 3% − 2,5%, mas falta o imposto. Só recebes 2,16% líquidos.
+      - texto: Desce cerca de 0,3%
+        certa: true
+        porque: O juro líquido é 3% × 0,72 = 2,16%. Depois, 1,0216 ÷ 1,025 − 1 = −0,33%.
+      - texto: Fica igual
+        certa: false
+        porque: O juro líquido de 2,16% fica abaixo da inflação de 2,5%, por isso há uma pequena perda.
+  - id: 1-08-e
+    aula: 1-08
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: A inflação sobe de repente. Quem fica melhor, com tudo o resto igual?
+    opcoes:
+      - texto: Quem tem muito dinheiro em notas
+        certa: false
+        porque: "Esse perde: as notas não rendem e compram menos."
+      - texto: Quem emprestou a taxa fixa
+        certa: false
+        porque: Recebe os euros combinados, mas cada um vale menos.
+      - texto: Quem deve dinheiro a taxa fixa
+        certa: true
+        porque: Paga os mesmos euros, que agora valem menos. O custo real da dívida desce.
+  - id: 1-08-x
+    aula: 1-08
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Taxa nominal de 7% e inflação de 4%. Qual é a taxa real, em percentagem, com duas casas?
+    resposta: 2.88
+    tolerancia: 0.011
+    unidade: "%"
+    resolucao: 1,07 ÷ 1,04 − 1 = 0,02885, ou 2,88%.
+  - id: 1-08-y
+    aula: 1-08
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O teu salário sobe 3% e os preços sobem 5%. O que aconteceu?
+    opcoes:
+      - texto: Ganhas mais e compras mais
+        certa: false
+        porque: Ganhas mais euros, mas os preços subiram mais do que o salário.
+      - texto: Ganhas mais euros, mas compras menos
+        certa: true
+        porque: 1,03 ÷ 1,05 = 0,981. O teu poder de compra desceu cerca de 1,9%.
+      - texto: Nada, porque uma coisa anula a outra
+        certa: false
+        porque: Só se anulavam se as duas subidas fossem iguais.

@@ -1,4 +1,4 @@
-.grafico { margin: 1.5rem 0 0; }
+.grafico { margin: 1.5rem 0 0; max-width: 46rem; }
 .grafico figcaption { font-weight: 700; font-size: 1.1rem; }
 .legenda { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .3rem 1.6rem; margin: .6rem 0 .4rem; font-variant-numeric: tabular-nums; }
 .legenda i { display: inline-block; width: 1.4rem; height: 4px; border-radius: 2px; margin-inline-end: .5rem; vertical-align: middle; }

@@ -1,0 +1,95 @@
+perguntas:
+  - id: 1-05-a
+    aula: 1-05
+    uso: aula
+    tipo: numero
+    dificuldade: 1
+    enunciado: Um depósito tem TANB de 3%. Com imposto de 28% sobre os juros, qual é a TANL, em percentagem?
+    resposta: 2.16
+    tolerancia: 0.005
+    unidade: "%"
+    resolucao: "Ficas com 72% do juro: 3% × 0,72 = 2,16%."
+  - id: 1-05-b
+    aula: 1-05
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Dois depósitos têm taxa nominal de 4%. O A junta os juros ao capital de 3 em 3 meses, o B só no fim do ano. Qual tem maior taxa efetiva?
+    opcoes:
+      - texto: O B, porque o juro é pago todo de uma vez
+        certa: false
+        porque: Pago de uma vez no fim, o juro não chega a render. A efetiva do B é exatamente 4%.
+      - texto: São iguais, porque a taxa é a mesma
+        certa: false
+        porque: A taxa nominal é a mesma. Mas no A o juro do primeiro trimestre já rende nos seguintes.
+      - texto: O A, porque os juros começam a render mais cedo
+        certa: true
+        porque: (1 + 0,04 ÷ 4)⁴ − 1 = 4,06%, contra 4% no B.
+  - id: 1-05-c
+    aula: 1-05
+    uso: aula
+    tipo: numero
+    dificuldade: 1
+    enunciado: Depositas 10 000 € por 3 meses, com TANB de 3%. Quanto juro bruto recebes?
+    resposta: 75
+    tolerancia: 0.01
+    unidade: €
+    resolucao: "Um ano daria 300 €. Três meses são um quarto do ano: 300 ÷ 4 = 75 €."
+  - id: 1-05-d
+    aula: 1-05
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma dívida tem taxa nominal de 12%, com juros somados todos os meses. Qual é a taxa efetiva?
+    opcoes:
+      - texto: 12%
+        certa: false
+        porque: Essa é a nominal. Falta o efeito de somar 1% ao longo de 12 meses seguidos.
+      - texto: Cerca de 12,68%
+        certa: true
+        porque: 1,01¹² = 1,1268. O juro de cada mês passa a pagar juro nos meses seguintes.
+      - texto: 144%
+        certa: false
+        porque: Isso é 12 × 12. Os 12% já são anuais; em cada mês soma-se 1%.
+  - id: 1-05-e
+    aula: 1-05
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: 'Um anúncio diz: "Depósito a 3 meses, TANB 5%". Depositas 1 000 €. Quanto recebes antes de impostos?'
+    opcoes:
+      - texto: 50 €
+        certa: false
+        porque: Seria assim ao fim de um ano inteiro. O prazo é de apenas 3 meses.
+      - texto: 12,50 €
+        certa: true
+        porque: 1 000 × 0,05 × 3 ÷ 12 = 12,50 €. A taxa é sempre anual, mesmo que o prazo seja curto.
+      - texto: 150 €
+        certa: false
+        porque: Isso é contar 5% por mês. A letra A de TANB quer dizer anual.
+  - id: 1-05-x
+    aula: 1-05
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Uma taxa nominal de 8% tem capitalização semestral. Qual é a taxa efetiva, em percentagem?
+    resposta: 8.16
+    tolerancia: 0.01
+    unidade: "%"
+    resolucao: "Cada semestre rende 4%: 1,04² = 1,0816, ou seja, 8,16%."
+  - id: 1-05-y
+    aula: 1-05
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que distingue a TANL da TANB?
+    opcoes:
+      - texto: A TANL já conta com a inflação
+        certa: false
+        porque: Descontar a inflação dá a taxa real, que é outro conceito.
+      - texto: A TANL já conta com a capitalização dos juros
+        certa: false
+        porque: Isso distingue as taxas efetivas das nominais. As duas aqui são nominais.
+      - texto: A TANL já tem o imposto descontado
+        certa: true
+        porque: O L é de líquida e o B é de bruta. A diferença é o imposto sobre os juros.

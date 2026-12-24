@@ -1,0 +1,121 @@
+---
+id: 1-07
+modulo: 1
+ordem: 7
+titulo: O que é a inflação
+minutos: 7
+objetivos:
+  - Explicar o que mede a taxa de inflação
+  - Calcular a variação de um cabaz com pesos
+  - Perceber porque a tua inflação difere da oficial
+prerequisitos: []
+valoresLegais: []
+fontes:
+  - titulo: O que é a inflação?
+    entidade: Banco Central Europeu
+    url: https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_inflation.pt.html
+    seccao: '"Compara o preço do cabaz de compras de ano para ano" e "Como é calculado o IHPC?"'
+    consultadaEm: '2026-12-24'
+  - titulo: Principles of Macroeconomics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-macroeconomics-3e/pages/9-1-tracking-inflation
+    seccao: Secção 9.1, "The Price of a Basket of Goods" e "Index Numbers"
+    consultadaEm: '2026-12-24'
+  - titulo: Principles of Macroeconomics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-macroeconomics-3e/pages/9-2-how-to-measure-changes-in-the-cost-of-living
+    seccao: Secção 9.2, "Practical Solutions for the Substitution and the Quality/New Goods Biases"
+    consultadaEm: '2026-12-24'
+---
+
+<Cartao tipo="explicacao" titulo="Os preços em geral, não um preço">
+
+Há <Termo id="inflacao">inflação</Termo> quando os preços sobem de forma geral. Se só o café ficar mais caro, isso é um preço a subir.
+
+O efeito é o mesmo dinheiro comprar menos. Quando os preços descem de forma geral, chama-se <Termo id="deflacao">deflação</Termo>.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Como se mede: um cabaz">
+
+Ninguém consegue seguir todos os preços. Os institutos de estatística escolhem um <Termo id="cabaz">cabaz</Termo> com o que as famílias costumam comprar e seguem o seu preço todos os meses.
+
+A taxa que ouves nas notícias costuma ser a <Termo id="homologa">homóloga</Termo>: compara o preço do cabaz com o do **mesmo mês do ano anterior**. Assim, as subidas próprias de cada época do ano não enganam.
+
+<Pergunta id="1-07-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Nem tudo pesa o mesmo">
+
+Gastas mais em casa e comida do que em selos. Por isso, cada grupo tem um peso, que é a sua parte na despesa.
+
+<Formula bloco tex="\text{inflação} = \sum_j w_j\,\pi_j" />
+
+O peso é <Formula tex="w_j" /> e a subida de preço de cada grupo é <Formula tex="\pi_j" />.
+
+<Pergunta id="1-07-b" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Um cabaz de três grupos">
+
+| Grupo | Peso | Variação do preço | Contributo |
+|---|---|---|---|
+| Alimentação | 50% | +6% | 3,0 |
+| Renda | 30% | +2% | 0,6 |
+| Transportes | 20% | −1% | −0,2 |
+
+**1.** Multiplica cada peso pela variação do preço.
+
+**2.** Soma: 3,0 + 0,6 − 0,2 = **3,4%**.
+
+**3.** Em índice, se o cabaz valia 100 há um ano, agora vale 103,4.
+
+<Aprofundar titulo="Índice de Laspeyres, IPC e IHPC">
+Com quantidades <Formula tex="q^0" /> fixas no período de base, o índice é:
+
+<Formula bloco tex="I_t = 100 \times \frac{\sum_j p_j^t\,q_j^0}{\sum_j p_j^0\,q_j^0} = 100\sum_j w_j\,\frac{p_j^t}{p_j^0}" />
+
+É um índice de Laspeyres. Tende a exagerar a inflação, porque supõe que continuas a comprar as mesmas quantidades quando um produto encarece. É o chamado enviesamento de substituição, e por isso os pesos são revistos com regularidade.
+
+O **IPC** é o índice nacional. O **IHPC** segue regras comuns a todos os países da União Europeia, para se poderem comparar. É o que o Banco Central Europeu acompanha.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="A tua inflação">
+
+Muda os pesos para se parecerem com os teus.
+
+<Interacao nome="cabaz" />
+
+<Pergunta id="1-07-d" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Inflação a descer não é preços a descer">
+
+Se a inflação passa de 4% para 2%, os preços continuam a subir, só que mais devagar. Para descerem, a taxa teria de ser negativa.
+
+É como um carro que abranda: continua a andar para a frente.
+
+<Pergunta id="1-07-c" />
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Somar as subidas sem as pesar.** Uma subida de 20% numa coisa em que gastas 1% só acrescenta 0,2 pontos.
+
+**Achar que a taxa oficial está errada porque a tua é diferente.** Mede uma média. A tua depende do que compras.
+
+**Somar taxas de anos seguidos.** 5% e depois 5% dão 10,25%, porque a segunda subida incide sobre preços já mais altos.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Dois grupos">
+
+<Pergunta id="1-07-e" />
+
+</Cartao>

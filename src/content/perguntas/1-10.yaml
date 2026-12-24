@@ -1,0 +1,95 @@
+perguntas:
+  - id: 1-10-a
+    aula: 1-10
+    uso: aula
+    tipo: numero
+    dificuldade: 1
+    enunciado: Deves 6 000 € a uma TAN de 9%. Quanto são os juros deste mês?
+    resposta: 45
+    tolerancia: 0.01
+    unidade: €
+    resolucao: 6 000 × 0,09 ÷ 12 = 45 €.
+  - id: 1-10-b
+    aula: 1-10
+    uso: aula
+    tipo: numero
+    dificuldade: 1
+    enunciado: A prestação do teu crédito é de 190,80 €, e este mês os juros são 45 €. Quanto amortizas?
+    resposta: 145.8
+    tolerancia: 0.01
+    unidade: €
+    resolucao: 190,80 − 45 = 145,80 €. É isto que reduz a dívida.
+  - id: 1-10-c
+    aula: 1-10
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: A prestação é sempre igual. Porque é que a parte dos juros desce?
+    opcoes:
+      - texto: Porque a taxa vai descendo
+        certa: false
+        porque: Neste exemplo, a taxa é sempre a mesma. O que muda é a dívida.
+      - texto: Porque a dívida vai descendo
+        certa: true
+        porque: O juro calcula-se sobre o que ainda deves. Menos dívida, menos juro.
+      - texto: Porque os juros são pagos todos no início
+        certa: false
+        porque: São pagos todos os meses. No início são maiores porque a dívida também é.
+  - id: 1-10-d
+    aula: 1-10
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Passas um crédito de 5 para 8 anos, com a mesma taxa. O que acontece?
+    opcoes:
+      - texto: A prestação desce e o total de juros sobe
+        certa: true
+        porque: Divides por mais meses, mas deves dinheiro durante mais tempo.
+      - texto: A prestação e o total de juros descem
+        certa: false
+        porque: A prestação desce, mas os juros somam-se durante mais 3 anos.
+      - texto: A prestação sobe e o total de juros desce
+        certa: false
+        porque: Isso acontece quando encurtas o prazo.
+  - id: 1-10-e
+    aula: 1-10
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: No mês 12 pagas 2 000 € a mais e manténs a prestação. O que acontece a seguir?
+    opcoes:
+      - texto: Nada, até ao fim do contrato
+        certa: false
+        porque: A dívida desce de imediato, e o juro do mês seguinte já é menor.
+      - texto: A taxa do crédito desce
+        certa: false
+        porque: A taxa é a do contrato. O que desce é o valor sobre o qual ela se aplica.
+      - texto: Acabas mais cedo e pagas menos juros
+        certa: true
+        porque: Com menos dívida, mais dinheiro de cada prestação vai para amortizar.
+  - id: 1-10-x
+    aula: 1-10
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 1
+    enunciado: Deves 3 000 € a uma TAN de 8%. Quanto são os juros deste mês?
+    resposta: 20
+    tolerancia: 0.01
+    unidade: €
+    resolucao: 3 000 × 0,08 ÷ 12 = 20 €.
+  - id: 1-10-y
+    aula: 1-10
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Num crédito de prestação constante, em que altura amortizas mais por mês?
+    opcoes:
+      - texto: No início
+        certa: false
+        porque: No início a dívida é maior, por isso os juros levam mais da prestação.
+      - texto: É sempre igual
+        certa: false
+        porque: A prestação é igual, mas a divisão entre juros e amortização muda.
+      - texto: No fim
+        certa: true
+        porque: A dívida já é pequena, os juros são poucos e quase toda a prestação amortiza.

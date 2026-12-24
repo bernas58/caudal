@@ -63,3 +63,10 @@ input[type='radio'], input[type='checkbox'] { width: 1.25rem; height: 1.25rem; a
 .lista { list-style: none; padding: 0; }
 .lista li { padding: 1rem 0; border-bottom: 2px solid var(--linha); }
 .lista a { font: 700 1.3rem var(--titulo); display: block; }
+.procura { width: 100%; font-size: 1.15rem; }
+.glossario > div { padding: .9rem 0; border-bottom: 2px solid var(--linha); scroll-margin-top: 1rem; }
+.glossario dt { font-weight: 750; font-size: 1.1rem; }
+.glossario dd { margin: .2rem 0 0; }
+.glossario a { white-space: nowrap; }
+@media (max-width: 480px) { .glossario a { white-space: normal; } }
+.glossario > div:target { background: var(--superficie); padding-inline: 1rem; border-radius: 14px; }

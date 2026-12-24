@@ -1,0 +1,123 @@
+---
+id: 1-09
+modulo: 1
+ordem: 9
+titulo: O preço de um crédito
+minutos: 7
+objetivos:
+  - Distinguir TAN, TAEG e MTIC
+  - Calcular o custo total de um crédito
+  - Comparar duas propostas pelo número certo
+prerequisitos:
+  - 1-05
+valoresLegais: []
+fontes:
+  - titulo: Decreto-Lei n.º 74-A/2017, de 23 de junho
+    entidade: Procuradoria-Geral Regional de Lisboa
+    url: https://pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2842&tabela=leis
+    seccao: Artigo 4.º, definições de TAN, TAEG e montante total imputado ao consumidor; artigo 15.º
+    consultadaEm: '2026-12-24'
+  - titulo: Contemporary Mathematics (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/contemporary-mathematics/pages/6-8-the-basics-of-loans
+    seccao: Secção 6.8, "The Terminology of Loans" e "Cost of Finance"
+    consultadaEm: '2026-12-24'
+---
+
+<Cartao tipo="explicacao" titulo="O juro é só uma parte">
+
+Um crédito raramente custa só o juro. Há comissões, impostos, seguros e, às vezes, uma conta obrigatória.
+
+Por isso, a taxa que aparece em letras grandes pode não ser a que interessa.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Três siglas para ler primeiro">
+
+- <Termo id="tan">TAN</Termo>, taxa anual nominal: só os juros.
+- <Termo id="taeg">TAEG</Termo>, taxa anual de encargos efetiva global: os juros **e** os outros custos obrigatórios, numa taxa anual.
+- <Termo id="mtic">MTIC</Termo>, montante total imputado ao consumidor: quantos euros pagas ao todo, do princípio ao fim.
+
+A TAN serve para calcular a prestação. A TAEG serve para comparar propostas.
+
+<Pergunta id="1-09-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Contar o total">
+
+Para um crédito com prestação constante:
+
+<Formula bloco tex="\text{MTIC} = \text{prestação} \times n + \text{custos mensais} \times n + \text{custos iniciais}" />
+
+O custo do crédito é o MTIC menos o que te emprestaram.
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="10 000 € em 60 meses">
+
+TAN de 7%, 200 € de custos iniciais e 2 € por mês.
+
+**1. Prestação.** 198,01 € de crédito, mais 2 € de custos: 200,01 € por mês.
+
+**2. MTIC.** São 60 meses e mais 200 €: **12 200,72 €**.
+
+**3. Custo do crédito.** 12 200,72 − 10 000 = 2 200,72 €.
+
+**4. TAEG.** Dá **8,60%**, bem acima dos 7% da TAN.
+
+<Aprofundar titulo="A TAEG é a raiz de uma equação">
+A TAEG é a taxa anual <Formula tex="x" /> que iguala o que recebes ao valor atual do que pagas:
+
+<Formula bloco tex="M - c_0 = \sum_{k=1}^{n} \frac{P + c}{(1+x)^{k/12}}" />
+
+O montante é <Formula tex="M" />, os custos iniciais são <Formula tex="c_0" />, a prestação é <Formula tex="P" /> e os custos mensais são <Formula tex="c" />.
+
+Não há solução fechada. Como o lado direito desce sempre que <Formula tex="x" /> sobe, há uma só raiz e a bisseção encontra-a sem dificuldade. É o que faz o simulador deste site.
+
+Mesmo sem custos, a TAEG fica acima da TAN: 7% nominais com pagamentos mensais dão 7,23% efetivos.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Duas propostas para o mesmo dinheiro">
+
+A proposta A tem a TAN mais baixa. Muda o prazo e vê qual fica mais barata.
+
+<Interacao nome="propostas" />
+
+<Pergunta id="1-09-e" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Porque o prazo muda a comparação">
+
+Um custo inicial de 200 € pesa muito num crédito de 1 ano e pouco num de 10 anos.
+
+Compara TAEG só entre créditos com o **mesmo montante e o mesmo prazo**. Para prazos diferentes, olha também para o MTIC.
+
+<Pergunta id="1-09-d" />
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Escolher pela prestação mais baixa.** Quase sempre quer dizer um prazo maior e mais juros no total.
+
+**Escolher pela TAN.** Um crédito com TAN de 0% pode ter comissões que lhe dão uma TAEG alta.
+
+**Esquecer os produtos associados.** Um seguro ou cartão que não querias também é custo.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Soma tudo">
+
+<Pergunta id="1-09-b" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Zero por cento">
+
+<Pergunta id="1-09-c" />
+
+</Cartao>

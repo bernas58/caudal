@@ -1,0 +1,95 @@
+perguntas:
+  - id: 1-07-a
+    aula: 1-07
+    uso: aula
+    tipo: numero
+    dificuldade: 1
+    enunciado: Um cabaz custava 800 € há um ano e custa agora 820 €. Qual é a taxa de inflação homóloga, em percentagem?
+    resposta: 2.5
+    tolerancia: 0.01
+    unidade: "%"
+    resolucao: (820 − 800) ÷ 800 = 20 ÷ 800 = 0,025, ou 2,5%.
+  - id: 1-07-b
+    aula: 1-07
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Porque é que os grupos do cabaz têm pesos diferentes?
+    opcoes:
+      - texto: Porque uns preços são mais difíceis de recolher
+        certa: false
+        porque: A dificuldade de recolha não conta. O peso reflete o que as famílias gastam.
+      - texto: Porque as famílias gastam mais nuns do que noutros
+        certa: true
+        porque: Uma subida na renda afeta-te mais do que uma subida igual nos selos.
+      - texto: Porque uns sobem mais do que outros
+        certa: false
+        porque: A subida entra na conta à parte. O peso é a parte da despesa.
+  - id: 1-07-c
+    aula: 1-07
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: A inflação passou de 5% para 3%. O que aconteceu aos preços?
+    opcoes:
+      - texto: Desceram 2%
+        certa: false
+        porque: Para descerem, a taxa tinha de ser negativa. 3% ainda é uma subida.
+      - texto: Ficaram parados
+        certa: false
+        porque: Parados seria uma taxa de 0%.
+      - texto: Continuaram a subir, mas mais devagar
+        certa: true
+        porque: O cabaz está 3% mais caro do que há um ano. O que desceu foi o ritmo.
+  - id: 1-07-d
+    aula: 1-07
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: A eletricidade e os combustíveis sobem muito. Quem sente uma inflação maior do que a média?
+    opcoes:
+      - texto: Quem gasta neles uma parte maior do orçamento
+        certa: true
+        porque: O peso desses bens no seu cabaz é maior, por isso a subida conta mais.
+      - texto: Quem tem o salário mais alto
+        certa: false
+        porque: O que conta é a parte do orçamento, não o valor do salário.
+      - texto: Todos por igual, porque a taxa é nacional
+        certa: false
+        porque: A taxa é uma média de muitas famílias. Cada uma tem o seu cabaz.
+  - id: 1-07-e
+    aula: 1-07
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: O grupo A pesa 40% e subiu 5%. O grupo B pesa 60% e subiu 1%. Qual é a inflação deste cabaz, em percentagem?
+    resposta: 2.6
+    tolerancia: 0.01
+    unidade: "%"
+    resolucao: 0,40 × 5 + 0,60 × 1 = 2,0 + 0,6 = 2,6%.
+  - id: 1-07-x
+    aula: 1-07
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 1
+    enunciado: Um cabaz passou de 500 € para 515 € num ano. Qual foi a inflação, em percentagem?
+    resposta: 3
+    tolerancia: 0.01
+    unidade: "%"
+    resolucao: 15 ÷ 500 = 0,03, ou 3%.
+  - id: 1-07-y
+    aula: 1-07
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que é a taxa de inflação homóloga?
+    opcoes:
+      - texto: A variação dos preços face ao mês anterior
+        certa: false
+        porque: Essa é a variação mensal. A homóloga salta um ano inteiro.
+      - texto: A variação dos preços face ao mesmo mês do ano anterior
+        certa: true
+        porque: Comparar o mesmo mês evita confundir inflação com efeitos da época, como os saldos.
+      - texto: A média dos preços dos últimos 12 meses
+        certa: false
+        porque: A homóloga compara dois meses, com um ano de distância. Não é uma média de preços.

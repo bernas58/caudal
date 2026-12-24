@@ -1,0 +1,95 @@
+perguntas:
+  - id: 1-02-a
+    aula: 1-02
+    uso: aula
+    tipo: numero
+    dificuldade: 1
+    enunciado: Pagas um seguro de 360 € uma vez por ano. Quanto deves pôr de lado por mês para o pagar?
+    resposta: 30
+    tolerancia: 0.01
+    unidade: €
+    resolucao: 360 € ÷ 12 meses = 30 € por mês.
+  - id: 1-02-b
+    aula: 1-02
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Qual destas é uma despesa irregular?
+    opcoes:
+      - texto: O passe mensal
+        certa: false
+        porque: "É fixa: aparece todos os meses com o mesmo valor."
+      - texto: As compras do supermercado
+        certa: false
+        porque: "É variável: aparece sempre, mas o valor muda."
+      - texto: A inspeção do carro
+        certa: true
+        porque: Aparece uma vez de longe a longe. É fácil esquecê-la, por isso convém dividi-la pelos meses.
+  - id: 1-02-c
+    aula: 1-02
+    uso: aula
+    tipo: numero
+    dificuldade: 1
+    enunciado: Recebes 900 € e gastas 765 €. Qual é a tua taxa de poupança, em percentagem?
+    resposta: 15
+    tolerancia: 0.05
+    unidade: "%"
+    resolucao: "Poupas 900 − 765 = 135 €. Em relação ao rendimento: 135 ÷ 900 = 0,15, ou 15%."
+  - id: 1-02-d
+    aula: 1-02
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que quer dizer "poupar primeiro"?
+    opcoes:
+      - texto: Não gastar nada até ao fim do mês
+        certa: false
+        porque: Isso não é viável. A ideia é separar a poupança no início e viver com o resto.
+      - texto: Separar a poupança assim que recebes, e gastar o resto
+        certa: true
+        porque: A poupança deixa de depender do que sobra. O que fica na conta já é para gastar.
+      - texto: Pagar as dívidas antes de gastar em lazer
+        certa: false
+        porque: Pode ser sensato, mas é outra regra. Aqui trata-se do momento em que pões a poupança de lado.
+  - id: 1-02-e
+    aula: 1-02
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Todos os meses recebes 1 000 € e gastas 1 050 €. O que está a acontecer ao teu património líquido?
+    opcoes:
+      - texto: Fica igual, porque o salário volta no mês seguinte
+        certa: false
+        porque: O salário seguinte também não chega. A diferença de 50 € repete-se.
+      - texto: Desce 5 € por mês
+        certa: false
+        porque: A diferença é 1 050 − 1 000 = 50 €, e não 5 €.
+      - texto: Desce 50 € por mês, ou seja, 600 € por ano
+        certa: true
+        porque: Os 50 € em falta saem das poupanças ou viram dívida. Nos dois casos o património desce.
+  - id: 1-02-x
+    aula: 1-02
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 1
+    enunciado: Recebes 1 200 € e gastas 960 €. Qual é a tua taxa de poupança, em percentagem?
+    resposta: 20
+    tolerancia: 0.05
+    unidade: "%"
+    resolucao: (1 200 − 960) ÷ 1 200 = 240 ÷ 1 200 = 20%.
+  - id: 1-02-y
+    aula: 1-02
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Tens 600 € por ano de despesas que só aparecem de vez em quando. Como as pões no orçamento mensal?
+    opcoes:
+      - texto: 50 € por mês, postos de lado
+        certa: true
+        porque: 600 ÷ 12 = 50. Quando a despesa aparece, o dinheiro já existe.
+      - texto: Não ponho, porque não são mensais
+        certa: false
+        porque: Assim, nos meses em que aparecem o orçamento falha. São previsíveis, só não são mensais.
+      - texto: 600 € no mês em que aparecerem
+        certa: false
+        porque: O dinheiro teria de sair todo de um só mês, que pode não aguentar.

@@ -44,7 +44,7 @@ const proxima = base.aulas.find((a) => escritas.has(a.id))!;
   .abertura { display: grid; grid-template-columns: 20% 1fr 14rem; align-items: center; padding-bottom: 3.5rem; }
   .texto { padding-inline-start: 1.5rem; }
   .abertura p { font-size: 1.15rem; margin: .5rem 0 1.1rem; max-width: 36rem; }
-  .reservatorio { width: min(100%, 176px); justify-self: center; }
+  .reservatorio { width: min(100%, 176px); justify-self: center; align-self: end; }
   .parede { fill: none; stroke: var(--cor); stroke-width: 18; }
   .nivel { fill: var(--cor); opacity: .55; transform: translateY(calc((1 - var(--nivel, .04)) * 100%)); transform-box: view-box; }
   .mapa > h2 { margin: 1rem 0 1.5rem; }

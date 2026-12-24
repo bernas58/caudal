@@ -1,0 +1,14 @@
+---
+import { getEntry } from 'astro:content';
+import { rota } from '../../lib/rotas';
+const { id } = Astro.props as { id: string };
+const termo = await getEntry('glossario', id);
+if (!termo) throw new Error(`O termo "${id}" não está no glossário.`);
+const alvo = `termo-${id}`;
+---
+<button type="button" class="termo" popovertarget={alvo}><slot /></button><span popover id={alvo} class="definicao"><strong>{termo.data.termo}</strong> {termo.data.definicao} <a href={`${rota('/glossario')}#${id}`}>Ver no glossário</a></span>
+<style>
+  .termo { border: 0; padding: 0; background: none; color: inherit; font: inherit; font-weight: 700; text-decoration: underline dotted 2px; text-underline-offset: .2em; cursor: help; }
+  .definicao { max-width: min(26rem, calc(100vw - 2rem)); padding: 1.2rem; border: 3px solid var(--cor); border-radius: 18px; background: var(--superficie); color: var(--texto); }
+  .definicao strong { display: block; }
+</style>

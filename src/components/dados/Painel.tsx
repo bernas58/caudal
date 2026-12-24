@@ -48,7 +48,7 @@ export default function Painel({ dados }: { dados: Inflacao }) {
       <Origem fonte={fonte('eurostat')} nome="Eurostat" url="https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table?lang=en" indicador="índice harmonizado de preços no consumidor (prc_hicp_minr)" periodo={limites(mensal.periodos)} licenca="Reutilização autorizada com indicação da fonte. O Eurostat não é responsável por esta apresentação." />
     </section>
     <section>
-      <GraficoLinhas titulo={`Ano a ano: Portugal e ${AREAS[area]}`} unidade="Variação média anual dos preços" nomePonto="Ano" etiquetas={anual.periodos} escrever={escrever} eixo={eixo}
+      <GraficoLinhas key={`${area}${anos}`} titulo={`Ano a ano: Portugal e ${AREAS[area]}`} unidade="Variação média anual dos preços" inicial={Math.max(0, anual.periodos.findLastIndex((_, i) => anual.valores.every((v) => v[i] !== null)))} nomePonto="Ano" etiquetas={anual.periodos} escrever={escrever} eixo={eixo}
         series={[{ nome: 'Portugal', cor: 'var(--grafico-a)', valores: anual.valores[0]! }, { nome: AREAS[area]!, cor: 'var(--grafico-c)', valores: anual.valores[1]! }]} />
       <Origem fonte={fonte('banco-mundial')} nome="Banco Mundial" url="https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG" indicador="inflação dos preços no consumidor (FP.CPI.TOTL.ZG), com origem no FMI" periodo={limites(anual.periodos)} licenca="Licença CC BY 4.0. Valores arredondados às centésimas. Para o mundo e para a Zona Euro, o Banco Mundial usa a mediana dos países." />
     </section>

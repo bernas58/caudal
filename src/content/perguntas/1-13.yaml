@@ -1,0 +1,95 @@
+perguntas:
+  - id: 1-13-a
+    aula: 1-13
+    uso: aula
+    tipo: numero
+    dificuldade: 1
+    enunciado: As tuas despesas essenciais são de 700 € por mês. Queres cobrir 5 meses. De quanto deve ser o fundo?
+    resposta: 3500
+    tolerancia: 0.01
+    unidade: €
+    resolucao: 700 × 5 = 3 500 €.
+  - id: 1-13-b
+    aula: 1-13
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Qual destas despesas não entra na conta do fundo de emergência?
+    opcoes:
+      - texto: A renda da casa
+        certa: false
+        porque: É essencial. Mesmo sem rendimento, tens de a pagar.
+      - texto: As férias do verão
+        certa: true
+        porque: Numa crise, podes adiá-las. O fundo cobre só o que não consegues cortar.
+      - texto: A prestação do crédito
+        certa: false
+        porque: Falhar uma prestação sai caro. Conta como essencial.
+  - id: 1-13-c
+    aula: 1-13
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Qual destas situações é uma emergência?
+    opcoes:
+      - texto: O frigorífico avariou de repente
+        certa: true
+        porque: Não estava previsto e não pode esperar.
+      - texto: O seguro do carro vence em março
+        certa: false
+        porque: Sabes a data e o valor. É uma despesa irregular, e entra no orçamento.
+      - texto: O telemóvel que querias está em promoção
+        certa: false
+        porque: É uma vontade, e pode esperar.
+  - id: 1-13-d
+    aula: 1-13
+    uso: aula
+    tipo: numero
+    dificuldade: 1
+    enunciado: O teu objetivo são 2 400 € e consegues pôr 120 € por mês. Em quantos meses lá chegas?
+    resposta: 20
+    tolerancia: 0.01
+    unidade: meses
+    resolucao: 2 400 ÷ 120 = 20 meses. Não contámos com juros, que aqui fariam pouca diferença.
+  - id: 1-13-e
+    aula: 1-13
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Quem precisa de um fundo maior, com as mesmas despesas essenciais?
+    opcoes:
+      - texto: Um casal com dois empregos estáveis
+        certa: false
+        porque: Se um perder o rendimento, o outro continua a entrar. O risco é menor.
+      - texto: Alguém com contrato estável e sem dependentes
+        certa: false
+        porque: Tem menos pontos de falha do que quem tem um rendimento incerto.
+      - texto: Quem trabalha por conta própria e sustenta dois filhos
+        certa: true
+        porque: O rendimento varia, é só um, e há mais gente a depender dele.
+  - id: 1-13-x
+    aula: 1-13
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 1
+    enunciado: Despesas essenciais de 900 € por mês e 3 meses de cobertura. De quanto deve ser o fundo?
+    resposta: 2700
+    tolerancia: 0.01
+    unidade: €
+    resolucao: 900 × 3 = 2 700 €.
+  - id: 1-13-y
+    aula: 1-13
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Porque é que o fundo se calcula com as despesas essenciais, e não com o salário?
+    opcoes:
+      - texto: Porque o salário muda todos os anos
+        certa: false
+        porque: "As despesas também mudam. A razão é outra: o que tens mesmo de pagar."
+      - texto: Porque, numa crise, só precisas de pagar o que não podes cortar
+        certa: true
+        porque: O fundo substitui o rendimento apenas na parte que é indispensável.
+      - texto: Porque o salário já tem impostos descontados
+        certa: false
+        porque: Isso afeta o orçamento, mas não o tamanho do fundo.

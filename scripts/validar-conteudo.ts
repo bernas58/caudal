@@ -1,11 +1,14 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { parse } from 'yaml';
-import { aulaSchema, perguntaSchema, validarAula, type Pergunta } from '../src/lib/conteudo';
+import { z } from 'zod';
+import { aulaSchema, perguntaSchema, termoSchema, validarAula, type Pergunta } from '../src/lib/conteudo';
 
 const pastaAulas = 'src/content/aulas';
 const pastaPerguntas = 'src/content/perguntas';
 const erros: string[] = [];
 const ids = new Set<string>();
+const glossario = z.array(termoSchema).parse(parse(readFileSync('src/content/glossario.yaml', 'utf8')));
+const termos = new Set(glossario.map((t) => t.id));
 const ficheiros = readdirSync(pastaAulas).filter((f) => f.endsWith('.mdx'));
 const nomes = ficheiros.map((f) => f.replace('.mdx', ''));
 
@@ -27,8 +30,10 @@ for (const nome of nomes) {
     else for (const x of p.error.issues) anotar(ficheiroPerguntas, `pergunta ${i + 1}, ${x.path.join('.')}: ${x.message}`);
   });
   perguntas.forEach((p) => ids.add(p.id));
-  for (const problema of validarAula(aula.data, partes.slice(2).join('---'), perguntas)) anotar(ficheiroAula, problema);
+  for (const problema of validarAula(aula.data, partes.slice(2).join('---'), perguntas, termos)) anotar(ficheiroAula, problema);
 }
+
+for (const t of glossario) if (!nomes.includes(t.aula)) erros.push(`glossario.yaml: ${t.id} aponta para a aula ${t.aula}, que não existe.`);
 
 if (erros.length) { console.error(`Conteúdo com ${erros.length} problema(s):\n- ${erros.join('\n- ')}`); process.exit(1); }
 console.log(`Conteúdo válido: ${nomes.length} aula(s), ${ids.size} perguntas.`);

@@ -1,0 +1,95 @@
+perguntas:
+  - id: 1-12-a
+    aula: 1-12
+    uso: aula
+    tipo: numero
+    dificuldade: 1
+    enunciado: Deves 1 200 € num cartão com taxa de 18% ao ano. Quanto são os juros deste mês?
+    resposta: 18
+    tolerancia: 0.01
+    unidade: €
+    resolucao: 1 200 × 0,18 ÷ 12 = 18 €.
+  - id: 1-12-b
+    aula: 1-12
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: "Tens três dívidas: A, 3 000 € a 7%; B, 500 € a 10%; C, 1 500 € a 16%. Queres pagar o mínimo possível de juros. Para onde vai o dinheiro que sobra?"
+    opcoes:
+      - texto: Para a A, porque é a maior
+        certa: false
+        porque: O tamanho não diz quanto custa cada euro. A A é a que tem a taxa mais baixa.
+      - texto: Para a B, porque acaba depressa
+        certa: false
+        porque: É a ordem da bola de neve. Ajuda a motivação, mas não minimiza os juros.
+      - texto: Para a C, porque tem a taxa mais alta
+        certa: true
+        porque: Cada euro pago na C poupa 16 cêntimos por ano. Nas outras, poupa menos.
+  - id: 1-12-c
+    aula: 1-12
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Deves 2 000 € a 15% e pagas 25 € por mês. O que acontece à dívida?
+    opcoes:
+      - texto: Acaba em 80 meses
+        certa: false
+        porque: "Era assim sem juros: 2 000 ÷ 25. Mas os juros comem o pagamento todo."
+      - texto: Nunca desce
+        certa: true
+        porque: Os juros são 2 000 × 0,15 ÷ 12 = 25 € por mês. O que pagas só chega para eles.
+      - texto: Desce devagar
+        certa: false
+        porque: Para descer, tinhas de pagar mais de 25 €, que é o valor dos juros.
+  - id: 1-12-d
+    aula: 1-12
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que faz a dívida de um cartão de crédito começar a pagar juros, em regra?
+    opcoes:
+      - texto: Usar o cartão numa loja
+        certa: false
+        porque: A compra vai para a conta do mês. Se pagares tudo a tempo, em regra não há juros. Confirma no contrato.
+      - texto: Não pagar a conta toda até à data limite
+        certa: true
+        porque: A parte que fica por pagar passa a ser um crédito, com a taxa do contrato.
+      - texto: Ter o cartão na carteira
+        certa: false
+        porque: Ter o cartão pode custar uma anuidade, mas não gera juros.
+  - id: 1-12-e
+    aula: 1-12
+    uso: aula
+    tipo: numero
+    dificuldade: 3
+    enunciado: Tens 1 000 € num depósito que rende 2% líquidos e uma dívida de 1 000 € a 16%. Se usares o depósito para pagar a dívida, quanto ganhas em cerca de um ano, comparado com não fazer nada?
+    resposta: 140
+    tolerancia: 0.5
+    unidade: €
+    resolucao: Deixas de pagar 160 € de juros e deixas de receber 20 €. A diferença é 160 − 20 = 140 €. Antes de o fazeres, conta com o que precisas de ter disponível para um imprevisto.
+  - id: 1-12-x
+    aula: 1-12
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 1
+    enunciado: Deves 900 € a 20% ao ano. Quanto são os juros deste mês?
+    resposta: 15
+    tolerancia: 0.01
+    unidade: €
+    resolucao: 900 × 0,20 ÷ 12 = 15 €.
+  - id: 1-12-y
+    aula: 1-12
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: No método da avalanche, que dívida recebe o dinheiro que sobra?
+    opcoes:
+      - texto: A mais antiga
+        certa: false
+        porque: A data não entra na conta. O que custa é a taxa.
+      - texto: A de menor valor
+        certa: false
+        porque: Esse é o método da bola de neve.
+      - texto: A de taxa mais alta
+        certa: true
+        porque: É onde cada euro poupa mais juros.

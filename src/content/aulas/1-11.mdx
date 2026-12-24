@@ -1,0 +1,131 @@
+---
+id: 1-11
+modulo: 1
+ordem: 11
+titulo: Taxa fixa, variável ou mista
+minutos: 8
+objetivos:
+  - Explicar o que são a Euribor e o spread
+  - Prever o efeito de uma subida da taxa na prestação
+  - Calcular a comissão máxima por pagar antes do prazo
+prerequisitos:
+  - 1-10
+valoresLegais:
+  - reembolso-taxa-variavel
+  - reembolso-taxa-fixa
+fontes:
+  - titulo: Decreto-Lei n.º 74-A/2017, de 23 de junho
+    entidade: Procuradoria-Geral Regional de Lisboa
+    url: https://pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2842&tabela=leis
+    seccao: Artigo 21.º, n.º 2 (indexante e spread) e artigo 23.º, n.º 5 (comissão de reembolso antecipado)
+    consultadaEm: '2026-12-24'
+  - titulo: Euribor (em inglês)
+    entidade: European Money Markets Institute
+    url: https://www.emmi-benchmarks.eu/benchmarks/euribor/
+    seccao: Apresentação da Euribor e dos seus cinco prazos
+    consultadaEm: '2026-12-24'
+---
+
+<Cartao tipo="explicacao" titulo="Quem fica com o risco">
+
+Um crédito à habitação dura décadas, e ninguém sabe que taxas haverá daqui a 10 anos. Alguém tem de ficar com esse risco.
+
+- **Taxa fixa:** a taxa não muda, e a prestação também não. O risco fica com o banco.
+- **Taxa variável:** a taxa é revista de tempos a tempos. O risco fica contigo.
+- **Taxa mista:** fixa nos primeiros anos, variável depois.
+
+<Pergunta id="1-11-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Euribor mais spread">
+
+Na taxa variável, a taxa do crédito é uma soma:
+
+<Formula bloco tex="\text{TAN} = \text{Euribor} + \text{spread}" />
+
+A <Termo id="euribor">Euribor</Termo> é uma taxa de referência do mercado entre bancos. Existe para cinco prazos, de 1 semana a 12 meses, e muda todos os dias úteis.
+
+O <Termo id="spread">spread</Termo> é a margem do banco. Fica no contrato e depende do risco que o banco vê em ti e no imóvel.
+
+<Pergunta id="1-11-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Quando é que a prestação muda">
+
+Com Euribor a 6 meses, a taxa é revista de 6 em 6 meses. A cada revisão, o banco usa a média da Euribor do mês anterior e recalcula a prestação.
+
+Uma subida só te chega na revisão seguinte. O mesmo vale para uma descida.
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="A taxa sobe de 3% para 4%">
+
+150 000 € a 30 anos, ou 360 meses.
+
+**1. A 3%.** Prestação: 632,41 €.
+
+**2. A 4%.** Prestação: 716,12 €.
+
+**3. A diferença.** 716,12 − 632,41 = **83,71 € por mês**, ou mais de 1 000 € por ano.
+
+**4. Em proporção.** A taxa subiu 1 ponto e a prestação subiu **13%**.
+
+<Aprofundar titulo="Sensibilidade da prestação à taxa e ao prazo">
+A partir de <Formula tex="P = \dfrac{M j}{1-(1+j)^{-n}}" />, para um dado capital, a prestação é tanto mais sensível à taxa quanto maior for o prazo.
+
+| 150 000 € | 3% | 5% | Subida |
+|---|---|---|---|
+| 10 anos | 1 448 € | 1 591 € | 10% |
+| 30 anos | 632 € | 805 € | 27% |
+
+No limite de prazo infinito, só pagas juros, <Formula tex="P \to M j" />, e a prestação passa a ser proporcional à taxa.
+
+Ao longo do contrato acontece o contrário: com menos dívida e menos prazo, a mesma subida pesa menos. O risco de taxa é maior nos primeiros anos.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Quanto aguenta o teu orçamento">
+
+A <Termo id="taxa-de-esforco">taxa de esforço</Termo> é a parte do rendimento que vai para prestações de créditos. Sobe a taxa e vê até onde aguentarias.
+
+<Interacao nome="esforco" />
+
+<Pergunta id="1-11-e" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Pagar antes do prazo">
+
+A lei permite devolver uma parte ou tudo antes do tempo. No crédito à habitação, o banco pode cobrar uma comissão sobre o que devolves, com um máximo:
+
+- até <Valor id="reembolso-taxa-variavel" /> se estiveres em período de taxa variável;
+- até <Valor id="reembolso-taxa-fixa" /> se estiveres em período de taxa fixa.
+
+O contrato pode prever menos, ou nada. Há casos em que a lei a proíbe, como o desemprego. Estas regras mudam de tempos a tempos: confirma a que está em vigor quando precisares.
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Escolher a variável só porque hoje é mais barata.** Pergunta primeiro se aguentas a prestação com mais 2 ou 3 pontos.
+
+**Pensar que a fixa é sempre mais cara.** Pagas pela certeza. Se as taxas subirem muito, pode sair mais barata. Só se sabe no fim.
+
+**Olhar só para o spread.** Um spread baixo pode obrigar a seguros e cartões. A TAEG mostra o conjunto.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="A comissão máxima">
+
+<Pergunta id="1-11-c" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Uma mista">
+
+<Pergunta id="1-11-d" />
+
+</Cartao>

@@ -1,0 +1,44 @@
+- { id: amortizacao, termo: Amortização, aula: 1-10, definicao: A parte da prestação que reduz a dívida. O resto são juros. }
+- { id: ativo, termo: Ativo, aula: 1-01, definicao: 'Uma coisa tua que vale dinheiro num certo dia, como o saldo da conta ou um portátil.' }
+- { id: avalanche, termo: Método da avalanche, aula: 1-12, definicao: 'Pagar o mínimo de todas as dívidas e pôr o que sobra na de taxa mais alta. É a ordem que custa menos juros.' }
+- { id: bola-de-neve, termo: Método da bola de neve, aula: 1-12, definicao: Pagar o mínimo de todas as dívidas e pôr o que sobra na mais pequena. Acabas uma mais cedo e pagas um pouco mais de juros. }
+- { id: cabaz, termo: Cabaz, aula: 1-07, definicao: 'O conjunto de bens e serviços, com pesos, que se usa para medir a inflação.' }
+- { id: capital, termo: Capital, aula: 1-04, definicao: 'A quantia de partida, sobre a qual se calculam os juros.' }
+- { id: capitalizar, termo: Capitalizar, aula: 1-04, definicao: 'Juntar os juros ao capital, para também passarem a render.' }
+- { id: custo-de-oportunidade, termo: Custo de oportunidade, aula: 1-03, definicao: O valor da melhor alternativa que deixas para trás quando escolhes. }
+- { id: custo-irrecuperavel, termo: Custo irrecuperável, aula: 1-03, definicao: 'Dinheiro que já saiu e que não volta, decidas o que decidires. Não deve pesar na escolha.' }
+- { id: deflacao, termo: Deflação, aula: 1-07, definicao: Descida geral dos preços. É diferente de a inflação abrandar. }
+- { id: deposito-a-prazo, termo: Depósito a prazo, aula: 1-14, definicao: Dinheiro que deixas no banco durante um tempo combinado, em troca de juros. }
+- { id: descoberto, termo: Descoberto, aula: 1-12, definicao: 'Gastar mais do que tens na conta à ordem, com o banco a emprestar a diferença. Costuma ser caro.' }
+- { id: despesa, termo: Despesa, aula: 1-01, definicao: O que sai num período, por exemplo por mês. }
+- { id: despesas-essenciais, termo: Despesas essenciais, aula: 1-13, definicao: 'As que tens mesmo de pagar, mesmo sem rendimento: casa, comida, contas, saúde e prestações.' }
+- { id: euribor, termo: Euribor, aula: 1-11, definicao: Taxa de referência do mercado entre bancos em euros. Serve de base a muitos créditos de taxa variável. }
+- { id: fundo-de-emergencia, termo: Fundo de emergência, aula: 1-13, definicao: Dinheiro guardado para o que não consegues prever, como perder o trabalho ou uma avaria. }
+- { id: homologa, termo: Taxa homóloga, aula: 1-07, definicao: 'Variação face ao mesmo mês do ano anterior.' }
+- { id: inflacao, termo: Inflação, aula: 1-07, definicao: 'Subida geral dos preços. O mesmo dinheiro passa a comprar menos.' }
+- { id: juro, termo: Juro, aula: 1-04, definicao: O preço de usar dinheiro de outra pessoa durante algum tempo. }
+- { id: juro-composto, termo: Juro composto, aula: 1-04, definicao: 'Juro calculado sobre o capital e sobre os juros já ganhos. Cresce cada vez mais depressa.' }
+- { id: juro-simples, termo: Juro simples, aula: 1-04, definicao: 'Juro calculado sempre sobre o capital inicial. É igual todos os anos.' }
+- { id: liquidez, termo: Liquidez, aula: 1-14, definicao: A facilidade com que transformas uma coisa em dinheiro disponível, sem perder valor. }
+- { id: liquido, termo: Líquido, aula: 1-02, definicao: 'Já depois de impostos e descontos. O contrário é bruto.' }
+- { id: mapa-da-divida, termo: Mapa da dívida, aula: 1-10, definicao: 'Tabela que mostra, mês a mês, os juros, a amortização e o que falta pagar.' }
+- { id: mtic, termo: MTIC, aula: 1-09, definicao: 'Montante total imputado ao consumidor: tudo o que pagas por um crédito, incluindo o que te emprestaram.' }
+- { id: orcamento, termo: Orçamento, aula: 1-02, definicao: Um plano que diz para onde vai o dinheiro antes de o gastares. }
+- { id: passivo, termo: Passivo, aula: 1-01, definicao: 'Dinheiro que deves num certo dia.' }
+- { id: patrimonio, termo: Património líquido, aula: 1-01, definicao: 'O que tens menos o que deves, num certo dia.' }
+- { id: poder-de-compra, termo: Poder de compra, aula: 1-08, definicao: A quantidade de coisas que consegues comprar com o teu dinheiro. }
+- { id: renda, termo: Renda (matemática financeira), aula: 1-06, definicao: 'Uma série de pagamentos iguais e regulares. Não é a renda da casa.' }
+- { id: rendimento, termo: Rendimento, aula: 1-01, definicao: 'O que entra num período: salário, bolsa, juros.' }
+- { id: risco, termo: Risco, aula: 1-14, definicao: 'A possibilidade de o resultado ser pior do que esperavas, incluindo receber menos do que puseste.' }
+- { id: spread, termo: Spread, aula: 1-11, definicao: 'A margem do banco, que se soma à Euribor num crédito de taxa variável.' }
+- { id: taeg, termo: TAEG, aula: 1-09, definicao: 'Taxa anual de encargos efetiva global: os juros e os outros custos obrigatórios de um crédito, numa taxa anual. Serve para comparar propostas.' }
+- { id: tael, termo: TAEL, aula: 1-05, definicao: 'Taxa anual efetiva líquida: já conta com o imposto e com a capitalização dos juros.' }
+- { id: tan, termo: TAN, aula: 1-09, definicao: 'Taxa anual nominal: só os juros, sem os outros custos do crédito.' }
+- { id: tanb, termo: TANB, aula: 1-05, definicao: 'Taxa anual nominal bruta: a de um depósito antes do imposto.' }
+- { id: tanl, termo: TANL, aula: 1-05, definicao: 'Taxa anual nominal líquida: a de um depósito depois do imposto.' }
+- { id: taxa-de-esforco, termo: Taxa de esforço, aula: 1-11, definicao: A parte do rendimento que vai para prestações de créditos. }
+- { id: taxa-de-juro, termo: Taxa de juro, aula: 1-04, definicao: 'O juro em percentagem do capital, normalmente por ano.' }
+- { id: taxa-de-poupanca, termo: Taxa de poupança, aula: 1-02, definicao: A parte do rendimento que não gastas. }
+- { id: taxa-efetiva, termo: Taxa efetiva, aula: 1-05, definicao: 'O que ganhas ou pagas mesmo num ano, contando com os juros sobre juros.' }
+- { id: taxa-nominal, termo: Taxa nominal, aula: 1-05, definicao: 'A taxa anunciada, antes de contar com a capitalização dentro do ano.' }
+- { id: taxa-real, termo: Taxa de juro real, aula: 1-08, definicao: 'Quanto cresce o teu poder de compra, já sem o efeito da inflação.' }

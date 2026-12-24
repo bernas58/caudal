@@ -1,0 +1,145 @@
+---
+id: 1-14
+modulo: 1
+ordem: 14
+titulo: Onde guardar o que não podes perder
+minutos: 7
+objetivos:
+  - Avaliar uma aplicação por liquidez, risco e rendimento
+  - Calcular o juro líquido de um depósito
+  - Explicar até onde vai a garantia de depósitos
+prerequisitos:
+  - 1-05
+  - 1-08
+  - 1-13
+valoresLegais:
+  - garantia-depositos
+  - imposto-juros-depositos
+fontes:
+  - titulo: Decreto-Lei n.º 119/2011, de 26 de dezembro
+    entidade: Procuradoria-Geral Regional de Lisboa
+    url: https://pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1841&nversao=&tabela=leis
+    seccao: Nova redação do artigo 166.º, n.º 1, do Regime Geral das Instituições de Crédito
+    consultadaEm: '2026-12-24'
+  - titulo: Diretiva 2014/49/UE
+    entidade: EUR-Lex, União Europeia
+    url: https://eur-lex.europa.eu/legal-content/PT/TXT/HTML/?uri=CELEX:32014L0049
+    seccao: Artigo 6.º, n.º 1 (limite) e artigo 8.º, n.º 1 (prazo de reembolso)
+    consultadaEm: '2026-12-24'
+  - titulo: Código do IRS
+    entidade: Autoridade Tributária e Aduaneira
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs71.aspx
+    seccao: Artigo 71.º, n.º 1, alínea a)
+    consultadaEm: '2026-12-24'
+  - titulo: Anexo II ao Aviso n.º 4/2009
+    entidade: Banco de Portugal
+    url: https://www.bportugal.pt/sites/default/files/anexos/cartas-circulares/4-2009a2.pdf
+    seccao: "Ficha de informação normalizada para depósitos: prazo e mobilização antecipada"
+    consultadaEm: '2026-12-24'
+  - titulo: An essential guide to building an emergency fund (em inglês)
+    entidade: Consumer Financial Protection Bureau, EUA
+    url: https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/
+    seccao: '"How much do I need in it?" e "Where should I keep it?"'
+    consultadaEm: '2026-12-24'
+---
+
+<Cartao tipo="explicacao" titulo="Três perguntas antes de guardar">
+
+- <Termo id="liquidez">Liquidez</Termo>: em quanto tempo o consegues usar, e a que custo?
+- <Termo id="risco">Risco</Termo>: podes receber menos do que puseste?
+- **Rendimento:** quanto ganhas, depois de impostos?
+
+Não há nada que seja o melhor nas três. Ganhas numa e perdes noutra.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="À ordem e a prazo">
+
+Na **conta à ordem**, usas o dinheiro quando quiseres. Em troca, costuma render pouco ou nada.
+
+Num <Termo id="deposito-a-prazo">depósito a prazo</Termo>, combinas deixar o dinheiro durante um certo tempo e recebes juros. Alguns deixam levantar antes: chamam-se **mobilizáveis**, e podes perder parte dos juros. Outros não deixam.
+
+<Pergunta id="1-14-d" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="E se o banco falir">
+
+Na União Europeia, os depósitos têm uma garantia: <Valor id="garantia-depositos" /> por **pessoa** e por **banco**. Os depósitos que tiveres no mesmo banco somam-se.
+
+A regra europeia prevê o reembolso em sete dias úteis.
+
+A garantia cobre depósitos. Não cobre ações, fundos nem outros investimentos vendidos ao balcão do banco.
+
+<Pergunta id="1-14-b" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Dois depósitos para 3 200 €">
+
+O **A** rende 2% ao ano, dura 1 ano e é mobilizável. O **B** rende 2,6% ao ano, dura 2 anos e não deixa levantar antes. O imposto é de <Valor id="imposto-juros-depositos" />.
+
+**1. Juro bruto por ano.** A: 3 200 × 0,02 = 64 €. B: 3 200 × 0,026 = 83,20 €.
+
+**2. Juro líquido por ano.** A: 64 × 0,72 = **46,08 €**. B: 83,20 × 0,72 = **59,90 €**.
+
+**3. A diferença.** São 13,82 € por ano. É o que o B te paga para não poderes mexer no dinheiro.
+
+Para um fundo de emergência, a possibilidade de levantar costuma valer mais do que isso. Para uma despesa com data marcada daqui a 2 anos, talvez não.
+
+<Aprofundar titulo="Uma escada de depósitos">
+Em vez de pores tudo num prazo, divide em três partes iguais, a 1, 2 e 3 anos. Quando a primeira vence, renovas por 3 anos. A partir daí, há sempre uma parte a vencer em cada ano.
+
+A escada reduz dois riscos opostos:
+
+- **Risco de liquidez:** nunca esperas mais de um ano por uma das partes.
+- **Risco de reinvestimento:** se as taxas descerem, só um terço é renovado à taxa nova.
+
+O rendimento fica perto da média dos três prazos:
+
+<Formula bloco tex="i_{\text{escada}} \approx \tfrac{1}{3}\left(i_1 + i_2 + i_3\right)" />
+
+Depois de montada, todas as partes são depósitos a 3 anos, e a taxa aproxima-se da média das taxas a 3 anos dos últimos três anos.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Um lugar para cada quantia">
+
+A pergunta certa é quando vais precisar do dinheiro.
+
+<Interacao nome="guardar" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Seguro não quer dizer imune">
+
+Um depósito garantido protege os euros, mas não o poder de compra. Se a inflação for maior do que a taxa líquida, perdes um pouco todos os anos.
+
+Num fundo de emergência, aceitas esse custo em troca de teres o dinheiro à mão.
+
+<Pergunta id="1-14-c" />
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Escolher só pela taxa mais alta.** Vê o prazo, se deixa levantar antes e quanto isso custa.
+
+**Confundir o balcão com a garantia.** Um banco também vende produtos que não são depósitos. Pergunta sempre se é um depósito.
+
+**Desconfiar pouco de promessas.** Rendimento muito alto, sem risco e sem prazo não existe.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="O juro que recebes">
+
+<Pergunta id="1-14-a" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Prazo e objetivo">
+
+<Pergunta id="1-14-e" />
+
+</Cartao>

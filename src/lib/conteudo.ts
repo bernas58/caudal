@@ -23,6 +23,8 @@ export const perguntaSchema = z.discriminatedUnion('tipo', [
   z.object({ ...comum, tipo: z.literal('ordenar'), itens: z.array(z.string()).min(3), porque: z.string().min(1) }),
 ]);
 
+export const termoSchema = z.object({ id: z.string(), termo: z.string(), definicao: z.string(), aula: z.string() });
+
 export type Fonte = z.infer<typeof fonteSchema>;
 export type Aula = z.infer<typeof aulaSchema>;
 export type Pergunta = z.infer<typeof perguntaSchema>;
@@ -30,7 +32,7 @@ export type Pergunta = z.infer<typeof perguntaSchema>;
 const MAX_SEM_INTERACAO = 3;
 
 /** Devolve a lista de problemas da aula. Vazia quer dizer que pode ser publicada. */
-export function validarAula(aula: Aula, corpo: string, perguntas: Pergunta[]): string[] {
+export function validarAula(aula: Aula, corpo: string, perguntas: Pergunta[], termos?: Set<string>): string[] {
   const problemas: string[] = [];
   const cartoes = [...corpo.matchAll(/<Cartao\b[^>]*\btipo="([^"]+)"[^>]*>([\s\S]*?)<\/Cartao>/g)].map((m) => ({ tipo: m[1]!, dentro: m[2]! }));
 
@@ -66,5 +68,6 @@ export function validarAula(aula: Aula, corpo: string, perguntas: Pergunta[]): s
   for (const id of usadas) if (!daAula.some((p) => p.id === id)) problemas.push(`A aula mostra a pergunta ${id}, que não existe.`);
   for (const p of daAula) if (!usadas.has(p.id)) problemas.push(`A pergunta ${p.id} está escrita mas não aparece na aula.`);
   for (const [, id] of corpo.matchAll(/<Valor\b[^>]*\bid="([^"]+)"/g)) if (!aula.valoresLegais.includes(id!)) problemas.push(`O valor legal ${id} não está na lista valoresLegais da aula, e o aviso dos 6 meses não funcionaria.`);
+  if (termos) for (const [, id] of corpo.matchAll(/<Termo\b[^>]*\bid="([^"]+)"/g)) if (!termos.has(id!)) problemas.push(`O termo ${id} não está no glossário.`);
   return problemas;
 }

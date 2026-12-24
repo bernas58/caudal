@@ -1,0 +1,123 @@
+---
+id: 1-10
+modulo: 1
+ordem: 10
+titulo: Como se paga um empréstimo
+minutos: 7
+objetivos:
+  - Dividir uma prestação em juros e amortização
+  - Ler um mapa da dívida
+  - Prever o efeito de mudar o prazo ou de pagar antes
+prerequisitos:
+  - 1-09
+valoresLegais: []
+fontes:
+  - titulo: Contemporary Mathematics (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/contemporary-mathematics/pages/6-8-the-basics-of-loans
+    seccao: Secção 6.8, "Calculating Loan Payments" e "Reading Amortization Tables"
+    consultadaEm: '2026-12-24'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/8-3-loan-amortization
+    seccao: Secção 8.3, "Calculating Loan Payments Using Simple Amortization"
+    consultadaEm: '2026-12-24'
+---
+
+<Cartao tipo="explicacao" titulo="Uma prestação, duas partes">
+
+Na maioria dos créditos pagas o mesmo valor todos os meses. Mas esse valor divide-se em duas partes:
+
+- **Juros:** o preço de dever dinheiro durante esse mês.
+- <Termo id="amortizacao">Amortização</Termo>: a parte que reduz a dívida.
+
+A soma é igual todos os meses. A divisão vai mudando.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Primeiro o juro, depois o resto">
+
+Em cada mês, o juro calcula-se sobre o que ainda deves:
+
+<Formula bloco tex="\text{juros do mês} = \text{dívida} \times \frac{\text{TAN}}{12}" />
+
+O que sobra da prestação amortiza a dívida.
+
+<Pergunta id="1-10-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Os primeiros dois meses">
+
+10 000 € a 7% em 60 meses. Prestação: 198,01 €.
+
+| Mês | Juros | Amortização | Dívida no fim |
+|---|---|---|---|
+| 1 | 58,33 € | 139,68 € | 9 860,32 € |
+| 2 | 57,52 € | 140,49 € | 9 719,83 € |
+
+**1.** 10 000 × 0,07 ÷ 12 = 58,33 €.
+
+**2.** 198,01 − 58,33 = 139,68 €.
+
+**3.** No mês 2 a dívida é menor, por isso o juro também é. Sobra mais para amortizar.
+
+A esta tabela chama-se <Termo id="mapa-da-divida">mapa da dívida</Termo> ou plano de pagamentos.
+
+<Aprofundar titulo="De onde vem a prestação constante">
+Com taxa mensal <Formula tex="j" />, a dívida segue <Formula tex="D_k = (1+j)\,D_{k-1} - P" />. Resolvendo com <Formula tex="D_0 = M" />:
+
+<Formula bloco tex="D_k = M(1+j)^k - P\,\frac{(1+j)^k-1}{j}" />
+
+Impõe <Formula tex="D_n = 0" /> e obténs:
+
+<Formula bloco tex="P = \frac{M\,j}{1-(1+j)^{-n}}" />
+
+A amortização cresce em progressão geométrica, de razão <Formula tex="1+j" />. É o **sistema francês**.
+
+No **sistema alemão**, a amortização é constante, <Formula tex="M/n" />, e a prestação vai descendo. Começas a pagar mais, mas o total de juros é menor.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Percorre os 60 meses">
+
+Mexe no cursor e vê as duas linhas a afastarem-se.
+
+<Interacao nome="mapa-divida" />
+
+<Pergunta id="1-10-c" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Prazo maior, prestação menor, custo maior">
+
+Alongar o prazo baixa a prestação, porque divides a dívida por mais meses. Mas deves durante mais tempo, e pagas mais juros.
+
+Pagar uma parte antes do tempo faz o contrário: a dívida desce logo, e todos os juros seguintes também.
+
+<Pergunta id="1-10-d" />
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Achar que a meio do prazo já pagaste metade.** Neste exemplo, ao fim de 30 dos 60 meses ainda faltam 5 435 € dos 10 000 €.
+
+**Multiplicar a TAN pelos anos.** 7% durante 5 anos não são 35% de juros. A dívida vai descendo, e aqui os juros somam 18,8%.
+
+**Pagar antes sem perguntar o custo.** Pode haver uma comissão. Vê a próxima aula.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Quanto desce a dívida">
+
+<Pergunta id="1-10-b" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Pagar uma parte mais cedo">
+
+<Pergunta id="1-10-e" />
+
+</Cartao>

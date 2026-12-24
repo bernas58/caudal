@@ -5,6 +5,7 @@ import Formula from '../../components/base/Formula.astro';
 import Aprofundar from '../../components/aula/Aprofundar.astro';
 import AvisoVerificacao from '../../components/aula/AvisoVerificacao';
 import Valor from '../../components/aula/Valor.astro';
+import Termo from '../../components/aula/Termo.astro';
 import Cartao from '../../components/aula/Cartao.astro';
 import Fecho from '../../components/aula/Fecho';
 import Interacao from '../../components/aula/Interacao.astro';
@@ -48,7 +49,7 @@ const data = (d: string) => d.split('-').reverse().join('/');
           : 'Não precisas de saber nada antes de começar.'} Demora cerca de {aula.data.minutos} minutos.</p>
         {aula.data.valoresLegais.length > 0 && <AvisoVerificacao client:load valores={aula.data.valoresLegais.map(valorLegal)} />}
       </Cartao>
-      <Content components={{ Aprofundar, Cartao, Formula, Interacao, Pergunta, Valor }} />
+      <Content components={{ Aprofundar, Cartao, Formula, Interacao, Pergunta, Termo, Valor }} />
       <Cartao tipo="repetir" titulo="Mais uma tentativa" escondido>
         <p>Estas falharam à primeira. Tenta outra vez, agora com a explicação fresca.</p>
         <Repetir client:load perguntas={perguntas} />

@@ -1,0 +1,101 @@
+perguntas:
+  - id: 1-09-a
+    aula: 1-09
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Tens duas propostas de crédito com o mesmo montante e o mesmo prazo. Que número comparas primeiro?
+    opcoes:
+      - texto: A TAN
+        certa: false
+        porque: Só mostra os juros. Deixa de fora comissões e seguros obrigatórios.
+      - texto: A TAEG
+        certa: true
+        porque: Junta juros e custos obrigatórios numa só taxa anual. Foi criada para comparar.
+      - texto: O valor da primeira prestação
+        certa: false
+        porque: Pode não incluir os custos pagos à cabeça, e diz pouco sobre o total.
+  - id: 1-09-b
+    aula: 1-09
+    uso: aula
+    tipo: numero
+    dificuldade: 1
+    enunciado: Um crédito tem 48 prestações de 150 € e 120 € de custos iniciais. Qual é o MTIC?
+    resposta: 7320
+    tolerancia: 0.01
+    unidade: €
+    resolucao: "48 × 150 = 7 200 €. Com os 120 € iniciais: 7 320 €."
+  - id: 1-09-c
+    aula: 1-09
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: "Um crédito de 1 000 € em 12 meses tem TAN de 0% e uma comissão inicial de 50 €. A TAEG é:"
+    opcoes:
+      - texto: 0%, porque não há juros
+        certa: false
+        porque: Pagas 50 € para usar o dinheiro. Isso é um custo e entra na TAEG.
+      - texto: 5%, porque 50 ÷ 1 000 = 5%
+        certa: false
+        porque: Seria assim se devolvesses tudo ao fim de um ano. Mas vais devolvendo todos os meses.
+      - texto: Cerca de 10%
+        certa: true
+        porque: Em média só deves cerca de metade do montante durante o ano. Os mesmos 50 € pesam o dobro.
+  - id: 1-09-d
+    aula: 1-09
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Duas propostas têm a mesma TAEG e o mesmo montante. Uma dura 3 anos e a outra 6. Em qual pagas mais euros ao todo?
+    opcoes:
+      - texto: Na de 3 anos, porque a prestação é maior
+        certa: false
+        porque: A prestação é maior, mas são muito menos. O total fica mais baixo.
+      - texto: Igual, porque a TAEG é a mesma
+        certa: false
+        porque: A TAEG é uma taxa por ano. Durante mais anos, pagas mais.
+      - texto: Na de 6 anos
+        certa: true
+        porque: Deves dinheiro durante mais tempo, e cada ano tem o seu custo.
+  - id: 1-09-e
+    aula: 1-09
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: A proposta A tem TAN de 7,0% e custos. A B tem TAN de 7,9% e nenhum custo. A 60 meses, as TAEG são 8,60% e 8,19%. Qual é a mais barata?
+    opcoes:
+      - texto: A B, apesar da TAN mais alta
+        certa: true
+        porque: A TAEG já conta com os custos da A. A TAN mais baixa não os compensa neste prazo.
+      - texto: A A, porque 7,0% é menos do que 7,9%
+        certa: false
+        porque: Estás a comparar só os juros. Os custos da A somam 320 €.
+      - texto: São iguais, porque os custos equilibram a diferença
+        certa: false
+        porque: Equilibravam-se num prazo mais longo. A 60 meses, a B custa menos.
+  - id: 1-09-x
+    aula: 1-09
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 1
+    enunciado: Um crédito tem 36 prestações de 100 € e uma comissão inicial de 60 €. Qual é o MTIC?
+    resposta: 3660
+    tolerancia: 0.01
+    unidade: €
+    resolucao: 36 × 100 + 60 = 3 660 €.
+  - id: 1-09-y
+    aula: 1-09
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que é que a TAEG inclui e a TAN não?
+    opcoes:
+      - texto: A inflação prevista
+        certa: false
+        porque: Nenhuma das duas conta com a inflação.
+      - texto: Comissões e outros custos obrigatórios do crédito
+        certa: true
+        porque: A TAN só mede os juros. A TAEG mede o custo total, por ano.
+      - texto: A devolução do montante emprestado
+        certa: false
+        porque: O montante devolve-se em todos os créditos. Não é um custo.

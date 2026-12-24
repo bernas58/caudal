@@ -1,0 +1,101 @@
+perguntas:
+  - id: 1-14-a
+    aula: 1-14
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Depositas 5 000 € durante 12 meses com TANB de 2%. O imposto é de 28%. Quanto recebes de juros líquidos?
+    resposta: 72
+    tolerancia: 0.01
+    unidade: €
+    resolucao: "Juro bruto: 5 000 × 0,02 = 100 €. Imposto: 28 €. Líquido: 72 €."
+  - id: 1-14-b
+    aula: 1-14
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Tens 130 000 € em depósitos, todos no mesmo banco e em teu nome. O banco falha. Quanto está coberto pelo limite geral da garantia?
+    opcoes:
+      - texto: Os 130 000 €, porque são vários depósitos
+        certa: false
+        porque: Os depósitos no mesmo banco somam-se. O limite aplica-se ao total.
+      - texto: 100 000 €
+        certa: true
+        porque: É o limite por pessoa e por banco. Os outros 30 000 € ficam dependentes do que se recuperar.
+      - texto: Nada, porque passaste o limite
+        certa: false
+        porque: Passar o limite não te tira a garantia. Só deixa de fora a parte acima dele.
+  - id: 1-14-c
+    aula: 1-14
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Um depósito rende 1,5% líquidos e a inflação é de 2,5%. O que acontece?
+    opcoes:
+      - texto: Tens mais euros e menos poder de compra
+        certa: true
+        porque: 1,015 ÷ 1,025 = 0,990. Perdes cerca de 1% do poder de compra.
+      - texto: Perdes euros
+        certa: false
+        porque: O saldo cresce 1,5%. O que diminui é o que consegues comprar com ele.
+      - texto: Ganhas 1% em poder de compra
+        certa: false
+        porque: "É ao contrário: a inflação é maior do que o juro."
+  - id: 1-14-d
+    aula: 1-14
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que quer dizer um depósito ser mobilizável?
+    opcoes:
+      - texto: Que podes consultá-lo no telemóvel
+        certa: false
+        porque: Isso é uma questão de acesso, e não do contrato do depósito.
+      - texto: Que a taxa pode mudar
+        certa: false
+        porque: Isso é uma taxa variável. Mobilizável diz respeito ao levantamento.
+      - texto: Que podes levantar o dinheiro antes do fim do prazo
+        certa: true
+        porque: Muitas vezes perdes uma parte dos juros. Lê as condições antes de assinar.
+  - id: 1-14-e
+    aula: 1-14
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Tens 2 000 € para pagar um curso daqui a 12 meses, sem falta. Um depósito a 3 anos, que não deixa levantar, paga mais do que um a 12 meses. O que é que falha no de 3 anos?
+    opcoes:
+      - texto: A garantia de depósitos não cobre prazos longos
+        certa: false
+        porque: A garantia depende do valor, da pessoa e do banco, e não do prazo.
+      - texto: O dinheiro não está disponível na data em que precisas
+        certa: true
+        porque: A liquidez não serve o objetivo. A taxa mais alta não paga o curso a tempo.
+      - texto: O imposto é maior nos prazos longos
+        certa: false
+        porque: Nestas aulas usamos a mesma taxa de 28% para qualquer prazo. O problema é a data.
+  - id: 1-14-x
+    aula: 1-14
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: 10 000 € durante 12 meses, com TANB de 1,5% e imposto de 28%. Quanto recebes de juros líquidos?
+    resposta: 108
+    tolerancia: 0.01
+    unidade: €
+    resolucao: "10 000 × 0,015 = 150 €. Menos 28% de imposto: 108 €."
+  - id: 1-14-y
+    aula: 1-14
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: "O limite de 100 000 € da garantia de depósitos aplica-se:"
+    opcoes:
+      - texto: A cada depósito, em separado
+        certa: false
+        porque: Depósitos da mesma pessoa no mesmo banco somam-se.
+      - texto: A cada pessoa, somando todos os bancos
+        certa: false
+        porque: Cada banco conta à parte. A mesma pessoa tem um limite em cada um.
+      - texto: A cada pessoa, em cada banco
+        certa: true
+        porque: Somam-se os depósitos dessa pessoa nesse banco, e o limite aplica-se ao total.

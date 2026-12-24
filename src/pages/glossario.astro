@@ -1,0 +1,12 @@
+---
+import { getCollection } from 'astro:content';
+import Pagina from '../components/base/Pagina.astro';
+import { rota } from '../lib/rotas';
+const termos = (await getCollection('glossario')).map((t) => t.data).sort((a, b) => a.termo.localeCompare(b.termo, 'pt'));
+const titulos = new Map((await getCollection('aulas')).map((a) => [a.data.id, a.data.titulo]));
+---
+<Pagina titulo="Glossário"><div class="coluna">
+  <h1>Glossário</h1>
+  <p>{termos.length} termos das aulas que já existem. Também podes <a href={rota('/pesquisa')}>procurar</a>.</p>
+  <dl class="glossario">{termos.map((t) => <div id={t.id}><dt>{t.termo}</dt><dd>{t.definicao} <a href={rota(`/aula/${t.aula}`)}>{titulos.get(t.aula)}</a></dd></div>)}</dl>
+</div></Pagina>

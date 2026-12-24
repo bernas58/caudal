@@ -1,0 +1,125 @@
+---
+id: 1-08
+modulo: 1
+ordem: 8
+titulo: Dinheiro nominal e dinheiro real
+minutos: 7
+objetivos:
+  - Converter um valor em poder de compra
+  - Calcular a taxa de juro real
+  - Reconhecer quem ganha e quem perde com a inflação
+prerequisitos:
+  - 1-05
+  - 1-07
+valoresLegais:
+  - imposto-juros-depositos
+fontes:
+  - titulo: Principles of Macroeconomics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-macroeconomics-3e/pages/9-4-the-confusion-over-inflation
+    seccao: Secção 9.4, "Unintended Redistributions of Purchasing Power"
+    consultadaEm: '2026-12-24'
+  - titulo: Código do IRS
+    entidade: Autoridade Tributária e Aduaneira
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs71.aspx
+    seccao: Artigo 71.º, n.º 1, alínea a)
+    consultadaEm: '2026-12-24'
+---
+
+<Cartao tipo="explicacao" titulo="Dois números para o mesmo dinheiro">
+
+O valor **nominal** é o que está escrito na nota ou no extrato. O valor **real** é o que esse dinheiro compra.
+
+Com inflação, o nominal pode subir e o real descer. A quantidade de coisas que consegues comprar é o teu <Termo id="poder-de-compra">poder de compra</Termo>.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Retirar a inflação">
+
+Para saberes quanto vale daqui a um ano uma quantia em preços de hoje, divide pela subida dos preços:
+
+<Formula bloco tex="\text{valor real} = \frac{\text{valor nominal}}{1 + \pi}" />
+
+Aqui, <Formula tex="\pi" /> é a inflação do ano. Para <Formula tex="n" /> anos com a mesma inflação, divides por <Formula tex="(1+\pi)^n" />.
+
+<Pergunta id="1-08-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="A taxa de juro real">
+
+A <Termo id="taxa-real">taxa real</Termo> diz quanto cresce o teu poder de compra:
+
+<Formula bloco tex="1 + r = \frac{1 + i}{1 + \pi}" />
+
+A nominal é <Formula tex="i" /> e a inflação é <Formula tex="\pi" />. Se a inflação for maior do que a taxa, <Formula tex="r" /> é negativa: tens mais euros e compras menos.
+
+<Pergunta id="1-08-b" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="4% de juro com 3% de inflação">
+
+**1. Em euros.** 1 000 € passam a 1 040 €.
+
+**2. Em poder de compra.** 1 040 ÷ 1,03 = 1 009,71 €.
+
+**3. Taxa real.**
+
+<Formula bloco tex="\frac{1{,}04}{1{,}03} - 1 = 0{,}00971 = 0{,}971\%" />
+
+**4. O atalho.** 4% − 3% = 1%. Está perto, mas exagera um pouco.
+
+<Aprofundar titulo="A equação de Fisher e o erro do atalho">
+Desenvolve o produto:
+
+<Formula bloco tex="(1+r)(1+\pi) = 1+i \;\Rightarrow\; r = \frac{i-\pi}{1+\pi}" />
+
+O atalho <Formula tex="r \approx i-\pi" /> despreza o termo <Formula tex="r\,\pi" />. O erro é exatamente:
+
+<Formula bloco tex="(i-\pi) - r = r\,\pi" />
+
+Com taxas de 3% ou 4%, o erro são centésimas. Com inflação de 50%, o atalho deixa de servir: 60% nominais dão 6,7% reais, não 10%.
+
+Se trabalhares em tempo contínuo, com taxas logarítmicas, a subtração é exata: <Formula tex="\ln(1+r) = \ln(1+i) - \ln(1+\pi)" />.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Vê a diferença ao longo do tempo">
+
+<Interacao nome="real" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Quem ganha e quem perde">
+
+Uma subida inesperada dos preços prejudica quem tem dinheiro parado ou recebe um valor fixo.
+
+Ajuda quem deve a **taxa fixa**: a prestação é a mesma em euros, mas cada euro vale menos.
+
+<Pergunta id="1-08-e" />
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Festejar um aumento sem olhar para os preços.** Um aumento de 3% com inflação de 4% é uma perda de poder de compra.
+
+**Descontar a inflação antes do imposto.** O imposto incide sobre o juro nominal todo, mesmo na parte que só compensou a inflação.
+
+**Achar que dinheiro parado não perde.** Os euros são os mesmos, mas compram menos todos os anos.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Um aumento de salário">
+
+<Pergunta id="1-08-c" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Um depósito, depois de tudo">
+
+<Pergunta id="1-08-d" />
+
+</Cartao>

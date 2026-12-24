@@ -1,0 +1,95 @@
+perguntas:
+  - id: 1-01-a
+    aula: 1-01
+    uso: aula
+    tipo: numero
+    dificuldade: 1
+    enunciado: Tens 1 500 € na conta, uma bicicleta que vendias por 200 € e uma dívida de 400 €. Qual é o teu património líquido?
+    resposta: 1300
+    tolerancia: 0.01
+    unidade: €
+    resolucao: "Ativos: 1 500 + 200 = 1 700 €. Passivos: 400 €. Património líquido: 1 700 − 400 = 1 300 €."
+  - id: 1-01-b
+    aula: 1-01
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O teu salário de 1 100 € por mês é o quê?
+    opcoes:
+      - texto: Um ativo
+        certa: false
+        porque: Um ativo é algo que tens num certo dia. O salário é um valor por mês. O que sobrar dele na conta, isso sim, é um ativo.
+      - texto: Um rendimento
+        certa: true
+        porque: Entra ao longo do tempo e mede-se em euros por mês. Só aumenta o património na parte que não gastares.
+      - texto: Património líquido
+        certa: false
+        porque: O património líquido é o que tens menos o que deves, num certo dia. O salário ajuda a construí-lo, mas não é a mesma coisa.
+  - id: 1-01-c
+    aula: 1-01
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Compras a pronto um portátil usado por 600 €, e conseguirias vendê-lo por esse mesmo valor. O que acontece ao teu património líquido nesse dia?
+    opcoes:
+      - texto: Fica igual
+        certa: true
+        porque: Perdes 600 € de saldo e ganhas um bem de 600 €. Só trocaste um ativo por outro. Vai descer depois, à medida que o portátil perder valor.
+      - texto: Desce 600 €
+        certa: false
+        porque: Descia se o portátil não valesse nada. Como o podes vender por 600 €, esse valor continua a ser teu.
+      - texto: Sobe 600 €
+        certa: false
+        porque: Esqueceste-te do dinheiro que saiu da conta. O bem entrou, mas o saldo desceu o mesmo.
+  - id: 1-01-d
+    aula: 1-01
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Em janeiro, o teu património líquido é de 2 100 €. Durante o ano recebes 4 200 € e gastas 3 900 €. O valor dos teus bens não muda. Com quanto acabas?
+    resposta: 2400
+    tolerancia: 0.01
+    unidade: €
+    resolucao: "A poupança do ano foi 4 200 − 3 900 = 300 €. O património sobe por esse valor: 2 100 + 300 = 2 400 €."
+  - id: 1-01-e
+    aula: 1-01
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Pedes 1 000 € emprestados e deixas o dinheiro na conta. Como fica o teu património líquido, antes de haver juros?
+    opcoes:
+      - texto: Sobe 1 000 €
+        certa: false
+        porque: O saldo sobe 1 000 €, mas passaste a dever 1 000 €. Falta contar a dívida.
+      - texto: Desce 1 000 €
+        certa: false
+        porque: A dívida sobe 1 000 €, mas o dinheiro está na tua conta e também conta.
+      - texto: Fica igual
+        certa: true
+        porque: O ativo e o passivo sobem ambos 1 000 €, e a diferença não muda. A partir daí, os juros vão fazê-lo descer.
+  - id: 1-01-x
+    aula: 1-01
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 1
+    enunciado: Tens ativos de 5 000 € e dívidas de 1 800 €. Qual é o teu património líquido?
+    resposta: 3200
+    tolerancia: 0.01
+    unidade: €
+    resolucao: 5 000 − 1 800 = 3 200 €.
+  - id: 1-01-y
+    aula: 1-01
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Qual destes é um passivo?
+    opcoes:
+      - texto: A renda que pagas todos os meses
+        certa: false
+        porque: "É uma despesa: sai ao longo do tempo. Só seria um passivo se tivesses rendas em atraso."
+      - texto: Os 700 € que ainda deves do computador
+        certa: true
+        porque: É uma quantia que deves hoje, por isso é um passivo.
+      - texto: O saldo da tua conta à ordem
+        certa: false
+        porque: "É um ativo: é teu e vale dinheiro."

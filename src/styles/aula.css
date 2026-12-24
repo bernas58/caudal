@@ -98,3 +98,16 @@ fieldset:disabled .opcao { cursor: default; }
 .cursor { stroke: var(--texto-suave); stroke-width: 1.5; }
 .crescimento [role='status'] { margin: .6rem 0 0; }
 @media (max-width: 480px) { .crescimento text { font-size: 20px; } }
+.reguas { display: grid; gap: .6rem 2rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+.reguas label { display: flex; justify-content: space-between; gap: 1rem; }
+.reguas .valor { font-weight: 750; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.reguas input { width: 100%; min-height: 36px; accent-color: var(--cor); }
+.leitura { margin-top: 1rem; padding: .9rem 1.1rem; border-radius: 16px; background: var(--fundo); font-variant-numeric: tabular-nums; }
+.escolha-linha { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin: .8rem 0 0; }
+.classificar fieldset { border: 0; padding: 0; margin: 0 0 .9rem; }
+.classificar legend { font-weight: 650; padding: 0; }
+.classificar p { margin: 0; }
+.grupos { display: flex; flex-wrap: wrap; gap: 0 1.3rem; }
+.grupos label, .caixas label { display: inline-flex; align-items: center; min-height: 44px; }
+.caixas { display: grid; margin-top: .6rem; }
+.valor-legal { font-weight: 700; }

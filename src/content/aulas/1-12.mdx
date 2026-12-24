@@ -1,0 +1,122 @@
+---
+id: 1-12
+modulo: 1
+ordem: 12
+titulo: Dívidas caras
+minutos: 7
+objetivos:
+  - Calcular o que custa pagar só o mínimo
+  - Comparar duas ordens para pagar várias dívidas
+  - Reconhecer uma dívida que nunca acaba
+prerequisitos:
+  - 1-09
+  - 1-10
+valoresLegais: []
+fontes:
+  - titulo: How to reduce your debt (em inglês)
+    entidade: Consumer Financial Protection Bureau, EUA
+    url: https://www.consumerfinance.gov/archive/blog/how-reduce-your-debt/
+    seccao: '"Step one: Understand debt reduction strategies"'
+    consultadaEm: '2026-12-24'
+  - titulo: Contemporary Mathematics (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/contemporary-mathematics/pages/6-10-credit-cards
+    seccao: Secção 6.10, "Credit Card Statements" e "Calculating the Interest for a Credit Card"
+    consultadaEm: '2026-12-24'
+---
+
+<Cartao tipo="explicacao" titulo="O que faz uma dívida ser cara">
+
+O que pesa é a taxa. Um crédito à habitação pode ter uma taxa de poucos por cento. Um cartão de crédito ou um <Termo id="descoberto">descoberto</Termo> têm taxas várias vezes mais altas.
+
+A 16% ao ano, sem pagares nada, uma dívida duplica em cerca de 4 anos e meio. É a regra dos 72, do lado errado.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Como funciona um cartão de crédito">
+
+O banco paga as tuas compras e, uma vez por mês, manda-te a conta. Podes pagar tudo ou só uma parte.
+
+O que não pagares passa para o mês seguinte e começa a pagar juros. Lê no teu contrato a taxa e a data limite para pagar tudo sem juros.
+
+<Pergunta id="1-12-d" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="A armadilha do pagamento mínimo">
+
+Se o que pagas mal cobre os juros, a dívida quase não desce. Se não os cobre, sobe.
+
+<Formula bloco tex="\text{a dívida só desce se}\quad \text{pagamento} > \text{dívida} \times \frac{\text{taxa}}{12}" />
+
+<Pergunta id="1-12-c" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="1 000 € no cartão, a 16%">
+
+Paras de usar o cartão e só pagas o que deves.
+
+| Pagas por mês | Tempo | Juros |
+|---|---|---|
+| 30 € | 45 meses | 331 € |
+| 60 € | 19 meses | 138 € |
+
+**1.** No primeiro mês, os juros são 1 000 × 0,16 ÷ 12 = 13,33 €.
+
+**2.** Com 30 €, só 16,67 € reduzem a dívida. Com 60 €, reduzem 46,67 €.
+
+**3.** Pagar o dobro acaba com a dívida em menos de metade do tempo e corta os juros em mais de metade.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Várias dívidas, qual primeiro">
+
+Pagas o mínimo de todas. O que sobra vai todo para uma. Há duas ordens conhecidas:
+
+- **Taxa mais alta primeiro**, ou <Termo id="avalanche">avalanche</Termo>: é a que custa menos juros.
+- **Menor dívida primeiro**, ou <Termo id="bola-de-neve">bola de neve</Termo>: acabas uma mais cedo, o que ajuda a manter o ânimo.
+
+<Interacao nome="ordem" />
+
+<Pergunta id="1-12-b" />
+
+<Aprofundar titulo="Porque a avalanche ganha sempre em juros">
+Em cada mês, o juro total é <Formula tex="\sum_k D_k\,j_k" />. Um euro usado na dívida <Formula tex="k" /> poupa <Formula tex="j_k" /> em cada mês seguinte.
+
+Com o mesmo pagamento mensal, o euro rende mais onde <Formula tex="j_k" /> é maior. Como isto vale em todos os meses, a ordem por taxa decrescente minimiza o total de juros.
+
+No exemplo, com 250 € por mês, são 449,54 € contra 473,09 €. As duas acabam em 23 meses. Uma diferença de 24 € pode valer a motivação de fechar uma dívida ao sexto mês, em vez de esperares pelo décimo terceiro.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Quando já não consegues pagar">
+
+Fala com o banco **antes** de falhar a primeira prestação. Costuma haver mais opções nessa altura do que depois.
+
+Desconfia de quem te oferece um crédito novo e rápido para tapar os antigos. Compara a TAEG e o total a pagar, e não apenas a prestação.
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Continuar a usar o cartão que estás a pagar.** A dívida nova come o esforço que fazes.
+
+**Juntar créditos só para baixar a prestação.** Se o prazo aumenta muito, podes pagar mais no total, mesmo com uma taxa menor.
+
+**Ter poupança parada e uma dívida cara ao mesmo tempo.** Uma rende pouco e a outra custa muito.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Os juros de um mês">
+
+<Pergunta id="1-12-a" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Poupança e dívida">
+
+<Pergunta id="1-12-e" />
+
+</Cartao>

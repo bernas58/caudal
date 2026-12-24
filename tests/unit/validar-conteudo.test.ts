@@ -45,3 +45,8 @@ test('um valor legal usado no texto tem de estar declarado na aula', () => {
   expect(validarAula({ valoresLegais: [], minutos: 6, fontes: [], id: '1-01' } as never, corpo, []).join()).toContain('x não está na lista valoresLegais');
   expect(validarAula({ valoresLegais: ['x'], minutos: 6, fontes: [], id: '1-01' } as never, corpo, []).join()).not.toContain('valoresLegais');
 });
+
+test('um termo assinalado tem de existir no glossário', () => {
+  const aula = { valoresLegais: [], minutos: 6, fontes: [], id: '1-01' } as never;
+  expect(validarAula(aula, '<Termo id="juro">x</Termo><Termo id="zzz">x</Termo>', [], new Set(['juro'])).filter((p) => p.includes('glossário'))).toEqual([expect.stringContaining('zzz')]);
+});

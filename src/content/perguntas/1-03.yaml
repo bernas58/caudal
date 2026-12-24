@@ -1,0 +1,97 @@
+perguntas:
+  - id: 1-03-a
+    aula: 1-03
+    uso: aula
+    tipo: numero
+    dificuldade: 1
+    enunciado: Uma assinatura custa 12 € por mês. Quanto custa por ano?
+    resposta: 144
+    tolerancia: 0.01
+    unidade: €
+    resolucao: 12 € × 12 meses = 144 € por ano.
+  - id: 1-03-b
+    aula: 1-03
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Usas 1 000 € da poupança para comprar um computador. A alternativa era um depósito a render 3% no ano, sem contar impostos. Qual é o custo de oportunidade ao fim de um ano?
+    opcoes:
+      - texto: Zero, porque o dinheiro já era teu
+        certa: false
+        porque: Ser teu não o torna grátis. Podia estar a render, e essa é a alternativa que perdeste.
+      - texto: 1 000 €, o preço do computador
+        certa: false
+        porque: Isso é o que pagas. O custo de oportunidade do dinheiro é o que ele teria rendido na alternativa.
+      - texto: 30 €, o juro que deixaste de ganhar
+        certa: true
+        porque: 1 000 × 0,03 = 30 €. É o que a melhor alternativa te daria a mais nesse ano.
+  - id: 1-03-c
+    aula: 1-03
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Pagaste 40 € por um bilhete que não podes devolver nem vender. No dia estás doente. O que deve pesar na decisão de ir?
+    opcoes:
+      - texto: Como te vais sentir, porque os 40 € já saíram nos dois casos
+        certa: true
+        porque: O dinheiro não volta, vás ou não. Só interessa comparar a noite no concerto com a noite em casa.
+      - texto: Os 40 €, porque se não fores perdes o dinheiro
+        certa: false
+        porque: Se fores, também não o recuperas. É um custo irrecuperável.
+      - texto: Metade dos 40 €, porque ainda podes aproveitar parte
+        certa: false
+        porque: Não há nenhuma parte que volte. O valor pago não distingue as opções.
+  - id: 1-03-d
+    aula: 1-03
+    uso: aula
+    tipo: ordenar
+    dificuldade: 2
+    enunciado: Ordena estas despesas pelo custo anual, da mais barata para a mais cara.
+    itens:
+      - Assinatura de 9 € por mês
+      - Café de 1 € em 220 dias
+      - Seguro de 260 € por ano
+      - Almoço fora de 10 €, 44 vezes
+    porque: Por ano são 108 €, 220 €, 260 € e 440 €. A despesa que parece maior quando a pagas, o seguro, não é a que custa mais.
+  - id: 1-03-e
+    aula: 1-03
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Um casaco de 120 € está a metade do preço. Não precisas dele, mas compras. Quanto poupaste?
+    opcoes:
+      - texto: 60 €, a diferença para o preço normal
+        certa: false
+        porque: Só seria poupança se fosses comprar o casaco de qualquer maneira. Sem o desconto, não tinhas gasto nada.
+      - texto: "Nada: gastaste 60 €"
+        certa: true
+        porque: A alternativa era não comprar. Comparado com ela, tens menos 60 € e um casaco de que não precisavas.
+      - texto: 120 €, o preço total
+        certa: false
+        porque: Pagaste 60 €. O preço da etiqueta não muda o que saiu da tua conta.
+  - id: 1-03-x
+    aula: 1-03
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 1
+    enunciado: Gastas 2,50 € em 200 dias do ano. Qual é o custo anual?
+    resposta: 500
+    tolerancia: 0.01
+    unidade: €
+    resolucao: 2,50 × 200 = 500 €.
+  - id: 1-03-y
+    aula: 1-03
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Já gastaste 300 € a arranjar um carro velho. Avaria outra vez. O que deves comparar?
+    opcoes:
+      - texto: Os 300 € já gastos com o preço de um carro novo
+        certa: false
+        porque: Os 300 € não voltam em nenhuma das opções, por isso não ajudam a decidir.
+      - texto: O custo da nova reparação com o das alternativas, daqui para a frente
+        certa: true
+        porque: Só interessa o que ainda pode mudar. O que já saiu é igual em todos os casos.
+      - texto: O total de reparações com o preço original do carro
+        certa: false
+        porque: Os dois valores são do passado. Nenhum depende do que decidires agora.

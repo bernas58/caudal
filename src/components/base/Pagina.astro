@@ -31,6 +31,7 @@ const aqui = Astro.url.pathname.replace(/\/?$/, '/');
       {!simples && <nav aria-label="Principal">
         {seccoes.map(([c, nome]) => <a href={rota(c)} aria-current={(c === '/' ? aqui === rota(c) : aqui.startsWith(rota(c))) ? 'page' : undefined}>{nome}</a>)}
       </nav>}
+      <a class="icone" href={rota('/pesquisa')} aria-label="Procurar"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6.500" /><path d="m15.500 15.500 5 5" /></svg></a>
       <a class="icone" href={rota('/definicoes')} aria-label="Definições"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 7h9m5 0h2M4 17h3m5 0h8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" /><g fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="15.500" cy="7" r="2.500" /><circle cx="9.500" cy="17" r="2.500" /></g></svg></a>
       <button id="tema" class="icone" type="button" hidden>
         <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.5" /><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" /></svg>

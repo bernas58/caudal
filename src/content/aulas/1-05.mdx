@@ -1,0 +1,132 @@
+---
+id: 1-05
+modulo: 1
+ordem: 5
+titulo: Ler uma taxa de juro
+minutos: 7
+objetivos:
+  - Distinguir taxa nominal e taxa efetiva
+  - Passar de taxa bruta a taxa líquida
+  - Calcular o juro de um prazo inferior a um ano
+prerequisitos:
+  - 1-04
+valoresLegais:
+  - imposto-juros-depositos
+fontes:
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/8-4-stated-versus-effective-rates
+    seccao: Secção 8.4, "Effective Rates and Period of Compounding"
+    consultadaEm: '2026-12-24'
+  - titulo: Anexo ao Aviso n.º 4/2009
+    entidade: Banco de Portugal
+    url: https://www.bportugal.pt/sites/default/files/anexos/cartas-circulares/4-2009a1.pdf
+    seccao: "Fichas de informação normalizada para depósitos: remuneração (TANB e TANL)"
+    consultadaEm: '2026-12-24'
+  - titulo: Código do IRS
+    entidade: Autoridade Tributária e Aduaneira
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs71.aspx
+    seccao: Artigo 71.º, n.º 1, alínea a)
+    consultadaEm: '2026-12-24'
+---
+
+<Cartao tipo="explicacao" titulo="A mesma taxa, dois resultados">
+
+Dois depósitos anunciam 6% ao ano. Um paga o juro no fim do ano. O outro paga meio por cento todos os meses e deixa-o a render.
+
+No fim, o segundo dá mais. A taxa anunciada é a <Termo id="taxa-nominal">taxa nominal</Termo>. A que diz quanto ganhas mesmo num ano é a <Termo id="taxa-efetiva">taxa efetiva</Termo>.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Da nominal à efetiva">
+
+Se a taxa nominal <Formula tex="i" /> se divide por <Formula tex="m" /> períodos no ano, cada período rende <Formula tex="i/m" /> e o juro acumula <Formula tex="m" /> vezes:
+
+<Formula bloco tex="i_{\text{efetiva}} = \left(1+\frac{i}{m}\right)^m - 1" />
+
+Com <Formula tex="m=1" />, as duas são iguais. Quanto mais vezes o juro se junta ao capital, maior é a efetiva.
+
+<Pergunta id="1-05-b" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="6% com capitalização mensal">
+
+**1. Taxa de cada mês.** 6% ÷ 12 = 0,5%, ou 0,005.
+
+**2. Doze meses seguidos.**
+
+<Formula bloco tex="1{,}005^{12} = 1{,}06168" />
+
+**3. Taxa efetiva.** 1,06168 − 1 = **6,168%**.
+
+Em 1 000 €, são 61,68 € em vez de 60 €.
+
+<Aprofundar titulo="Taxas equivalentes e o limite contínuo">
+Duas taxas são **equivalentes** se derem o mesmo valor no mesmo prazo. A taxa mensal equivalente a 6% efetivos não é 0,5%:
+
+<Formula bloco tex="(1{,}06)^{1/12} - 1 = 0{,}4868\%" />
+
+Se capitalizares cada vez mais vezes, chegas a um limite:
+
+<Formula bloco tex="\lim_{m\to\infty}\left(1+\frac{i}{m}\right)^m = e^{\,i}" />
+
+A 6%, o limite é 6,184%. Passar de mensal a contínuo só acrescenta 0,016 pontos percentuais.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta outras taxas">
+
+Sobe a taxa e vê como a diferença entre nominal e efetiva cresce.
+
+<Interacao nome="taxas" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Bruta e líquida">
+
+Os juros de depósitos pagam imposto. Em regra, o banco retém <Valor id="imposto-juros-depositos" /> e entrega-te o resto.
+
+- **TANB:** taxa anual nominal **bruta**, antes do imposto.
+- **TANL:** taxa anual nominal **líquida**, depois do imposto.
+
+<Formula bloco tex="\text{TANL} = \text{TANB} \times (1 - 0{,}28)" />
+
+Uma <Termo id="tanb">TANB</Termo> de 2,5% dá uma <Termo id="tanl">TANL</Termo> de 1,8%. Se também contares com a capitalização dos juros, obténs a taxa anual efetiva líquida, a <Termo id="tael">TAEL</Termo>.
+
+<Pergunta id="1-05-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="A taxa é anual, o prazo pode não ser">
+
+Uma TANB de 2% num depósito de 6 meses não rende 2%. Rende metade, porque só passou meio ano.
+
+<Formula bloco tex="\text{juro} = \text{capital} \times \text{TANB} \times \frac{\text{meses}}{12}" />
+
+<Pergunta id="1-05-c" />
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Comparar uma taxa bruta com uma líquida.** Antes de comparar dois depósitos, põe os dois na mesma base.
+
+**Esquecer o prazo.** "5% a 3 meses" quer quase sempre dizer 5% **ao ano**, durante 3 meses.
+
+**Usar a taxa mensal vezes 12 como se fosse a efetiva.** Dá a nominal. Numa dívida com taxa alta, a diferença já custa dinheiro.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Uma dívida a 12%">
+
+<Pergunta id="1-05-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="O anúncio">
+
+<Pergunta id="1-05-e" />
+
+</Cartao>

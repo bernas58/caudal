@@ -1,0 +1,95 @@
+perguntas:
+  - id: 1-06-a
+    aula: 1-06
+    uso: aula
+    tipo: numero
+    dificuldade: 1
+    enunciado: Pões 50 € por mês de lado, durante 5 anos. Quanto puseste ao todo, sem contar juros?
+    resposta: 3000
+    tolerancia: 0.01
+    unidade: €
+    resolucao: "5 anos são 60 meses: 60 × 50 = 3 000 €."
+  - id: 1-06-b
+    aula: 1-06
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Na fórmula, porque é que os reforços não rendem todos o mesmo?
+    opcoes:
+      - texto: Porque a taxa desce com o tempo
+        certa: false
+        porque: A fórmula usa sempre a mesma taxa. O que muda é o tempo que cada reforço fica a render.
+      - texto: Porque uns ficam a render mais meses do que outros
+        certa: true
+        porque: O primeiro reforço rende quase o prazo todo e o último não chega a render.
+      - texto: Porque o banco paga mais às quantias grandes
+        certa: false
+        porque: Aqui todos os reforços são iguais. A diferença está só no tempo.
+  - id: 1-06-c
+    aula: 1-06
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Pões 200 € no fim de cada mês, durante 12 meses, a 0,5% por mês. Quanto tens no fim? Arredonda aos cêntimos.
+    resposta: 2467.11
+    tolerancia: 0.05
+    unidade: €
+    resolucao: 200 × (1,005¹² − 1) ÷ 0,005 = 200 × 12,33556 = 2 467,11 €. Puseste 2 400 €, e 67,11 € são juros.
+  - id: 1-06-d
+    aula: 1-06
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Com 100 € por mês durante 40 anos, a 5%, chegas a cerca de 152 600 €. Que parte é juro?
+    opcoes:
+      - texto: Cerca de 48 000 €
+        certa: false
+        porque: "Isso é o que puseste: 480 meses × 100 €. O juro é o resto."
+      - texto: Cerca de 104 600 €
+        certa: true
+        porque: 152 600 − 48 000 = 104 600 €. Num prazo tão longo, o juro passa o dobro do que puseste.
+      - texto: Cerca de 7 600 €
+        certa: false
+        porque: Isso é 5% de 152 600 €, o juro de um só ano sobre o valor final.
+  - id: 1-06-e
+    aula: 1-06
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Os reforços são feitos no fim de cada mês. Quanto rende o último, no momento em que fechas as contas?
+    opcoes:
+      - texto: Nada, porque acabou de entrar
+        certa: true
+        porque: Entra no último dia do último mês. Na fórmula, o expoente dele é zero.
+      - texto: Um mês de juro
+        certa: false
+        porque: Seria assim se os reforços fossem no início de cada mês.
+      - texto: O mesmo que os outros
+        certa: false
+        porque: Cada reforço rende conforme o tempo que lá está. Este não teve tempo nenhum.
+  - id: 1-06-x
+    aula: 1-06
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 1
+    enunciado: Pões 150 € por mês durante 2 anos, sem juros. Quanto tens no fim?
+    resposta: 3600
+    tolerancia: 0.01
+    unidade: €
+    resolucao: 24 meses × 150 € = 3 600 €.
+  - id: 1-06-y
+    aula: 1-06
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: A Ana poupa 100 € por mês dos 25 aos 35 e depois para, deixando o dinheiro a render até aos 65. O Rui poupa 100 € por mês dos 35 aos 45 e faz o mesmo. A taxa é igual e positiva. Quem tem mais aos 65?
+    opcoes:
+      - texto: A Ana, porque cada reforço dela rende mais 10 anos
+        certa: true
+        porque: Puseram o mesmo dinheiro. A diferença vem só de o dela ter tido mais tempo.
+      - texto: O Rui, porque poupou mais recentemente
+        certa: false
+        porque: Os reforços mais recentes tiveram menos tempo para render.
+      - texto: Têm o mesmo, porque puseram o mesmo
+        certa: false
+        porque: Seria assim com taxa zero. Com juro composto, conta também quando o dinheiro entra.

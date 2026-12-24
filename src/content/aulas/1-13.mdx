@@ -1,0 +1,115 @@
+---
+id: 1-13
+modulo: 1
+ordem: 13
+titulo: Fundo de emergência
+minutos: 6
+objetivos:
+  - Distinguir emergências de despesas previsíveis
+  - Calcular o tamanho do teu fundo
+  - Planear em quanto tempo o consegues juntar
+prerequisitos:
+  - 1-02
+  - 1-12
+valoresLegais: []
+fontes:
+  - titulo: An essential guide to building an emergency fund (em inglês)
+    entidade: Consumer Financial Protection Bureau, EUA
+    url: https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/
+    seccao: '"How much do I need in it?" e "Where should I keep it?"'
+    consultadaEm: '2026-12-24'
+---
+
+<Cartao tipo="explicacao" titulo="Uma almofada, para quê">
+
+Um <Termo id="fundo-de-emergencia">fundo de emergência</Termo> é dinheiro posto de lado para o que não consegues prever: ficar sem trabalho, uma avaria, uma despesa de saúde.
+
+Sem ele, um imprevisto de 500 € vira uma dívida cara. Com ele, é só uma semana má.
+
+<Pergunta id="1-13-c" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="O que não é uma emergência">
+
+O seguro do carro e as prendas de Natal têm data marcada. Vão para o orçamento, como despesas irregulares.
+
+Uma promoção também não é uma emergência.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Conta as despesas, não o salário">
+
+Numa crise, cortas no que podes. O fundo só precisa de cobrir as despesas <Termo id="despesas-essenciais">essenciais</Termo>: casa, comida, contas, transportes, saúde e prestações.
+
+<Formula bloco tex="\text{fundo} = \text{despesas essenciais por mês} \times \text{meses}" />
+
+<Pergunta id="1-13-a" />
+
+<Pergunta id="1-13-b" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="800 € por mês, 4 meses">
+
+**1. Despesas essenciais.** Renda e contas 480 €, comida 220 €, transportes 60 €, saúde 40 €. Soma: 800 €.
+
+**2. Quantos meses.** Decide cobrir 4 meses.
+
+**3. O fundo.** 800 × 4 = **3 200 €**.
+
+**4. O plano.** A poupar 160 € por mês, demora 3 200 ÷ 160 = 20 meses.
+
+<Aprofundar titulo="Dimensionar com probabilidades">
+Suponhamos que ficas sem rendimento e que o tempo até voltares a ter, <Formula tex="T" />, segue uma distribuição exponencial de média <Formula tex="\mu" />. A probabilidade de um fundo de <Formula tex="m" /> meses não chegar é:
+
+<Formula bloco tex="P(T > m) = e^{-m/\mu}" />
+
+Com <Formula tex="\mu = 3" /> meses, uma hipótese só para o exemplo:
+
+| Fundo | Não chega em |
+|---|---|
+| 3 meses | 37% dos casos |
+| 6 meses | 14% dos casos |
+| 9 meses | 5% dos casos |
+
+Cada mês a mais ajuda menos do que o anterior. É por isso que não faz sentido um fundo infinito: a partir de certa altura, o custo de ter dinheiro parado pesa mais.
+
+O modelo é simples. Na realidade, os riscos juntam-se: o carro pode avariar no mês em que perdes o trabalho.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Quantos meses, no teu caso">
+
+Não há um número certo para toda a gente. Precisas de mais se o teu rendimento é incerto, se vives só dele ou se alguém depende de ti.
+
+<Interacao nome="fundo" />
+
+<Pergunta id="1-13-e" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Começar pequeno">
+
+Um fundo de 3 000 € assusta. Um primeiro objetivo de 300 € já resolve muitos imprevistos.
+
+Se o usares, não falhou. Foi para isso que o juntaste. Volta a enchê-lo com calma.
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Investi-lo em algo que pode descer.** As crises costumam vir juntas: podes precisar do dinheiro quando ele vale menos.
+
+**Contar com o cartão de crédito.** Isso é uma dívida cara, não é uma reserva.
+
+**Esperar por acabar todas as dívidas.** Sem nenhuma almofada, o próximo imprevisto cria outra dívida.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="O teu plano">
+
+<Pergunta id="1-13-d" />
+
+</Cartao>

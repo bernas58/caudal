@@ -1,0 +1,95 @@
+perguntas:
+  - id: 1-11-a
+    aula: 1-11
+    uso: aula
+    tipo: numero
+    dificuldade: 1
+    enunciado: A Euribor está em 2,2% e o teu spread é de 0,9%. Qual é a TAN do crédito, em percentagem?
+    resposta: 3.1
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: 2,2 + 0,9 = 3,1%.
+  - id: 1-11-b
+    aula: 1-11
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Tens um crédito de taxa fixa e as taxas de mercado sobem. O que acontece à tua prestação?
+    opcoes:
+      - texto: Sobe na revisão seguinte
+        certa: false
+        porque: Isso é na taxa variável. Na fixa não há revisões.
+      - texto: Nada
+        certa: true
+        porque: A taxa ficou combinada no contrato. O risco da subida é do banco.
+      - texto: Desce, para compensar
+        certa: false
+        porque: A prestação não reage ao mercado, nem para cima nem para baixo.
+  - id: 1-11-c
+    aula: 1-11
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Em período de taxa variável, devolves 10 000 € antes do prazo. A comissão máxima é de 0,5%. Quanto podes pagar, no máximo?
+    resposta: 50
+    tolerancia: 0.01
+    unidade: €
+    resolucao: 10 000 × 0,005 = 50 €. A comissão incide sobre o que devolves, e não sobre toda a dívida.
+  - id: 1-11-d
+    aula: 1-11
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: "Tens uma taxa mista: fixa durante 5 anos e variável depois. Quando corres o risco de a prestação subir por causa da Euribor?"
+    opcoes:
+      - texto: Durante o contrato todo
+        certa: false
+        porque: Nos primeiros 5 anos a taxa está fixa e a Euribor não te afeta.
+      - texto: Nunca, porque começaste com taxa fixa
+        certa: false
+        porque: A parte fixa acaba ao fim de 5 anos.
+      - texto: A partir do sexto ano
+        certa: true
+        porque: A taxa passa a ser Euribor mais spread, com revisões regulares.
+  - id: 1-11-e
+    aula: 1-11
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Deves 100 000 € a 30 anos. A taxa sobe de 3% para 4,5%. A prestação passa de 421,60 € para 506,69 €. Quanto subiu?
+    opcoes:
+      - texto: Cerca de 1,5%
+        certa: false
+        porque: 1,5 é a subida da taxa, em pontos percentuais. A prestação sobe muito mais, em proporção.
+      - texto: Cerca de 20%
+        certa: true
+        porque: 506,69 ÷ 421,60 = 1,20. Num prazo longo, uma pequena mudança na taxa pesa muito na prestação.
+      - texto: 50%, como a taxa
+        certa: false
+        porque: A taxa subiu 50% em proporção, mas a prestação também amortiza capital, e essa parte não depende da taxa.
+  - id: 1-11-x
+    aula: 1-11
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 1
+    enunciado: Em período de taxa fixa, devolves 5 000 € antes do prazo. A comissão máxima é de 2%. Quanto podes pagar, no máximo?
+    resposta: 100
+    tolerancia: 0.01
+    unidade: €
+    resolucao: 5 000 × 0,02 = 100 €.
+  - id: 1-11-y
+    aula: 1-11
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Numa taxa variável, qual das parcelas costuma mudar nas revisões?
+    opcoes:
+      - texto: A Euribor
+        certa: true
+        porque: É uma taxa de mercado e muda todos os dias úteis. O contrato vai buscar o valor novo em cada revisão.
+      - texto: O spread
+        certa: false
+        porque: Fica definido no contrato. Não muda com o mercado.
+      - texto: As duas, sempre
+        certa: false
+        porque: O spread só muda se o contrato o previr, por exemplo se deixares de cumprir uma condição.

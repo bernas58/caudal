@@ -1,0 +1,114 @@
+---
+id: 1-06
+modulo: 1
+ordem: 6
+titulo: Poupar todos os meses
+minutos: 7
+objetivos:
+  - Calcular o valor final de reforços mensais
+  - Separar o que puseste do que rendeu
+  - Explicar porque compensa começar cedo
+prerequisitos:
+  - 1-04
+  - 1-05
+valoresLegais: []
+fontes:
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/8-2-annuities
+    seccao: Secção 8.2, "Calculating the Future Value of an Annuity"
+    consultadaEm: '2026-12-24'
+  - titulo: Contemporary Mathematics (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/contemporary-mathematics/pages/6-6-methods-of-savings
+    seccao: Secção 6.6, "Distinguish Various Basic Forms of Savings Plans"
+    consultadaEm: '2026-12-24'
+---
+
+<Cartao tipo="explicacao" titulo="Cada reforço tem a sua própria idade">
+
+Se puseres 100 € por mês durante 10 anos, o primeiro reforço rende quase 10 anos. O último não rende nada.
+
+O valor final é a soma de muitos depósitos, cada um com o seu tempo. A uma série de pagamentos iguais e regulares chama-se <Termo id="renda">renda</Termo> em matemática financeira. Não tem nada a ver com a renda da casa.
+
+<Pergunta id="1-06-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="A soma tem uma fórmula">
+
+Com um reforço <Formula tex="R" /> no fim de cada mês, taxa mensal <Formula tex="j" /> e <Formula tex="n" /> meses:
+
+<Formula bloco tex="\text{valor final} = R\,\frac{(1+j)^n - 1}{j}" />
+
+Se já tiveres uma quantia inicial <Formula tex="C" />, soma-lhe <Formula tex="C\,(1+j)^n" />, como na aula de juro composto.
+
+<Pergunta id="1-06-b" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="1 000 € e mais 100 € por mês">
+
+Taxa nominal de 5%, capitalização mensal, 10 anos.
+
+**1. Taxa mensal e número de meses.** 5% ÷ 12 = 0,41667% e 120 meses.
+
+**2. A quantia inicial.** 1 000 × 1,0041667¹²⁰ = 1 647,01 €.
+
+**3. Os reforços.** A fórmula dá 15 528,23 €.
+
+**4. Total.** 1 647,01 + 15 528,23 = **17 175,24 €**.
+
+Puseste 13 000 €. Os outros **4 175,24 €** são juros.
+
+<Aprofundar titulo="A dedução, com uma série geométrica">
+O reforço do mês <Formula tex="k" /> rende durante <Formula tex="n-k" /> meses. Soma todos:
+
+<Formula bloco tex="V = R\sum_{k=1}^{n}(1+j)^{n-k} = R\sum_{m=0}^{n-1}(1+j)^m = R\,\frac{(1+j)^n-1}{j}" />
+
+É uma soma geométrica de razão <Formula tex="1+j" />. Se os reforços forem feitos no **início** de cada mês, todos rendem mais um mês e multiplicas o resultado por <Formula tex="(1+j)" />.
+
+Quando <Formula tex="j \to 0" />, a fração tende para <Formula tex="n" />, e ficas só com o que puseste: <Formula tex="R\,n" />.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Começar aos 25 ou aos 35">
+
+<Interacao nome="comecar-cedo" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="O tempo pesa mais no fim">
+
+Com 5%, 100 € por mês durante 30 anos chegam a cerca de 83 200 €. Durante 40 anos, a cerca de 152 600 €.
+
+Mais 10 anos custam 12 000 € em reforços e acrescentam perto de 69 400 €. Os primeiros reforços são os que têm mais tempo para crescer.
+
+Uma taxa constante durante 40 anos é uma simplificação. Na vida real, varia.
+
+<Pergunta id="1-06-d" />
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Aplicar o juro ao total posto, como se tivesse entrado tudo no primeiro dia.** Em 10 anos, um reforço mensal rende, em média, cerca de metade do tempo.
+
+**Usar a taxa anual com o número de meses.** Se contas em meses, a taxa também tem de ser mensal.
+
+**Esperar por ter muito.** Começar com pouco cria o hábito e ganha tempo. Podes subir o valor mais tarde.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Um ano de reforços">
+
+<Pergunta id="1-06-c" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="O último reforço">
+
+<Pergunta id="1-06-e" />
+
+</Cartao>
