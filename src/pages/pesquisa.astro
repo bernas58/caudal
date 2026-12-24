@@ -7,6 +7,7 @@ import type { Entrada } from '../lib/pesquisa';
 const aulas = (await getCollection('aulas')).map(({ data: a }): Entrada => ({ id: a.id, tipo: `Aula ${a.modulo}.${a.ordem}`, titulo: a.titulo, texto: `${a.objetivos.join('. ')}.`, url: rota(`/aula/${a.id}`) }));
 const termos = (await getCollection('glossario')).map(({ data: t }): Entrada => ({ id: `t-${t.id}`, tipo: 'Glossário', titulo: t.termo, texto: t.definicao, url: `${rota('/glossario')}#${t.id}` }));
 const paginas: Entrada[] = [
+  { id: 'gerir', tipo: 'Ferramenta', titulo: 'Gerir as minhas contas', texto: 'Poupanças, objetivos, dívidas e o teu plano, num cofre só teu.', url: rota('/gerir') },
   { id: 's-juros', tipo: 'Simulador', titulo: 'Juros compostos', texto: 'Quanto cresce uma poupança ao longo dos anos.', url: rota('/simular/juros') },
   { id: 's-credito', tipo: 'Simulador', titulo: 'Crédito', texto: 'Prestação, TAEG e custo total de um empréstimo.', url: rota('/simular/credito') },
   { id: 'd-inflacao', tipo: 'Dados', titulo: 'Inflação em Portugal e no mundo', texto: 'Valores mais recentes do Eurostat e do Banco Mundial.', url: rota('/dados') },

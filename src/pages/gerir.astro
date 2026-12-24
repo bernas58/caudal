@@ -1,0 +1,11 @@
+---
+import Pagina from '../components/base/Pagina.astro';
+import Gestor from '../components/gestor/Gestor';
+import '../styles/grafico.css';
+import '../styles/gestor.css';
+// O navegador passa a recusar qualquer pedido desta página para outro endereço.
+const politica = "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'";
+---
+<Pagina titulo="Gerir" descricao="Poupanças, objetivos, dívidas e o teu plano, num cofre que fica no teu aparelho." politica={politica}>
+  <div class="coluna larga gestor"><Gestor client:only="react" /><noscript>Esta página precisa de JavaScript.</noscript></div>
+</Pagina>

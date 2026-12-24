@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import parametros from '../../dados/parametros-gestor.json';
+import parametros from '../../dados/parametros-gestor.json' with { type: 'json' };
 
 const dia = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
 /** Dinheiro em cêntimos inteiros, para as somas baterem certo. */

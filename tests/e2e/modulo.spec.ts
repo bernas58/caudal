@@ -40,9 +40,9 @@ test('um termo mostra a definição sem sair da aula', async ({ page }) => {
 });
 test('a pesquisa ignora acentos e ajuda quando não encontra', async ({ page }) => {
   await page.goto('/pesquisa/');
-  await page.getByLabel('Procurar').last().fill('credito');
+  await page.getByRole('searchbox').fill('credito');
   await expect(page.getByRole('link', { name: 'O preço de um crédito' })).toBeVisible();
-  await page.getByLabel('Procurar').last().fill('xyzxyz');
+  await page.getByRole('searchbox').fill('xyzxyz');
   await expect(page.getByText('Experimenta uma palavra mais curta')).toBeVisible();
   for (const u of ['/pesquisa/', '/glossario/']) { await page.goto(u); expect((await new AxeBuilder({ page }).analyze()).violations.map((v) => `${u} ${v.id}`)).toEqual([]); }
 });

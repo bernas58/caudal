@@ -6,9 +6,9 @@ import '../../styles/tokens.css';
 import '../../styles/base.css';
 import Aviso from '../jogo/AvisoGuardar';
 import { rota } from '../../lib/rotas';
-interface Props { titulo: string; descricao?: string; simples?: boolean }
-const { titulo, descricao = 'Aprende finanças, economia e gestão, do zero ao avançado.', simples = false } = Astro.props;
-const seccoes = [['/', 'Aprender'], ['/rever', 'Rever'], ['/simular', 'Simular'], ['/dados', 'Dados'], ['/glossario', 'Glossário']] as const;
+interface Props { titulo: string; descricao?: string; simples?: boolean; politica?: string }
+const { titulo, descricao = 'Aprende finanças, economia e gestão, do zero ao avançado.', simples = false, politica } = Astro.props;
+const seccoes = [['/', 'Aprender'], ['/rever', 'Rever'], ['/simular', 'Simular'], ['/dados', 'Dados'], ['/gerir', 'Gerir']] as const;
 const aqui = Astro.url.pathname.replace(/\/?$/, '/');
 ---
 <!doctype html>
@@ -16,6 +16,7 @@ const aqui = Astro.url.pathname.replace(/\/?$/, '/');
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {politica && <meta http-equiv="Content-Security-Policy" content={politica} />}
     <meta name="description" content={descricao} />
     <link rel="icon" href={`${rota('/')}favicon.svg`} type="image/svg+xml" />
     <title>{titulo === 'Caudal' ? titulo : `${titulo} | Caudal`}</title>

@@ -78,3 +78,21 @@ test('apagar não deixa nada', async () => {
   const { bd, c } = await novo(); await c.apagar();
   expect(c.ler()).toBeNull(); expect(await criarCofre(bd).existe()).toBe(false);
 });
+test('abrir uma cópia num aparelho sem cofre', async () => {
+  const a = (await novo()).c; await a.mudar(meta('a'));
+  const { conteudo } = await a.exportar('2027-01-02');
+  const bd = new IDBFactory(), b = criarCofre(bd);
+  await expect(b.reporCopia(conteudo, P2)).rejects.toMatchObject({ tipo: 'palavra-passe' });
+  expect(await b.existe()).toBe(false);
+  await b.reporCopia(conteudo, P); expect(nomes(b)).toEqual(['a']); expect(await b.mudar(meta('b'))).toBe('guardado');
+  await expect(b.reporCopia(conteudo, P)).rejects.toThrow('Já existe');
+});
+test('recuperar a versão mais recente depois de outro separador gravar', async () => {
+  const { bd, c } = await novo();
+  const d = criarCofre(bd); await d.abrir(P);
+  await c.mudar(meta('a')); await d.mudar(meta('b'));
+  expect(await d.atualizar()).toBe(true);
+  expect(nomes(d)).toEqual(['a']); expect(d.estado().porGuardar).toBe(false); expect(await d.mudar(meta('c'))).toBe('guardado');
+  await c.atualizar(); await c.mudarPalavra(P, P2);
+  expect(await d.atualizar()).toBe(false); expect(d.ler()).toBeNull(); // palavra-passe mudou: tem de voltar a abrir
+});

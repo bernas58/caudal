@@ -1,4 +1,6 @@
 import { expect, type Page } from '@playwright/test';
+import { cifrar, derivar, novoSal } from '../../src/lib/gestor/cifra';
+import { gestorSchema, gestorVazio, type Gestor } from '../../src/lib/gestor/esquema';
 
 export const AULA = '/aula/1-04/';
 export const ativo = (page: Page) => page.locator('[data-cartao][data-ativo]');
@@ -40,4 +42,16 @@ export async function fazerAula(page: Page, erradas: string[] = []) {
   await ativo(page).getByRole('button', { name: 'Subir 4% com juro simples' }).click();
   await ativo(page).getByRole('button', { name: 'Subir 4% com juro composto' }).click();
   await ativo(page).getByRole('button', { name: 'Verificar' }).click();
+}
+
+export const FRASE = 'uma frase bem comprida';
+/** Abre o gestor com dados inventados, através de uma cópia cifrada, como faria uma pessoa. */
+export async function abrirCofre(page: Page, parte: Partial<Gestor> = {}) {
+  const sal = novoSal(), envelope = await cifrar(gestorSchema.parse({ ...gestorVazio(), ...parte }), await derivar(FRASE, sal), sal, 1);
+  await page.goto('/gerir/');
+  await page.getByText('Já tenho uma cópia').click();
+  await page.getByLabel('Ficheiro da cópia').setInputFiles({ name: 'copia.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(envelope)) });
+  await page.getByLabel('Palavra-passe da cópia').fill(FRASE);
+  await page.getByRole('button', { name: 'Abrir cópia' }).click();
+  await expect(page.getByRole('tab', { name: 'Situação' })).toBeVisible();
 }

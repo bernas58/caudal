@@ -79,6 +79,21 @@ export function criarCofre(bd: IDBFactory) {
       if (!e) throw new Error('Não há cofre.');
       sessao = await abrirEnvelope(lerEnvelope(JSON.stringify(e)), palavra); antes = null; avisar();
     },
+    /** Num aparelho sem cofre, começa a partir de uma cópia. */
+    async reporCopia(texto: string, palavra: string) {
+      const e = lerEnvelope(texto), nova = await abrirEnvelope(e, palavra);
+      if (!(await escrever(e, null))) throw new Error('Já existe um cofre.');
+      sessao = nova; antes = null; avisar();
+    },
+    /** Deita fora o que está por guardar e volta a ler o cofre. Dá false, e fecha, se a palavra-passe tiver mudado. */
+    async atualizar() {
+      const s = aberta(); await fila;
+      const e = await guardado();
+      try {
+        if (!e) throw new Error('Não há cofre.');
+        s.gestor = await decifrar(e, s.chave); s.revisao = e.revisao; s.porGuardar = false; antes = null; avisar(); return true;
+      } catch { sessao = null; antes = null; avisar(); return false; }
+    },
     fechar() { sessao = null; antes = null; avisar(); },
     ler: (): Gestor | null => sessao?.gestor ?? null,
     /** Muda em memória de imediato e grava a seguir. Diz se ficou mesmo guardado. */
