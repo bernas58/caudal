@@ -2,7 +2,7 @@ import { useId, useState, type PointerEvent } from 'react';
 import { valorComposto, valorSimples } from '../../lib/juros';
 import { euros, numero } from '../../lib/numeros';
 
-const C = 1000, MAX = 50, L = 640, A = 300, M = { e: 74, d: 16, t: 14, b: 34 };
+const C = 1000, MAX = 50, L = 640, A = 240, M = { e: 96, d: 16, t: 14, b: 34 };
 const passos = Array.from({ length: MAX + 1 }, (_, n) => n);
 
 /** Escolhe um passo redondo para o eixo, com 4 a 5 marcas. */
@@ -40,9 +40,10 @@ export default function Crescimento() {
         <li><i style={{ background: 'var(--grafico-a)' }} />Composto <strong>{euros(c)}</strong></li>
         <li><i style={{ background: 'var(--grafico-b)' }} />Simples <strong>{euros(s)}</strong></li>
       </ul>
+      <p className="unidade">Valor em euros</p>
       <svg viewBox={`0 0 ${L} ${A}`} role="img" aria-label={`Evolução de 1 000 € em ${MAX} anos, a ${numero(taxa, 1)}% ao ano. Aos ${anos} anos: ${euros(c)} com juro composto e ${euros(s)} com juro simples.`} onPointerMove={apontar}>
-        {eixo.map((v) => <g key={v}><line x1={M.e} x2={L - M.d} y1={y(v)} y2={y(v)} className="grelha" /><text x={M.e - 8} y={y(v) + 5} textAnchor="end">{numero(v)} €</text></g>)}
-        {[0, 10, 20, 30, 40, 50].map((n) => <text key={n} x={x(n)} y={A - 10} textAnchor="middle">{n}{n === 50 ? ' anos' : ''}</text>)}
+        {eixo.map((v) => <g key={v}><line x1={M.e} x2={L - M.d} y1={y(v)} y2={y(v)} className="grelha" /><text x={M.e - 8} y={y(v) + 5} textAnchor="end">{numero(v)}</text></g>)}
+        {[0, 10, 20, 30, 40, 50].map((n) => <text key={n} x={x(n)} y={A - 10} textAnchor={n === 50 ? 'end' : 'middle'}>{n}{n === 50 ? ' anos' : ''}</text>)}
         <line x1={x(anos)} x2={x(anos)} y1={M.t} y2={A - M.b} className="cursor" />
         <path d={linha(valorSimples)} stroke="var(--grafico-b)" /><path d={linha(valorComposto)} stroke="var(--grafico-a)" />
         <circle cx={x(anos)} cy={y(s)} r={6} fill="var(--grafico-b)" /><circle cx={x(anos)} cy={y(c)} r={6} fill="var(--grafico-a)" />

@@ -38,11 +38,10 @@ const proxima = base.aulas.find((a) => escritas.has(a.id))!;
 </Pagina>
 <style>
   .mapa { max-width: 74rem; margin: 0 auto; padding: 1rem clamp(1rem, 4vw, 3rem) 4rem; }
-  .abertura { position: relative; display: flex; align-items: center; gap: clamp(1rem, 3vw, 2.5rem); padding-bottom: 3.5rem; }
+  .abertura { display: grid; grid-template-columns: 20% 1fr; align-items: center; padding-bottom: 3.5rem; }
+  .texto { padding-inline-start: 1.5rem; }
   .abertura p { font-size: 1.15rem; margin: .5rem 0 1.1rem; max-width: 36rem; }
-  /* Tubo que sai do fundo do reservatório e entra na rede. */
-  .abertura::after { content: ''; position: absolute; left: clamp(47px, 6.5vw, 71px); bottom: -46px; width: 50px; height: calc(3.5rem + 48px); border: solid var(--cor); border-width: 0 0 var(--conduta) var(--conduta); border-radius: 0 0 0 34px; }
-  .reservatorio { width: clamp(112px, 15vw, 160px); flex: none; position: relative; z-index: 1; }
+  .reservatorio { width: min(100%, 176px); justify-self: center; }
   .parede { fill: none; stroke: var(--cor); stroke-width: 18; }
   .nivel { fill: var(--cor); opacity: .55; transform: translateY(calc((1 - var(--nivel, .04)) * 100%)); transform-box: view-box; }
   h2 { margin: 1rem 0 1.5rem; }
@@ -51,8 +50,8 @@ const proxima = base.aulas.find((a) => escritas.has(a.id))!;
   .outros p { margin: .25rem 0 0; } .nota { color: var(--texto-suave); }
   .tampa { flex: none; width: 56px; height: 56px; border-radius: 0 28px 28px 0; background: var(--cor); color: var(--sobre-modulo); display: grid; place-items: center; font: 800 1.35rem/1 var(--titulo); }
   @media (max-width: 759px) {
-    .abertura { flex-direction: column; align-items: flex-start; padding-bottom: 1.5rem; }
-    .abertura::after { display: none; }
+    .abertura { display: block; padding-bottom: 1.75rem; }
+    .texto { padding: 0; }
     .reservatorio { display: none; }
   }
 </style>

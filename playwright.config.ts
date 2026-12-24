@@ -3,7 +3,7 @@ import { defineConfig } from '@playwright/test';
 export default defineConfig({
   testDir: 'tests/e2e',
   fullyParallel: true,
-  workers: 4,
+  workers: 6,
   timeout: 15000,
   reporter: 'line',
   use: { baseURL: 'http://localhost:4329', channel: process.env.CI ? undefined : 'msedge', locale: 'pt-PT', timezoneId: 'Europe/Lisbon' },

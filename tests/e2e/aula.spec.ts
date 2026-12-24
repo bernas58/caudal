@@ -136,3 +136,14 @@ for (const esquema of ["light", "dark"] as const) {
     });
   }
 }
+
+test('as legendas do gráfico cabem dentro da imagem', async ({ page }) => {
+  await page.goto(AULA);
+  await irPara(page, 'Mexe no tempo e na taxa');
+  await ativo(page).getByRole('slider', { name: 'Taxa anual' }).fill('10');
+  const fora = await ativo(page).locator('svg[role=img]').evaluate((svg) => {
+    const r = svg.getBoundingClientRect();
+    return [...svg.querySelectorAll('text')].filter((t) => { const b = t.getBoundingClientRect(); return b.left < r.left - 1 || b.right > r.right + 1; }).map((t) => t.textContent);
+  });
+  expect(fora).toEqual([]);
+});

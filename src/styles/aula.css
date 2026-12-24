@@ -20,6 +20,10 @@ aula-baralho.ativo { display: flex; flex-direction: column; height: calc(100dvh 
 .ativo .cartao { flex: 0 0 100%; scroll-snap-align: start; scroll-snap-stop: always; margin: 0; overflow-y: auto; overflow-x: hidden; }
 .ativo .rodape { display: flex; }
 
+/* Só opacidade: mover o cartão enquanto a pista encaixa pode fazê-la saltar para o seguinte. */
+.ativo .cartao[data-ativo][data-entra] .dentro { animation: entrar .22s ease-out; }
+@keyframes entrar { from { opacity: .25; } }
+
 .cartao ul { padding-inline-start: 1.2rem; }
 .cartao li { margin-bottom: .4rem; }
 .objetivos { list-style: none; padding: 0 !important; }
@@ -80,6 +84,8 @@ fieldset:disabled .opcao { cursor: default; }
 .crescimento input { width: 100%; min-height: 36px; accent-color: var(--cor); }
 .legenda { list-style: none; padding: 0 !important; display: flex; flex-wrap: wrap; gap: .3rem 1.6rem; margin: .8rem 0 .4rem; font-variant-numeric: tabular-nums; }
 .legenda i { display: inline-block; width: 1.4rem; height: 4px; border-radius: 2px; margin-inline-end: .5rem; vertical-align: middle; }
+.unidade { margin: 0; color: var(--texto-suave); font-size: .92rem; }
+@media (min-width: 700px) { .crescimento .comandos { grid-template-columns: auto 1fr auto 1fr; } }
 .crescimento svg { width: 100%; height: auto; display: block; }
 .crescimento text { fill: var(--texto-suave); font: 15px var(--corpo); }
 .crescimento path { fill: none; stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
@@ -87,4 +93,4 @@ fieldset:disabled .opcao { cursor: default; }
 .grelha { stroke: var(--linha); stroke-width: 1; }
 .cursor { stroke: var(--texto-suave); stroke-width: 1.5; }
 .crescimento [role='status'] { margin: .6rem 0 0; }
-@media (max-width: 480px) { .crescimento text { font-size: 22px; } }
+@media (max-width: 480px) { .crescimento text { font-size: 20px; } }

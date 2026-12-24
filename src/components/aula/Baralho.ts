@@ -1,7 +1,6 @@
 /** Conduz os cartões de uma aula: botões, setas do teclado e gesto de deslizar. */
 class AulaBaralho extends HTMLElement {
   #indice = 0;
-  #destino: number | null = null;
   #cartoes: HTMLElement[] = [];
   #pista!: HTMLElement;
 
@@ -14,19 +13,16 @@ class AulaBaralho extends HTMLElement {
     this.querySelectorAll('[data-inicio]').forEach((b) => b.addEventListener('click', () => this.ir(0)));
     document.addEventListener('keydown', this.#tecla);
     this.#pista.addEventListener('scroll', this.#deslizou, { passive: true });
-    this.#pista.addEventListener('scrollend', this.#parou);
-    // Um gesto da pessoa cancela o destino pedido pelos botões.
-    for (const gesto of ['touchstart', 'wheel']) this.#pista.addEventListener(gesto, () => { this.#destino = null; }, { passive: true });
     this.#marcar(0);
   }
   disconnectedCallback() { document.removeEventListener('keydown', this.#tecla); }
 
   ir(n: number) {
     if (n < 0 || n >= this.#cartoes.length || n === this.#indice) return;
-    const suave = !matchMedia('(prefers-reduced-motion: reduce)').matches;
-    this.#destino = n;
+    // A mudança é imediata e a animação é só visual: assim, carregar depressa nunca deixa a pista a meio.
+    this.#pista.scrollTo({ left: n * this.#pista.clientWidth, behavior: 'instant' });
+    this.#cartoes[n]!.dataset.entra = '';
     this.#marcar(n);
-    this.#pista.scrollTo({ left: n * this.#pista.clientWidth, behavior: suave ? 'smooth' : 'instant' });
     this.#cartoes[n]!.querySelector<HTMLElement>('h2')?.focus({ preventScroll: true });
   }
 
@@ -39,16 +35,7 @@ class AulaBaralho extends HTMLElement {
 
   #deslizou = () => {
     const n = Math.round(this.#pista.scrollLeft / this.#pista.clientWidth);
-    if (this.#destino !== null) return;
     if (n !== this.#indice) this.#marcar(n);
-  };
-
-  /** Um deslizar interrompido por outro também emite scrollend: nesse caso, segue para o destino mais recente. */
-  #parou = () => {
-    if (this.#destino === null) return this.#deslizou();
-    const esquerda = this.#destino * this.#pista.clientWidth;
-    if (Math.abs(this.#pista.scrollLeft - esquerda) < 2) this.#destino = null;
-    else this.#pista.scrollTo({ left: esquerda, behavior: 'instant' });
   };
 
   #marcar(n: number) {
