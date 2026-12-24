@@ -22,6 +22,7 @@ const proxima = base.aulas.find((a) => escritas.has(a.id))!;
         <h1>{base.titulo}</h1>
         <p>{base.resumo}. <span data-contagem>0 de {base.aulas.length} aulas feitas.</span></p>
         <a class="botao principal" data-acao href={rota(`/aula/${proxima.id}`)}>Começar: {proxima.titulo}</a>
+        <p class="saltar">Já sabes parte disto? <a href={rota('/diagnostico/1')}>Faz o diagnóstico</a> e salta aulas.</p>
       </div>
       <Hoje client:load rever={rota('/rever')} />
     </div>
@@ -40,6 +41,7 @@ const proxima = base.aulas.find((a) => escritas.has(a.id))!;
 </Pagina>
 <script>import '../components/jogo/mapa-vivo';</script>
 <style>
+  .saltar { margin: .9rem 0 0; }
   .mapa { max-width: 74rem; margin: 0 auto; padding: 1rem clamp(1rem, 4vw, 3rem) 4rem; }
   .abertura { display: grid; grid-template-columns: 20% 1fr 14rem; align-items: center; padding-bottom: 3.5rem; }
   .texto { padding-inline-start: 1.5rem; }

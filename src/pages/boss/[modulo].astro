@@ -1,0 +1,14 @@
+---
+import { getCollection } from 'astro:content';
+import Pagina from '../../components/base/Pagina.astro';
+import Boss from '../../components/jogo/Boss';
+import { rota } from '../../lib/rotas';
+import '../../styles/aula.css';
+import '../../styles/grafico.css';
+export const getStaticPaths = () => [{ params: { modulo: '1' } }];
+const modulo = (await getCollection('modulos')).find((m) => String(m.data.numero) === Astro.params.modulo)!.data;
+const escritas = new Set((await getCollection('aulas')).map((a) => a.data.id));
+---
+<Pagina titulo={modulo.boss} simples>
+  <div class="coluna" style={`--cor: var(--cor-modulo-${modulo.numero})`}><Boss client:only="react" modulo={String(modulo.numero)} titulo={modulo.boss} passos={modulo.aulas.map((a) => ({ id: a.id, escrita: escritas.has(a.id) }))} mapa={rota('/')} definicoes={rota('/definicoes')} /></div>
+</Pagina>

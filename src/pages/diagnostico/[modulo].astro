@@ -1,0 +1,15 @@
+---
+import { getCollection } from 'astro:content';
+import Pagina from '../../components/base/Pagina.astro';
+import Diagnostico from '../../components/jogo/Diagnostico';
+import { rota } from '../../lib/rotas';
+import '../../styles/aula.css';
+export const getStaticPaths = () => [{ params: { modulo: '1' } }];
+const numero = Number(Astro.params.modulo);
+const todas = (await getCollection('perguntas')).flatMap((f) => f.data.perguntas);
+const aulas = (await getCollection('aulas')).map((a) => a.data).filter((a) => a.modulo === numero).sort((a, b) => a.ordem - b.ordem).map((a) => ({ id: a.id, titulo: a.titulo, perguntas: todas.filter((p) => p.aula === a.id && p.uso === 'aula').map((p) => p.id) }));
+const perguntas = aulas.flatMap((a) => todas.filter((p) => p.aula === a.id && p.uso === 'diagnostico'));
+---
+<Pagina titulo="Diagnóstico" simples>
+  <div class="coluna" style={`--cor: var(--cor-modulo-${numero})`}><Diagnostico client:load modulo={numero} perguntas={perguntas} aulas={aulas} mapa={rota('/')} /></div>
+</Pagina>

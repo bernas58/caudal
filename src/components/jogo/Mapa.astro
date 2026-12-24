@@ -5,7 +5,7 @@ interface Props { modulo: CollectionEntry<'modulos'>['data']; escritas: Set<stri
 const { modulo, escritas } = Astro.props;
 const passos = [
   ...modulo.aulas.map((a) => ({ ...a, boss: false, aberta: escritas.has(a.id), numero: `${modulo.numero}.${Number(a.id.split('-')[1])}` })),
-  { id: 'boss', titulo: modulo.boss, boss: true, aberta: false, numero: 'Caso final' },
+  { id: 'boss', titulo: modulo.boss, boss: true, aberta: modulo.numero === 1 && modulo.aulas.every((a) => escritas.has(a.id)), numero: 'Caso final' },
 ];
 ---
 <ol class="rede" data-modulo={modulo.numero} data-mapa={JSON.stringify(modulo.aulas.map((a) => ({ ...a, escrita: escritas.has(a.id) })))} style={`--cor: var(--cor-modulo-${modulo.numero})`}>
@@ -18,9 +18,9 @@ const passos = [
       </svg>
     );
     return (
-      <li class:list={{ boss: p.boss }} data-passo={p.id} data-estado={p.aberta ? 'aberta' : 'em-preparacao'}>
+      <li class:list={{ boss: p.boss }} data-passo={p.id} data-estado={!p.aberta ? 'em-preparacao' : p.boss ? 'bloqueada' : 'aberta'}>
         {p.aberta
-          ? <a href={rota(`/aula/${p.id}`)}>{valvula}<span class="numero">{p.numero}</span><span class="nome">{p.titulo}</span><span class="nota"></span></a>
+          ? <a href={rota(p.boss ? `/boss/${modulo.numero}` : `/aula/${p.id}`)}>{valvula}<span class="numero">{p.numero}</span><span class="nome">{p.titulo}</span><span class="nota"></span></a>
           : <div class="passo">{valvula}<span class="numero">{p.numero}</span><span class="nome">{p.titulo}</span><span class="nota">Em preparação</span></div>}
       </li>
     );

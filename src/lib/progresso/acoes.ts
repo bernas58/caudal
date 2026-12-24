@@ -1,6 +1,7 @@
+import { NOTA_MINIMA } from '../boss';
 import type { Dia } from '../datas';
 import { estaDevida, novoCartao, responder } from '../revisao';
-import { XP_REVISAO, xpDaPergunta } from '../xp';
+import { XP_BOSS, XP_REVISAO, xpDaPergunta } from '../xp';
 import { ganharXp, type Progresso } from './esquema';
 
 type Q = { id: string; dificuldade: 1 | 2 | 3 };
@@ -44,4 +45,14 @@ export function saltarAulas(p: Progresso, aulas: Record<string, string[]>, dia: 
     for (const id of perguntas) novo.revisao[id] ??= novoCartao(dia, 1);
   }
   return novo;
+}
+
+export function terminarBoss(p: Progresso, modulo: string, percentagem: number, dia: Dia): Progresso {
+  const antes = p.bosses[modulo] ?? { tentativas: 0, melhor: 0, passou: false }, passou = percentagem >= NOTA_MINIMA;
+  const novo = passou ? ganharXp(p, `boss:${modulo}`, XP_BOSS, dia) : p;
+  return {
+    ...novo,
+    bosses: { ...p.bosses, [modulo]: { tentativas: antes.tentativas + 1, melhor: Math.max(antes.melhor, percentagem), passou: antes.passou || passou } },
+    sessoes: { ...p.sessoes, [`boss:${modulo}:${dia}`]: { tipo: 'boss', dia } },
+  };
 }
