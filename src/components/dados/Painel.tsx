@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { hojeLocal, porExtenso, somarDias } from '../../lib/datas';
 import { numero } from '../../lib/numeros';
 import GraficoLinhas from './GraficoLinhas';
@@ -25,6 +25,9 @@ function Origem({ fonte, nome, url, indicador, licenca, periodo }: { fonte: Esta
 export default function Painel({ dados }: { dados: Inflacao }) {
   const [anos, setAnos] = useState(10);
   const [area, setArea] = useState('US');
+  const escolhaAnos = useRef<HTMLSelectElement>(null), escolhaArea = useRef<HTMLSelectElement>(null);
+  // Com a rede lenta, alguém pode escolher antes de o React ligar os controlos: aproveita essa escolha.
+  useEffect(() => { setAnos(+escolhaAnos.current!.value); setArea(escolhaArea.current!.value); }, []);
   const serie = (id: string) => dados.series.find((s) => s.id === id)!;
   const fonte = (id: string) => dados.fontes.find((f) => f.id === id)!;
   const juntar = (ids: string[], porAno: number) => {
@@ -39,8 +42,8 @@ export default function Painel({ dados }: { dados: Inflacao }) {
   return <>
     <p className="destaque">Em {escreverPeriodo(pt.periodo)}, os preços em Portugal estavam <strong>{numero(Math.abs(pt.valor), 1)}% {pt.valor < 0 ? 'mais baixos' : 'mais altos'}</strong> do que um ano antes. Na Zona Euro, a variação foi de {numero(ea.valor, 1)}%{ea.periodo === pt.periodo ? '' : ` em ${escreverPeriodo(ea.periodo)}`}.</p>
     <div className="filtros">
-      <label>Mostrar <select value={anos} onChange={(e) => setAnos(+e.target.value)}><option value={5}>últimos 5 anos</option><option value={10}>últimos 10 anos</option><option value={0}>tudo</option></select></label>
-      <label>Comparar Portugal com <select value={area} onChange={(e) => setArea(e.target.value)}>{['US', 'CN', 'WLD', 'EA'].map((a) => <option key={a} value={a}>{AREAS[a]}</option>)}</select></label>
+      <label>Mostrar <select ref={escolhaAnos} value={anos} onChange={(e) => setAnos(+e.target.value)}><option value={5}>últimos 5 anos</option><option value={10}>últimos 10 anos</option><option value={0}>tudo</option></select></label>
+      <label>Comparar Portugal com <select ref={escolhaArea} value={area} onChange={(e) => setArea(e.target.value)}>{['US', 'CN', 'WLD', 'EA'].map((a) => <option key={a} value={a}>{AREAS[a]}</option>)}</select></label>
     </div>
     <section>
       <GraficoLinhas titulo="Mês a mês: Portugal e Zona Euro" unidade="Variação dos preços face ao mesmo mês do ano anterior" nomePonto="Mês" etiquetas={mensal.periodos.map(escreverPeriodo)} escrever={escrever} eixo={eixo}

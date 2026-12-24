@@ -48,3 +48,12 @@ for (const esquema of ['light', 'dark'] as const) test(`painel acessível (${esq
   expect((await new AxeBuilder({ page }).analyze()).violations.map((v) => `${v.id}: ${v.nodes[0]?.html}`)).toEqual([]);
   expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0);
 });
+test('uma escolha feita antes de a página estar pronta não se perde', async ({ page }) => {
+  let soltar = () => {}; const espera = new Promise<void>((r) => { soltar = r; });
+  await page.route('**/_astro/*.js', async (rota) => { await espera; await rota.continue(); });
+  await page.goto('/dados/', { waitUntil: 'commit' });
+  await page.getByLabel('Comparar Portugal com').selectOption('CN'); await page.getByLabel('Mostrar').selectOption('5');
+  soltar();
+  await expect(page.getByText('Ano a ano: Portugal e China').first()).toBeVisible();
+  await expect(page.locator('.rolar').last().locator('tbody tr')).toHaveCount(6);
+});
