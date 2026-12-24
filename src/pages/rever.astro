@@ -1,0 +1,12 @@
+---
+import { getCollection } from 'astro:content';
+import Pagina from '../components/base/Pagina.astro';
+import Rever from '../components/jogo/Rever';
+import { rota } from '../lib/rotas';
+import '../styles/aula.css';
+const titulos = new Map((await getCollection('aulas')).map((a) => [a.data.id, a.data.titulo]));
+const itens = (await getCollection('perguntas')).flatMap((f) => f.data.perguntas).filter((p) => p.uso === 'aula').map((pergunta) => ({ pergunta, aula: titulos.get(pergunta.aula)! }));
+---
+<Pagina titulo="Rever">
+  <div class="coluna" style="--cor: var(--cor-modulo-1)"><Rever client:load itens={itens} mapa={rota('/')} /></div>
+</Pagina>

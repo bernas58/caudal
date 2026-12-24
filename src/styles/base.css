@@ -26,3 +26,19 @@ button, input, select { font: inherit; color: inherit; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
 }
+.coluna { max-width: 46rem; margin: 0 auto; padding: 1.5rem 1rem 4rem; }
+.coluna.larga { max-width: 66rem; }
+.coluna > h1, .coluna astro-island > h1 { margin-bottom: 1rem; }
+.coluna h1:focus { outline: none; }
+.linha { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; margin-top: 1rem; }
+.origem { color: var(--texto-suave); margin-bottom: .5rem; }
+.origem + .pergunta { margin: 0 !important; padding: 0 !important; border: 0 !important; }
+.aviso-global { margin: 0; padding: .8rem clamp(1rem, 4vw, 3rem); background: var(--errado-fundo); }
+.ligacao { border: 0; background: none; padding: .5rem 0; min-height: 40px; text-decoration: underline; text-underline-offset: .2em; cursor: pointer; }
+
+.hoje { display: grid; gap: 1.1rem; align-content: start; }
+.hoje h2 { font-size: 1.05rem; margin: 0; }
+.hoje p { margin: 0; font-variant-numeric: tabular-nums; }
+.tubo { height: 12px; border-radius: 6px; background: var(--conduta-vazia); overflow: hidden; margin: .5rem 0 .3rem; }
+.tubo span { display: block; height: 100%; border-radius: 6px; background: var(--cor); transition: width .4s ease-out; }
+@media (max-width: 759px) { .hoje { grid-template-columns: 1fr 1fr; margin-top: 1.5rem; } .hoje .botao { grid-column: 1 / -1; } }

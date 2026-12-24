@@ -6,6 +6,7 @@ import Aprofundar from '../../components/aula/Aprofundar.astro';
 import Cartao from '../../components/aula/Cartao.astro';
 import Fecho from '../../components/aula/Fecho';
 import Interacao from '../../components/aula/Interacao.astro';
+import Repetir from '../../components/aula/Repetir';
 import Pergunta from '../../components/aula/Pergunta.astro';
 import { rota } from '../../lib/rotas';
 import '../../styles/aula.css';
@@ -17,11 +18,19 @@ export async function getStaticPaths() {
 const { aula } = Astro.props;
 const { Content } = await render(aula);
 const titulos = new Map((await getCollection('modulos')).flatMap((m) => m.data.aulas.map((a) => [a.id, a.titulo] as const)));
-const total = (await getCollection('perguntas')).flatMap((f) => f.data.perguntas).filter((p) => p.aula === aula.data.id && p.uso === 'aula').length;
+const perguntas = (await getCollection('perguntas')).flatMap((f) => f.data.perguntas).filter((p) => p.aula === aula.data.id && p.uso === 'aula');
+const modulo = (await getCollection('modulos')).find((m) => m.data.numero === aula.data.modulo)!.data;
+const escritas = new Set((await getCollection('aulas')).map((a) => a.data.id));
+const passos = modulo.aulas.map((a) => ({ id: a.id, titulo: a.titulo, escrita: escritas.has(a.id) }));
 const data = (d: string) => d.split('-').reverse().join('/');
 ---
-<Pagina titulo={aula.data.titulo}>
-  <aula-baralho style={`--cor: var(--cor-modulo-${aula.data.modulo})`}>
+<Pagina titulo={aula.data.titulo} simples>
+  <section class="bloqueio" data-bloqueio hidden>
+    <h1>Esta aula ainda está fechada</h1>
+    <p>Primeiro faz a aula <a data-falta href={rota('/')}></a>. Se já sabes a matéria, o <a href={rota(`/diagnostico/${modulo.numero}`)}>teste de diagnóstico</a> deixa-te saltar o que dominas.</p>
+    <a class="botao" href={rota('/')}>Voltar ao mapa</a>
+  </section>
+  <aula-baralho data-aula={aula.data.id} data-passos={JSON.stringify(passos)} data-perguntas={JSON.stringify(perguntas.map((p) => p.id))} data-raiz={rota('/aula')} style={`--cor: var(--cor-modulo-${aula.data.modulo})`}>
     <div class="topo">
       <a href={rota('/')} class="sair">Sair da aula</a>
       <h1>{aula.data.titulo}</h1>
@@ -36,6 +45,10 @@ const data = (d: string) => d.split('-').reverse().join('/');
           : 'Não precisas de saber nada antes de começar.'} Demora cerca de {aula.data.minutos} minutos.</p>
       </Cartao>
       <Content components={{ Aprofundar, Cartao, Formula, Interacao, Pergunta }} />
+      <Cartao tipo="repetir" titulo="Mais uma tentativa" escondido>
+        <p>Estas falharam à primeira. Tenta outra vez, agora com a explicação fresca.</p>
+        <Repetir client:load perguntas={perguntas} />
+      </Cartao>
       <Cartao tipo="fontes" titulo="De onde vem isto">
         <ul class="fontes">{aula.data.fontes.map((f) => (
           <li><a href={f.url} rel="noopener">{f.titulo}</a><span>{f.entidade}</span><span>{f.seccao}</span><span>Consultada a {data(f.consultadaEm)}</span></li>
@@ -43,8 +56,8 @@ const data = (d: string) => d.split('-').reverse().join('/');
         <p>Os números dos exemplos são inventados para ensinar o cálculo. Isto é educativo e não é uma recomendação financeira.</p>
       </Cartao>
       <Cartao tipo="fecho" titulo="Aula terminada">
-        <Fecho client:load total={total} />
-        <p>Agora já consegues:</p>
+        <Fecho client:load perguntas={perguntas.map((p) => p.id)} />
+        <p>O que trabalhaste:</p>
         <ul class="objetivos">{aula.data.objetivos.map((o) => <li>{o}</li>)}</ul>
         <div class="linha">
           <a class="botao principal" href={rota('/')}>Terminar por hoje</a>
@@ -58,4 +71,4 @@ const data = (d: string) => d.split('-').reverse().join('/');
     </div>
   </aula-baralho>
 </Pagina>
-<script>import '../../components/aula/Baralho';</script>
+<script>import '../../components/aula/progresso-aula';</script>

@@ -8,7 +8,7 @@ const passos = [
   { id: 'boss', titulo: modulo.boss, boss: true, aberta: false, numero: 'Caso final' },
 ];
 ---
-<ol class="rede" style={`--cor: var(--cor-modulo-${modulo.numero})`}>
+<ol class="rede" data-modulo={modulo.numero} data-mapa={JSON.stringify(modulo.aulas.map((a) => ({ ...a, escrita: escritas.has(a.id) })))} style={`--cor: var(--cor-modulo-${modulo.numero})`}>
   {passos.map((p) => {
     const valvula = (
       <svg class="valvula" viewBox="0 0 72 72" aria-hidden="true">
@@ -20,7 +20,7 @@ const passos = [
     return (
       <li class:list={{ boss: p.boss }} data-passo={p.id} data-estado={p.aberta ? 'aberta' : 'em-preparacao'}>
         {p.aberta
-          ? <a href={rota(`/aula/${p.id}`)}>{valvula}<span class="numero">{p.numero}</span><span class="nome">{p.titulo}</span></a>
+          ? <a href={rota(`/aula/${p.id}`)}>{valvula}<span class="numero">{p.numero}</span><span class="nome">{p.titulo}</span><span class="nota"></span></a>
           : <div class="passo">{valvula}<span class="numero">{p.numero}</span><span class="nome">{p.titulo}</span><span class="nota">Em preparação</span></div>}
       </li>
     );
@@ -33,7 +33,7 @@ const passos = [
   li::before { content: ''; position: absolute; z-index: 0; top: calc(var(--eixo) - var(--conduta) / 2); left: -50%; width: 100%; height: var(--conduta); background: var(--cano); }
   /* O primeiro troço desce do reservatório, que está centrado sobre esta coluna. */
   li:first-child::before { left: calc(50% - var(--conduta) / 2); width: var(--conduta); top: -70px; height: calc(var(--eixo) + 70px); background: var(--cor); }
-  li[data-estado='feita'], li[data-estado='aberta'] { --cano: var(--cor); }
+  li:is([data-estado='feita'], [data-estado='saltada'], [data-estado='aberta'], [data-estado='em-curso']) { --cano: var(--cor); }
   a, .passo { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; text-align: center; text-decoration: none; padding: 0 .4rem .4rem; border-radius: 18px; }
   .valvula { width: 72px; height: 72px; flex: none; overflow: visible; }
   .valvula circle, .valvula rect { fill: var(--fundo); stroke: var(--conduta-vazia); stroke-width: 10; }
@@ -43,15 +43,16 @@ const passos = [
   .numero { font: 700 1rem/1.2 var(--titulo); margin-top: .5rem; }
   .nome { line-height: 1.25; max-width: 11.5rem; }
   .nota { color: var(--texto-suave); font-size: .92rem; }
-  a .nome { font-weight: 700; text-decoration: underline; text-underline-offset: .2em; }
-  [data-estado='aberta'] .valvula circle { fill: var(--superficie); stroke: var(--cor); }
-  [data-estado='aberta'] .roda path { stroke: var(--cor); }
-  [data-estado='aberta'] .valvula .cubo { fill: var(--cor); stroke: none; }
+  :is([data-estado='aberta'], [data-estado='em-curso']) .nome { font-weight: 700; text-decoration: underline; text-underline-offset: .2em; }
+  a:hover .nome { text-decoration: underline; }
+  :is([data-estado='aberta'], [data-estado='em-curso']) .valvula :is(circle, rect) { fill: var(--superficie); stroke: var(--cor); }
+  :is([data-estado='aberta'], [data-estado='em-curso']) .roda path { stroke: var(--cor); }
+  :is([data-estado='aberta'], [data-estado='em-curso']) .valvula .cubo { fill: var(--cor); stroke: none; }
   a:hover .roda { transform: rotate(45deg); }
   .roda { transform-origin: 36px 36px; transition: transform .35s ease-out; }
-  [data-estado='feita'] .valvula circle { fill: var(--cor); stroke: var(--cor); }
-  [data-estado='feita'] .roda { display: none; }
-  [data-estado='feita'] .valvula .visto { display: block; stroke: var(--sobre-modulo); stroke-width: 7; }
+  :is([data-estado='feita'], [data-estado='saltada']) .valvula :is(circle, rect) { fill: var(--cor); stroke: var(--cor); }
+  :is([data-estado='feita'], [data-estado='saltada']) .roda { display: none; }
+  :is([data-estado='feita'], [data-estado='saltada']) .valvula .visto { display: block; stroke: var(--sobre-modulo); stroke-width: 7; }
 
   @media (min-width: 760px) {
     /* A segunda fila corre da direita para a esquerda, como uma serpentina. */

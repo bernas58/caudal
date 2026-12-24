@@ -4,9 +4,12 @@ import '@fontsource-variable/atkinson-hyperlegible-next';
 import 'katex/dist/katex.min.css';
 import '../../styles/tokens.css';
 import '../../styles/base.css';
+import Aviso from '../jogo/AvisoGuardar';
 import { rota } from '../../lib/rotas';
 interface Props { titulo: string; descricao?: string; simples?: boolean }
 const { titulo, descricao = 'Aprende finanças, economia e gestão, do zero ao avançado.', simples = false } = Astro.props;
+const seccoes = [['/', 'Aprender'], ['/rever', 'Rever'], ['/simular', 'Simular'], ['/dados', 'Dados'], ['/glossario', 'Glossário']] as const;
+const aqui = Astro.url.pathname.replace(/\/?$/, '/');
 ---
 <!doctype html>
 <html lang="pt-PT">
@@ -25,13 +28,15 @@ const { titulo, descricao = 'Aprende finanças, economia e gestão, do zero ao a
     <a class="saltar" href="#conteudo">Saltar para o conteúdo</a>
     <header class:list={{ simples }}>
       <a class="marca" href={rota('/')}>Caudal</a>
-      <nav aria-label="Principal">
-        <a href={rota('/')} aria-current={Astro.url.pathname === rota('/') ? 'page' : undefined}>Aprender</a>
-      </nav>
-      <button id="tema" type="button" hidden>
+      {!simples && <nav aria-label="Principal">
+        {seccoes.map(([c, nome]) => <a href={rota(c)} aria-current={(c === '/' ? aqui === rota(c) : aqui.startsWith(rota(c))) ? 'page' : undefined}>{nome}</a>)}
+      </nav>}
+      <a class="icone" href={rota('/definicoes')} aria-label="Definições"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 7h9m5 0h2M4 17h3m5 0h8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" /><g fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="15.500" cy="7" r="2.500" /><circle cx="9.500" cy="17" r="2.500" /></g></svg></a>
+      <button id="tema" class="icone" type="button" hidden>
         <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.5" /><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" /></svg>
       </button>
     </header>
+    <Aviso client:idle />
     <main id="conteudo" tabindex="-1"><slot /></main>
     <script>
       const botao = document.querySelector<HTMLButtonElement>('#tema')!;
@@ -55,10 +60,13 @@ const { titulo, descricao = 'Aprende finanças, economia e gestão, do zero ao a
   .saltar:focus { top: 0; }
   header { display: flex; align-items: center; gap: 1.5rem; padding: .9rem clamp(1rem, 4vw, 3rem); }
   .marca { font: 800 1.5rem/1 var(--titulo); font-stretch: 150%; text-decoration: none; }
-  nav { display: flex; gap: 1.2rem; margin-inline-start: auto; }
+  header { flex-wrap: wrap; row-gap: 0; column-gap: .25rem; min-height: 77px; }
+  .marca { margin-inline-end: auto; }
+  nav { display: flex; gap: 1.4rem; margin-inline-end: 1rem; }
+  @media (max-width: 759px) { nav { order: 5; width: 100%; margin: .4rem 0 0; justify-content: space-between; gap: .5rem; font-size: 1rem; } }
   nav a { padding: .6rem 0; text-decoration: none; }
   nav a[aria-current] { font-weight: 700; box-shadow: inset 0 -4px 0 var(--texto); }
-  #tema { width: 48px; height: 48px; border: 0; background: none; border-radius: 50%; display: grid; place-items: center; cursor: pointer; }
+    .icone { color: inherit; width: 48px; height: 48px; border: 0; background: none; border-radius: 50%; display: grid; place-items: center; cursor: pointer; }
   #tema[hidden] { display: none; }
   main:focus { outline: none; }
 </style>

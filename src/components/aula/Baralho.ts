@@ -1,19 +1,30 @@
 /** Conduz os cartões de uma aula: botões, setas do teclado e gesto de deslizar. */
-class AulaBaralho extends HTMLElement {
+export class AulaBaralho extends HTMLElement {
   #indice = 0;
   #cartoes: HTMLElement[] = [];
+  #pronto = false;
   #pista!: HTMLElement;
 
   connectedCallback() {
     this.#pista = this.querySelector('[data-pista]')!;
-    this.#cartoes = [...this.querySelectorAll<HTMLElement>('[data-cartao]')];
     this.classList.add('ativo');
     this.querySelector('[data-anterior]')!.addEventListener('click', () => this.ir(this.#indice - 1));
     this.querySelector('[data-seguinte]')!.addEventListener('click', () => this.ir(this.#indice + 1));
     this.querySelectorAll('[data-inicio]').forEach((b) => b.addEventListener('click', () => this.ir(0)));
     document.addEventListener('keydown', this.#tecla);
     this.#pista.addEventListener('scroll', this.#deslizou, { passive: true });
-    this.#marcar(0);
+    this.atualizar();
+    this.#pronto = true;
+  }
+
+  /** Volta a contar os cartões, por exemplo quando aparece o das perguntas a repetir. */
+  atualizar() {
+    this.#cartoes = [...this.querySelectorAll<HTMLElement>('[data-cartao]:not([hidden])')];
+    this.#marcar(this.#indice);
+  }
+
+  irParaPergunta(id: string) {
+    this.ir(this.#cartoes.findIndex((c) => c.querySelector(`[data-pergunta="${id}"]`)));
   }
   disconnectedCallback() { document.removeEventListener('keydown', this.#tecla); }
 
@@ -46,6 +57,7 @@ class AulaBaralho extends HTMLElement {
     this.querySelector('[data-posicao]')!.textContent = `Cartão ${n + 1} de ${ultimo + 1}`;
     this.querySelector<HTMLButtonElement>('[data-anterior]')!.disabled = n === 0;
     this.querySelector<HTMLButtonElement>('[data-seguinte]')!.disabled = n === ultimo;
+    if (!this.#pronto) return;
     this.dispatchEvent(new CustomEvent('cartao-mudou', { bubbles: true, detail: { indice: n } }));
     if (n === ultimo) this.dispatchEvent(new CustomEvent('aula-terminada', { bubbles: true }));
   }

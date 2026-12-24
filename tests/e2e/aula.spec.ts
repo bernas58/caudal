@@ -1,38 +1,31 @@
 import AxeBuilder from '@axe-core/playwright';
-import { expect, test, type Page } from '@playwright/test';
+import { expect, test } from '@playwright/test';
+import { ativo, AULA, cartoes, irPara, preparar } from './ajuda';
 
-const AULA = '/aula/1-04/';
-const ativo = (page: Page) => page.locator('[data-cartao][data-ativo]');
-const irPara = async (page: Page, titulo: string) => {
-  for (let i = 0; i < 20; i++) {
-    if ((await ativo(page).getByRole('heading', { level: 2 }).textContent())?.includes(titulo)) return;
-    await page.getByRole('button', { name: 'Seguinte' }).click();
-  }
-  throw new Error(`Cartão não encontrado: ${titulo}`);
-};
+test.beforeEach(({ page }) => preparar(page));
 
 test('percorre a aula inteira só com o teclado', async ({ page }) => {
   await page.goto(AULA);
   await expect(ativo(page)).toContainText('O que vais conseguir fazer');
-  const total = await page.locator('[data-cartao]').count();
+  const total = await cartoes(page).count();
   expect(total).toBeGreaterThanOrEqual(10);
   expect(total).toBeLessThanOrEqual(14);
   for (let i = 1; i < total; i++) {
     await page.keyboard.press('ArrowRight');
-    await expect(page.locator('[data-cartao]').nth(i)).toHaveAttribute('data-ativo', '');
-    await expect(page.locator('[data-cartao]').nth(i)).toBeInViewport({ ratio: 0.9 });
+    await expect(cartoes(page).nth(i)).toHaveAttribute('data-ativo', '');
+    await expect(cartoes(page).nth(i)).toBeInViewport({ ratio: 0.9 });
   }
   await expect(ativo(page).getByRole('link', { name: 'Terminar por hoje' })).toBeVisible();
   await page.keyboard.press('ArrowLeft');
-  await expect(page.locator('[data-cartao]').nth(total - 2)).toHaveAttribute('data-ativo', '');
+  await expect(cartoes(page).nth(total - 2)).toHaveAttribute('data-ativo', '');
 });
 
 test('carregar depressa em Seguinte pára no cartão certo', async ({ page }) => {
   await page.goto(AULA);
   await page.evaluate(() => { const b = document.querySelector<HTMLButtonElement>('[data-seguinte]')!; for (let i = 0; i < 6; i++) setTimeout(() => b.click(), i * 90); });
   await page.waitForTimeout(1500);
-  await expect(page.locator('[data-cartao]').nth(6)).toHaveAttribute('data-ativo', '');
-  await expect(page.locator('[data-cartao]').nth(6)).toBeInViewport({ ratio: 0.9 });
+  await expect(cartoes(page).nth(6)).toHaveAttribute('data-ativo', '');
+  await expect(cartoes(page).nth(6)).toBeInViewport({ ratio: 0.9 });
 });
 
 test('uma resposta errada explica todas as opções', async ({ page }) => {
@@ -101,7 +94,7 @@ test('aprofundar abre e fecha', async ({ page }) => {
 test('deslizar muda de cartão, tal como o botão', async ({ page }) => {
   await page.goto(AULA);
   await page.locator('[data-pista]').evaluate((p) => p.scrollBy({ left: p.clientWidth, behavior: 'instant' }));
-  await expect(page.locator('[data-cartao]').nth(1)).toHaveAttribute('data-ativo', '');
+  await expect(cartoes(page).nth(1)).toHaveAttribute('data-ativo', '');
 });
 
 test('sem JavaScript o texto da aula continua legível', async ({ browser }) => {
@@ -120,10 +113,10 @@ for (const esquema of ["light", "dark"] as const) {
     test(`cartões acessíveis e sem transbordar (${esquema}, grupo ${grupo + 1} de ${GRUPOS})`, async ({ page }) => {
       await page.emulateMedia({ colorScheme: esquema, reducedMotion: "reduce" });
       await page.goto(AULA);
-      const total = await page.locator("[data-cartao]").count();
+      const total = await cartoes(page).count();
       const falhas: string[] = [];
       for (let i = 0; i < total; i++) {
-        await expect(page.locator("[data-cartao]").nth(i)).toBeInViewport({ ratio: 0.9 });
+        await expect(cartoes(page).nth(i)).toBeInViewport({ ratio: 0.9 });
         if (i % GRUPOS === grupo) {
           const { violations } = await new AxeBuilder({ page }).analyze();
           falhas.push(...violations.map((v) => `${i} ${v.id}: ${v.nodes[0]?.html}`));

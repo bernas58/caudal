@@ -12,6 +12,10 @@ aula-baralho { display: block; max-width: 46rem; margin: 0 auto; padding: 0 1rem
 .cartao[data-tipo='fecho'] { background: var(--cor); color: var(--sobre-modulo); }
 .cartao[data-tipo='fecho'] .botao { border-color: currentColor; color: inherit; }
 .cartao[data-tipo='fecho'] .botao.principal { background: var(--sobre-modulo); color: var(--cor); }
+.cartao[hidden], .bloqueio[hidden] { display: none; }
+.bloqueio { max-width: 40rem; margin: 3rem auto; padding: 0 1rem; }
+.bloqueio h1 { margin-bottom: 1rem; }
+.contagem .subida { display: inline-block; margin-top: .6rem; padding: .3rem 1rem; border-radius: 999px; background: var(--sobre-modulo); color: var(--cor); font-weight: 750; animation: encher .6s ease-out; }
 .rodape { display: none; justify-content: space-between; gap: 1rem; padding-top: .75rem; }
 
 /* Só com JavaScript é que os cartões passam a baralho. */

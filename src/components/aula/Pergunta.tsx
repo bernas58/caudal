@@ -1,6 +1,7 @@
 import { useId, useRef, useState } from 'react';
 import type { Pergunta as TPergunta } from '../../lib/conteudo';
 import { lerNumero, numero } from '../../lib/numeros';
+import { tocarCerto } from '../../lib/som';
 
 type De<T extends TPergunta['tipo']> = Extract<TPergunta, { tipo: T }>;
 type Responder = (certa: boolean) => void;
@@ -8,15 +9,18 @@ type Responder = (certa: boolean) => void;
 const Certo = () => <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 13l5 5L20 6" fill="none" stroke="currentColor" strokeWidth="3.5" /></svg>;
 const Errado = () => <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" fill="none" stroke="currentColor" strokeWidth="3.5" /></svg>;
 
-export default function Pergunta({ pergunta }: { pergunta: TPergunta }) {
+export default function Pergunta({ pergunta, aoResponder }: { pergunta: TPergunta; aoResponder?: (certa: boolean, houveErroAntes: boolean) => void }) {
   const raiz = useRef<HTMLDivElement>(null);
   const errou = useRef(false);
   const responder: Responder = (certa) => {
-    raiz.current?.dispatchEvent(new CustomEvent('pergunta-respondida', { bubbles: true, detail: { perguntaId: pergunta.id, certa, houveErroAntes: errou.current } }));
+    const houveErroAntes = errou.current;
     if (!certa) errou.current = true;
+    else tocarCerto();
+    raiz.current?.dispatchEvent(new CustomEvent('pergunta-respondida', { bubbles: true, detail: { perguntaId: pergunta.id, dificuldade: pergunta.dificuldade, certa, houveErroAntes } }));
+    aoResponder?.(certa, houveErroAntes);
   };
   return (
-    <div className="pergunta" ref={raiz}>
+    <div className="pergunta" data-pergunta={pergunta.id} ref={raiz}>
       {pergunta.tipo === 'escolha' && <Escolha p={pergunta} responder={responder} />}
       {pergunta.tipo === 'numero' && <Numero p={pergunta} responder={responder} />}
       {pergunta.tipo === 'ordenar' && <Ordenar p={pergunta} responder={responder} />}

@@ -1,8 +1,8 @@
 ---
-interface Props { titulo: string; tipo: 'objetivos' | 'explicacao' | 'exemplo' | 'erros' | 'exercicio' | 'quiz' | 'fontes' | 'fecho' }
-const { titulo, tipo } = Astro.props;
+interface Props { titulo: string; escondido?: boolean; tipo: 'objetivos' | 'explicacao' | 'exemplo' | 'erros' | 'exercicio' | 'quiz' | 'fontes' | 'fecho' | 'repetir' }
+const { titulo, tipo, escondido = false } = Astro.props;
 ---
-<section class="cartao" data-cartao data-tipo={tipo} aria-label={titulo}>
+<section class="cartao" data-cartao data-tipo={tipo} hidden={escondido} aria-label={titulo}>
   <div class="dentro">
     <h2 tabindex="-1">{titulo}</h2>
     <slot />
