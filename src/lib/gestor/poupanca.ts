@@ -40,3 +40,10 @@ export function evolucao(g: Gestor): { dia: Dia; total: number }[] {
   const series = g.saldos.map(registosDe), dias = [...new Set(series.flat().map((r) => r.dia))].sort();
   return dias.map((dia) => ({ dia, total: series.reduce((s, rs) => s + (rs.findLast((r) => r.dia <= dia)?.valor ?? 0), 0) }));
 }
+/** Total no fim de cada mês, do primeiro registo até hoje. No máximo os últimos 5 anos. */
+export function evolucaoMensal(g: Gestor, hoje: Dia): { mes: string; total: number }[] {
+  const tudo = evolucao(g).filter((p) => p.dia <= hoje), pontos: { mes: string; total: number }[] = [];
+  if (!tudo.length) return pontos;
+  for (let d = `${mesDe(tudo[0]!.dia)}-01`; d <= hoje; d = somarMeses(d, 1)) pontos.push({ mes: mesDe(d), total: tudo.findLast((p) => mesDe(p.dia) <= mesDe(d))!.total });
+  return pontos.slice(-60);
+}

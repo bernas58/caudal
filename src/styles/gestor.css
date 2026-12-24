@@ -27,3 +27,64 @@
 .nota.problema { background: var(--errado-fundo); }
 .feito { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1rem; margin-bottom: 1rem; }
 .feito.vazio { margin: 0; }
+
+.gestor .seccao { max-width: 46rem; scroll-margin-top: 1rem; }
+.gestor .seccao:focus { outline: none; }
+.gestor .seccao + .seccao { margin-top: 3.5rem; }
+.seccao > h2 { margin-bottom: .6rem; }
+.atalhos { display: flex; flex-wrap: wrap; gap: 0 1.4rem; margin-bottom: 1.5rem; }
+.atalhos a { padding: .6rem 0; }
+.itens { list-style: none; padding: 0; margin: 1rem 0; }
+.itens > li { padding: 1rem 0 .6rem; border-bottom: 2px solid var(--linha); }
+.item { display: grid; grid-template-columns: 1fr auto; gap: .2rem 1.2rem; align-items: baseline; }
+.item > * { min-width: 0; }
+.item > strong { font-size: 1.15rem; font-variant-numeric: tabular-nums; text-align: right; }
+.item > :not(h3, strong) { grid-column: 1 / -1; margin: .2rem 0 0; }
+.item select { min-height: 40px; max-width: 100%; border-width: 1px; margin-inline-start: .5rem; }
+.item .tubo { margin: .5rem 0 .3rem; }
+.acoes { display: flex; flex-wrap: wrap; gap: 0 1.4rem; }
+.vazio { color: var(--texto-suave); }
+.formulario { max-width: 30rem; margin: .5rem 0 1rem; }
+.cartao-cofre > .formulario { margin: 0; }
+.formulario .confirmar { margin: .4rem 0 1rem; }
+.formulario small { display: block; color: var(--texto-suave); font-size: .95rem; }
+.opcional { font-weight: 400; color: var(--texto-suave); }
+.importar > .cartao-cofre h3 { margin-bottom: .8rem; }
+.grelha-campos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 0 1.2rem; }
+.importar table td:nth-child(2) { text-align: left; }
+.fora { opacity: .55; text-decoration: line-through; }
+.essenciais { border: 0; padding: 0; margin: 0 0 1.5rem; display: flex; flex-wrap: wrap; gap: 0 1.4rem; }
+.essenciais legend { font-weight: 650; padding: 0; }
+.essenciais p { width: 100%; }
+.essenciais label { display: inline-flex; align-items: center; min-height: 44px; }
+.regras { padding-inline-start: 1.2rem; }
+
+/* Situação: o que sobra corre por uma conduta e enche três depósitos, por ordem. */
+.gestor [role='tabpanel'] > section + section { margin-top: 3rem; }
+.destaque-regra { padding: clamp(1.2rem, 4vw, 2rem); background: var(--superficie); border-radius: 22px; }
+.destaque-regra .porque { font-size: 1.15rem; max-width: 42rem; margin: .5rem 0 0; }
+.estado { margin: 0; color: var(--texto-suave); }
+.porques { margin-top: .5rem; max-width: 42rem; }
+.porques h3 { margin: 1rem 0 .3rem; }
+.porques ul { padding-inline-start: 1.2rem; margin: 0; }
+.contas { margin: 0; }
+.contas > div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1.5rem; padding: .35rem 0; border-bottom: 1px solid var(--linha); }
+.contas dd { margin: 0; font-weight: 650; font-variant-numeric: tabular-nums; }
+.percurso { list-style: none; margin: 1.5rem 0 0; padding: 0; display: grid; gap: 0; }
+.percurso li { position: relative; display: grid; grid-template-columns: 5rem 1fr; gap: 1.2rem; padding-bottom: 2rem; }
+.percurso li::before { content: ''; position: absolute; left: calc(2.5rem - var(--conduta) / 2); top: 0; bottom: 0; width: var(--conduta); background: var(--conduta-vazia); }
+.percurso li:last-child::before { bottom: auto; height: 1rem; }
+.percurso li[data-estado='cumprida']::before { background: var(--cor); }
+.tanque { position: relative; height: 5rem; border: 4px solid var(--texto); border-radius: 12px; background: var(--fundo); overflow: hidden; display: grid; place-items: center; }
+.tanque span { position: absolute; inset: auto 0 0; background: var(--cor); }
+.tanque b { font: 750 1.6rem var(--titulo); color: var(--texto-suave); }
+.percurso li[data-estado='sem-dados'] .tanque { border-style: dashed; border-color: var(--texto-suave); }
+.percurso li p:not(.estado) { margin: .3rem 0 0; }
+.percurso .botao { min-height: 44px; }
+@media (min-width: 860px) {
+  .percurso { grid-template-columns: repeat(3, 1fr); }
+  .percurso li { grid-template-columns: 1fr; gap: 1rem; padding: 0 1.5rem 0 0; align-content: start; }
+  .percurso li::before, .percurso li:last-child::before { left: 0; right: 0; top: calc(3.25rem - var(--conduta) / 2); bottom: auto; width: auto; height: var(--conduta); }
+  .percurso li:last-child::before { right: auto; width: 3rem; }
+  .tanque { width: 8rem; height: 6.5rem; }
+}

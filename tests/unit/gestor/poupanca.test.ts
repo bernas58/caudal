@@ -1,6 +1,6 @@
 import * as fc from 'fast-check';
 import { expect, test } from 'vitest';
-import { evolucao, medias, mesesCompletos, resumoDoMes, valorAtual } from '../../../src/lib/gestor/poupanca';
+import { evolucao, evolucaoMensal, medias, mesesCompletos, resumoDoMes, valorAtual } from '../../../src/lib/gestor/poupanca';
 import { juntado, prever, ritmo } from '../../../src/lib/gestor/objetivos';
 import { gestor, mov, saldo } from './ajuda';
 
@@ -66,4 +66,9 @@ test('juntado e ritmo vêm dos saldos destinados ao objetivo', () => {
   expect(juntado(g, 'o')).toBe(40000);
   expect(Math.round(ritmo(g, 'o', HOJE)! / 100)).toBe(101); // 300 € em 90 dias
   expect(ritmo(gestor({ saldos: [saldo(5, HOJE, { destino: 'objetivo:o' })] }), 'o', HOJE)).toBeNull();
+});
+test('evolução por mês repete o último valor conhecido e acaba hoje', () => {
+  const g = gestor({ saldos: [saldo(100, '2027-01-20'), saldo(50, '2027-03-31')] });
+  expect(evolucaoMensal(g, HOJE)).toEqual([{ mes: '2027-01', total: 10000 }, { mes: '2027-02', total: 10000 }, { mes: '2027-03', total: 15000 }, { mes: '2027-04', total: 15000 }]);
+  expect(evolucaoMensal(gestor(), HOJE)).toEqual([]);
 });

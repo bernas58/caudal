@@ -2,6 +2,8 @@ import { useCallback, useEffect, useRef, useState, type KeyboardEvent } from 're
 import { cofre, Fornecedor, useEstado, useGestor, type Separador } from './contexto';
 import Copias, { exportarCofre, LembrarCopia } from './Copias';
 import Entrada from './Entrada';
+import Poupancas from './Poupancas';
+import Situacao from './Situacao';
 
 const SEPARADORES: [Separador, string][] = [['situacao', 'Situação'], ['poupancas', 'Poupanças'], ['plano', 'Plano']];
 const LIMITE = 10 * 60_000, AVISO = 9 * 60_000;
@@ -36,10 +38,10 @@ function Avisos({ quase }: { quase: boolean }) {
   </>;
 }
 
-function Aberto({ fechar, aoFechar }: { fechar: () => void; aoFechar: () => void }) {
+function Aberto({ fechar, aoFechar, aulas }: { aulas: Record<string, string>; fechar: () => void; aoFechar: () => void }) {
   const [aba, setAba] = useState<Separador>('situacao'), alvo = useRef<string | null>(null);
   const irPara = useCallback((s: Separador, a?: string) => { alvo.current = a ?? `aba-${s}`; setAba(s); requestAnimationFrame(() => focar()); }, []);
-  const focar = () => { const e = alvo.current && document.getElementById(alvo.current); if (e) { e.closest('details')?.setAttribute('open', ''); e.scrollIntoView({ block: 'center' }); e.focus(); alvo.current = null; } };
+  const focar = () => { const e = alvo.current && document.getElementById(alvo.current); if (e) { e.closest('details')?.setAttribute('open', ''); alvo.current = null; e.scrollIntoView({ block: 'center' }); if (/-(novo|editar|atualizar)/.test(e.id)) e.click(); else (e.querySelector<HTMLElement>('input:not([type=file])') && e.id === 'ajustes' ? e.querySelector<HTMLElement>('input')! : e).focus(); } };
   useEffect(focar, [aba]);
   const quase = useFechoAutomatico(fechar), { porGuardar } = useEstado();
   useEffect(() => { if (!porGuardar) return; const f = (e: BeforeUnloadEvent) => e.preventDefault(); addEventListener('beforeunload', f); return () => removeEventListener('beforeunload', f); }, [porGuardar]);
@@ -48,24 +50,24 @@ function Aberto({ fechar, aoFechar }: { fechar: () => void; aoFechar: () => void
     const para = { ArrowRight: (i + 1) % n, ArrowLeft: (i + n - 1) % n, Home: 0, End: n - 1 }[e.key];
     if (para !== undefined) { e.preventDefault(); irPara(SEPARADORES[para]![0]); }
   };
-  return <Fornecedor irPara={irPara}>
+  return <Fornecedor irPara={irPara} aulas={aulas}>
     <div className="topo-gestor"><h1>As minhas contas</h1><button className="ligacao" onClick={() => { if (!porGuardar || confirm('Há alterações por guardar. Se fechares agora, perdem-se.')) aoFechar(); }}>Fechar cofre</button></div>
     <div role="tablist" aria-label="Gestor" className="abas" onKeyDown={teclas}>{SEPARADORES.map(([s, nome]) => <button key={s} role="tab" id={`aba-${s}`} aria-selected={aba === s} aria-controls={`painel-${s}`} tabIndex={aba === s ? 0 : -1} onClick={() => setAba(s)}>{nome}</button>)}</div>
     <Avisos quase={quase} />
     {SEPARADORES.map(([s]) => <div key={s} role="tabpanel" id={`painel-${s}`} aria-labelledby={`aba-${s}`} hidden={aba !== s}>
-      {aba === s && (s === 'situacao' ? <><LembrarCopia /><Copias /></> : null)}
+      {aba === s && (s === 'situacao' ? <><LembrarCopia /><Situacao /><Copias /></> : s === 'poupancas' ? <Poupancas /> : <p>Primeiro regista as tuas poupanças.</p>)}
     </div>)}
   </Fornecedor>;
 }
 
-function ComCofre() {
+function ComCofre({ aulas }: { aulas: Record<string, string> }) {
   const { aberto } = useEstado(), [motivo, setMotivo] = useState('');
   const porTempo = useCallback(() => { setMotivo('Fechou por estar 10 minutos sem uso.'); cofre!.fechar(); }, []);
-  return aberto ? <Aberto fechar={porTempo} aoFechar={() => { setMotivo('Cofre fechado.'); cofre!.fechar(); }} /> : <div className="coluna-entrada"><Entrada motivo={motivo} /></div>;
+  return aberto ? <Aberto aulas={aulas} fechar={porTempo} aoFechar={() => { setMotivo('Cofre fechado.'); cofre!.fechar(); }} /> : <div className="coluna-entrada"><Entrada motivo={motivo} /></div>;
 }
 
-export default function Gestor() {
-  if (cofre) return <ComCofre />;
+export default function Gestor({ aulas }: { aulas: Record<string, string> }) {
+  if (cofre) return <ComCofre aulas={aulas} />;
   return <><h1>Gerir as minhas contas</h1>
     <p>O gestor cifra os teus dados, e os navegadores só deixam cifrar em ligações seguras. Este endereço não é seguro ou o navegador não deixa guardar dados.</p>
     <p>Abre o Caudal no computador onde está instalado, em <strong>localhost</strong>, ou num endereço que comece por <strong>HTTPS</strong>. O resto do site funciona aqui normalmente.</p></>;

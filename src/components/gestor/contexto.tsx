@@ -14,11 +14,13 @@ type Contexto = {
   mudar: (f: (g: Gestor) => Gestor, feito?: string) => void;
   desfazer: { texto: string; repor: () => void } | null; dizer: (texto: string) => void; mensagem: string;
   irPara: (s: Separador, alvo?: string) => void;
+  /** Título de cada aula, para as ligações. */
+  aulas: Record<string, string>;
 };
 const Ctx = createContext<Contexto | null>(null);
 export const useGestor = () => useContext(Ctx)!;
 
-export function Fornecedor({ children, irPara }: { children: ReactNode; irPara: Contexto['irPara'] }) {
+export function Fornecedor({ children, irPara, aulas }: { children: ReactNode; irPara: Contexto['irPara']; aulas: Contexto['aulas'] }) {
   const g = useSyncExternalStore(cofre!.subscrever, cofre!.ler);
   const [gravacao, setGravacao] = useState<Gravacao>('guardado');
   const [mensagem, setMensagem] = useState('');
@@ -32,11 +34,11 @@ export function Fornecedor({ children, irPara }: { children: ReactNode; irPara: 
     void promessa.then(setGravacao);
   }, []);
   const valor = useMemo<Contexto | null>(() => g && {
-    g, hoje: hojeLocal(), gravacao: porGuardar ? gravacao : 'guardado', mudar, mensagem, irPara,
+    g, hoje: hojeLocal(), gravacao: porGuardar ? gravacao : 'guardado', mudar, mensagem, irPara, aulas,
     dizer: (t) => { setMarca(null); setMensagem(t); },
     // Só se desfaz a última alteração, e só enquanto nada mais mudou.
     desfazer: marca && marca.depois === g ? { texto: marca.texto, repor: () => { mudar(() => marca.antes); setMensagem('Desfeito.'); } } : null,
-  }, [g, gravacao, porGuardar, mudar, marca, mensagem, irPara]);
+  }, [g, gravacao, porGuardar, mudar, marca, mensagem, irPara, aulas]);
   return valor && <Ctx.Provider value={valor}>{children}</Ctx.Provider>;
 }
 export const novoId = () => crypto.randomUUID();
