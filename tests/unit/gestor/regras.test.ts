@@ -108,3 +108,25 @@ test('todas as recomendações trazem o que é preciso e nenhuma promete nem man
   }
   expect(JSON.stringify(todos)).not.toMatch(/garantid|vai subir|compra ações|vende|ETF|Certificados/i);
 });
+test('a comissão de um crédito não trava a amortização de outro', () => {
+  const casa = divida({ id: 'c', nome: 'Casa', tipo: 'habitacao', comissao: null, saldo: 6000000, minimo: 100000, tan: 0.08 });
+  const g = caso(800, { dividas: [divida({ tan: 0.18 }), casa] }, 20), r = regra(g, 'divida-cara');
+  expect(r.estado).toBe('recomenda'); expect(r.titulo).toContain('Cartão');
+});
+test('se a comissão de uma dívida não compensa, fica de fora e é dito', () => {
+  const g = caso(800, { dividas: [divida(), divida({ id: 'e', nome: 'Pessoal', tan: 0.08, comissao: 0.3 })] }, 30), r = regra(g, 'divida-cara');
+  expect(r.estado).toBe('recomenda'); expect(r.contas.find((c) => c.nome === 'Ficam de fora')!.valor).toContain('Pessoal'); expect(r.contas.find((c) => c.nome === 'Só com a prestação')!.valor).toContain('331,36');
+});
+test('taxa da poupança: usa a de um depósito preso se for a única, e pede a que falta', () => {
+  const preso = caso(0, { saldos: [saldo(5000, HOJE, { levantavel: false, taxaLiquida: 0.02 })], dividas: [divida()] });
+  expect(regra(preso, 'divida-cara').estado).toBe('nao-se-aplica'); // falta a reserva, não a taxa
+  const meia = caso(0, { saldos: [saldo(900, HOJE, { taxaLiquida: 0 }), saldo(9000, HOJE, { nome: 'Outra', destino: 'livre' })], dividas: [divida({ tan: 0.06 })] }), r = regra(meia, 'divida-cara');
+  expect(r.estado).toBe('sem-dados'); expect(r.porque).toContain('Outra'); expect(r.corrigir[0]!.alvo).toContain(meia.saldos[1]!.id);
+});
+test('fins escritos com verdade', () => {
+  const tres = [0.1, 0.2, 0.3].map((x, i) => divida({ id: `${i}`, saldo: 1000, minimo: Math.round(x * 100), tan: 0.1 }));
+  expect(compararDividas(tres, 0, 0).proposta).not.toBeNull();
+  expect(regra(caso(5000, { dividas: [divida({ minimo: 1000 })] }), 'divida-cara').porque).toContain('acaba já');
+  expect(conta(caso(800, { dividas: [divida({ saldo: 1000000, minimo: 13334 })] }), 'divida-cara', 'Só com a prestação')).toBe('Mais de 50 anos');
+});
+test('diz quando há dinheiro do fundo que não conta', () => { expect(regra(gestor({ definicoes: manuais(800, 160), saldos: [saldo(5000, HOJE, { levantavel: false })] }), 'reserva-minima').porque.replaceAll('\u00a0', ' ')).toContain('5 000,00 €'); });

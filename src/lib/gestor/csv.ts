@@ -2,6 +2,10 @@ import type { Dia } from '../datas';
 import type { Formato, Gestor, Movimento } from './esquema';
 
 const MAXIMO = 5 * 1024 * 1024, LINHAS = 20_000;
+export type LinhaMa = { linha: number; motivo: string; texto: string };
+/** Linhas que os bancos juntam ao extrato e não são movimentos. */
+const RESUMO = /^(saldo (inicial|final|anterior|atual|disponivel|contabilistico)|(sub)?total)\b/;
+const DEMASIADO = 1e11; // mil milhões de euros, em cêntimos
 export type LinhaCsv = { linha: number; dia: Dia; descricao: string; valor: number };
 /** Sem acentos, maiúsculas nem espaços a mais, para comparar textos. */
 export const normalizar = (t: string) => t.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/\s+/g, ' ').trim();
@@ -91,10 +95,10 @@ function lerValor(t: string, decimal: ',' | '.'): number | null {
   return negativo ? -c : c;
 }
 
-export function interpretar(linhas: string[][], f: Formato): { bons: LinhaCsv[]; maus: { linha: number; motivo: string }[] } {
-  const bons: LinhaCsv[] = [], maus: { linha: number; motivo: string }[] = [];
+export function interpretar(linhas: string[][], f: Formato): { bons: LinhaCsv[]; maus: LinhaMa[] } {
+  const bons: LinhaCsv[] = [], maus: LinhaMa[] = [];
   linhas.slice(f.linhaTitulos + 1).forEach((l, i) => {
-    const linha = f.linhaTitulos + i + 2, mau = (motivo: string) => { maus.push({ linha, motivo }); };
+    const linha = f.linhaTitulos + i + 2, mau = (motivo: string) => { maus.push({ linha, motivo, texto: l.filter(Boolean).join(' | ').slice(0, 200) }); };
     const data = l[f.data] ?? '', dia = lerData(data, f.ordemData);
     if (!data) return mau('Falta a data');
     if (!dia) return mau(/^\d{1,4}[-/.]\d{1,2}[-/.]\d{1,4}/.test(data) ? `Esta data não existe: ${data}` : `Não percebi a data: ${data}`);
@@ -109,6 +113,8 @@ export function interpretar(linhas: string[][], f: Formato): { bons: LinhaCsv[];
     const valor = lerValor(texto, f.decimal);
     if (valor === null) return mau(`Não percebi o valor: ${texto}`);
     if (valor === 0) return mau('O valor é zero');
+    if (Math.abs(valor) > DEMASIADO) return mau('O valor é grande demais');
+    if (RESUMO.test(normalizar(l[f.descricao] ?? ''))) return mau('Parece uma linha de saldo ou de total');
     bons.push({ linha, dia, descricao: (l[f.descricao] ?? '').slice(0, 500), valor: sinal === -1 ? -Math.abs(valor) : valor });
   });
   return { bons, maus };
@@ -118,7 +124,7 @@ const chave = (m: { dia: Dia; valor: number; descricao: string }) => `${m.dia}|$
 /** Conta ocorrências: dois cafés iguais no mesmo dia são dois movimentos, não uma repetição. */
 export function marcarRepetidos(bons: LinhaCsv[], existentes: Movimento[]): (LinhaCsv & { repetido: boolean })[] {
   const ha = new Map<string, number>();
-  for (const m of existentes) ha.set(chave(m), (ha.get(chave(m)) ?? 0) + 1);
+  for (const m of existentes) { const k = chave({ ...m, descricao: m.original ?? m.descricao }); ha.set(k, (ha.get(k) ?? 0) + 1); }
   return bons.map((l) => { const k = chave(l), n = ha.get(k) ?? 0; if (n) ha.set(k, n - 1); return { ...l, repetido: n > 0 }; });
 }
 

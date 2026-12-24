@@ -10,6 +10,7 @@ const AULA = '1-13';
 export const mesesSugeridos = (r: Respostas | null): number =>
   parametros.mesesBase.valor + (r ? Number(r.rendimento !== 'estavel') + Number(r.rendimentosEmCasa === 1) + Number(r.dependentes) : 0);
 
+const presos = (s: Situacao) => (s.presos > 0 ? ` Tens ${dinheiro(s.presos)} marcados como fundo que não podes levantar já, por isso não contam.` : '');
 function reforcar(s: Situacao, alvo: number) {
   const falta = alvo - s.fundo;
   return {
@@ -29,7 +30,7 @@ export function reservaMinima(s: Situacao): Resultado {
   const base = { regra: 'reserva-minima' as const, aula: AULA, dadosDe: s.dadosDe, regraEscrita: 'Primeiro, juntar 1 mês de despesas essenciais em dinheiro que se possa levantar. Sem essa reserva, o próximo imprevisto acaba em nova dívida.' };
   if (s.faltas.length) return semRecomendar({ ...base, estado: 'sem-dados', titulo: 'Reserva de 1 mês', ...juntarFaltas(s.faltas) });
   if (s.fundo >= s.essenciais) return semRecomendar({ ...base, estado: 'cumprida', titulo: 'Reserva de 1 mês', porque: `Tens ${dinheiro(s.fundo)} no fundo e um mês custa ${dinheiro(s.essenciais)}.` });
-  return semRecomendar({ ...base, estado: 'recomenda', titulo: 'Juntar 1 mês de despesas', porque: `Faltam ${dinheiro(s.essenciais - s.fundo)} para aguentares um mês sem rendimento.${s.sobra < 0 ? ` Antes disso, o que entra tem de chegar para o que sai: faltam ${dinheiro(-s.sobra)} por mês.` : ''}`, ...reforcar(s, s.essenciais) });
+  return semRecomendar({ ...base, estado: 'recomenda', titulo: 'Juntar 1 mês de despesas', porque: `Faltam ${dinheiro(s.essenciais - s.fundo)} para aguentares um mês sem rendimento.${s.sobra < 0 ? ` Antes disso, o que entra tem de chegar para o que sai: faltam ${dinheiro(-s.sobra)} por mês.` : ''}${presos(s)}`, ...reforcar(s, s.essenciais) });
 }
 
 export function fundoCompleto(g: Gestor, s: Situacao, antes: Resultado[], hoje: Dia): Resultado {
@@ -43,5 +44,5 @@ export function fundoCompleto(g: Gestor, s: Situacao, antes: Resultado[], hoje: 
   if (!escolhidos && g.respostas && hoje > somarMeses(g.respostas.dia, parametros.mesesRespostas.valor)) return semRecomendar({ ...base, estado: 'sem-dados', porque: 'As tuas respostas ao questionário têm mais de um ano.', corrigir: [{ texto: 'Rever as respostas', separador: 'plano' }] });
   const alvo = s.essenciais * meses;
   if (s.fundo >= alvo) return semRecomendar({ ...base, estado: 'cumprida', porque: `Tens ${dinheiro(s.fundo)} e o alvo é ${dinheiro(alvo)}.` });
-  return semRecomendar({ ...base, estado: 'recomenda', titulo: `Completar o fundo de ${meses} meses`, porque: `Faltam ${dinheiro(alvo - s.fundo)} para chegares a ${dinheiro(alvo)}.`, ...reforcar(s, alvo) });
+  return semRecomendar({ ...base, estado: 'recomenda', titulo: `Completar o fundo de ${meses} meses`, porque: `Faltam ${dinheiro(alvo - s.fundo)} para chegares a ${dinheiro(alvo)}.${presos(s)}`, ...reforcar(s, alvo) });
 }

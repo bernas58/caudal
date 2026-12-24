@@ -12,7 +12,9 @@ const coluna = z.number().int().nonnegative();
 
 const categoriaSchema = z.object({ id: z.string(), nome: texto, tipo: z.enum(['despesa', 'receita']), essencial: z.boolean() });
 /** O valor tem sinal: negativo quando sai dinheiro. */
-const movimentoSchema = z.object({ id: z.string(), dia, descricao: z.string().max(500), valor: centimos, tipo: z.enum(['receita', 'despesa', 'transferencia']), categoria: z.string(), importacao: z.string().nullable() });
+const movimentoSchema = z.object({ id: z.string(), dia, descricao: z.string().max(500), valor: centimos, tipo: z.enum(['receita', 'despesa', 'transferencia']), categoria: z.string(), importacao: z.string().nullable(),
+  /** Descrição que veio do banco, se foi mudada depois. Serve para não repetir ao reimportar. */
+  original: z.string().max(500).optional() });
 const saldoSchema = z.object({ id: z.string(), nome: texto, levantavel: z.boolean(), taxaLiquida: fracao.nullable(), destino: z.string().regex(/^(fundo|livre|objetivo:.+)$/), registos: z.array(z.object({ dia, valor: centimos })) });
 const objetivoSchema = z.object({ id: z.string(), nome: texto, valor: positivo, ate: dia.nullable(), reforco: positivo, taxa: fracao });
 const dividaSchema = z.object({ id: z.string(), nome: texto, saldo: positivo, dia, tan: fracao, minimo: positivo, tipo: z.enum(['cartao', 'pessoal', 'automovel', 'habitacao', 'outro']), comissao: fracao.nullable() });

@@ -31,5 +31,5 @@ export function alocar(r: Respostas, q: Quedas): Alocacao & { queda: number; lim
   const a = { acoes, obrigacoes, depositos: Math.round((1 - acoes - obrigacoes) * 20) / 20 };
   return { ...a, queda: quedaDe(a, q), limite };
 }
-/** Diz se uma escolha feita à mão passa o máximo em ações ou a perda suportada. */
-export const excede = (a: Alocacao, r: Respostas, q: Quedas) => a.acoes > teto(r).teto + 1e-9 || quedaDe(a, q) > perdaSuportada(r) + 1e-9;
+/** Diz se uma escolha feita à mão passa o máximo em ações ou a perda suportada, ou sai dos depósitos a menos de 3 anos. */
+export const excede = (a: Alocacao, r: Respostas, q: Quedas) => a.acoes > teto(r).teto + 1e-9 || (r.anos < 3 && a.depositos < 1 - 1e-9) || quedaDe(a, q) > perdaSuportada(r) + 1e-9;

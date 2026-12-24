@@ -15,7 +15,7 @@ test('questionário só com o teclado, parar a meio e continuar', async ({ page 
   await abrir(page); const k = page.keyboard;
   await page.getByLabel(/quantos anos/).focus(); await k.press('Enter'); await expect(page.getByText('Escreve um número.')).toBeVisible();
   await k.type('12'); await k.press('Enter');
-  await expect(page.getByRole('heading', { name: 'O teu rendimento' })).toBeFocused(); await k.press('Tab'); await k.press('Tab'); await k.press('Control+A'); await k.type('2'); await k.press('Enter');
+  await expect(page.getByRole('heading', { name: 'O teu rendimento' })).toBeFocused(); await k.press('Tab'); await k.type('est'); await k.press('Tab'); await k.press('Control+A'); await k.type('2'); await k.press('Enter');
   await page.getByLabel(/De quanto dinheiro/).focus(); await k.type('10000'); await k.press('Tab'); await k.type('20000'); await k.press('Enter'); await expect(page.getByRole('alert')).toContainText('não pode ser maior');
   await k.press('Control+A'); await k.type('2000'); await k.press('Enter');
   await expect(page.getByText('2 000,00 €, ou 20,0% do total')).toBeVisible(); expect(await axe(page)).toEqual([]);

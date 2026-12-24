@@ -2,12 +2,13 @@ import { somarMeses, type Dia } from '../datas';
 import type { Gestor, Saldo } from './esquema';
 
 export const mesDe = (dia: Dia) => dia.slice(0, 7);
-/** Meses com registos inteiros, no último ano. O mês atual nunca entra, e um extrato que começa ou acaba a meio também não. */
+/** Meses com registos inteiros, no último ano. O mês atual nunca entra. Um mês só com movimentos no início ou no fim também não: parece um extrato incompleto. */
 export function mesesCompletos(g: Gestor, hoje: Dia): string[] {
   const dias = g.movimentos.map((m) => m.dia).filter((d) => d <= hoje).sort();
   if (!dias.length) return [];
   const primeiro = dias[0]!, ultimo = dias.at(-1)!, limite = mesDe(somarMeses(`${mesDe(hoje)}-01`, -12));
-  return [...new Set(dias.map(mesDe))].filter((m) => m < mesDe(hoje) && m >= limite
+  const inteiro = (m: string) => { const ds = dias.filter((d) => mesDe(d) === m); return ds[0]!.slice(8) <= '10' && ds.at(-1)!.slice(8) >= '20'; };
+  return [...new Set(dias.map(mesDe))].filter((m) => m < mesDe(hoje) && m >= limite && inteiro(m)
     && (m !== mesDe(primeiro) || primeiro.slice(8) <= '05') && (m !== mesDe(ultimo) || ultimo.slice(8) >= '25'));
 }
 

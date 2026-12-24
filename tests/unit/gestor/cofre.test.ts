@@ -96,3 +96,30 @@ test('recuperar a versão mais recente depois de outro separador gravar', async 
   await c.atualizar(); await c.mudarPalavra(P, P2);
   expect(await d.atualizar()).toBe(false); expect(d.ler()).toBeNull(); // palavra-passe mudou: tem de voltar a abrir
 });
+test('um valor impossível é recusado antes de estragar o cofre', async () => {
+  const { bd, c } = await novo(); await c.mudar(meta('a'));
+  expect(await c.mudar((g) => ({ ...g, objetivos: [{ ...g.objetivos[0]!, valor: 1e20 }] }))).toBe('recusado');
+  expect(nomes(c)).toEqual(['a']); expect(c.ler()!.objetivos[0]!.valor).toBe(100);
+  const d = criarCofre(bd); await d.abrir(P); expect(nomes(d)).toEqual(['a']);
+});
+test('alterações feitas enquanto a palavra-passe muda não se perdem', async () => {
+  const { bd, c } = await novo();
+  const troca = c.mudarPalavra(P, P2), feitas: Promise<string>[] = [];
+  for (let i = 0; i < 12; i++) { feitas.push(c.mudar(meta(`m${i}`))); await new Promise((r) => setTimeout(r, 25)); }
+  await troca; feitas.push(c.mudar(meta('fim')));
+  expect(new Set(await Promise.all(feitas))).toEqual(new Set(['guardado']));
+  const d = criarCofre(bd); await d.abrir(P2); expect(nomes(d)).toHaveLength(13);
+});
+test('fechar a meio de uma troca não volta a abrir o cofre', async () => {
+  const { c } = await novo(); const troca = c.mudarPalavra(P, P2); c.fechar(); await troca.catch(() => {}); expect(c.ler()).toBeNull();
+});
+test('se o cofre guardado desaparecer, avisa e deixa guardar outra vez', async () => {
+  const { bd, c } = await novo(); await c.mudar(meta('a'));
+  await criarCofre(bd).apagar();
+  expect(await c.mudar(meta('b'))).toBe('apagado'); expect(nomes(c)).toEqual(['a', 'b']); expect(c.estado().porGuardar).toBe(true);
+  expect(await c.atualizar()).toBe(true); expect(nomes(c)).toEqual(['a', 'b']);
+  expect(await c.guardarDeNovo()).toBe('guardado'); const d = criarCofre(bd); await d.abrir(P); expect(nomes(d)).toEqual(['a', 'b']);
+});
+test('há sempre sinal de que falta gravar enquanto a gravação corre', async () => {
+  const { c } = await novo(); const p = c.mudar(meta('a')); expect(c.estado().porGuardar).toBe(true); await p; expect(c.estado().porGuardar).toBe(false);
+});

@@ -19,7 +19,7 @@ export default function Movimentos() {
   const doMes = g.movimentos.filter((m) => mesDe(m.dia) === mes).sort((a, b) => b.dia.localeCompare(a.dia));
   const defs = campos({
     descricao: { rotulo: 'O que foi', tipo: 'texto' }, valor: { rotulo: 'Valor', tipo: 'euros', min: 0.01 }, dia: { rotulo: 'Dia', tipo: 'data', ate: hoje },
-    categoria: { rotulo: 'Categoria', tipo: 'escolha', opcoes: opcoes(g), ajuda: 'Receber um empréstimo não é rendimento: usa a transferência.' }, devolucao: { rotulo: 'O dinheiro foi ao contrário', tipo: 'sim', ajuda: ' Por exemplo, uma devolução de uma compra.' },
+    categoria: { rotulo: 'Categoria', tipo: 'escolha', semEscolha: true, opcoes: opcoes(g), ajuda: 'Receber um empréstimo não é rendimento: usa a transferência.' }, devolucao: { rotulo: 'O dinheiro foi ao contrário', tipo: 'sim', ajuda: ' Por exemplo, uma devolução de uma compra.' },
   });
   const contrario = (m: Movimento) => (m.tipo === 'receita' ? m.valor < 0 : m.valor > 0);
   return <Seccao id="movimentos" titulo="O que entra e o que sai" novo="Registar um movimento" vazio={`Sem movimentos em ${nomeDoMes(mes)}.`}
@@ -29,7 +29,7 @@ export default function Movimentos() {
       const m = g.movimentos.find((x) => x.id === id);
       return <Formulario defs={defs} inicial={m ? { ...m, valor: Math.abs(m.valor), categoria: m.tipo === 'transferencia' ? TRANSFERENCIA : m.categoria, devolucao: contrario(m) } : { dia: hoje }} botao={m ? 'Guardar' : 'Registar'} aoCancelar={fechar} aoGuardar={({ devolucao, categoria, valor, ...v }) => {
         const c = comCategoria(g, categoria), novo = { ...v, ...c, valor: (c.tipo === 'receita') === devolucao ? -valor : valor };
-        mudar((x) => ({ ...x, movimentos: m ? x.movimentos.map((y) => (y.id === m.id ? { ...y, ...novo } : y)) : [...x.movimentos, { id: novoId(), importacao: null, ...novo }] }), m ? 'Guardado.' : 'Movimento registado.');
+        mudar((x) => ({ ...x, movimentos: m ? x.movimentos.map((y) => (y.id === m.id ? { ...y, ...novo, ...(y.importacao && { original: y.original ?? y.descricao }) } : y)) : [...x.movimentos, { id: novoId(), importacao: null, ...novo }] }), m ? 'Guardado.' : 'Movimento registado.');
         setMes(mesDe(v.dia)); fechar();
       }} />;
     }}

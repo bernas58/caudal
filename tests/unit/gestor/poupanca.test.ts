@@ -13,7 +13,7 @@ test('taxa de poupança do mês: transferências não contam e devoluções abat
 });
 test('mês sem receitas não tem taxa', () => {
   expect(resumoDoMes(gestor({ movimentos: [mov('2027-03-02', -10)] }), '2027-03').taxa).toBeNull();
-  expect(medias(gestor({ movimentos: [mov('2027-03-02', -10), mov('2027-04-02', -10)] }), HOJE)!.taxa).toBeNull();
+  expect(medias(gestor({ movimentos: [mov('2027-03-02', -10), mov('2027-03-28', -10)] }), HOJE)!.taxa).toBeNull();
 });
 test('só contam meses completos', () => {
   const ms = [mov('2027-01-20', -5), ...mes('2027-02', 1000, 800), ...mes('2027-03', 1000, 900), mov('2027-04-02', -50)];
@@ -71,4 +71,9 @@ test('evolução por mês repete o último valor conhecido e acaba hoje', () => 
   const g = gestor({ saldos: [saldo(100, '2027-01-20'), saldo(50, '2027-03-31')] });
   expect(evolucaoMensal(g, HOJE)).toEqual([{ mes: '2027-01', total: 10000 }, { mes: '2027-02', total: 10000 }, { mes: '2027-03', total: 15000 }, { mes: '2027-04', total: 15000 }]);
   expect(evolucaoMensal(gestor(), HOJE)).toEqual([]);
+});
+test('um mês do meio com movimentos só no fim ou só no início não conta', () => {
+  const ms = [...mes('2027-01', 1000, 800), mov('2027-02-25', 1000), mov('2027-02-27', -20), ...mes('2027-03', 1000, 800)];
+  expect(mesesCompletos(gestor({ movimentos: ms }), HOJE)).toEqual(['2027-01', '2027-03']);
+  expect(mesesCompletos(gestor({ movimentos: [...mes('2027-01', 1, 1), mov('2027-02-02', -5), ...mes('2027-03', 1, 1)] }), HOJE)).toEqual(['2027-01', '2027-03']);
 });

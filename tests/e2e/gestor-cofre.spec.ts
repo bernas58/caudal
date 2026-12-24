@@ -116,3 +116,12 @@ test('separadores com o teclado, acessibilidade e menu', async ({ page }, info) 
   await page.goto('/pesquisa/'); await expect(page.getByRole('link', { name: 'Glossário' })).toBeVisible();
   await page.getByRole('searchbox').fill('gerir'); await expect(page.getByRole('link', { name: 'Gerir as minhas contas' })).toBeVisible();
 });
+test('dados do navegador apagados com o cofre aberto: avisa e deixa guardar outra vez', async ({ page, context }) => {
+  await abrirCofre(page, { objetivos: [{ id: 'o1', nome: 'Viagem', valor: 100000, ate: null, reforco: 0, taxa: 0 }] });
+  const dois = await context.newPage(); await dois.goto('/definicoes/');
+  await dois.evaluate(() => new Promise<void>((c) => { const p = indexedDB.open('caudal-gestor'); p.onsuccess = () => { const t = p.result.transaction('cofre', 'readwrite'); t.objectStore('cofre').clear(); t.oncomplete = () => { p.result.close(); c(); }; }; }));
+  await page.getByRole('tab', { name: 'Poupanças' }).click(); await page.getByRole('button', { name: 'Apagar: Viagem' }).click();
+  await expect(page.getByRole('alert')).toContainText('desapareceu deste navegador');
+  await page.getByRole('button', { name: 'Guardar outra vez' }).click(); await expect(page.getByRole('alert')).toHaveCount(0);
+  await page.reload(); await page.getByLabel('Palavra-passe', { exact: true }).fill(FRASE); await page.keyboard.press('Enter'); await expect(page.getByRole('tab', { name: 'Situação' })).toBeVisible();
+});

@@ -60,7 +60,7 @@ export default function Importar({ aoImportar }: { aoImportar: () => void }) {
         {jaCa > 0 && <label className="confirmar"><input type="checkbox" checked={repetidos} onChange={(x) => setRepetidos(x.target.checked)} /><span>Importar também os que parecem repetidos</span></label>}
         <div className="rolar" tabIndex={0} role="region" aria-label="Movimentos lidos"><table><thead><tr><th>Data</th><th>Descrição</th><th>Valor</th></tr></thead><tbody>{marcados.slice(0, 200).map((l, i) => <tr key={i} className={l.repetido && !repetidos ? 'fora' : undefined}><td>{porExtenso(l.dia)}</td><td>{l.descricao}{l.repetido && ' (repetido)'}</td><td>{dinheiro(l.valor)}</td></tr>)}</tbody></table></div>
         {marcados.length > 200 && <p className="ajuda">Estão à vista os primeiros 200 de {marcados.length}.</p>}
-        {lido.maus.length > 0 && <details open={!lido.bons.length}><summary>Linhas que ficam de fora</summary><ul>{lido.maus.slice(0, 50).map((m, i) => <li key={i}>{m.motivo}</li>)}</ul>{lido.maus.length > 50 && <p>E mais {lido.maus.length - 50}.</p>}</details>}
+        {lido.maus.length > 0 && <details open={!lido.bons.length}><summary>Linhas que ficam de fora</summary><ul>{lido.maus.slice(0, 50).map((m, i) => <li key={i}>{m.motivo}: {m.texto}</li>)}</ul>{lido.maus.length > 50 && <p>E mais {lido.maus.length - 50}.</p>}</details>}
       </>}
       <div className="linha"><button className="botao principal" disabled={!novos.length} onClick={gravar}>Importar {contar(novos.length, 'movimento', 'movimentos')}</button><button className="botao" onClick={limpar}>Cancelar</button></div>
     </div>}

@@ -8,7 +8,7 @@ import { LigacaoAula } from './Recomendacao';
 
 const prazo = campos({ anos: { rotulo: 'Daqui a quantos anos vais precisar deste dinheiro?', tipo: 'inteiro', max: 80, unidade: 'anos', ajuda: 'Pensa só no dinheiro de longo prazo, fora do fundo de emergência e dos objetivos próximos.' } });
 const rendimento = campos({
-  rendimento: { rotulo: 'O teu rendimento é', tipo: 'escolha', opcoes: [['estavel', 'estável: sei quanto recebo e conto com ele'], ['variavel', 'variável: muda de mês para mês'], ['incerto', 'incerto: posso ficar sem ele']] },
+  rendimento: { rotulo: 'O teu rendimento é', tipo: 'escolha', semEscolha: true, opcoes: [['estavel', 'estável: sei quanto recebo e conto com ele'], ['variavel', 'variável: muda de mês para mês'], ['incerto', 'incerto: posso ficar sem ele']] },
   rendimentosEmCasa: { rotulo: 'Quantos rendimentos há em casa?', tipo: 'inteiro', min: 1, max: 10, ajuda: 'Conta com o teu.' },
   dependentes: { rotulo: 'Há alguém que depende do meu rendimento', tipo: 'sim' },
 });

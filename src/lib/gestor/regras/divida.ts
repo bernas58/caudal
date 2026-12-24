@@ -4,6 +4,7 @@ import { numero, percentagem } from '../../numeros';
 import { precisaDeVerificacao, valorLegal } from '../../valores-legais';
 import { dinheiro, tempo } from '../escrita';
 import type { DividaGestor, Gestor } from '../esquema';
+import { valorAtual } from '../poupanca';
 import { idade, juntarFaltas, velho, type Falta, type Situacao } from './situacao';
 import { semRecomendar, type Resultado } from './tipos';
 
@@ -18,13 +19,14 @@ export function compararDividas(caras: DividaGestor[], sobra: number, disponivel
   const minimos = separadas.some((x) => !x) ? null : { meses: Math.max(...separadas.map((x) => x!.meses)), juros: separadas.reduce((s, x) => s + x!.juros, 0) };
   let resto = disponivel / 100;
   const ficam = caras.map(paraEuros).sort((a, b) => b.taxa - a.taxa).map((d) => { const p = Math.min(resto, d.saldo); resto -= p; return { ...d, saldo: d.saldo - p }; }).filter((d) => d.saldo >= 0.005);
-  const r = ficam.length ? pagarDividas(ficam, caras.reduce((s, d) => s + d.minimo, 0) / 100 + sobra / 100, 'taxa') : { meses: 0, juros: 0 };
+  const r = ficam.length ? pagarDividas(ficam, (caras.reduce((s, d) => s + d.minimo, 0) + sobra) / 100 + 1e-6, 'taxa') : { meses: 0, juros: 0 };
   // Supõe que tudo é pago antes do tempo. A comissão verdadeira fica igual ou abaixo.
   const comissaoMaxima = caras.reduce((s, d) => s + (d.saldo / 100) * (d.comissao ?? (usaLei(d) ? LEGAL.valor / 100 : 0)), 0);
   return { minimos, proposta: r && { meses: r.meses, juros: r.juros }, comissaoMaxima };
 }
 
-const escreverFim = (f: Fim) => (f ? `${f.meses ? tempo(f.meses) : 'Acaba já'}, ${dinheiro(f.juros * 100)} de juros` : 'Nunca acaba: a prestação não cobre os juros');
+const naoCobre = (ds: DividaGestor[]) => ds.some((d) => d.minimo <= (d.saldo * d.tan) / 12);
+const escreverFim = (f: Fim, ds: DividaGestor[]) => (f ? `${f.meses ? tempo(f.meses) : 'Acaba já'}, ${dinheiro(f.juros * 100)} de juros` : naoCobre(ds) ? 'Nunca acaba: a prestação não cobre os juros' : 'Mais de 50 anos');
 
 export function dividaCara(g: Gestor, s: Situacao, reserva: Resultado, hoje: Dia): Resultado {
   const margem = g.definicoes.margemDivida, vivas = g.dividas.filter((d) => d.saldo > 0);
@@ -32,9 +34,10 @@ export function dividaCara(g: Gestor, s: Situacao, reserva: Resultado, hoje: Dia
   if (s.vazio && !vivas.length) return semRecomendar({ ...base, estado: 'sem-dados', porque: 'Ainda não há dados. Se tiveres dívidas, regista-as.', corrigir: [{ texto: 'Registar uma dívida', separador: 'poupancas', alvo: 'dividas-novo' }] });
   if (!vivas.length) return semRecomendar({ ...base, estado: 'nao-se-aplica', porque: 'Não registaste dívidas.' });
 
-  const taxas = g.saldos.filter((x) => x.levantavel).flatMap((x) => x.taxaLiquida ?? []), faltas: Falta[] = [...s.faltas];
+  const comparar = g.saldos.some((x) => x.levantavel) ? g.saldos.filter((x) => x.levantavel) : g.saldos, taxas = comparar.flatMap((x) => x.taxaLiquida ?? []), faltas: Falta[] = [...s.faltas];
   for (const d of vivas) if (velho(d.dia, hoje)) faltas.push({ texto: `Atualizar ${d.nome}`, separador: 'poupancas', alvo: `dividas-atualizar-${d.id}`, motivo: `O valor de "${d.nome}" tem ${idade(d.dia, hoje)} dias.` });
-  if (g.saldos.length && !taxas.length) faltas.push({ texto: 'Dizer quanto rende', separador: 'poupancas', alvo: `saldos-editar-${(g.saldos.find((x) => x.levantavel) ?? g.saldos[0]!).id}`, motivo: 'Falta saber quanto rende a tua poupança, para comparar com a dívida. Se não rende nada, escreve 0.' });
+  // Uma taxa por preencher pode ser a mais alta, por isso não se ignora.
+  for (const x of comparar) if (x.taxaLiquida === null && ((valorAtual(x)?.valor ?? 0) > 0 || !taxas.length)) faltas.push({ texto: `Dizer quanto rende ${x.nome}`, separador: 'poupancas', alvo: `saldos-editar-${x.id}`, motivo: `Falta saber quanto rende "${x.nome}", para comparar com a dívida. Se não rende nada, escreve 0.` });
   if (faltas.length) return semRecomendar({ ...base, estado: 'sem-dados', ...juntarFaltas(faltas) });
 
   const melhor = Math.max(...taxas), caras = vivas.filter((d) => d.tan - melhor >= margem - 1e-9), dadosDe = [s.dadosDe!, ...vivas.map((d) => d.dia)].sort()[0]!;
@@ -48,19 +51,23 @@ export function dividaCara(g: Gestor, s: Situacao, reserva: Resultado, hoje: Dia
   });
   if (reserva.estado !== 'cumprida') return semRecomendar({ ...base, dadosDe, estado: 'nao-se-aplica', porque: `Primeiro vem a reserva de 1 mês. Até lá, mantém as prestações de ${nomes}.` });
 
-  const disponivel = Math.max(0, s.fundo + s.livre - s.essenciais), c = compararDividas(caras, s.sobra, disponivel);
+  const disponivel = Math.max(0, s.fundo + s.livre - s.essenciais), folga = disponivel > 0 || s.sobra > 0;
+  // Cada dívida é avaliada sozinha: a comissão de uma não pode travar a amortização de outra.
+  const compensa = (d: DividaGestor) => { const x = compararDividas([d], s.sobra, disponivel); return !x.minimos || !x.proposta || x.comissaoMaxima < x.minimos.juros - x.proposta.juros; };
+  const fora = folga ? caras.filter((d) => !compensa(d)) : [], pagar = caras.filter((d) => !fora.includes(d)), c = compararDividas(pagar.length ? pagar : caras, s.sobra, disponivel);
   const contas = [
     { nome: 'Dívidas caras', valor: caras.map((d) => `${d.nome}, ${dinheiro(d.saldo)} a ${percentagem(d.tan)}`).join('; ') }, { nome: 'A tua poupança rende', valor: percentagem(melhor) },
     { nome: 'Podes usar já', valor: dinheiro(disponivel) }, { nome: 'Podes juntar por mês', valor: dinheiro(s.sobra) },
-    { nome: 'Só com a prestação', valor: escreverFim(c.minimos) }, { nome: 'A pagar mais', valor: escreverFim(c.proposta) }, { nome: 'Comissão máxima', valor: dinheiro(c.comissaoMaxima * 100) },
+    { nome: 'Só com a prestação', valor: escreverFim(c.minimos, pagar.length ? pagar : caras) }, { nome: 'A pagar mais', valor: escreverFim(c.proposta, pagar) }, { nome: 'Comissão máxima', valor: dinheiro(c.comissaoMaxima * 100) },
+    ...(fora.length && pagar.length ? [{ nome: 'Ficam de fora', valor: `${fora.map((d) => d.nome).join(' e ')}: a comissão pode comer a poupança` }] : []),
   ];
-  if (disponivel === 0 && s.sobra === 0) return semRecomendar({ ...base, dadosDe, contas, estado: 'nao-se-aplica', porque: `${nomes}: é caro, mas agora não te sobra dinheiro para pagar mais do que a prestação.${c.minimos ? '' : ' A prestação não cobre os juros, por isso vale a pena falar com o banco.'}` });
+  if (!folga) return semRecomendar({ ...base, dadosDe, contas, estado: 'nao-se-aplica', porque: `${nomes}: é caro, mas agora não te sobra dinheiro para pagar mais do que a prestação.${!naoCobre(caras) ? '' : ' A prestação não cobre os juros, por isso vale a pena falar com o banco.'}` });
   const poupa = c.minimos && c.proposta ? c.minimos.juros - c.proposta.juros : null;
-  if (poupa !== null && c.comissaoMaxima >= poupa) return semRecomendar({ ...base, dadosDe, contas, estado: 'nao-se-aplica', porque: `A comissão por pagar antes pode ir até ${dinheiro(c.comissaoMaxima * 100)} e a poupança em juros é de ${dinheiro(poupa * 100)}. Não compensa.` });
-  const semComissao = caras.filter((d) => d.comissao === null);
+  if (!pagar.length || (poupa !== null && c.comissaoMaxima >= poupa)) return semRecomendar({ ...base, dadosDe, contas, estado: 'nao-se-aplica', porque: `A comissão por pagar antes pode ir até ${dinheiro(c.comissaoMaxima * 100)} e a poupança em juros é de ${dinheiro((poupa ?? 0) * 100)}. Não compensa.` });
+  const semComissao = pagar.filter((d) => d.comissao === null);
   return semRecomendar({
-    ...base, dadosDe, contas, estado: 'recomenda', titulo: `Pagar mais da dívida: ${[...caras].sort((a, b) => b.tan - a.tan)[0]!.nome}`,
-    porque: poupa === null ? (c.proposta ? `Só com a prestação, a dívida nunca acaba. A pagar mais, acaba em ${tempo(c.proposta.meses)}.` : 'Nem a pagar mais a dívida acaba. Vale a pena falar com o banco.') : `Poupas cerca de ${dinheiro(poupa * 100)} em juros${c.comissaoMaxima ? `, menos uma comissão que pode ir até ${dinheiro(c.comissaoMaxima * 100)}` : ''}.`,
+    ...base, dadosDe, contas, estado: 'recomenda', titulo: `Pagar mais da dívida: ${[...pagar].sort((a, b) => b.tan - a.tan)[0]!.nome}`,
+    porque: poupa === null ? (c.proposta ? `Só com a prestação, a dívida ${naoCobre(pagar) ? 'nunca acaba' : 'demora mais de 50 anos'}. A pagar mais, acaba ${c.proposta.meses ? `em ${tempo(c.proposta.meses)}` : 'já'}.` : 'Nem a pagar mais a dívida acaba. Vale a pena falar com o banco.') : `Poupas cerca de ${dinheiro(poupa * 100)} em juros${c.comissaoMaxima ? `, menos uma comissão que pode ir até ${dinheiro(c.comissaoMaxima * 100)}` : ''}.`,
     riscos: [
       'O dinheiro pago deixa de estar disponível. Por isso a reserva de 1 mês fica de fora.', 'As contas supõem taxas iguais até ao fim e nenhuma compra nova a crédito.',
       ...(semComissao.length ? [`Confirma no contrato a comissão por pagar antes: ${semComissao.map((d) => d.nome).join(', ')}. ${semComissao.some(usaLei) ? 'No crédito à habitação usei o máximo da lei.' : 'Não está incluída nas contas.'}`] : []),

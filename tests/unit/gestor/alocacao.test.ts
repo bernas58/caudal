@@ -37,3 +37,4 @@ test('perceber quando uma escolha passa o limite', () => {
   expect(e(0.3, 0)).toBe(false); expect(e(0.3, 0.1)).toBe(false); expect(e(0.35, 0)).toBe(true); expect(e(0, 1)).toBe(false); expect(e(0.25, 0, r({ certas: 0 }))).toBe(true);
   expect(quedaDe({ acoes: 0.5, obrigacoes: 0.5, depositos: 0 }, Q)).toBeCloseTo(0.39, 10);
 });
+test('a menos de 3 anos, sair dos depósitos exige motivo', () => { const x = r({ anos: 1, perdaMaxima: 1000000 }); expect(excede({ acoes: 0, obrigacoes: 1, depositos: 0 }, x, Q)).toBe(true); expect(excede({ acoes: 0, obrigacoes: 0, depositos: 1 }, x, Q)).toBe(false); });

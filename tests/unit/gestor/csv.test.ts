@@ -68,3 +68,11 @@ test('ficheiros grandes ou que não são texto são recusados', () => {
   expect(() => texto('a;b\n'.repeat(20_002))).toThrow('20 000');
   expect(() => texto('PK\x03\x04aaaa')).toThrow('Excel'); expect(() => texto('')).toThrow('vazio');
 });
+test('números de conta na coluna do valor e linhas de saldo ficam de fora, com o conteúdo à vista', () => {
+  const r = interpretar([['d', 'x', 'v'], ['02/01/2027', 'a', '12345678901234567890'], ['02/01/2027', 'Saldo inicial', '100,00'], ['02/01/2027', 'TOTAL', '5,00'], ['02/01/2027', 'Totalgaz', '5,00']], completo({}));
+  expect(r.bons.map((l) => l.descricao)).toEqual(['Totalgaz']); expect(r.maus.map((m) => m.motivo)).toEqual(['O valor é grande demais', 'Parece uma linha de saldo ou de total', 'Parece uma linha de saldo ou de total']); expect(r.maus[1]!.texto).toContain('Saldo inicial');
+});
+test('mudar o nome de um movimento importado não o duplica ao reimportar', () => {
+  const l = { linha: 1, dia: '2027-01-02', descricao: 'COMPRA 123', valor: -500 }, m = { ...paraMovimento(l, gestor(), 'x', 'i'), descricao: 'Pão', original: 'COMPRA 123' };
+  expect(marcarRepetidos([l], [m])[0]!.repetido).toBe(true);
+});

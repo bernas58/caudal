@@ -37,7 +37,7 @@ export function lerSituacao(g: Gestor, hoje: Dia) {
   if (!('motivo' in pm)) dias.push(pm.dia);
   return {
     faltas, essenciais: 'motivo' in pm ? 0 : pm.essenciais, sobra: 'motivo' in pm ? 0 : pm.sobra,
-    fundo: soma(acessiveis.filter((s) => s.destino === 'fundo')), livre: soma(acessiveis.filter((s) => s.destino === 'livre')),
+    fundo: soma(acessiveis.filter((s) => s.destino === 'fundo')), presos: soma(g.saldos.filter((s) => s.destino === 'fundo' && !s.levantavel)), livre: soma(acessiveis.filter((s) => s.destino === 'livre')),
     dadosDe: dias.sort()[0] ?? null, vazio: !g.saldos.length && !g.movimentos.length && !g.definicoes.manuais,
   };
 }

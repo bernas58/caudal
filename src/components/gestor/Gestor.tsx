@@ -21,20 +21,20 @@ function useFechoAutomatico(fechar: () => void) {
     document.addEventListener('visibilitychange', ver);
     return () => { clearInterval(relogio); sinais.forEach((s) => removeEventListener(s, mexeu)); document.removeEventListener('visibilitychange', ver); };
   }, [fechar, porGuardar]);
-  return quase;
+  return [quase, () => { ultimo.current = Date.now(); setQuase(false); }] as const;
 }
 
-function Avisos({ quase }: { quase: boolean }) {
+function Avisos({ quase, continuar }: { quase: boolean; continuar: () => void }) {
   const { gravacao, mudar, mensagem, desfazer, dizer } = useGestor();
   return <>
     {gravacao !== 'guardado' && <div role="alert" className="nota problema">
-      <p><strong>Não ficou guardado.</strong> {gravacao === 'desatualizado' ? 'Outro separador gravou entretanto alterações mais recentes, e não escrevi por cima.' : 'O navegador recusou a gravação. O que escreveste continua aqui enquanto não fechares a página.'}</p>
+      <p><strong>Não ficou guardado.</strong> {gravacao === 'desatualizado' ? 'Outro separador gravou entretanto alterações mais recentes, e não escrevi por cima.' : gravacao === 'apagado' ? 'O cofre desapareceu deste navegador, talvez por alguém ter limpo os dados. O que vês só existe nesta página.' : 'O navegador recusou a gravação. O que escreveste continua aqui enquanto não fechares a página.'}</p>
       <div className="linha">{gravacao === 'desatualizado'
         ? <button className="botao principal" onClick={() => void cofre!.atualizar()}>Usar a versão mais recente</button>
-        : <button className="botao principal" onClick={() => mudar((g) => ({ ...g }))}>Tentar outra vez</button>}
+        : <button className="botao principal" onClick={() => { if (gravacao === 'apagado') void cofre!.guardarDeNovo().then(() => mudar((g) => ({ ...g }))); else mudar((g) => ({ ...g })); }}>{gravacao === 'apagado' ? 'Guardar outra vez' : 'Tentar outra vez'}</button>}
         <button className="botao" onClick={() => void exportarCofre()}>Exportar o que está aqui</button></div>
     </div>}
-    {quase && <div role="status" className="nota"><p>O cofre fecha dentro de um minuto, por não estar a ser usado.</p><button className="botao">Continuar</button></div>}
+    {quase && <div role="status" className="nota"><p>O cofre fecha dentro de um minuto, por não estar a ser usado.</p><button className="botao" onClick={continuar}>Continuar</button></div>}
     <div role="status" className={mensagem ? 'feito' : 'feito vazio'}>{mensagem}{desfazer && <button className="ligacao" onClick={desfazer.repor}>Desfazer</button>}{mensagem && !desfazer && <button className="ligacao" onClick={() => dizer('')}>Fechar aviso</button>}</div>
   </>;
 }
@@ -44,7 +44,7 @@ function Aberto({ fechar, aoFechar, aulas }: { aulas: Record<string, string>; fe
   const irPara = useCallback((s: Separador, a?: string) => { alvo.current = a ?? `aba-${s}`; setAba(s); requestAnimationFrame(() => focar()); }, []);
   const focar = () => { const e = alvo.current && document.getElementById(alvo.current); if (e) { e.closest('details')?.setAttribute('open', ''); alvo.current = null; e.scrollIntoView({ block: 'center' }); if (/-(novo|editar|atualizar)/.test(e.id)) e.click(); else (e.querySelector<HTMLElement>('input:not([type=file])') && e.id === 'ajustes' ? e.querySelector<HTMLElement>('input')! : e).focus(); } };
   useEffect(focar, [aba]);
-  const quase = useFechoAutomatico(fechar), { porGuardar } = useEstado();
+  const [quase, continuar] = useFechoAutomatico(fechar), { porGuardar } = useEstado();
   useEffect(() => { if (!porGuardar) return; const f = (e: BeforeUnloadEvent) => e.preventDefault(); addEventListener('beforeunload', f); return () => removeEventListener('beforeunload', f); }, [porGuardar]);
   const teclas = (e: KeyboardEvent) => {
     const i = SEPARADORES.findIndex(([s]) => s === aba), n = SEPARADORES.length;
@@ -52,9 +52,9 @@ function Aberto({ fechar, aoFechar, aulas }: { aulas: Record<string, string>; fe
     if (para !== undefined) { e.preventDefault(); irPara(SEPARADORES[para]![0]); }
   };
   return <Fornecedor irPara={irPara} aulas={aulas}>
-    <div className="topo-gestor"><h1>As minhas contas</h1><button className="ligacao" onClick={() => { if (!porGuardar || confirm('Há alterações por guardar. Se fechares agora, perdem-se.')) aoFechar(); }}>Fechar cofre</button></div>
+    <div className="topo-gestor"><h1>As minhas contas</h1><button className="ligacao" onClick={async () => { await cofre!.esperar(); if (!cofre!.estado().porGuardar || confirm('Há alterações por guardar. Se fechares agora, perdem-se.')) aoFechar(); }}>Fechar cofre</button></div>
     <div role="tablist" aria-label="Gestor" className="abas" onKeyDown={teclas}>{SEPARADORES.map(([s, nome]) => <button key={s} role="tab" id={`aba-${s}`} aria-selected={aba === s} aria-controls={`painel-${s}`} tabIndex={aba === s ? 0 : -1} onClick={() => setAba(s)}>{nome}</button>)}</div>
-    <Avisos quase={quase} />
+    <Avisos quase={quase} continuar={continuar} />
     {SEPARADORES.map(([s]) => <div key={s} role="tabpanel" id={`painel-${s}`} aria-labelledby={`aba-${s}`} hidden={aba !== s}>
       {aba === s && (s === 'situacao' ? <><LembrarCopia /><Situacao /><Copias /></> : s === 'poupancas' ? <Poupancas /> : <Plano />)}
     </div>)}

@@ -4,6 +4,8 @@ import { cofre } from './contexto';
 
 export const dizerErro = (e: unknown) => e instanceof ErroCofre
   ? { 'palavra-passe': 'Palavra-passe errada.', versao: 'Esta cópia foi feita por uma versão mais recente do Caudal.', danificado: 'Este ficheiro não é uma cópia do gestor, ou está danificado.' }[e.tipo]
+  : (e as Error | null)?.message === 'desatualizado' ? 'Outro separador gravou alterações entretanto. Recarrega a página e tenta de novo.'
+  : (e as Error | null)?.message === 'apagado' ? 'O cofre desapareceu deste navegador. Exporta primeiro uma cópia do que tens aqui.'
   : 'O navegador não conseguiu guardar. Pode faltar espaço, ou estares numa janela privada.';
 export const MINIMO = 12;
 

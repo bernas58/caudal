@@ -4,7 +4,7 @@ import type { Dia } from '../../lib/datas';
 
 export { dinheiro, nomeDoMes, tempo } from '../../lib/gestor/escrita';
 
-type Def = { rotulo: string; tipo: 'texto' | 'euros' | 'taxa' | 'inteiro' | 'data' | 'escolha' | 'sim'; opcional?: boolean; ajuda?: string; min?: number; max?: number; ate?: Dia; opcoes?: [string, string][]; unidade?: string };
+type Def = { rotulo: string; tipo: 'texto' | 'euros' | 'taxa' | 'inteiro' | 'data' | 'escolha' | 'sim'; opcional?: boolean; ajuda?: string; min?: number; max?: number; ate?: Dia; opcoes?: [string, string][]; unidade?: string; /** Obriga a escolher, em vez de propor a primeira opção. */ semEscolha?: boolean };
 export type Defs = Record<string, Def>;
 /** O que cada tipo devolve: cêntimos, fração, inteiro, texto ou sim/não. Os opcionais vazios dão null. */
 type Lido<D extends Def> = D['tipo'] extends 'euros' | 'taxa' | 'inteiro' ? (D extends { opcional: true } ? number | null : number) : D['tipo'] extends 'sim' ? boolean : D extends { opcional: true } ? string | null : string;
@@ -14,13 +14,13 @@ export const campos = <const D extends Defs>(d: D) => d;
 
 const paraTexto = (v: unknown, d: Def): string | boolean => {
   if (d.tipo === 'sim') return v === true;
-  if (v === null || v === undefined) return d.tipo === 'escolha' ? d.opcoes![0]![0] : '';
+  if (v === null || v === undefined) return d.tipo === 'escolha' && !d.semEscolha ? d.opcoes![0]![0] : '';
   const n = d.tipo === 'euros' ? +v / 100 : d.tipo === 'taxa' ? Number((+v * 100).toFixed(6)) : null;
   return n === null ? String(v) : String(n).replace('.', ',');
 };
 function ler(t: string | boolean, d: Def): { valor: unknown } | { erro: string } {
   if (typeof t === 'boolean') return { valor: t };
-  if (!t.trim()) return d.opcional ? { valor: null } : { erro: d.tipo === 'data' ? 'Escolhe uma data.' : d.tipo === 'texto' ? 'Escreve alguma coisa aqui.' : 'Escreve um número.' };
+  if (!t.trim()) return d.opcional ? { valor: null } : { erro: d.tipo === 'escolha' ? 'Escolhe uma opção.' : d.tipo === 'data' ? 'Escolhe uma data.' : d.tipo === 'texto' ? 'Escreve alguma coisa aqui.' : 'Escreve um número.' };
   if (d.tipo === 'texto') return t.trim().length > 200 ? { erro: 'Usa no máximo 200 caracteres.' } : { valor: t.trim() };
   if (d.tipo === 'escolha') return { valor: t };
   if (d.tipo === 'data') return !/^\d{4}-\d{2}-\d{2}$/.test(t) || t < '1970-01-01' || (d.ate && t > d.ate) ? { erro: d.ate ? 'Escolhe uma data até hoje.' : 'Esta data não serve.' } : { valor: t };
@@ -53,7 +53,7 @@ export function Formulario<D extends Defs>({ defs, inicial, botao, aoGuardar, ao
       const unidade = d.unidade ?? { euros: '€', taxa: '%' }[d.tipo as string];
       const entrada = <input {...c} className="entrada" type={d.tipo === 'data' ? 'date' : 'text'} max={d.tipo === 'data' ? d.ate : undefined} inputMode={['euros', 'taxa', 'inteiro'].includes(d.tipo) ? 'decimal' : undefined} autoComplete="off" value={v as string} onChange={(e) => mudar(e.target.value)} />;
       return <div key={k} className="campo"><label htmlFor={c.id}>{d.rotulo}{d.opcional && <span className="opcional"> (opcional)</span>}</label>
-        {d.tipo === 'escolha' ? <select {...c} value={v as string} onChange={(e) => mudar(e.target.value)}>{d.opcoes!.map(([valor, nome]) => <option key={valor} value={valor}>{nome}</option>)}</select>
+        {d.tipo === 'escolha' ? <select {...c} value={v as string} onChange={(e) => mudar(e.target.value)}>{v === '' && <option value="">Escolhe</option>}{d.opcoes!.map(([valor, nome]) => <option key={valor} value={valor}>{nome}</option>)}</select>
           : unidade ? <div className="com-unidade">{entrada}<span aria-hidden="true">{unidade}</span></div> : entrada}
         <p id={`${c.id}e`} className={erros[k] ? 'erro' : 'ajuda'}>{erros[k] || d.ajuda}</p></div>;
     })}

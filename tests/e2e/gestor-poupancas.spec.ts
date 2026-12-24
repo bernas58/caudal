@@ -26,6 +26,7 @@ test('importar um extrato, reimportar sem duplicar e desfazer', async ({ page })
   await poupancas(page); const s = seccao(page, 'O que entra e o que sai');
   const ficheiro = { name: 'janeiro.csv', mimeType: 'text/csv', buffer: readFileSync('tests/fixtures/csv/banco-cabecalho.csv') };
   await s.getByText('Importar um extrato em CSV').click(); await s.getByLabel('Extrato do banco').setInputFiles(ficheiro);
+  await s.getByText('Linhas que ficam de fora').click(); await expect(s.getByText('Falta a data: Total | 1.241,96')).toBeVisible();
   await expect(s.getByRole('status')).toContainText('4 movimentos novos, 2 linhas com problemas. Entram 1 100,00 € e saem 1 236,96 €');
   await s.getByLabel('Descrição', { exact: true }).selectOption(''); await expect(s.getByText('Faltam escolhas acima')).toBeVisible(); await s.getByLabel('Descrição', { exact: true }).selectOption({ label: 'Descrição' });
   await s.getByLabel('Nome do banco').fill('Banco Inventado'); await s.getByRole('button', { name: 'Importar 4 movimentos' }).click();

@@ -31,7 +31,7 @@ export function Fornecedor({ children, irPara, aulas }: { children: ReactNode; i
     if (!antes) return;
     const promessa = cofre!.mudar(f), depois = cofre!.ler()!;
     setMensagem(feito ?? ''); setMarca(feito ? { texto: feito, antes, depois } : null);
-    void promessa.then(setGravacao);
+    void promessa.then((r) => { if (r === 'recusado') { setMarca(null); setMensagem('Não fiz esta alteração: tem um valor impossível, grande demais ou mal escrito.'); } else setGravacao(r); });
   }, []);
   const valor = useMemo<Contexto | null>(() => g && {
     g, hoje: hojeLocal(), gravacao: porGuardar ? gravacao : 'guardado', mudar, mensagem, irPara, aulas,
