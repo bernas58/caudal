@@ -63,7 +63,7 @@ Os valores guardam-se em cêntimos inteiros, para as somas baterem certo.
 
 Cada categoria tem a marca "essencial", que podes mudar. É dela que sai o cálculo do fundo de emergência.
 
-**Saldos.** Registas quanto tens em cada sítio, com data, se podes levantar já e a que se destina: fundo de emergência, um objetivo ou nada. A evolução desenha-se com estes registos. Cada euro só tem um destino.
+**Saldos.** Registas quanto tens em cada sítio, com data, a taxa que rende depois de impostos, se podes levantar já e a que se destina: fundo de emergência, um objetivo ou nada. A evolução desenha-se com estes registos. Cada euro só tem um destino.
 
 **Taxa de poupança.** (receitas − despesas) ÷ receitas, por mês completo e na média dos últimos 12. A prestação de um crédito conta como despesa, como na aula 1.2. Um mês sem receitas mostra "sem rendimento", não uma percentagem.
 
@@ -93,11 +93,11 @@ Limites: 5 MB e 20 000 linhas. Ficheiros Excel têm de ser gravados antes como C
 
 1. **Teto de ações pelo prazo:** menos de 3 anos, 0%; de 3 a menos de 5, 20%; de 5 a menos de 10, 50%; 10 ou mais, 80%.
 2. **Outros tetos:** rendimento incerto, 40%; menos de 4 respostas certas, 20%. Vale o mais baixo.
-3. **O resto:** com menos de 3 anos, tudo em depósitos; de 3 a menos de 10, metade em obrigações e metade em depósitos; 10 ou mais, tudo em obrigações.
+3. **O resto:** com menos de 3 anos, tudo em depósitos; com 3 ou mais, metade em obrigações e metade em depósitos.
 4. **Teste da perda:** supõe que as ações caem 55% e as obrigações 20% ao mesmo tempo. Se isso passar da perda que suportas, ações e obrigações descem na mesma proporção até caber, e a diferença vai para depósitos.
 5. **Arredondamento:** ações e obrigações para baixo, a múltiplos de 5%.
 
-*Exemplo:* 12 anos, rendimento estável, 5 respostas certas, perda máxima de 20%. Começa em 80/20/0. A queda suposta é 0,80 × 55% + 0,20 × 20% = 48%. Reduz por 20/48: 33,3% e 8,3%. Fica **30% ações, 5% obrigações, 65% depósitos**, com queda suposta de 17,5%.
+*Exemplo:* 12 anos, rendimento estável, 5 respostas certas, perda máxima de 20%. Começa em 80/10/10. A queda suposta é 0,80 × 55% + 0,10 × 20% = 46%. Reduz por 20/46: 34,8% e 4,3%. Arredondado, fica **30% ações, 0% obrigações, 70% depósitos**, com queda suposta de 16,5%.
 
 O plano diz sempre qual foi o limite que mandou. Os tetos são convenções minhas: não conheço uma tabela oficial. As quedas supostas também estão por confirmar (secção 9). Tudo fica num único ficheiro de parâmetros, visível no plano, e as quedas podem ser alteradas por ti. Uma queda real pode ser pior do que a suposta.
 
@@ -119,7 +119,7 @@ Cada regra é uma função separada, sem acesso ao ecrã nem à rede, que devolv
 - Mostra quanto falta e em quantos meses lá chegas com o que te sobra.
 
 **Dívida cara**
-- É cara quando a TAN passa em 5 pontos ou mais o que a tua poupança segura rende, depois de impostos. A margem é minha e podes mudá-la. Usa a TAN e não a TAEG, porque os custos já pagos não se recuperam.
+- É cara quando a TAN passa em 5 pontos ou mais o que a tua poupança segura rende, depois de impostos (a melhor taxa entre os saldos que podes levantar; sem nenhuma preenchida, o resultado é "sem dados"). A margem é minha e podes mudá-la. Usa a TAN e não a TAEG, porque os custos já pagos não se recuperam.
 - Usa o que tens acima de 1 mês de reserva e o que te sobra por mês, sem tocar no dinheiro de objetivos.
 - Compara pagar só os mínimos com pagar primeiro a taxa mais alta: meses, juros poupados e comissão. Se a comissão comer a poupança, não recomenda.
 - Num crédito à habitação sem comissão preenchida, mostra o máximo da lei e pede para confirmares no contrato.
