@@ -9,14 +9,14 @@ const NOTA: Record<EstadoPasso, string> = { bloqueada: 'Fechada', aberta: '', 'e
 
 function pintar() {
   const p = loja.ler();
-  const estados = estadoDasAulas(passos, p);
+  const estados = estadoDasAulas(passos, p, !loja.aGuardar());
   for (const passo of passos) {
     const li = mapa.querySelector<HTMLElement>(`[data-passo="${passo.id}"]`)!;
     li.dataset.estado = estados[passo.id];
     li.querySelector('.nota')!.textContent = NOTA[estados[passo.id]!];
   }
   const li = mapa.querySelector<HTMLElement>('[data-passo="boss"]')!;
-  const aberto = bossAberto(passos, p), passou = p.bosses[modulo]?.passou;
+  const aberto = bossAberto(passos, p, !loja.aGuardar()), passou = p.bosses[modulo]?.passou;
   if (li.querySelector('a')) {
     li.dataset.estado = passou ? 'feita' : aberto ? 'aberta' : 'bloqueada';
     li.querySelector('.nota')!.textContent = passou ? 'Superado' : aberto ? '' : 'Fechado';

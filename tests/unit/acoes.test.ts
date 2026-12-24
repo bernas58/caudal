@@ -58,3 +58,15 @@ test('saltar aulas não dá XP e marca as perguntas para daqui a 3 dias', () => 
   expect(Object.keys(p.revisao)).toEqual(['q1', 'q2']);
   expect(p.revisao.q1!.devida).toBe('2027-01-04');
 });
+test('fazer uma aula saltada: conta como nova e só termina com as perguntas respondidas', () => {
+  let p = saltarAulas(progressoVazio(), { '1-01': ['q1', 'q2'] }, D);
+  expect(porResponder(p, ['q1', 'q2'])).toEqual(['q1', 'q2']);
+  expect(terminarAula(p, '1-01', ['q1', 'q2'], D)).toBe(p);
+  p = responderNaAula(p, q, true, false, D);
+  expect(xpTotal(p)).toBe(10);
+  p = responderNaAula(p, { ...q, id: 'q2' }, false, false, D);
+  p = responderNaAula(p, { ...q, id: 'q2' }, true, true, D);
+  expect(xpTotal(p)).toBe(15);
+  expect(p.revisao.q2!.devida).toBe('2027-01-02'); // errou: volta amanhã, e não daqui a 3 dias
+  expect(terminarAula(p, '1-01', ['q1', 'q2'], D).aulas['1-01']!.estado).toBe('feita');
+});

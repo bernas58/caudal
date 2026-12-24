@@ -12,4 +12,4 @@ const paginas: Entrada[] = [
   { id: 'd-inflacao', tipo: 'Dados', titulo: 'Inflação em Portugal e no mundo', texto: 'Valores mais recentes do Eurostat e do Banco Mundial.', url: rota('/dados') },
 ];
 ---
-<Pagina titulo="Procurar"><div class="coluna"><Pesquisa client:load entradas={[...aulas, ...termos, ...paginas]} glossario={rota('/glossario')} /></div></Pagina>
+<Pagina titulo="Procurar"><div class="coluna"><Pesquisa client:only="react" entradas={[...aulas, ...termos, ...paginas]} glossario={rota('/glossario')} /></div></Pagina>

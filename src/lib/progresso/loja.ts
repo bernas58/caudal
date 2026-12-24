@@ -10,6 +10,9 @@ export function criarLoja(armazem: Storage | null) {
   let atual = progressoVazio();
   let guarda = armazem !== null;
   let porGravar = false;
+  let intocavel = false; // há um original ilegível que ainda não tem cópia: não escrever por cima
+  // Experimenta logo, para avisar antes de haver progresso a perder.
+  if (armazem) try { armazem.setItem('caudal:teste', 'x'.repeat(4000)); armazem.removeItem('caudal:teste'); } catch { guarda = false; }
   const ouvintes = new Set<() => void>();
 
   function sincronizar() {
@@ -22,7 +25,7 @@ export function criarLoja(armazem: Storage | null) {
     try { atual = progressoSchema.parse(JSON.parse(lido)); }
     catch {
       atual = progressoVazio();
-      try { armazem.setItem(CHAVE_RECUPERAR, lido); } catch { guarda = false; }
+      try { armazem.setItem(CHAVE_RECUPERAR, lido); armazem.removeItem(CHAVE); bruto = null; } catch { guarda = false; intocavel = true; }
     }
   }
   const avisar = () => ouvintes.forEach((f) => f());
@@ -36,7 +39,7 @@ export function criarLoja(armazem: Storage | null) {
       const novo = f(atual);
       if (novo === atual) return;
       atual = novo;
-      if (armazem) {
+      if (armazem && !intocavel) {
         const texto = JSON.stringify(novo);
         try { armazem.setItem(CHAVE, texto); bruto = texto; guarda = true; porGravar = false; } catch { guarda = false; porGravar = true; }
       }
@@ -44,5 +47,8 @@ export function criarLoja(armazem: Storage | null) {
     },
     subscrever(f: () => void) { ouvintes.add(f); return () => { ouvintes.delete(f); }; },
     aGuardar: () => guarda,
+    /** O texto original de um progresso que não se conseguiu ler. */
+    porRecuperar(): string | null { sincronizar(); if (intocavel) return bruto ?? null; try { return armazem?.getItem(CHAVE_RECUPERAR) ?? null; } catch { return null; } },
+    descartarRecuperacao() { try { armazem?.removeItem(CHAVE_RECUPERAR); if (intocavel) { armazem?.removeItem(CHAVE); bruto = null; } } catch { /* fica para a próxima */ } intocavel = false; avisar(); },
   };
 }

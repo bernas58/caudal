@@ -42,3 +42,6 @@ test('passar duas vezes dá 100 XP uma vez, e falhar não tira nada', () => {
   p = terminarBoss(p, '1', 80, '2027-01-02'); p = terminarBoss(p, '1', 50, '2027-01-03');
   expect(p.bosses['1']).toEqual({ tentativas: 3, melhor: 80, passou: true }); expect(xpTotal(p)).toBe(100);
 });
+test('o texto do fundo não se contradiz quando a conta já chega', () => {
+  for (let t = 0; t < 3000; t++) { const { contas: k, decisoes } = gerarCaso(t); if (k.conta! >= k.fundo!) expect(decisoes[4]!.situacao, String(t)).not.toContain('juntar mais'); }
+});

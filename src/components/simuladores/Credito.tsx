@@ -16,12 +16,14 @@ export default function Credito() {
   const mensais = useCampo('Custos por mês', '0', { unidade: '€', min: 0, max: 100_000, ajuda: 'Por exemplo, seguros obrigatórios.' });
   const extra = useCampo('Pagamento extra', '0', { unidade: '€', min: 0, max: 10_000_000 });
   const mes = useCampo('No mês', '12', { unidade: '', min: 1, max: 600, inteiro: true });
+  const subida = useCampo('Se a taxa subir', '1', { unidade: 'pontos', min: 0, max: 20, ajuda: 'Em pontos percentuais. Conta para taxas variáveis.' });
   const [regime, setRegime] = useState<keyof typeof LIMITE>('nenhuma');
-  const base = [montante, tan, meses, iniciais, mensais], antecipado = [extra, mes];
+  const base = [montante, tan, meses, iniciais, mensais, subida], antecipado = [extra, mes];
   const valido = [...base, ...antecipado].every((x) => x.valor !== null);
   const conteudo = () => {
     const e = { montante: montante.valor!, tan: tan.valor! / 100, meses: meses.valor!, custosIniciais: iniciais.valor!, custoMensal: mensais.valor! };
     const p = prestacao(e.montante, e.tan, e.meses), efetiva = taeg(e), sem = mapaDaDivida(e);
+    const nova = prestacao(e.montante, e.tan + subida.valor! / 100, e.meses);
     const ha = extra.valor! > 0 && mes.valor! <= e.meses;
     const com = ha ? mapaDaDivida({ ...e, amortizacaoExtra: { mes: mes.valor!, valor: extra.valor! } }) : null;
     // A comissão incide sobre o capital reembolsado antes do tempo, que nunca passa do que ainda se devia.
@@ -34,9 +36,17 @@ export default function Credito() {
         <Resultado nome="Total a pagar (MTIC)" valor={euros(mtic(e))} />
         <Resultado nome="Juros" valor={euros(soma(sem))} />
       </dl>
+      {subida.valor! > 0 && <p className="efeito subida-taxa">Se a taxa fosse {numero(subida.valor!)} {subida.valor === 1 ? 'ponto' : 'pontos'} mais alta desde o início, pagavas {euros(nova + e.custoMensal)} por mês: <strong>mais {euros(nova - p)}</strong>.</p>}
+      {extra.valor! > 0 && !ha && <p className="efeito">O crédito acaba no mês {e.meses}. Para veres o efeito do pagamento extra, escolhe um mês até lá.</p>}
       {com && <p className="efeito">Com {euros(extra.valor!)} a mais no mês {mes.valor}, acabas <strong>{sem.length - com.length} {sem.length - com.length === 1 ? 'mês' : 'meses'} mais cedo</strong> e poupas <strong>{euros(soma(sem) - soma(com))}</strong> em juros{LIMITE[regime] ? <>. A comissão pode ir até <strong>{euros(comissao)}</strong></> : ''}.</p>}
       <GraficoLinhas titulo="Quanto falta pagar" unidade="Dívida em euros" nomePonto="Mês" etiquetas={['Início', ...sem.map((l) => `Mês ${l.mes}`)]} inicial={0} escrever={(v) => euros(v)} eixo={(v) => numero(v)}
         series={[{ nome: 'Plano normal', cor: 'var(--grafico-a)', valores: saldos(sem) }, ...(com ? [{ nome: 'Com pagamento extra', cor: 'var(--grafico-b)', valores: saldos(com) }] : [])]} />
+      <details className="tabela"><summary>Ver o mapa de amortização{com ? ' com pagamento extra' : ''}</summary>
+        <div className="rolar" tabIndex={0} role="region" aria-label="Mapa de amortização, com deslocamento"><table aria-label="Mapa de amortização">
+          <thead><tr><th>Mês</th><th>Prestação</th><th>Juros</th><th>Amortização</th><th>Falta pagar</th></tr></thead>
+          <tbody>{(com ?? sem).map((l) => <tr key={l.mes}><td>{l.mes}</td><td>{euros(l.prestacao)}</td><td>{euros(l.juros)}</td><td>{euros(l.capital)}</td><td>{euros(l.saldo)}</td></tr>)}</tbody>
+        </table></div>
+      </details>
     </>;
   };
   return <div className="simulador">

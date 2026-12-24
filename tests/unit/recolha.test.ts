@@ -68,3 +68,8 @@ test('tenta 3 vezes antes de desistir', async () => {
   await expect(obter('http://x', { pedir: falha as never, esperas: [0, 0] })).rejects.toThrow('rede');
   expect(n).toBe(3);
 });
+test('uma resposta sem Portugal ou sem a Zona Euro conta como falha', () => {
+  const so = structuredClone(eurostat); so.dimension.geo.category.index = { PT: 0 };
+  expect(() => lerEurostat(so)).toThrow('EA');
+});
+test('recusa um país diferente do pedido', () => expect(() => lerBancoMundial(mundial, 'US')).toThrow('país'));

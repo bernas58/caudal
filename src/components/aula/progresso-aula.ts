@@ -11,7 +11,7 @@ const { aula, raiz } = baralho.dataset as { aula: string; raiz: string };
 const passos = JSON.parse(baralho.dataset.passos!) as (Passo & { titulo: string })[];
 const perguntas = JSON.parse(baralho.dataset.perguntas!) as string[];
 
-const estados = estadoDasAulas(passos, loja.ler());
+const estados = estadoDasAulas(passos, loja.ler(), !loja.aGuardar());
 if (estados[aula] === 'bloqueada') {
   const falta = passos.find((p) => ['aberta', 'em-curso'].includes(estados[p.id]!))!;
   const caixa = document.querySelector<HTMLElement>('[data-bloqueio]')!;

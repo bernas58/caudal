@@ -33,6 +33,10 @@ button, input, select { font: inherit; color: inherit; }
 .linha { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; margin-top: 1rem; }
 .origem { color: var(--texto-suave); margin-bottom: .5rem; }
 .origem + .pergunta { margin: 0 !important; padding: 0 !important; border: 0 !important; }
+.aviso-global p { margin: 0; }
+.aviso-global .linha { margin: 0; }
+/* Até o componente estar pronto, um clique perder-se-ia. */
+astro-island[ssr] { pointer-events: none; }
 .aviso-global { margin: 0; padding: .8rem clamp(1rem, 4vw, 3rem); background: var(--errado-fundo); }
 .ligacao { border: 0; background: none; padding: .5rem 0; min-height: 40px; text-decoration: underline; text-underline-offset: .2em; cursor: pointer; }
 

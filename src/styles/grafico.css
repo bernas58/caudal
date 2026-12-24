@@ -42,3 +42,5 @@
 .filtros label { display: inline-flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
 .destaque { font-size: 1.25rem; max-width: 40rem; }
 .coluna section + section { margin-top: 3rem; }
+.calculo { max-width: 44rem; margin-top: 2.5rem; }
+.calculo h2 { margin-bottom: .8rem; }

@@ -2,6 +2,7 @@
 import AvisoVerificacao from '../../components/aula/AvisoVerificacao';
 import Pagina from '../../components/base/Pagina.astro';
 import Simulador from '../../components/simuladores/Credito';
+import Formula from '../../components/base/Formula.astro';
 import { rota } from '../../lib/rotas';
 import { valorLegal } from '../../lib/valores-legais';
 import '../../styles/grafico.css';
@@ -13,7 +14,15 @@ const valores = ['reembolso-taxa-variavel', 'reembolso-taxa-fixa'].map(valorLega
     <h1>Crédito</h1>
     <p>Vê a prestação, o custo total e o que acontece se pagares uma parte mais cedo.</p>
     <AvisoVerificacao client:load valores={valores} />
-    <Simulador client:load />
+    <Simulador client:only="react"><p slot="fallback">A preparar o simulador…</p></Simulador>
+    <section class="calculo">
+      <h2>Como se calcula</h2>
+      <p>A prestação é constante. Com o montante <Formula tex="M" />, a taxa mensal <Formula tex={String.raw`j = \text{TAN}/12`} /> e <Formula tex="n" /> meses:</p>
+      <Formula bloco tex={String.raw`P = \frac{M\,j}{1-(1+j)^{-n}}`} />
+      <p>Em cada mês, os juros são a dívida vezes <Formula tex="j" />, e o resto da prestação amortiza. A TAEG é a taxa anual <Formula tex="x" /> que iguala o que recebes ao valor atual do que pagas, com custos iniciais <Formula tex="c_0" /> e mensais <Formula tex="c" />:</p>
+      <Formula bloco tex={String.raw`M - c_0 = \sum_{k=1}^{n} \frac{P + c}{(1+x)^{k/12}}`} />
+      <p>Vê a explicação completa em <a href={rota('/aula/1-10')}>Como se paga um empréstimo</a>.</p>
+    </section>
     <p class="ajuda">Isto é um cálculo educativo com os números que escreveres. Não é uma proposta de crédito nem uma recomendação financeira.</p>
   </div>
 </Pagina>

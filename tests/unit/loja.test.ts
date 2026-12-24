@@ -55,3 +55,26 @@ test('avisa quem subscreve e devolve o mesmo objeto enquanto nada muda', () => {
   l.mudar(mais('aula:x')); expect(f).toHaveBeenCalledTimes(1);
   parar(); l.mudar(mais('aula:y')); expect(f).toHaveBeenCalledTimes(1);
 });
+test('com o armazenamento já cheio ao abrir, avisa logo', () => {
+  const a = novo(); a.cheio = true;
+  expect(criarLoja(a).aGuardar()).toBe(false);
+});
+test('sem espaço para a cópia de recuperação, o original ilegível nunca é apagado', () => {
+  const a = novo(); a.dados.set(CHAVE, '{estragado');
+  a.setItem = (k, v) => { if (k === CHAVE_RECUPERAR) throw new Error('cheio'); a.dados.set(k, v); };
+  const l = criarLoja(a);
+  l.ler(); l.mudar(mais('aula:x')); l.mudar(mais('aula:y'));
+  expect(a.getItem(CHAVE)).toBe('{estragado');
+  expect(xpTotal(l.ler())).toBe(20); expect(l.aGuardar()).toBe(false);
+});
+test('diz que há um original por recuperar, até ser descartado', () => {
+  const a = novo(); a.setItem(CHAVE, '{estragado');
+  const l = criarLoja(a);
+  expect(l.porRecuperar()).toBe('{estragado');
+  l.descartarRecuperacao(); expect(l.porRecuperar()).toBeNull();
+});
+test('depois de descartado, o original ilegível não volta ao reabrir', () => {
+  const a = novo(); a.setItem(CHAVE, '{estragado');
+  const l = criarLoja(a); l.ler(); l.descartarRecuperacao();
+  expect(criarLoja(a).porRecuperar()).toBeNull();
+});

@@ -3,6 +3,7 @@ import { hojeLocal, porExtenso } from '../../lib/datas';
 import { xpTotal, type Progresso } from '../../lib/progresso/esquema';
 import { exportar, lerFicheiro } from '../../lib/progresso/ficheiro';
 import { juntar } from '../../lib/progresso/juntar';
+import { exportarCopia } from './descarregar';
 import { loja, useProgresso } from '../../lib/progresso/navegador';
 
 const ANTES = 'caudal:antes-de-importar';
@@ -28,12 +29,6 @@ export default function Definicoes() {
     guardar('caudal:tema', t === 'sistema' ? null : t);
     document.dispatchEvent(new Event('tema-mudou'));
   };
-  const descarregar = () => {
-    const { nome, conteudo } = exportar(loja.ler(), hojeLocal());
-    const url = URL.createObjectURL(new Blob([conteudo], { type: 'application/json' }));
-    Object.assign(document.createElement('a'), { href: url, download: nome }).click();
-    setTimeout(() => URL.revokeObjectURL(url), 10_000);
-  };
   const escolher = async (e: ChangeEvent<HTMLInputElement>) => {
     const f = e.target.files?.[0];
     e.target.value = '';
@@ -43,7 +38,8 @@ export default function Definicoes() {
     setMensagem(r.ok ? '' : r.motivo);
   };
   const importar = (novo: Progresso) => {
-    setDesfazer(guardar(ANTES, exportar(loja.ler(), hojeLocal()).conteudo));
+    if (!guardar(ANTES, exportar(loja.ler(), hojeLocal()).conteudo)) { setMensagem('O navegador não deixou guardar uma cópia do progresso atual. Nada foi alterado. Liberta espaço ou sai do modo privado e tenta de novo.'); return; }
+    setDesfazer(true);
     loja.mudar(() => novo);
     setLido(null);
     setMensagem(`Cópia importada. Tens agora ${resumo(novo)}.`);
@@ -78,7 +74,7 @@ export default function Definicoes() {
       <h2>Cópia do progresso</h2>
       <p>O progresso fica só neste navegador ({resumo(p)}). Exporta uma cópia para não o perderes, ou para o levares para outro dispositivo.</p>
       <div className="linha">
-        <button type="button" className="botao" onClick={descarregar}>Exportar cópia</button>
+        <button type="button" className="botao" onClick={exportarCopia}>Exportar cópia</button>
         <label className="botao ficheiro">Escolher ficheiro<input type="file" accept=".json,application/json" onChange={escolher} /></label>
       </div>
       {lido && <div className="previa">

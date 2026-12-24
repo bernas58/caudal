@@ -36,8 +36,8 @@ test('crédito: prestação, TAEG, total e pagamento extra', async ({ page }) =>
   await expect(page.getByText(euros(12200.72))).toBeVisible();
   await page.getByLabel('Pagamento extra').fill('2000');
   await page.getByLabel(/Comissão/).selectOption('variavel');
-  await expect(page.locator('.efeito')).toContainText('mais cedo');
-  await expect(page.locator('.efeito')).toContainText(euros(10)); // 0,5% de 2 000 €
+  await expect(page.locator('.efeito:not(.subida-taxa)')).toContainText('mais cedo');
+  await expect(page.locator('.efeito:not(.subida-taxa)')).toContainText(euros(10)); // 0,5% de 2 000 €
 });
 
 test('o gráfico lê-se com o teclado', async ({ page }) => {

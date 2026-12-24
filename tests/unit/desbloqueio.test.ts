@@ -20,3 +20,8 @@ test('o boss só abre com todas as aulas escritas e feitas ou saltadas', () => {
   expect(bossAberto(tres, com({ '1-01': 'feita', '1-02': 'feita', '1-03': 'em-curso' }))).toBe(false);
   expect(bossAberto(aulas, com({ '1-01': 'feita', '1-02': 'feita', '1-03': 'feita' }))).toBe(false);
 });
+test('sem poder guardar, nenhuma aula fica fechada', () => {
+  const a = [{ id: '1-01', escrita: true }, { id: '1-02', escrita: true }];
+  expect(estadoDasAulas(a, progressoVazio(), true)).toEqual({ '1-01': 'aberta', '1-02': 'aberta' });
+  expect(bossAberto(a, progressoVazio(), true)).toBe(true);
+});

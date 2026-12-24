@@ -2,6 +2,7 @@
 import AvisoVerificacao from '../../components/aula/AvisoVerificacao';
 import Pagina from '../../components/base/Pagina.astro';
 import Simulador from '../../components/simuladores/Juros';
+import Formula from '../../components/base/Formula.astro';
 import { rota } from '../../lib/rotas';
 import { valorLegal } from '../../lib/valores-legais';
 import '../../styles/grafico.css';
@@ -13,7 +14,14 @@ const valores = ['imposto-juros-depositos'].map(valorLegal);
     <h1>Juros compostos</h1>
     <p>Vê quanto cresce uma poupança, com ou sem reforços, e quanto valerá em poder de compra.</p>
     <AvisoVerificacao client:load valores={valores} />
-    <Simulador client:load />
+    <Simulador client:only="react"><p slot="fallback">A preparar o simulador…</p></Simulador>
+    <section class="calculo">
+      <h2>Como se calcula</h2>
+      <p>Com quantia inicial <Formula tex="C" />, reforço <Formula tex="R" /> no fim de cada mês, taxa equivalente mensal <Formula tex="j" /> e <Formula tex="n" /> meses:</p>
+      <Formula bloco tex={String.raw`V = C\,(1+j)^n + R\,\frac{(1+j)^n-1}{j}`} />
+      <p>Se os juros se juntam ao capital <Formula tex="m" /> vezes por ano, com taxa anual <Formula tex="i" />, então <Formula tex="1+j = (1+i/m)^{m/12}" />. O poder de compra é <Formula tex={String.raw`V/(1+\pi)^{n/12}`} />, em que <Formula tex={String.raw`\pi`} /> é a inflação anual.</p>
+      <p>Vê a explicação completa em <a href={rota('/aula/1-06')}>Poupar todos os meses</a>.</p>
+    </section>
     <p class="ajuda">Isto é um cálculo educativo com os números que escreveres. Não é uma proposta de crédito nem uma recomendação financeira.</p>
   </div>
 </Pagina>

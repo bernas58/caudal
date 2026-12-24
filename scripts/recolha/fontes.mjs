@@ -24,6 +24,7 @@ export function lerEurostat(j) {
   if (chaves('coicop18').join() !== 'TOTAL') throw new Error('categoria inesperada no Eurostat');
   if (j.id.join() !== 'freq,unit,coicop18,geo,time') throw new Error('formato inesperado no Eurostat');
   const tempos = chaves('time'), areas = chaves('geo');
+  for (const a of ['PT', 'EA']) if (!areas.includes(a)) throw new Error(`falta ${a} na resposta do Eurostat`);
   const series = areas.map((area, g) => ({
     id: `ihpc-${area.toLowerCase()}`, area, frequencia: 'mensal',
     pontos: tempos.flatMap((periodo, t) => { const valor = j.value[g * tempos.length + t]; return typeof valor === 'number' ? [{ periodo, valor }] : []; }),
@@ -35,6 +36,7 @@ export function lerBancoMundial(j, area) {
   const [cabecalho, linhas] = j;
   if (!Array.isArray(linhas)) throw new Error('formato inesperado no Banco Mundial');
   if (linhas.some((l) => l.indicator.id !== INDICADOR)) throw new Error('indicador inesperado no Banco Mundial');
+  if (linhas.some((l) => AREAS[l.countryiso3code] !== area)) throw new Error('país inesperado no Banco Mundial');
   const pontos = linhas.filter((l) => typeof l.value === 'number').map((l) => ({ periodo: l.date, valor: Number(l.value.toFixed(2)) })).sort((a, b) => a.periodo.localeCompare(b.periodo));
   return { series: [{ id: `ipc-${area.toLowerCase()}`, area, frequencia: 'anual', pontos }], atualizadoPelaFonte: cabecalho.lastupdated };
 }

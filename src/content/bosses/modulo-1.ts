@@ -43,7 +43,7 @@ export function gerarCaso(tentativa: number): Caso {
       certo(e0(fundo), `${e0(essenciais)} por mês durante ${meses} meses.`),
       errado(e0(salario * meses), 'Usaste o salário. Numa crise só precisas de cobrir o que não podes cortar.'),
       errado(e0(fixas * meses), 'Falta a comida. É essencial, mesmo sendo uma despesa variável.') ] },
-    { titulo: 'Onde o guardar', situacao: `Já tens ${e0(conta)} e vais juntar mais até chegar a ${e0(fundo)}. Não sabes quando vais precisar.`, pergunta: 'Que sítio serve melhor o fundo de emergência?', opcoes: [
+    { titulo: 'Onde o guardar', situacao: `${conta >= fundo ? `Tens ${e0(conta)} na conta, o que já chega para o fundo de ${e0(fundo)}.` : `Já tens ${e0(conta)} e vais juntar mais até chegar a ${e0(fundo)}.`} Não sabes quando vais precisar.`, pergunta: 'Que sítio serve melhor o fundo de emergência?', opcoes: [
       certo('Um depósito que deixa levantar antes do prazo', 'Está disponível se houver um imprevisto e o valor não desce. Só arriscas perder parte dos juros.'),
       errado('Um depósito a 3 anos que não deixa levantar', 'Pode render mais, mas num imprevisto não consegues usar o dinheiro.'),
       errado('Um investimento cujo valor sobe e desce', 'Podes precisar do dinheiro num dia em que vale menos. O fundo não pode ter esse risco.') ] },
