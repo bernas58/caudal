@@ -25,6 +25,17 @@ npm run dev -- --host
 
 O terminal mostra um endereço em `Network`. Abre-o no telemóvel. Se o Windows perguntar, permite o acesso só em redes privadas. O progresso do telemóvel é separado do do portátil.
 
+## Gerir as tuas contas
+
+Em **Gerir** registas movimentos, saldos, objetivos e dívidas, vês o que resolver primeiro e escreves o teu plano.
+
+- **Palavra-passe:** os dados ficam cifrados neste navegador. Se te esqueceres dela, ninguém os recupera. O cofre fecha ao fim de 10 minutos sem uso e sempre que recarregas a página.
+- **Cópias:** em **Situação, Cópias e palavra-passe**, exporta uma cópia cifrada de vez em quando e guarda-a noutro sítio. A cópia do curso, em Definições, não inclui estes dados.
+- **Extrato do banco:** em **Poupanças, Importar um extrato em CSV**, escolhes que coluna é qual. Ficheiros Excel têm de ser gravados primeiro como CSV.
+- **Telemóvel:** o gestor só abre em `localhost` ou num endereço HTTPS. Pela rede Wi-Fi de casa, o resto do site funciona, mas o gestor não.
+
+Os números usados nas regras e nos planos estão em `src/dados/parametros-gestor.json`, com a fonte ou com `null` quando são uma escolha do projeto. Nunca juntes extratos nem cópias ao repositório: o Git já os ignora.
+
 ## Acrescentar uma aula
 
 1. Cria `src/content/aulas/M-NN.mdx` e `src/content/perguntas/M-NN.yaml`. Usa a aula 1.4 como modelo.

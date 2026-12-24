@@ -13,6 +13,19 @@ O que ainda não foi verificado na origem. Nada desta lista é usado nas aulas c
 | Commits automáticos e a regra dos 60 dias do GitHub | Não confirmei se contam como atividade. | 24/12/2026 |
 | Nome "Caudal" | Não verifiquei se há marcas registadas com este nome. | 24/12/2026 |
 
+## Gestor financeiro
+
+| Assunto | Situação |
+|---|---|
+| Máximos em ações por prazo, rendimento e conhecimentos | Escolha do projeto. Não encontrei uma tabela oficial. |
+| Meses do fundo, margem de 5 pontos, 45 dias e 12 meses de validade | Escolha do projeto, sem fonte oficial. |
+| Perda máxima de 10% ou 20% conforme a reação a uma queda | Escolha do projeto, sem fonte oficial. |
+| Queda das ações em euros | A fonte confirma 57,82% em dólares (MSCI World, 2007 a 2009). O valor em euros, sem cobertura cambial, não foi confirmado. |
+| Queda das obrigações | A fonte confirma cerca de 20% em 2022 para dívida pública a 7-10 anos. Prazos mais longos caíram mais de 36%. |
+| Colunas dos extratos dos bancos portugueses | Não encontrei documentação pública. A importação foi testada só com ficheiros inventados. |
+| Taxas máximas oficiais do crédito (TAEG) | A página do Banco de Portugal não abriu. O gestor não as usa. |
+| Cifra | Usa as funções do navegador e os valores da OWASP, mas não foi auditada por um especialista em segurança. |
+
 ## Comissão de reembolso antecipado em 2027
 
 A imprensa noticia que o Orçamento do Estado para 2027 acaba com a comissão nos créditos à habitação com taxa variável. A Presidência confirma a promulgação do Orçamento, mas não consegui abrir um texto oficial com esta norma. O site usa os máximos do artigo 23.º, n.º 5, do Decreto-Lei n.º 74-A/2017, lidos a 24/12/2026. **Verificar em janeiro de 2027**, quando a lei estiver no Diário da República.
