@@ -1,0 +1,183 @@
+---
+id: 1-04
+modulo: 1
+ordem: 4
+titulo: Juro simples e juro composto
+minutos: 8
+objetivos:
+  - Calcular quanto rende uma quantia com juro simples e com juro composto
+  - Explicar porque é que o juro composto cresce cada vez mais depressa
+  - Estimar de cabeça em quanto tempo o dinheiro duplica
+prerequisitos: []
+valoresLegais: []
+fontes:
+  - titulo: Contemporary Mathematics (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/contemporary-mathematics/pages/6-3-simple-interest
+    seccao: 'Secção 6.3, "Compute Simple Interest": definição e fórmula do juro simples'
+    consultadaEm: '2026-12-24'
+  - titulo: Contemporary Mathematics (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/contemporary-mathematics/pages/6-4-compound-interest
+    seccao: 'Secção 6.4, "Understand and Compute Compound Interest" e "Determine the Difference in Interest Between Simple and Compound Calculations"'
+    consultadaEm: '2026-12-24'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/7-4-applications-of-tvm-in-finance
+    seccao: 'Secção 7.4, "The Rule of 72"'
+    consultadaEm: '2026-12-24'
+---
+
+<Cartao tipo="explicacao" titulo="O juro é o preço de usar dinheiro alheio">
+
+Quando depositas dinheiro, emprestas ao banco. Quando pedes um crédito, é o banco que te empresta a ti. Nos dois casos, quem usa o dinheiro do outro paga por isso. Esse pagamento é o **juro**.
+
+Faz sentido que exista: quem empresta fica sem poder usar o dinheiro e corre o risco de não o receber de volta.
+
+Três palavras que vais usar sempre:
+
+- **Capital** (<Formula tex="C" />): a quantia de partida.
+- **Taxa de juro** (<Formula tex="i" />): a percentagem do capital que se paga em cada ano.
+- **Prazo** (<Formula tex="n" />): o número de anos.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Juro simples: todos os anos o mesmo">
+
+No **juro simples**, a taxa aplica-se sempre ao capital inicial. Como a base não muda, o juro de cada ano também não.
+
+<Formula bloco tex="\text{valor final} = C\,(1 + i\,n)" />
+
+É uma reta: por cada ano que passa, soma-se a mesma quantia, <Formula tex="C\,i" />.
+
+<Pergunta id="1-04-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Juro composto: o juro fica e também rende">
+
+No **juro composto**, o juro de cada ano junta-se ao capital. No ano seguinte, a taxa aplica-se a tudo. A isto chama-se **capitalizar** os juros.
+
+Com 1 000 € a 5% ao ano:
+
+| Ano | Começas com | Juro de 5% | Acabas com |
+|---|---|---|---|
+| 1 | 1 000,00 € | 50,00 € | 1 050,00 € |
+| 2 | 1 050,00 € | 52,50 € | 1 102,50 € |
+| 3 | 1 102,50 € | 55,13 € | 1 157,63 € |
+
+Os 2,50 € a mais no segundo ano são 5% dos 50 € ganhos no primeiro.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Porque aparece uma potência">
+
+Somar 5% é o mesmo que multiplicar por 1,05. Se o fizeres todos os anos, multiplicas por 1,05 tantas vezes quantos os anos:
+
+<Formula bloco tex="\text{valor final} = C\,(1+i)^n" />
+
+O juro simples soma, por isso cresce em linha reta. O composto multiplica, por isso é uma exponencial.
+
+<Pergunta id="1-04-b" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="1 000 € a 5% durante 10 anos">
+
+**1. Juro simples.** Cada ano rende 1 000 × 0,05 = 50 €. Em 10 anos são 500 €.
+
+<Formula bloco tex="1000\,(1 + 0{,}05 \times 10) = 1500{,}00\text{ euros}" />
+
+**2. Juro composto.** Multiplica por 1,05 dez vezes: <Formula tex="1{,}05^{10} \approx 1{,}62889" />.
+
+<Formula bloco tex="1000 \times 1{,}05^{10} = 1628{,}89\text{ euros}" />
+
+**3. A diferença.** 1 628,89 − 1 500,00 = **128,89 €**. É só juro ganho sobre juro.
+
+<Aprofundar titulo="De onde vem a fórmula e o que acontece no limite">
+
+Seja <Formula tex="V_k" /> o valor ao fim de <Formula tex="k" /> anos. No juro composto, o acréscimo de cada ano é proporcional ao valor que já lá está:
+
+<Formula bloco tex="V_{k+1} - V_k = i\,V_k \;\Rightarrow\; V_{k+1} = (1+i)\,V_k \;\Rightarrow\; V_n = C\,(1+i)^n" />
+
+Se a capitalização acontecer <Formula tex="m" /> vezes por ano, cada período rende <Formula tex="i/m" />:
+
+<Formula bloco tex="V = C\left(1+\frac{i}{m}\right)^{mn} \xrightarrow[m\to\infty]{} C\,e^{\,i n}" />
+
+No limite obténs <Formula tex="\frac{dV}{dt} = i\,V" />, a mesma equação do crescimento exponencial que conheces de outras áreas. Com 1 000 € a 5% em 10 anos, dá 1 648,72 €. Capitalizar mais vezes ajuda, mas o ganho tem um teto.
+
+Para comparar, desenvolve o binómio:
+
+<Formula bloco tex="(1+i)^n = 1 + n\,i + \frac{n(n-1)}{2}\,i^2 + \cdots" />
+
+Os dois primeiros termos são o juro simples. O resto é juro sobre juro, e cresce com <Formula tex="n^2" />: em prazos curtos quase não se nota, em prazos longos domina.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Mexe no tempo e na taxa">
+
+Procura o ponto em que o valor com juro composto passa o dobro do valor com juro simples.
+
+<Interacao nome="crescimento" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Um atalho: a regra dos 72">
+
+Queres saber em quantos anos o dinheiro duplica com juro composto? Divide 72 pela taxa, em percentagem.
+
+<Formula bloco tex="\text{anos para duplicar} \approx \frac{72}{\text{taxa em \%}}" />
+
+A 4% são cerca de 18 anos. A 8%, cerca de 9.
+
+<Pergunta id="1-04-c" />
+
+<Aprofundar titulo="Porque 72, se o número certo é 69,3">
+
+Para duplicar, resolve <Formula tex="(1+i)^n = 2" />:
+
+<Formula bloco tex="n = \frac{\ln 2}{\ln(1+i)} \approx \frac{\ln 2}{i}\left(1+\frac{i}{2}\right)" />
+
+A aproximação vem de <Formula tex="\ln(1+i) \approx i - i^2/2" />. Com <Formula tex="\ln 2 \approx 0{,}693" />, o numerador, em percentagem, começa em 69,3 e sobe com a taxa. Perto dos 8% vale cerca de 72.
+
+O 72 tem ainda a vantagem de se dividir bem por 2, 3, 4, 6, 8, 9 e 12.
+
+| Taxa | Regra dos 72 | Valor exato |
+|---|---|---|
+| 2% | 36,0 anos | 35,0 anos |
+| 8% | 9,0 anos | 9,0 anos |
+| 20% | 3,6 anos | 3,8 anos |
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Multiplicar a taxa pelos anos no juro composto.** 5% durante 10 anos não são 50%, são 62,9%. Somar taxas só serve para o juro simples.
+
+**Usar a percentagem como número.** Na fórmula, 5% entra como 0,05. Com 5, o resultado fica absurdo.
+
+**Achar que o composto só te favorece.** Funciona da mesma maneira numa dívida que não pagas.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Faz tu a conta">
+
+<Pergunta id="1-04-d" />
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Do lado de quem deve">
+
+<Pergunta id="1-04-e" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Taxa ou capitalização?">
+
+<Pergunta id="1-04-f" />
+
+</Cartao>

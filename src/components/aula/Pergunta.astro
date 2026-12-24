@@ -1,0 +1,8 @@
+---
+import { getCollection } from 'astro:content';
+import PerguntaInterativa from './Pergunta';
+const { id } = Astro.props as { id: string };
+const pergunta = (await getCollection('perguntas')).flatMap((f) => f.data.perguntas).find((p) => p.id === id);
+if (!pergunta) throw new Error(`Pergunta inexistente: ${id}`);
+---
+<PerguntaInterativa client:load pergunta={pergunta} />

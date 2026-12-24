@@ -1,0 +1,35 @@
+/* Cores inspiradas no código de cores das tubagens industriais: uma por módulo. */
+:root {
+  color-scheme: light dark;
+  --fundo: light-dark(#e4edf0, #0b242e);
+  --superficie: light-dark(#fbfdfd, #143643);
+  --texto: light-dark(#0f2e3a, #e8f1f3);
+  --texto-suave: light-dark(#44606b, #a9c0c8);
+  --conduta-vazia: light-dark(#b9cad0, #2c5463);
+  --linha: light-dark(#c3d2d7, #2c5463);
+  --certo: light-dark(#0b6b4f, #63d3a6);
+  --certo-fundo: light-dark(#d5efe4, #12493c);
+  --errado: light-dark(#a3231f, #ffa39a);
+  --errado-fundo: light-dark(#fbe0dd, #552a2c);
+  --foco: light-dark(#0a4fb0, #ffd35c);
+
+  --cor-modulo-1: light-dark(#0a7a5a, #35c794);
+  --cor-modulo-2: light-dark(#0a6fb0, #4fb0ea);
+  --cor-modulo-3: light-dark(#8a5a00, #e6ac3a);
+  --cor-modulo-4: light-dark(#b8430c, #ff9258);
+  --cor-modulo-5: light-dark(#6d3fb5, #b795f5);
+  --cor-modulo-6: light-dark(#ad2360, #f585b4);
+  --cor-modulo-7: light-dark(#8b1e1e, #f08a8a);
+  --cor-modulo-8: light-dark(#4b7010, #a9d154);
+  --cor-modulo-9: light-dark(#00707a, #45cbd6);
+  --sobre-modulo: light-dark(#ffffff, #06212b);
+
+  --grafico-a: light-dark(#0a6fb0, #3e9bd6);
+  --grafico-b: light-dark(#b45309, #cf7a1c);
+
+  --titulo: 'Anybody Variable', system-ui, sans-serif;
+  --corpo: 'Atkinson Hyperlegible Next Variable', system-ui, sans-serif;
+  --conduta: 18px;
+}
+:root[data-tema='claro'] { color-scheme: light; }
+:root[data-tema='escuro'] { color-scheme: dark; }

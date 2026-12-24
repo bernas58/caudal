@@ -1,0 +1,10 @@
+---
+import katex from 'katex';
+interface Props { tex: string; bloco?: boolean }
+const { tex, bloco = false } = Astro.props;
+const html = katex.renderToString(tex, { displayMode: bloco, output: 'htmlAndMathml', throwOnError: true, strict: 'error' });
+---
+<span class:list={['formula', { bloco }]} tabindex={bloco ? 0 : undefined} role={bloco ? 'group' : undefined} aria-label={bloco ? 'Fórmula' : undefined} set:html={html} />
+<style>
+  .bloco { display: block; overflow-x: auto; overflow-y: hidden; padding: .2rem 0; }
+</style>

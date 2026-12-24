@@ -1,0 +1,10 @@
+---
+interface Props { titulo: string; tipo: 'objetivos' | 'explicacao' | 'exemplo' | 'erros' | 'exercicio' | 'quiz' | 'fontes' | 'fecho' }
+const { titulo, tipo } = Astro.props;
+---
+<section class="cartao" data-cartao data-tipo={tipo} aria-label={titulo}>
+  <div class="dentro">
+    <h2 tabindex="-1">{titulo}</h2>
+    <slot />
+  </div>
+</section>

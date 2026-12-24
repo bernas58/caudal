@@ -1,0 +1,64 @@
+---
+import '@fontsource-variable/anybody/standard.css';
+import '@fontsource-variable/atkinson-hyperlegible-next';
+import 'katex/dist/katex.min.css';
+import '../../styles/tokens.css';
+import '../../styles/base.css';
+import { rota } from '../../lib/rotas';
+interface Props { titulo: string; descricao?: string; simples?: boolean }
+const { titulo, descricao = 'Aprende finanças, economia e gestão, do zero ao avançado.', simples = false } = Astro.props;
+---
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={descricao} />
+    <link rel="icon" href={`${rota('/')}favicon.svg`} type="image/svg+xml" />
+    <title>{titulo === 'Caudal' ? titulo : `${titulo} | Caudal`}</title>
+    <script is:inline>
+      // Antes da primeira pintura, para o tema não piscar.
+      try { const t = localStorage.getItem('caudal:tema'); if (t === 'claro' || t === 'escuro') document.documentElement.dataset.tema = t; } catch {}
+    </script>
+  </head>
+  <body>
+    <a class="saltar" href="#conteudo">Saltar para o conteúdo</a>
+    <header class:list={{ simples }}>
+      <a class="marca" href={rota('/')}>Caudal</a>
+      <nav aria-label="Principal">
+        <a href={rota('/')} aria-current={Astro.url.pathname === rota('/') ? 'page' : undefined}>Aprender</a>
+      </nav>
+      <button id="tema" type="button" hidden>
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.5" /><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" /></svg>
+      </button>
+    </header>
+    <main id="conteudo" tabindex="-1"><slot /></main>
+    <script>
+      const botao = document.querySelector<HTMLButtonElement>('#tema')!;
+      const raiz = document.documentElement;
+      const sistema = matchMedia('(prefers-color-scheme: dark)');
+      const escuro = () => (raiz.dataset.tema ? raiz.dataset.tema === 'escuro' : sistema.matches);
+      const rotular = () => botao.setAttribute('aria-label', escuro() ? 'Mudar para tema claro' : 'Mudar para tema escuro');
+      botao.addEventListener('click', () => {
+        raiz.dataset.tema = escuro() ? 'claro' : 'escuro';
+        try { localStorage.setItem('caudal:tema', raiz.dataset.tema); } catch { /* sem armazenamento, vale só nesta página */ }
+        rotular();
+      });
+      sistema.addEventListener('change', rotular);
+      rotular();
+      botao.hidden = false;
+    </script>
+  </body>
+</html>
+<style>
+  .saltar { position: absolute; left: 1rem; top: -4rem; z-index: 10; background: var(--texto); color: var(--fundo); padding: .7rem 1rem; border-radius: 0 0 10px 10px; }
+  .saltar:focus { top: 0; }
+  header { display: flex; align-items: center; gap: 1.5rem; padding: .9rem clamp(1rem, 4vw, 3rem); }
+  .marca { font: 800 1.5rem/1 var(--titulo); font-stretch: 150%; text-decoration: none; }
+  nav { display: flex; gap: 1.2rem; margin-inline-start: auto; }
+  nav a { padding: .6rem 0; text-decoration: none; }
+  nav a[aria-current] { font-weight: 700; box-shadow: inset 0 -4px 0 var(--texto); }
+  #tema { width: 48px; height: 48px; border: 0; background: none; border-radius: 50%; display: grid; place-items: center; cursor: pointer; }
+  #tema[hidden] { display: none; }
+  main:focus { outline: none; }
+</style>

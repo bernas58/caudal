@@ -1,0 +1,6 @@
+---
+import Crescimento from './Crescimento';
+const { nome } = Astro.props as { nome: 'crescimento' };
+if (nome !== 'crescimento') throw new Error(`Interação inexistente: ${nome}`);
+---
+<Crescimento client:load />

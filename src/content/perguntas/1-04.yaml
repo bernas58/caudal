@@ -1,0 +1,79 @@
+perguntas:
+  - id: 1-04-a
+    aula: 1-04
+    uso: aula
+    tipo: numero
+    dificuldade: 1
+    enunciado: Depositas 1 000 € a 5% ao ano, com juro simples. Quanto juro recebes, ao todo, em 3 anos?
+    resposta: 150
+    tolerancia: 0.01
+    unidade: €
+    resolucao: 'O juro de cada ano é 5% de 1 000 €, ou seja, 50 €. Como é juro simples, o valor repete-se: 3 × 50 € = 150 €.'
+  - id: 1-04-b
+    aula: 1-04
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Porque é que, no juro composto, o juro do segundo ano é maior do que o do primeiro?
+    opcoes:
+      - { texto: Porque a taxa sobe todos os anos, certa: false, porque: 'A taxa é a mesma, 5%. O que muda é o valor sobre o qual ela é aplicada.' }
+      - { texto: 'Porque a taxa se aplica ao capital e ao juro já ganho', certa: true, porque: 'O juro do primeiro ano ficou na conta. No segundo ano, os 5% aplicam-se a 1 050 €, e não a 1 000 €.' }
+      - { texto: Porque o banco paga um prémio por esperares, certa: false, porque: 'Não há prémio nenhum. O aumento vem só da conta: a mesma taxa sobre um valor maior.' }
+  - id: 1-04-c
+    aula: 1-04
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: 'Pela regra dos 72, uma quantia a render 6% ao ano, com juro composto, duplica em cerca de quantos anos?'
+    opcoes:
+      - { texto: 6 anos, certa: false, porque: 'Em 6 anos, a 6%, 1 000 € chegam a cerca de 1 419 €. Ainda falta bastante para 2 000 €.' }
+      - { texto: 12 anos, certa: true, porque: '72 ÷ 6 = 12. O valor exato é 11,9 anos, por isso a regra acerta quase em cheio.' }
+      - { texto: 16 anos e 8 meses, certa: false, porque: 'Esse é o tempo com juro simples: 100% ÷ 6% = 16,7 anos. Com juro composto é mais rápido.' }
+  - id: 1-04-d
+    aula: 1-04
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Tens 2 000 € a 3% ao ano, com juro composto. Quanto tens ao fim de 4 anos? Arredonda aos cêntimos.
+    resposta: 2251.02
+    tolerancia: 0.02
+    unidade: €
+    resolucao: '2 000 × 1,03⁴ = 2 000 × 1,12550881 = 2 251,02 €. Com juro simples seriam 2 240 €.'
+  - id: 1-04-e
+    aula: 1-04
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: 'Deves 1 000 € a 20% ao ano, com juro composto, e não pagas nada durante 2 anos. Quanto deves no fim?'
+    opcoes:
+      - { texto: 1 200 €, certa: false, porque: 'Isso é a dívida ao fim de um ano. No segundo ano há mais 20%, agora sobre 1 200 €.' }
+      - { texto: 1 400 €, certa: false, porque: 'Isso seria juro simples: 200 € em cada ano. Falta o juro sobre os 200 € do primeiro ano.' }
+      - { texto: 1 440 €, certa: true, porque: '1 000 × 1,2² = 1 440 €. O efeito que faz crescer a poupança também faz crescer a dívida.' }
+  - id: 1-04-f
+    aula: 1-04
+    uso: aula
+    tipo: ordenar
+    dificuldade: 3
+    enunciado: 'Ordena estas quatro aplicações de 1 000 € durante 10 anos, da que rende menos para a que rende mais.'
+    itens: ['4% com juro simples', '4% com juro composto', '5% com juro simples', '5% com juro composto']
+    porque: 'Os valores finais são 1 400,00 €, 1 480,24 €, 1 500,00 € e 1 628,89 €. Em 10 anos, 1 ponto de taxa ainda pesa mais do que a capitalização. Com prazos longos, a ordem do meio inverte-se.'
+  - id: 1-04-x
+    aula: 1-04
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: '500 € a 10% ao ano, com juro composto. Quanto tens ao fim de 2 anos?'
+    resposta: 605
+    tolerancia: 0.01
+    unidade: €
+    resolucao: '500 × 1,1² = 500 × 1,21 = 605 €.'
+  - id: 1-04-y
+    aula: 1-04
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: 'Com a mesma taxa anual positiva e o mesmo capital, quando é que juro simples e juro composto dão exatamente o mesmo?'
+    opcoes:
+      - { texto: 'Ao fim de 1 ano, com capitalização anual', certa: true, porque: 'No primeiro ano ainda não há juro anterior sobre o qual ganhar juro. A diferença só começa no segundo.' }
+      - { texto: 'Sempre que a taxa for baixa', certa: false, porque: 'Com uma taxa baixa a diferença é pequena, mas existe a partir do segundo ano.' }
+      - { texto: 'Nunca, porque o composto rende sempre mais', certa: false, porque: 'Rende mais a partir do segundo ano. No primeiro, os dois são iguais.' }

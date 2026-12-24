@@ -1,0 +1,90 @@
+aula-baralho { display: block; max-width: 46rem; margin: 0 auto; padding: 0 1rem 2rem; }
+.topo { display: grid; grid-template-columns: 1fr auto; gap: .2rem 1rem; align-items: baseline; }
+.topo .sair { padding: .5rem 0; }
+.topo h1 { grid-row: 2; grid-column: 1 / -1; font-size: 1.15rem; font-stretch: 110%; }
+.topo [data-posicao] { margin: 0; color: var(--texto-suave); font-variant-numeric: tabular-nums; }
+.conduta { grid-column: 1 / -1; height: 14px; margin: .5rem 0 1rem; border-radius: 7px; background: var(--conduta-vazia); overflow: hidden; }
+.conduta::after { content: ''; display: block; height: 100%; border-radius: 7px; background: var(--cor); transform-origin: left; width: max(14px, calc(var(--cheio, 0) * 100%)); transition: width .35s ease-out; }
+.cartao { background: var(--superficie); border-radius: 22px; margin-bottom: 1rem; }
+.cartao .dentro { padding: clamp(1.25rem, 4vw, 2.25rem); }
+.cartao h2 { margin-bottom: 1rem; outline-offset: 6px; }
+.cartao h2:focus { outline: none; }
+.cartao[data-tipo='fecho'] { background: var(--cor); color: var(--sobre-modulo); }
+.cartao[data-tipo='fecho'] .botao { border-color: currentColor; color: inherit; }
+.cartao[data-tipo='fecho'] .botao.principal { background: var(--sobre-modulo); color: var(--cor); }
+.rodape { display: none; justify-content: space-between; gap: 1rem; padding-top: .75rem; }
+
+/* Só com JavaScript é que os cartões passam a baralho. */
+aula-baralho.ativo { display: flex; flex-direction: column; height: calc(100dvh - 77px); padding-bottom: 1rem; }
+.ativo .pista { flex: 1; min-height: 0; display: flex; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; scrollbar-width: none; border-radius: 22px; overscroll-behavior-x: contain; }
+.ativo .cartao { flex: 0 0 100%; scroll-snap-align: start; scroll-snap-stop: always; margin: 0; overflow-y: auto; overflow-x: hidden; }
+.ativo .rodape { display: flex; }
+
+.cartao ul { padding-inline-start: 1.2rem; }
+.cartao li { margin-bottom: .4rem; }
+.objetivos { list-style: none; padding: 0 !important; }
+.objetivos li { padding-inline-start: 1.9rem; position: relative; font-size: 1.15rem; margin-bottom: .8rem; }
+.objetivos li::before { content: ''; position: absolute; left: 0; top: .5em; width: 1.2rem; height: 10px; border-radius: 0 5px 5px 0; background: var(--cor); }
+[data-tipo='fecho'] .objetivos li::before { background: currentColor; }
+.contagem strong { font: 800 2.2rem/1.1 var(--titulo); font-stretch: 130%; display: block; }
+.fontes { list-style: none; padding: 0 !important; }
+.fontes li { display: grid; margin-bottom: 1.1rem; }
+.fontes a { font-weight: 650; justify-self: start; }
+.fontes span { color: var(--texto-suave); }
+
+.cartao table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; margin-bottom: 1rem; }
+.cartao th { text-align: start; font-weight: 650; color: var(--texto-suave); }
+.cartao th, .cartao td { padding: .5rem .5rem .5rem 0; border-bottom: 1px solid var(--linha); }
+.cartao th:last-child, .cartao td:last-child { text-align: end; padding-inline-end: 0; }
+@media (max-width: 480px) { .cartao table { font-size: .92rem; } }
+
+.aprofundar { margin-top: 1.25rem; border-inline-start: 6px solid var(--cor); padding-inline-start: 1rem; }
+summary { cursor: pointer; font-weight: 650; padding: .6rem 0; }
+
+.pergunta { margin-top: 1.5rem; padding-top: 1.25rem; border-top: 2px solid var(--linha); }
+.cartao h2 + astro-island > .pergunta { margin-top: 0; padding-top: 0; border: 0; }
+.pergunta fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+.pergunta legend, .enunciado { display: block; font-weight: 650; font-size: 1.12rem; margin: 0 0 .9rem; padding: 0; }
+.opcao { display: flex; gap: .8rem; align-items: flex-start; padding: .8rem 1rem; margin-bottom: .6rem; border: 2px solid var(--linha); border-radius: 14px; cursor: pointer; }
+.opcao:has(:checked) { border-color: var(--cor); }
+.opcao:has(:focus-visible) { outline: 3px solid var(--foco); outline-offset: 2px; }
+.opcao input { width: 1.25rem; height: 1.25rem; margin: .18rem 0 0; flex: none; accent-color: var(--cor); outline: none; }
+fieldset:disabled .opcao { cursor: default; }
+.opcao.certa { border-color: var(--certo); background: var(--certo-fundo); }
+.opcao.errada { border-color: var(--errado); background: var(--errado-fundo); }
+.porque { display: block; margin-top: .3rem; }
+.linha { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; margin-top: 1rem; }
+.campo { display: inline-flex; align-items: center; gap: .5rem; border: 2px solid var(--texto); border-radius: 14px; padding: 0 1rem; min-height: 48px; }
+.campo:focus-within { outline: 3px solid var(--foco); outline-offset: 2px; }
+.campo input { border: 0; background: none; width: 8.5rem; font-size: 1.2rem; font-variant-numeric: tabular-nums; outline: none; padding: .4rem 0; }
+.invalido { color: var(--errado); margin: .4rem 0 0; }
+.invalido:empty { display: none; }
+.resultado { margin: 1rem 0; padding: .9rem 1.1rem; border-radius: 14px; }
+.resultado.certa { background: var(--certo-fundo); animation: encher .4s ease-out; }
+.resultado.errada { background: var(--errado-fundo); }
+.resultado p:last-child { margin: 0; }
+.veredicto { display: flex; align-items: center; gap: .5rem; font-weight: 750; margin: 0 0 .3rem; }
+.certa .veredicto { color: var(--certo); } .errada .veredicto { color: var(--errado); }
+.veredicto svg { flex: none; }
+@keyframes encher { from { clip-path: inset(0 100% 0 0 round 14px); } to { clip-path: inset(0 0 0 0 round 14px); } }
+
+.pergunta ol { padding: 0; margin: 0; list-style: none; counter-reset: n; }
+.pergunta ol li { counter-increment: n; display: flex; align-items: center; gap: .25rem; border: 2px solid var(--linha); border-radius: 14px; padding: .2rem .4rem .2rem 1rem; min-height: 56px; }
+.pergunta ol li::before { content: counter(n); font-weight: 750; min-width: 1.4rem; }
+.pergunta ol .item { flex: 1; }
+.pergunta ol button { width: 48px; height: 48px; border: 0; background: none; cursor: pointer; display: grid; place-items: center; border-radius: 50%; flex: none; }
+.pergunta ol button:disabled { opacity: .25; cursor: default; }
+
+.crescimento .comandos { display: grid; grid-template-columns: auto 1fr; gap: .4rem 1.2rem; align-items: center; }
+.crescimento .valor { font-weight: 750; font-variant-numeric: tabular-nums; }
+.crescimento input { width: 100%; min-height: 36px; accent-color: var(--cor); }
+.legenda { list-style: none; padding: 0 !important; display: flex; flex-wrap: wrap; gap: .3rem 1.6rem; margin: .8rem 0 .4rem; font-variant-numeric: tabular-nums; }
+.legenda i { display: inline-block; width: 1.4rem; height: 4px; border-radius: 2px; margin-inline-end: .5rem; vertical-align: middle; }
+.crescimento svg { width: 100%; height: auto; display: block; }
+.crescimento text { fill: var(--texto-suave); font: 15px var(--corpo); }
+.crescimento path { fill: none; stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+.crescimento circle { stroke: var(--superficie); stroke-width: 2; }
+.grelha { stroke: var(--linha); stroke-width: 1; }
+.cursor { stroke: var(--texto-suave); stroke-width: 1.5; }
+.crescimento [role='status'] { margin: .6rem 0 0; }
+@media (max-width: 480px) { .crescimento text { font-size: 22px; } }

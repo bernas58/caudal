@@ -1,0 +1,58 @@
+---
+import { getCollection } from 'astro:content';
+import Pagina from '../components/base/Pagina.astro';
+import Mapa from '../components/jogo/Mapa.astro';
+import { rota } from '../lib/rotas';
+const modulos = (await getCollection('modulos')).map((m) => m.data).sort((a, b) => a.numero - b.numero);
+const aulas = await getCollection('aulas');
+const escritas = new Set(aulas.map((a) => a.data.id));
+const base = modulos[0]!;
+const proxima = base.aulas.find((a) => escritas.has(a.id))!;
+---
+<Pagina titulo="Caudal">
+  <div class="mapa">
+    <div class="abertura" style="--cor: var(--cor-modulo-1)">
+      <svg class="reservatorio" viewBox="0 0 160 150" aria-hidden="true">
+        <defs><clipPath id="tanque"><rect x="9" y="9" width="142" height="132" rx="20" /></clipPath></defs>
+        <g clip-path="url(#tanque)"><rect class="nivel" x="0" y="0" width="160" height="150" data-nivel /></g>
+        <rect class="parede" x="9" y="9" width="142" height="132" rx="20" />
+      </svg>
+      <div class="texto">
+        <h1>{base.titulo}</h1>
+        <p>{base.resumo}. <span data-contagem>0 de {base.aulas.length} aulas feitas.</span></p>
+        <a class="botao principal" href={rota(`/aula/${proxima.id}`)}>Começar: {proxima.titulo}</a>
+      </div>
+    </div>
+    <Mapa modulo={base} escritas={escritas} />
+
+    <h2>A seguir</h2>
+    <ol class="outros">
+      {modulos.slice(1).map((m) => (
+        <li style={`--cor: var(--cor-modulo-${m.numero})`}>
+          <span class="tampa" aria-hidden="true">{m.numero}</span>
+          <div><h3>{m.titulo}</h3><p>{m.resumo}</p><p class="nota">Em preparação</p></div>
+        </li>
+      ))}
+    </ol>
+  </div>
+</Pagina>
+<style>
+  .mapa { max-width: 74rem; margin: 0 auto; padding: 1rem clamp(1rem, 4vw, 3rem) 4rem; }
+  .abertura { position: relative; display: flex; align-items: center; gap: clamp(1rem, 3vw, 2.5rem); padding-bottom: 3.5rem; }
+  .abertura p { font-size: 1.15rem; margin: .5rem 0 1.1rem; max-width: 36rem; }
+  /* Tubo que sai do fundo do reservatório e entra na rede. */
+  .abertura::after { content: ''; position: absolute; left: clamp(47px, 6.5vw, 71px); bottom: -46px; width: 50px; height: calc(3.5rem + 48px); border: solid var(--cor); border-width: 0 0 var(--conduta) var(--conduta); border-radius: 0 0 0 34px; }
+  .reservatorio { width: clamp(112px, 15vw, 160px); flex: none; position: relative; z-index: 1; }
+  .parede { fill: none; stroke: var(--cor); stroke-width: 18; }
+  .nivel { fill: var(--cor); opacity: .55; transform: translateY(calc((1 - var(--nivel, .04)) * 100%)); transform-box: view-box; }
+  h2 { margin: 1rem 0 1.5rem; }
+  .outros { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 1.8rem 2rem; }
+  .outros li { display: flex; gap: 1rem; }
+  .outros p { margin: .25rem 0 0; } .nota { color: var(--texto-suave); }
+  .tampa { flex: none; width: 56px; height: 56px; border-radius: 0 28px 28px 0; background: var(--cor); color: var(--sobre-modulo); display: grid; place-items: center; font: 800 1.35rem/1 var(--titulo); }
+  @media (max-width: 759px) {
+    .abertura { flex-direction: column; align-items: flex-start; padding-bottom: 1.5rem; }
+    .abertura::after { display: none; }
+    .reservatorio { display: none; }
+  }
+</style>
