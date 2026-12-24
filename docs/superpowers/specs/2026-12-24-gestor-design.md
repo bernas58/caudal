@@ -1,6 +1,6 @@
 # Desenho: gestor e tutor financeiro, primeira fase
 
-Data: 24 de dezembro de 2026. Estado: **à espera de aprovação**.
+Data: 24 de dezembro de 2026. Estado: aprovado a 24 de dezembro de 2026.
 Completa o desenho do site: `2026-12-24-literacia-financeira-design.md`.
 
 **[tu]** foi pedido ou escolhido por ti. **[proposta]** é uma escolha minha, que podes mudar.
