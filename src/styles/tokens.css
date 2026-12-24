@@ -26,6 +26,7 @@
 
   --grafico-a: light-dark(#0a6fb0, #3e9bd6);
   --grafico-b: light-dark(#b45309, #cf7a1c);
+  --grafico-c: light-dark(#8a3fb8, #b57ae0);
 
   --titulo: 'Anybody Variable', system-ui, sans-serif;
   --corpo: 'Atkinson Hyperlegible Next Variable', system-ui, sans-serif;

@@ -16,3 +16,4 @@ export function numero(valor: number, casas = 0): string {
   return (negativo ? '−' : '') + inteira!.replace(/\B(?=(\d{3})+$)/g, NBSP) + (decimal ? `,${decimal}` : '');
 }
 export const euros = (valor: number, casas = 2) => `${numero(valor, casas)}${NBSP}€`;
+export const percentagem = (fracao: number, casas = 2) => `${numero(fracao * 100, casas)}%`;

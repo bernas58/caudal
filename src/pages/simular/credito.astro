@@ -1,0 +1,19 @@
+---
+import AvisoVerificacao from '../../components/aula/AvisoVerificacao';
+import Pagina from '../../components/base/Pagina.astro';
+import Simulador from '../../components/simuladores/Credito';
+import { rota } from '../../lib/rotas';
+import { valorLegal } from '../../lib/valores-legais';
+import '../../styles/grafico.css';
+const valores = ['reembolso-taxa-variavel', 'reembolso-taxa-fixa'].map(valorLegal);
+---
+<Pagina titulo="Crédito">
+  <div class="coluna larga" style="--cor: var(--cor-modulo-1)">
+    <p><a href={rota('/simular')}>Todos os simuladores</a></p>
+    <h1>Crédito</h1>
+    <p>Vê a prestação, o custo total e o que acontece se pagares uma parte mais cedo.</p>
+    <AvisoVerificacao client:load valores={valores} />
+    <Simulador client:load />
+    <p class="ajuda">Isto é um cálculo educativo com os números que escreveres. Não é uma proposta de crédito nem uma recomendação financeira.</p>
+  </div>
+</Pagina>

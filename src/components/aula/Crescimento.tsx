@@ -1,16 +1,10 @@
 import { useId, useState, type PointerEvent } from 'react';
 import { valorComposto, valorSimples } from '../../lib/juros';
+import { marcas } from '../../lib/grafico';
 import { euros, numero } from '../../lib/numeros';
 
 const C = 1000, MAX = 50, L = 640, A = 240, M = { e: 96, d: 16, t: 14, b: 34 };
 const passos = Array.from({ length: MAX + 1 }, (_, n) => n);
-
-/** Escolhe um passo redondo para o eixo, com 4 a 5 marcas. */
-function marcas(max: number) {
-  const bruto = max / 4, ordem = 10 ** Math.floor(Math.log10(bruto));
-  const passo = [1, 2, 2.5, 5, 10].map((k) => k * ordem).find((p) => p >= bruto)!;
-  return Array.from({ length: Math.ceil(max / passo) + 1 }, (_, i) => i * passo);
-}
 
 export default function Crescimento() {
   const id = useId();
@@ -18,7 +12,7 @@ export default function Crescimento() {
   const [taxa, setTaxa] = useState(5);
   const i = taxa / 100;
   const s = valorSimples(C, i, anos), c = valorComposto(C, i, anos), razao = c / s;
-  const eixo = marcas(valorComposto(C, i, MAX)), topo = eixo.at(-1)!;
+  const eixo = marcas(0, valorComposto(C, i, MAX)), topo = eixo.at(-1)!;
   const x = (n: number) => M.e + (n / MAX) * (L - M.e - M.d);
   const y = (v: number) => A - M.b - (v / topo) * (A - M.t - M.b);
   const linha = (f: typeof valorSimples) => passos.map((n) => `${n ? 'L' : 'M'}${x(n).toFixed(1)} ${y(f(C, i, n)).toFixed(1)}`).join('');

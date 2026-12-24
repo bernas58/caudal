@@ -1,0 +1,12 @@
+---
+import Pagina from '../../components/base/Pagina.astro';
+import { rota } from '../../lib/rotas';
+const lista = [
+  ['/simular/juros', 'Juros compostos', 'Quanto cresce uma poupança ao longo dos anos?'],
+  ['/simular/credito', 'Crédito', 'Quanto custa um empréstimo, ao todo?'],
+];
+---
+<Pagina titulo="Simular"><div class="coluna">
+  <h1>Simular</h1>
+  <ul class="lista">{lista.map(([c, nome, pergunta]) => <li><a href={rota(c!)}>{nome}</a><span>{pergunta}</span></li>)}</ul>
+</div></Pagina>

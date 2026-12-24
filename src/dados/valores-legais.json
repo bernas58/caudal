@@ -1,0 +1,18 @@
+[
+  {
+    "id": "imposto-juros-depositos", "descricao": "Imposto retido sobre os juros de depósitos", "valor": 28, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-24",
+    "fonte": { "titulo": "Código do IRS", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs71.aspx", "seccao": "Artigo 71.º, n.º 1, alínea a): taxas liberatórias", "consultadaEm": "2026-12-24" }
+  },
+  {
+    "id": "garantia-depositos", "descricao": "Limite da garantia de depósitos, por pessoa e por banco", "valor": 100000, "unidade": "€", "vigenteDesde": null, "verificadoEm": "2026-12-24",
+    "fonte": { "titulo": "Decreto-Lei n.º 119/2011, de 26 de dezembro", "entidade": "Procuradoria-Geral Regional de Lisboa", "url": "https://pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1841&nversao=&tabela=leis", "seccao": "Nova redação do artigo 166.º, n.º 1, do Regime Geral das Instituições de Crédito", "consultadaEm": "2026-12-24" }
+  },
+  {
+    "id": "reembolso-taxa-variavel", "descricao": "Comissão máxima de reembolso antecipado no crédito à habitação, em taxa variável", "valor": 0.5, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-24",
+    "fonte": { "titulo": "Decreto-Lei n.º 74-A/2017, de 23 de junho", "entidade": "Procuradoria-Geral Regional de Lisboa", "url": "https://pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2842&tabela=leis", "seccao": "Artigo 23.º, n.º 5, alínea a)", "consultadaEm": "2026-12-24" }
+  },
+  {
+    "id": "reembolso-taxa-fixa", "descricao": "Comissão máxima de reembolso antecipado no crédito à habitação, em taxa fixa", "valor": 2, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-24",
+    "fonte": { "titulo": "Decreto-Lei n.º 74-A/2017, de 23 de junho", "entidade": "Procuradoria-Geral Regional de Lisboa", "url": "https://pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2842&tabela=leis", "seccao": "Artigo 23.º, n.º 5, alínea b)", "consultadaEm": "2026-12-24" }
+  }
+]

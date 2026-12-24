@@ -1,0 +1,40 @@
+.grafico { margin: 1.5rem 0 0; }
+.grafico figcaption { font-weight: 700; font-size: 1.1rem; }
+.legenda { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .3rem 1.6rem; margin: .6rem 0 .4rem; font-variant-numeric: tabular-nums; }
+.legenda i { display: inline-block; width: 1.4rem; height: 4px; border-radius: 2px; margin-inline-end: .5rem; vertical-align: middle; }
+.legenda .ponto { min-width: 5rem; color: var(--texto-suave); }
+.unidade { margin: 0; color: var(--texto-suave); font-size: .92rem; }
+.grafico svg { width: 100%; height: auto; display: block; }
+.grafico text { fill: var(--texto-suave); font: 15px var(--corpo); }
+.grafico path { fill: none; stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+.grafico circle { stroke: var(--superficie); stroke-width: 2; }
+.grelha { stroke: var(--linha); stroke-width: 1; }
+.grelha.zero { stroke: var(--texto-suave); }
+.cursor { stroke: var(--texto-suave); stroke-width: 1.5; }
+.grafico input[type='range'] { width: 100%; min-height: 40px; accent-color: var(--cor); }
+.rolar { max-height: 22rem; overflow: auto; }
+.rolar table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.rolar th, .rolar td { text-align: right; padding: .35rem .6rem; border-bottom: 1px solid var(--linha); }
+.rolar :is(th, td):first-child { text-align: left; }
+.grafico summary { cursor: pointer; font-weight: 650; padding: .6rem 0; }
+@media (max-width: 480px) { .grafico text { font-size: 21px; } }
+
+.simulador { display: grid; gap: 2rem; margin: 1.5rem 0; }
+.simulador > * { min-width: 0; }
+@media (min-width: 860px) { .simulador { grid-template-columns: 18rem 1fr; } }
+.campo { margin-bottom: .9rem; }
+.campo label, .simulador legend { font-weight: 650; display: block; margin-bottom: .3rem; }
+.campo select { width: 100%; }
+.com-unidade { display: flex; align-items: center; gap: .6rem; }
+.com-unidade .entrada { flex: 1; min-width: 0; font-variant-numeric: tabular-nums; }
+.entrada[aria-invalid='true'] { border-color: var(--errado); }
+.erro { color: var(--errado); margin: .3rem 0 0; }
+.simulador fieldset { border: 0; border-top: 2px solid var(--linha); padding: 1rem 0 0; margin: 1.4rem 0 0; }
+.simulador legend { font-size: 1.1rem; padding: 0 .6rem 0 0; }
+.resultados { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 1rem 1.5rem; }
+.resultado dt { color: var(--texto-suave); }
+.resultado dd { margin: 0; font-size: 1.35rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.resultado small { display: block; font-size: .92rem; font-weight: 400; color: var(--texto-suave); }
+.resultado.principal { grid-column: 1 / -1; }
+.resultado.principal dd { font: 700 clamp(2rem, 7vw, 3rem) / 1.1 var(--titulo); }
+.efeito { margin: 1.4rem 0 0; padding: 1rem 1.2rem; border-radius: 18px; background: var(--superficie); }

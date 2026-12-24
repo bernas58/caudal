@@ -1,0 +1,6 @@
+---
+import { porExtenso } from '../../lib/datas';
+import { escrever, valorLegal } from '../../lib/valores-legais';
+const v = valorLegal(Astro.props.id as string);
+---
+<a class="valor-legal" href={v.fonte.url} rel="noopener" title={`${v.fonte.titulo}, ${v.fonte.seccao}. Verificado a ${porExtenso(v.verificadoEm)}.`}>{escrever(v)}</a>

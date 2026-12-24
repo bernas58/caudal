@@ -3,12 +3,15 @@ import { getCollection, render } from 'astro:content';
 import Pagina from '../../components/base/Pagina.astro';
 import Formula from '../../components/base/Formula.astro';
 import Aprofundar from '../../components/aula/Aprofundar.astro';
+import AvisoVerificacao from '../../components/aula/AvisoVerificacao';
+import Valor from '../../components/aula/Valor.astro';
 import Cartao from '../../components/aula/Cartao.astro';
 import Fecho from '../../components/aula/Fecho';
 import Interacao from '../../components/aula/Interacao.astro';
 import Repetir from '../../components/aula/Repetir';
 import Pergunta from '../../components/aula/Pergunta.astro';
 import { rota } from '../../lib/rotas';
+import { valorLegal } from '../../lib/valores-legais';
 import '../../styles/aula.css';
 
 export async function getStaticPaths() {
@@ -43,8 +46,9 @@ const data = (d: string) => d.split('-').reverse().join('/');
         <p>{aula.data.prerequisitos.length
           ? <>Antes desta, convém teres feito: {aula.data.prerequisitos.map((p) => titulos.get(p)).join(', ')}.</>
           : 'Não precisas de saber nada antes de começar.'} Demora cerca de {aula.data.minutos} minutos.</p>
+        {aula.data.valoresLegais.length > 0 && <AvisoVerificacao client:load valores={aula.data.valoresLegais.map(valorLegal)} />}
       </Cartao>
-      <Content components={{ Aprofundar, Cartao, Formula, Interacao, Pergunta }} />
+      <Content components={{ Aprofundar, Cartao, Formula, Interacao, Pergunta, Valor }} />
       <Cartao tipo="repetir" titulo="Mais uma tentativa" escondido>
         <p>Estas falharam à primeira. Tenta outra vez, agora com a explicação fresca.</p>
         <Repetir client:load perguntas={perguntas} />

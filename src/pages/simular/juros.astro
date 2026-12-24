@@ -1,0 +1,19 @@
+---
+import AvisoVerificacao from '../../components/aula/AvisoVerificacao';
+import Pagina from '../../components/base/Pagina.astro';
+import Simulador from '../../components/simuladores/Juros';
+import { rota } from '../../lib/rotas';
+import { valorLegal } from '../../lib/valores-legais';
+import '../../styles/grafico.css';
+const valores = ['imposto-juros-depositos'].map(valorLegal);
+---
+<Pagina titulo="Juros compostos">
+  <div class="coluna larga" style="--cor: var(--cor-modulo-1)">
+    <p><a href={rota('/simular')}>Todos os simuladores</a></p>
+    <h1>Juros compostos</h1>
+    <p>Vê quanto cresce uma poupança, com ou sem reforços, e quanto valerá em poder de compra.</p>
+    <AvisoVerificacao client:load valores={valores} />
+    <Simulador client:load />
+    <p class="ajuda">Isto é um cálculo educativo com os números que escreveres. Não é uma proposta de crédito nem uma recomendação financeira.</p>
+  </div>
+</Pagina>

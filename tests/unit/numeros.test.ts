@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest';
-import { euros, lerNumero, numero } from '../../src/lib/numeros';
+import { euros, lerNumero, numero, percentagem } from '../../src/lib/numeros';
 
 test('lê as várias formas de escrever o mesmo número', () => {
   expect(['1.234,56', '1234,56', '1 234.56', '1234.56', '1\u00a0234,56 €'].map(lerNumero)).toEqual(Array(5).fill(1234.56));
@@ -18,3 +18,5 @@ test('escreve com espaço nos milhares e vírgula nos decimais', () => {
   expect(euros(17175.2374)).toBe('17\u00a0175,24\u00a0€');
   expect(numero(1.5, 1)).toBe('1,5');
 });
+
+test('percentagem recebe a fração', () => { expect(percentagem(0.0722901)).toBe('7,23%'); expect(percentagem(0.28, 0)).toBe('28%'); });

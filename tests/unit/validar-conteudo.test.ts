@@ -39,3 +39,9 @@ test('os esquemas recusam endereço inválido e pergunta numérica sem resoluç�
   expect(aulaSchema.safeParse({ ...aula(), fontes: [{ ...fonte, url: 'nada' }] }).success).toBe(false);
   expect(perguntaSchema.safeParse({ id: 'a', aula: '1-01', uso: 'aula', dificuldade: 1, enunciado: 'q', tipo: 'numero', resposta: 1, tolerancia: 0, unidade: '€' }).success).toBe(false);
 });
+
+test('um valor legal usado no texto tem de estar declarado na aula', () => {
+  const corpo = '<Valor id="x" />';
+  expect(validarAula({ valoresLegais: [], minutos: 6, fontes: [], id: '1-01' } as never, corpo, []).join()).toContain('x não está na lista valoresLegais');
+  expect(validarAula({ valoresLegais: ['x'], minutos: 6, fontes: [], id: '1-01' } as never, corpo, []).join()).not.toContain('valoresLegais');
+});

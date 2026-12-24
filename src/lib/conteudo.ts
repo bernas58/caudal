@@ -65,5 +65,6 @@ export function validarAula(aula: Aula, corpo: string, perguntas: Pergunta[]): s
   const usadas = new Set([...corpo.matchAll(/<Pergunta\b[^>]*\bid="([^"]+)"/g)].map((m) => m[1]!));
   for (const id of usadas) if (!daAula.some((p) => p.id === id)) problemas.push(`A aula mostra a pergunta ${id}, que não existe.`);
   for (const p of daAula) if (!usadas.has(p.id)) problemas.push(`A pergunta ${p.id} está escrita mas não aparece na aula.`);
+  for (const [, id] of corpo.matchAll(/<Valor\b[^>]*\bid="([^"]+)"/g)) if (!aula.valoresLegais.includes(id!)) problemas.push(`O valor legal ${id} não está na lista valoresLegais da aula, e o aviso dos 6 meses não funcionaria.`);
   return problemas;
 }
