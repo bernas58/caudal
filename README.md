@@ -1,0 +1,60 @@
+# Caudal
+
+Um site para aprender finanças do zero, com aulas curtas, revisão espaçada, simuladores e dados sobre a inflação. O conteúdo é educativo e não recomenda compras.
+
+O progresso fica só no navegador em que usas o site. Para o levar para outro aparelho, usa **Definições, Exportar** e depois **Importar**.
+
+## Abrir no portátil
+
+Precisas do [Node.js](https://nodejs.org), versão 24 ou mais recente. Na pasta do projeto:
+
+```powershell
+npm install
+npm run dev
+```
+
+Abre `http://localhost:4321`. O `npm install` só é preciso da primeira vez.
+
+## Abrir no telemóvel
+
+Liga o portátil e o telemóvel à mesma rede Wi-Fi de confiança e corre:
+
+```powershell
+npm run dev -- --host
+```
+
+O terminal mostra um endereço em `Network`. Abre-o no telemóvel. Se o Windows perguntar, permite o acesso só em redes privadas. O progresso do telemóvel é separado do do portátil.
+
+## Acrescentar uma aula
+
+1. Cria `src/content/aulas/M-NN.mdx` e `src/content/perguntas/M-NN.yaml`. Usa a aula 1.4 como modelo.
+2. Põe o título em `src/content/modulos.yaml`, se ainda não estiver lá.
+3. Se usares `<Termo id="…">`, o termo tem de existir em `src/content/glossario.yaml`.
+4. Corre `npm run validar`. Diz-te o que falta: tipos de cartão, fontes, perguntas, termos ou valores legais.
+
+## Atualizar um valor legal
+
+Taxas, impostos e limites estão todos em `src/dados/valores-legais.json`. Abre a fonte oficial, confirma o valor e muda `valor` e `verificadoEm`. Passados 6 meses sem verificação, as aulas que o usam mostram um aviso. O texto das aulas nunca muda sozinho, por isso relê os exemplos dessas aulas.
+
+O que falta confirmar está em `docs/por-confirmar.md`.
+
+## Atualizar os dados da inflação
+
+```powershell
+npm run recolher
+```
+
+Se uma fonte falhar ou mandar valores estranhos, ficam os últimos valores bons e o painel mostra a falha.
+
+## Testar
+
+```powershell
+npm run verificar
+npm run test:e2e
+```
+
+O primeiro confirma tipos, cálculos e conteúdo. O segundo abre o site no Edge e usa-o como uma pessoa.
+
+## Publicar mais tarde
+
+O projeto está preparado para um repositório público no GitHub com GitHub Pages, mas nada foi publicado. Quando quiseres: cria o repositório, envia o código para o ramo `main` e, em **Settings, Pages**, escolhe **GitHub Actions** como origem. A partir daí, a recolha dos dados corre uma vez por dia.

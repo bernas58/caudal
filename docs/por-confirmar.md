@@ -4,8 +4,11 @@ O que ainda não foi verificado na origem. Nada desta lista é usado nas aulas c
 
 | Assunto | Situação | Desde |
 |---|---|---|
-| Todos Contam e Portal do Cliente Bancário (Banco de Portugal) | Os dois sites mostram uma verificação anti-robô e recusam a leitura automática (erro 403). A aula 1.4 usa só fontes que foram abertas e lidas. | 24/12/2026 |
-| Licença da série de inflação do Banco Mundial | A origem indicada é a base do FMI. Falta ler as condições desta série. | 24/12/2026 |
+| Todos Contam, Portal do Cliente Bancário e páginas do Banco de Portugal | Recusam a leitura automática (erro 403). As aulas não os citam. | 24/12/2026 |
+| INE | O site não respondeu. As aulas usam o BCE, o Eurostat e a OpenStax para explicar a inflação. | 24/12/2026 |
+| Página do Banco Mundial ligada no painel | A página recusou a leitura automática. Os dados e a licença (CC BY 4.0) foram confirmados na API oficial do Banco Mundial. | 24/12/2026 |
+| Recolha diária no GitHub | Os ficheiros estão escritos e a recolha foi testada neste computador. No GitHub só corre depois de o projeto ser publicado. | 24/12/2026 |
+| Safari, Firefox e telemóvel verdadeiro | O site foi testado no Edge, em ecrã de portátil e num ecrã simulado de telemóvel. | 24/12/2026 |
 | Limites de pedidos do BCE e do Banco Mundial | Não encontrei um número publicado. | 24/12/2026 |
 | Commits automáticos e a regra dos 60 dias do GitHub | Não confirmei se contam como atividade. | 24/12/2026 |
 | Nome "Caudal" | Não verifiquei se há marcas registadas com este nome. | 24/12/2026 |

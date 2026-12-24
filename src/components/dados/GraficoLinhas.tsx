@@ -19,7 +19,7 @@ export default function GraficoLinhas({ titulo, unidade, etiquetas, series, escr
   const x = (i: number) => M.e + (ultimo ? i / ultimo : 0) * (L - M.e - M.d);
   const y = (v: number) => A - M.b - ((v - ys[0]!) / (ys.at(-1)! - ys[0]!)) * (A - M.t - M.b);
   const caminho = (vs: (number | null)[]) => vs.map((v, i) => (v === null ? '' : `${i && vs[i - 1] !== null ? 'L' : 'M'}${x(i).toFixed(1)} ${y(v).toFixed(1)}`)).join('');
-  const partes = [4, 5, 3, 2].find((k) => ultimo % k === 0) ?? 4; // para as etiquetas ficarem a distâncias iguais
+  const partes = (etiquetas[0]!.length > 6 ? [2, 3] : [4, 5, 3, 2]).find((k) => ultimo % k === 0) ?? 2; // para as etiquetas ficarem a distâncias iguais
   const xs = [...new Set(Array.from({ length: partes + 1 }, (_, k) => Math.round((k * ultimo) / partes)))];
   const ler = (v: number | null | undefined) => (v === null || v === undefined ? 'sem dados' : escrever(v));
   const apontar = (e: PointerEvent<SVGSVGElement>) => {

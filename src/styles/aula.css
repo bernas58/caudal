@@ -44,6 +44,7 @@ aula-baralho.ativo { display: flex; flex-direction: column; height: calc(100dvh 
 .cartao th { text-align: start; font-weight: 650; color: var(--texto-suave); }
 .cartao th, .cartao td { padding: .5rem .5rem .5rem 0; border-bottom: 1px solid var(--linha); }
 .cartao th:last-child, .cartao td:last-child { text-align: end; padding-inline-end: 0; }
+.cartao .numerica :is(th, td):not(:first-child) { text-align: end; }
 @media (max-width: 480px) { .cartao table { font-size: .92rem; } }
 
 .aprofundar { margin-top: 1.25rem; border-inline-start: 6px solid var(--cor); padding-inline-start: 1rem; }

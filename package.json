@@ -8,6 +8,7 @@
     "validar": "tsx scripts/validar-conteudo.ts",
     "build": "npm run validar && astro build",
     "preview": "astro preview",
+    "recolher": "node scripts/recolha/index.mjs",
     "test": "vitest run",
     "test:e2e": "playwright test",
     "tipos": "astro check",

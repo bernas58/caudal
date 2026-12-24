@@ -2,15 +2,15 @@
  "fontes": [
   {
    "id": "eurostat",
-   "ultimaTentativa": "2026-12-24T03:02:57.872Z",
-   "ultimoSucesso": "2026-12-24T03:02:57.872Z",
+   "ultimaTentativa": "2026-12-24T03:22:55.459Z",
+   "ultimoSucesso": "2026-12-24T03:22:55.459Z",
    "atualizadoPelaFonte": "2026-12-17",
    "erro": null
   },
   {
    "id": "banco-mundial",
-   "ultimaTentativa": "2026-12-24T03:02:57.872Z",
-   "ultimoSucesso": "2026-12-24T03:02:57.872Z",
+   "ultimaTentativa": "2026-12-24T03:22:55.459Z",
+   "ultimoSucesso": "2026-12-24T03:22:55.459Z",
    "atualizadoPelaFonte": "2026-12-16",
    "erro": null
   }

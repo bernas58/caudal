@@ -90,7 +90,7 @@ function Propostas() {
   const A = { montante: 10000, tan: 0.07, meses, custosIniciais: 200, custoMensal: 2 }, B = { montante: 10000, tan: 0.079, meses, custosIniciais: 0, custoMensal: 0 };
   const [ta, tb] = [taeg(A)!, taeg(B)!];
   return <><Reguas de={[{ nome: 'Prazo', valor: meses, mudar: setMeses, min: 12, max: 120, passo: 12, escrever: (v) => `${v} meses` }]} />
-    <table><thead><tr><th></th><th>Proposta A</th><th>Proposta B</th></tr></thead><tbody>
+    <table className="numerica"><thead><tr><th></th><th>Proposta A</th><th>Proposta B</th></tr></thead><tbody>
       <tr><td>TAN</td><td>7,0%</td><td>7,9%</td></tr><tr><td>Custos</td><td>200 € e 2 € por mês</td><td>nenhuns</td></tr>
       <tr><td>TAEG</td><td>{percentagem(ta)}</td><td>{percentagem(tb)}</td></tr><tr><td>MTIC</td><td>{euros(mtic(A))}</td><td>{euros(mtic(B))}</td></tr></tbody></table>
     <Leitura>A mais barata é a <strong>proposta {ta < tb ? 'A' : 'B'}</strong>{ta < tb ? ', porque os custos iniciais se diluem no prazo longo.' : ', apesar de ter a TAN mais alta.'}</Leitura></>;
