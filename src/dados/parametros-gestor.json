@@ -1,9 +1,94 @@
 {
-  "mesesBase": { "valor": 3, "descricao": "Meses de despesas essenciais de que parte a sugestão do fundo", "fonte": null },
-  "minimoMeses": { "valor": 3, "descricao": "Meses completos de movimentos precisos para calcular médias", "fonte": null },
-  "diasSaldo": { "valor": 45, "descricao": "Dias até um saldo ou uma dívida ficar desatualizado", "fonte": null },
-  "mesesRespostas": { "valor": 12, "descricao": "Meses até as respostas do questionário ficarem desatualizadas", "fonte": null },
-  "margemDivida": { "valor": 0.05, "descricao": "Diferença entre a taxa da dívida e a da poupança a partir da qual a dívida é cara", "fonte": null },
-  "quedaAcoes": { "valor": 0.55, "descricao": "Queda suposta das ações", "fonte": null },
-  "quedaObrigacoes": { "valor": 0.2, "descricao": "Queda suposta das obrigações", "fonte": null }
+  "mesesBase": {
+    "valor": 3,
+    "descricao": "Meses de despesas essenciais de que parte a sugestão do fundo",
+    "fonte": null
+  },
+  "minimoMeses": {
+    "valor": 3,
+    "descricao": "Meses completos de movimentos precisos para calcular médias",
+    "fonte": null
+  },
+  "diasSaldo": {
+    "valor": 45,
+    "descricao": "Dias até um saldo ou uma dívida ficar desatualizado",
+    "fonte": null
+  },
+  "mesesRespostas": {
+    "valor": 12,
+    "descricao": "Meses até as respostas do questionário ficarem desatualizadas",
+    "fonte": null
+  },
+  "margemDivida": {
+    "valor": 0.05,
+    "descricao": "Diferença entre a taxa da dívida e a da poupança a partir da qual a dívida é cara",
+    "fonte": null
+  },
+  "quedaAcoes": {
+    "valor": 0.58,
+    "descricao": "Queda suposta das ações",
+    "fonte": {
+      "nome": "MSCI, ficha do MSCI ACWI (USD)",
+      "url": "https://www.msci.com/documents/10199/255599/msci-acwi-net.pdf",
+      "seccao": "Index Risk and Return Characteristics, Maximum Drawdown: MSCI World, 57,82%, de 31/10/2007 a 9/3/2009, em dólares",
+      "verificadoEm": "2026-12-24"
+    }
+  },
+  "quedaObrigacoes": {
+    "valor": 0.2,
+    "descricao": "Queda suposta das obrigações",
+    "fonte": {
+      "nome": "FTSE Russell, Fixed Income Insight Report, janeiro de 2023",
+      "url": "https://www.lseg.com/content/dam/ftse-russell/en_us/documents/market-insights/fixed-income/fixed-income-insight-report-january-2023-eurozone.pdf",
+      "seccao": "Página 9: dívida pública a 7-10 anos em 2022, de -18,78% (França) a -19,91% (Itália). A mais de 20 anos, a queda passou de 36%",
+      "verificadoEm": "2026-12-24"
+    }
+  },
+  "tetosPrazo": {
+    "valor": [
+      [
+        0,
+        0
+      ],
+      [
+        3,
+        0.2
+      ],
+      [
+        5,
+        0.5
+      ],
+      [
+        10,
+        0.8
+      ]
+    ],
+    "descricao": "Máximo em ações a partir de cada número de anos",
+    "fonte": null
+  },
+  "tetoIncerto": {
+    "valor": 0.4,
+    "descricao": "Máximo em ações com rendimento incerto",
+    "fonte": null
+  },
+  "tetoConhecimentos": {
+    "valor": 0.2,
+    "descricao": "Máximo em ações com menos de 4 respostas certas em 5",
+    "fonte": null
+  },
+  "minimoCertas": {
+    "valor": 4,
+    "descricao": "Respostas certas para não haver esse máximo",
+    "fonte": null
+  },
+  "perdaVendiaTudo": {
+    "valor": 0.1,
+    "descricao": "Perda máxima de quem vendia tudo numa queda",
+    "fonte": null
+  },
+  "perdaVendiaParte": {
+    "valor": 0.2,
+    "descricao": "Perda máxima de quem vendia uma parte numa queda",
+    "fonte": null
+  }
 }

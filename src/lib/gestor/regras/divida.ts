@@ -59,7 +59,7 @@ export function dividaCara(g: Gestor, s: Situacao, reserva: Resultado, hoje: Dia
   if (poupa !== null && c.comissaoMaxima >= poupa) return semRecomendar({ ...base, dadosDe, contas, estado: 'nao-se-aplica', porque: `A comissão por pagar antes pode ir até ${dinheiro(c.comissaoMaxima * 100)} e a poupança em juros é de ${dinheiro(poupa * 100)}. Não compensa.` });
   const semComissao = caras.filter((d) => d.comissao === null);
   return semRecomendar({
-    ...base, dadosDe, contas, estado: 'recomenda', titulo: `Pagar mais a ${[...caras].sort((a, b) => b.tan - a.tan)[0]!.nome}`,
+    ...base, dadosDe, contas, estado: 'recomenda', titulo: `Pagar mais da dívida: ${[...caras].sort((a, b) => b.tan - a.tan)[0]!.nome}`,
     porque: poupa === null ? (c.proposta ? `Só com a prestação, a dívida nunca acaba. A pagar mais, acaba em ${tempo(c.proposta.meses)}.` : 'Nem a pagar mais a dívida acaba. Vale a pena falar com o banco.') : `Poupas cerca de ${dinheiro(poupa * 100)} em juros${c.comissaoMaxima ? `, menos uma comissão que pode ir até ${dinheiro(c.comissaoMaxima * 100)}` : ''}.`,
     riscos: [
       'O dinheiro pago deixa de estar disponível. Por isso a reserva de 1 mês fica de fora.', 'As contas supõem taxas iguais até ao fim e nenhuma compra nova a crédito.',

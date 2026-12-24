@@ -32,7 +32,10 @@ export const gestorSchema = z.object({
   objetivos: z.array(objetivoSchema), dividas: z.array(dividaSchema),
   importacoes: z.array(z.object({ id: z.string(), dia, nome: texto, linhas: z.number().int() })),
   formatosCsv: z.array(formatoSchema), regrasCategoria: z.array(z.object({ contem: texto, categoria: z.string() })),
-  respostas: respostasSchema.nullable(), planos: z.array(planoSchema),
+  respostas: respostasSchema.nullable(),
+  /** Questionário a meio, para poder parar e continuar. */
+  rascunho: z.record(z.string(), z.union([z.string(), z.number(), z.boolean()])).nullable().default(null),
+  planos: z.array(planoSchema),
   definicoes: z.object({
     mesesFundo: z.number().int().min(1).max(24).nullable(),
     /** Valores escritos à mão, por mês. `sobra` é o que fica depois de todas as despesas e prestações. */
@@ -61,6 +64,6 @@ const receitas: [string, string][] = [['salario', 'Salário'], ['bolsa', 'Bolsa'
 export const gestorVazio = (): Gestor => ({
   versao: 1,
   categorias: [...despesas.map(([id, nome, essencial]) => ({ id, nome, tipo: 'despesa' as const, essencial })), ...receitas.map(([id, nome]) => ({ id, nome, tipo: 'receita' as const, essencial: false }))],
-  movimentos: [], saldos: [], objetivos: [], dividas: [], importacoes: [], formatosCsv: [], regrasCategoria: [], respostas: null, planos: [],
+  movimentos: [], saldos: [], objetivos: [], dividas: [], importacoes: [], formatosCsv: [], regrasCategoria: [], respostas: null, rascunho: null, planos: [],
   definicoes: { mesesFundo: null, manuais: null, margemDivida: parametros.margemDivida.valor, quedas: { acoes: parametros.quedaAcoes.valor, obrigacoes: parametros.quedaObrigacoes.valor }, ultimaCopia: null },
 });

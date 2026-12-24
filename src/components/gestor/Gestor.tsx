@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState, type KeyboardEvent } from 're
 import { cofre, Fornecedor, useEstado, useGestor, type Separador } from './contexto';
 import Copias, { exportarCofre, LembrarCopia } from './Copias';
 import Entrada from './Entrada';
+import Plano from './Plano';
 import Poupancas from './Poupancas';
 import Situacao from './Situacao';
 
@@ -55,7 +56,7 @@ function Aberto({ fechar, aoFechar, aulas }: { aulas: Record<string, string>; fe
     <div role="tablist" aria-label="Gestor" className="abas" onKeyDown={teclas}>{SEPARADORES.map(([s, nome]) => <button key={s} role="tab" id={`aba-${s}`} aria-selected={aba === s} aria-controls={`painel-${s}`} tabIndex={aba === s ? 0 : -1} onClick={() => setAba(s)}>{nome}</button>)}</div>
     <Avisos quase={quase} />
     {SEPARADORES.map(([s]) => <div key={s} role="tabpanel" id={`painel-${s}`} aria-labelledby={`aba-${s}`} hidden={aba !== s}>
-      {aba === s && (s === 'situacao' ? <><LembrarCopia /><Situacao /><Copias /></> : s === 'poupancas' ? <Poupancas /> : <p>Primeiro regista as tuas poupanças.</p>)}
+      {aba === s && (s === 'situacao' ? <><LembrarCopia /><Situacao /><Copias /></> : s === 'poupancas' ? <Poupancas /> : <Plano />)}
     </div>)}
   </Fornecedor>;
 }

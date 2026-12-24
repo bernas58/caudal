@@ -7,13 +7,13 @@ export const dizerErro = (e: unknown) => e instanceof ErroCofre
   : 'O navegador não conseguiu guardar. Pode faltar espaço, ou estares numa janela privada.';
 export const MINIMO = 12;
 
-export function CampoPalavra({ rotulo, valor, mudar, nova, erro }: { rotulo: string; valor: string; mudar: (v: string) => void; nova?: boolean; erro?: string }) {
+export function CampoPalavra({ rotulo, valor, mudar, nova, ajuda, erro }: { rotulo: string; valor: string; mudar: (v: string) => void; nova?: boolean; ajuda?: string; erro?: string }) {
   const id = useId(), [ver, setVer] = useState(false);
   return <div className="campo">
     <label htmlFor={id}>{rotulo}</label>
     <div className="com-botao"><input id={id} className="entrada" type={ver ? 'text' : 'password'} autoComplete={nova ? 'new-password' : 'current-password'} value={valor} onChange={(e) => mudar(e.target.value)} aria-invalid={!!erro} aria-describedby={`${id}e`} />
       <button type="button" className="ligacao" aria-pressed={ver} onClick={() => setVer(!ver)}>{ver ? 'Esconder' : 'Mostrar'}</button></div>
-    <p id={`${id}e`} className={erro ? 'erro' : 'ajuda'}>{erro || (nova ? 'Várias palavras seguidas são fáceis de lembrar e difíceis de adivinhar.' : '')}</p>
+    <p id={`${id}e`} className={erro ? 'erro' : 'ajuda'}>{erro || ajuda}</p>
   </div>;
 }
 
@@ -73,7 +73,7 @@ export default function Entrada({ motivo }: { motivo: string }) {
       </ul>
     </>}
     <form className="cartao-cofre" onSubmit={existe ? abrir : criar} noValidate><NomeDoCofre />
-      <CampoPalavra rotulo="Palavra-passe" valor={palavra} mudar={setPalavra} nova={!existe} erro={erros.palavra} />
+      <CampoPalavra rotulo="Palavra-passe" valor={palavra} mudar={setPalavra} nova={!existe} ajuda={existe ? undefined : `Pelo menos ${MINIMO} caracteres. Várias palavras seguidas são fáceis de lembrar e difíceis de adivinhar.`} erro={erros.palavra} />
       {!existe && <>
         <CampoPalavra rotulo="Repete a palavra-passe" valor={repetida} mudar={setRepetida} nova erro={erros.repetida} />
         <label className="confirmar"><input type="checkbox" checked={percebi} onChange={(e) => setPercebi(e.target.checked)} aria-describedby="percebi-e" /><span>Percebi que, se me esquecer da palavra-passe, ninguém a consegue recuperar, nem aos dados.</span></label>

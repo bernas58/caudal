@@ -94,12 +94,12 @@ Limites: 5 MB e 20 000 linhas. Ficheiros Excel têm de ser gravados antes como C
 1. **Teto de ações pelo prazo:** menos de 3 anos, 0%; de 3 a menos de 5, 20%; de 5 a menos de 10, 50%; 10 ou mais, 80%.
 2. **Outros tetos:** rendimento incerto, 40%; menos de 4 respostas certas, 20%. Vale o mais baixo.
 3. **O resto:** com menos de 3 anos, tudo em depósitos; com 3 ou mais, metade em obrigações e metade em depósitos.
-4. **Teste da perda:** supõe que as ações caem 55% e as obrigações 20% ao mesmo tempo. Se isso passar da perda que suportas, ações e obrigações descem na mesma proporção até caber, e a diferença vai para depósitos.
+4. **Teste da perda:** supõe que as ações caem 58% e as obrigações 20% ao mesmo tempo. Se isso passar da perda que suportas, ações e obrigações descem na mesma proporção até caber, e a diferença vai para depósitos.
 5. **Arredondamento:** ações e obrigações para baixo, a múltiplos de 5%.
 
-*Exemplo:* 12 anos, rendimento estável, 5 respostas certas, perda máxima de 20%. Começa em 80/10/10. A queda suposta é 0,80 × 55% + 0,10 × 20% = 46%. Reduz por 20/46: 34,8% e 4,3%. Arredondado, fica **30% ações, 0% obrigações, 70% depósitos**, com queda suposta de 16,5%.
+*Exemplo:* 12 anos, rendimento estável, 5 respostas certas, perda máxima de 20%. Começa em 80/10/10. A queda suposta é 0,80 × 58% + 0,10 × 20% = 48,4%. Reduz por 20/48,4: 33,1% e 4,1%. Arredondado, fica **30% ações, 0% obrigações, 70% depósitos**, com queda suposta de 17,4%.
 
-O plano diz sempre qual foi o limite que mandou. Os tetos são convenções minhas: não conheço uma tabela oficial. As quedas supostas também estão por confirmar (secção 9). Tudo fica num único ficheiro de parâmetros, visível no plano, e as quedas podem ser alteradas por ti. Uma queda real pode ser pior do que a suposta.
+O plano diz sempre qual foi o limite que mandou. Os tetos são convenções minhas: não conheço uma tabela oficial. As quedas supostas têm fonte (secção 9). Tudo fica num único ficheiro de parâmetros, visível no plano, e as quedas podem ser alteradas por ti. Uma queda real pode ser pior do que a suposta.
 
 **O documento.** Situação, prioridades por ordem, objetivos, alocação e porquê, hipóteses, o que me faria mudar o plano e data de revisão, 12 meses depois.
 - Nasce como rascunho. Podes mudar as percentagens; se passares o limite calculado, avisa e pede o motivo por escrito.
@@ -148,7 +148,7 @@ Cada regra é uma função separada, sem acesso ao ecrã nem à rede, que devolv
 
 ## 9. Por confirmar antes de construir o plano
 
-- **Quedas supostas (55% e 20%).** Uma pesquisa indica 55,43% para o índice MSCI World com cobertura para euros, entre 2007 e 2009, e cerca de 21% para obrigações públicas da zona euro, num site de terceiros. Não consegui abrir os documentos originais. Se não os confirmar, o site apresenta os números como hipótese sem fonte.
+- **Quedas supostas (58% e 20%), confirmadas a 24/12/2026.** Ações: [ficha da MSCI](https://www.msci.com/documents/10199/255599/msci-acwi-net.pdf), MSCI World em dólares, 57,82% entre 31/10/2007 e 9/3/2009. Obrigações: [FTSE Russell, página 9](https://www.lseg.com/content/dam/ftse-russell/en_us/documents/market-insights/fixed-income/fixed-income-insight-report-january-2023-eurozone.pdf), dívida pública a 7-10 anos da Alemanha, Itália, Espanha e França, entre 18,78% e 19,91% em 2022. O desenho aprovado dizia 55% nas ações; subi para 58% para não ficar abaixo do que já aconteceu.
 - **Tetos por prazo, meses do fundo, margem de 5 pontos e prazo de 45 dias.** São escolhas de desenho, não regras oficiais.
 - **O formato do CSV do teu banco.** Ajuda ter um exemplo com valores e descrições inventados. Não me envies um extrato verdadeiro.
 

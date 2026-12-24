@@ -40,7 +40,7 @@ export default function Copias() {
         : <FormularioCopia key={versao} botao="Ver o que traz" aoEnviar={async (t, palavra) => setVindo({ ...(await cofre!.examinar(t, palavra)), palavra })} />}
       {cofre!.podeDesfazer() && <button className="botao" onClick={async () => { try { await cofre!.desfazer(); dizer('Voltaste aos dados anteriores.'); } catch (x) { setErro(dizerErro(x)); } }}>Voltar aos dados anteriores</button>}</section>
     <section><h3>Mudar a palavra-passe</h3>
-      <form onSubmit={trocar}><NomeDoCofre /><CampoPalavra rotulo="Palavra-passe atual" valor={atual} mudar={setAtual} /><CampoPalavra rotulo="Nova palavra-passe" valor={nova} mudar={setNova} nova />
+      <form onSubmit={trocar}><NomeDoCofre /><CampoPalavra rotulo="Palavra-passe atual" valor={atual} mudar={setAtual} /><CampoPalavra rotulo="Nova palavra-passe" valor={nova} mudar={setNova} nova ajuda={`Pelo menos ${MINIMO} caracteres.`} />
         <button className="botao">Mudar palavra-passe</button></form></section>
     {erro && <p role="alert" className="erro">{erro}</p>}
     <section><h3>Apagar</h3>

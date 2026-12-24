@@ -9,7 +9,7 @@ const dividas = [{ id: 'd', nome: 'Cartão', saldo: 100000, dia: '2027-02-10', t
 
 test('a recomendação mostra regra, contas, riscos, alternativas, aula e data', async ({ page, context }, info) => {
   await page.clock.setFixedTime('2027-02-10T12:00:00'); await abrirCofre(page, { definicoes, saldos: saldos('2027-02-10'), dividas });
-  const d = page.getByRole('region', { name: 'Pagar mais a Cartão' }); await expect(d).toContainText('A seguir');
+  const d = page.getByRole('region', { name: 'Pagar mais da dívida: Cartão' }); await expect(d).toContainText('A seguir');
   await d.getByText('Ver a regra e as contas').click();
   await expect(d).toContainText('5 pontos ou mais'); await expect(d).toContainText('3 anos e 9 meses, 331,36 € de juros');
   for (const t of ['Riscos', 'Alternativas']) await expect(d.getByRole('heading', { name: t })).toBeVisible();
