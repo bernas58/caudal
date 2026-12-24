@@ -50,6 +50,7 @@ const aqui = Astro.url.pathname.replace(/\/?$/, '/');
         rotular();
       });
       sistema.addEventListener('change', rotular);
+      document.addEventListener('tema-mudou', rotular);
       rotular();
       botao.hidden = false;
     </script>

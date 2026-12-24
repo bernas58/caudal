@@ -42,3 +42,17 @@ button, input, select { font: inherit; color: inherit; }
 .tubo { height: 12px; border-radius: 6px; background: var(--conduta-vazia); overflow: hidden; margin: .5rem 0 .3rem; }
 .tubo span { display: block; height: 100%; border-radius: 6px; background: var(--cor); transition: width .4s ease-out; }
 @media (max-width: 759px) { .hoje { grid-template-columns: 1fr 1fr; margin-top: 1.5rem; } .hoje .botao { grid-column: 1 / -1; } }
+
+.definicoes section { margin-top: 2.2rem; }
+.definicoes h2 { margin-bottom: .8rem; }
+.par { display: flex; align-items: center; gap: 1rem; min-height: 48px; }
+select, .entrada { min-height: 48px; border: 2px solid var(--texto); border-radius: 14px; background: var(--superficie); padding: 0 .9rem; }
+option { background: var(--superficie); color: var(--texto); }
+input[type='radio'], input[type='checkbox'] { width: 1.25rem; height: 1.25rem; accent-color: var(--texto); vertical-align: -.2em; margin: 0 .5rem 0 0; }
+.temas { border: 0; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 0 1.6rem; }
+.temas legend { padding: 0; }
+.temas label { display: inline-flex; align-items: center; min-height: 44px; }
+.ficheiro { position: relative; }
+.ficheiro input { position: absolute; inset: 0; opacity: 0; width: 100%; cursor: pointer; }
+.ficheiro:focus-within { outline: 3px solid var(--foco); outline-offset: 3px; }
+.previa { margin: 1.2rem 0; padding: 1.2rem; border-radius: 22px; background: var(--superficie); }
