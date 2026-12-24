@@ -1,0 +1,9 @@
+{
+  "mesesBase": { "valor": 3, "descricao": "Meses de despesas essenciais de que parte a sugestão do fundo", "fonte": null },
+  "minimoMeses": { "valor": 3, "descricao": "Meses completos de movimentos precisos para calcular médias", "fonte": null },
+  "diasSaldo": { "valor": 45, "descricao": "Dias até um saldo ou uma dívida ficar desatualizado", "fonte": null },
+  "mesesRespostas": { "valor": 12, "descricao": "Meses até as respostas do questionário ficarem desatualizadas", "fonte": null },
+  "margemDivida": { "valor": 0.05, "descricao": "Diferença entre a taxa da dívida e a da poupança a partir da qual a dívida é cara", "fonte": null },
+  "quedaAcoes": { "valor": 0.55, "descricao": "Queda suposta das ações", "fonte": null },
+  "quedaObrigacoes": { "valor": 0.2, "descricao": "Queda suposta das obrigações", "fonte": null }
+}

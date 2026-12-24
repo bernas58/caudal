@@ -6,3 +6,6 @@ playwright-report/
 .superpowers/
 *.log
 amostras/
+*.csv
+!tests/fixtures/csv/*.csv
+caudal-gestor-*.json
