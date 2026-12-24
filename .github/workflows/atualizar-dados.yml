@@ -1,0 +1,41 @@
+name: Atualizar os dados
+on:
+  schedule:
+    - cron: '17 6 * * *' # 06:17 UTC, fora da hora certa, quando o GitHub tem mais atrasos
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: atualizar-dados
+  cancel-in-progress: false
+jobs:
+  recolher:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: node scripts/recolha/index.mjs
+      - run: npm test
+      - name: Guardar os dados novos
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add src/dados/inflacao.json
+          git diff --cached --quiet || git commit -m 'Atualizar dados da inflação'
+          git push
+  publicar:
+    needs: recolher
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/publicar.yml

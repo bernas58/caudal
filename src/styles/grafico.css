@@ -38,3 +38,7 @@
 .resultado.principal { grid-column: 1 / -1; }
 .resultado.principal dd { font: 700 clamp(2rem, 7vw, 3rem) / 1.1 var(--titulo); }
 .efeito { margin: 1.4rem 0 0; padding: 1rem 1.2rem; border-radius: 18px; background: var(--superficie); }
+.filtros { display: flex; flex-wrap: wrap; gap: .8rem 1.6rem; margin: 1.5rem 0 0; }
+.filtros label { display: inline-flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
+.destaque { font-size: 1.25rem; max-width: 40rem; }
+.coluna section + section { margin-top: 3rem; }
