@@ -72,6 +72,6 @@ npm run test:e2e
 
 O primeiro confirma tipos, cálculos e conteúdo. O segundo abre o site no Edge e usa-o como uma pessoa.
 
-## Publicar mais tarde
+## Publicação
 
-O projeto está preparado para um repositório público no GitHub com GitHub Pages, mas nada foi publicado. Quando quiseres: cria o repositório, envia o código para o ramo `main` e, em **Settings, Pages**, escolhe **GitHub Actions** como origem. A partir daí, a recolha dos dados corre uma vez por dia.
+O site está em <https://bernas58.github.io/caudal/>. Cada envio para o ramo `main` publica uma versão nova. A recolha dos dados corre uma vez por dia no GitHub Actions e só trata dados públicos.

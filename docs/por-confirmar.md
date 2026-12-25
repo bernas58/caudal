@@ -7,7 +7,6 @@ O que ainda não foi verificado na origem. Nada desta lista é usado nas aulas c
 | Todos Contam, Portal do Cliente Bancário e páginas do Banco de Portugal | Recusam a leitura automática (erro 403). As aulas não os citam. | 24/12/2026 |
 | INE | O site não respondeu. As aulas usam o BCE, o Eurostat e a OpenStax para explicar a inflação. | 24/12/2026 |
 | Página do Banco Mundial ligada no painel | A página recusou a leitura automática. Os dados e a licença (CC BY 4.0) foram confirmados na API oficial do Banco Mundial. | 24/12/2026 |
-| Recolha diária no GitHub | Os ficheiros estão escritos e a recolha foi testada neste computador. No GitHub só corre depois de o projeto ser publicado. | 24/12/2026 |
 | Safari, Firefox e telemóvel verdadeiro | O site foi testado no Edge, em ecrã de portátil e num ecrã simulado de telemóvel. | 24/12/2026 |
 | Limites de pedidos do BCE e do Banco Mundial | Não encontrei um número publicado. | 24/12/2026 |
 | Commits automáticos e a regra dos 60 dias do GitHub | Não confirmei se contam como atividade. | 24/12/2026 |
@@ -28,7 +27,7 @@ O que ainda não foi verificado na origem. Nada desta lista é usado nas aulas c
 
 ## Instalar no telemóvel
 
-Testado no Edge, incluindo sem internet. Falta experimentar a instalação num Android e num iPhone verdadeiros, o que só é possível depois de publicar. Também não confirmei se um cofre criado no Safari passa para a app instalada no iPhone.
+Testado no Edge, incluindo sem internet. Falta experimentar a instalação num Android e num iPhone verdadeiros, agora possível em https://bernas58.github.io/caudal/. Também não confirmei se um cofre criado no Safari passa para a app instalada no iPhone.
 
 ## Ações e criptomoedas
 
