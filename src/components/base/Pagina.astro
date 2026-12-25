@@ -19,6 +19,10 @@ const aqui = Astro.url.pathname.replace(/\/?$/, '/');
     {politica && <meta http-equiv="Content-Security-Policy" content={politica} />}
     <meta name="description" content={descricao} />
     <link rel="icon" href={`${rota('/')}favicon.svg`} type="image/svg+xml" />
+    <link rel="manifest" href={`${rota('/')}manifest.webmanifest`} />
+    <link rel="apple-touch-icon" href={`${rota('/')}icones/apple-touch-icon.png`} />
+    <meta name="theme-color" content="#e4edf0" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b242e" media="(prefers-color-scheme: dark)" />
     <title>{titulo === 'Caudal' ? titulo : `${titulo} | Caudal`}</title>
     <script is:inline>
       // Antes da primeira pintura, para o tema não piscar.
@@ -41,6 +45,9 @@ const aqui = Astro.url.pathname.replace(/\/?$/, '/');
     <Aviso client:idle />
     <main id="conteudo" tabindex="-1"><slot /></main>
     <script>
+      import { rota } from '../../lib/rotas';
+      // No servidor de desenvolvimento não se guarda nada, para as alterações aparecerem logo.
+      if (import.meta.env.PROD && 'serviceWorker' in navigator) void navigator.serviceWorker.register(`${rota('/')}sw.js`).catch(() => {});
       const botao = document.querySelector<HTMLButtonElement>('#tema')!;
       const raiz = document.documentElement;
       const sistema = matchMedia('(prefers-color-scheme: dark)');

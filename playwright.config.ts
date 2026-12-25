@@ -6,7 +6,7 @@ export default defineConfig({
   workers: 6,
   timeout: 15000,
   reporter: 'line',
-  use: { baseURL: 'http://localhost:4329', channel: process.env.CI ? undefined : 'msedge', locale: 'pt-PT', timezoneId: 'Europe/Lisbon' },
+  use: { baseURL: 'http://localhost:4329', channel: process.env.CI ? undefined : 'msedge', serviceWorkers: 'block', locale: 'pt-PT', timezoneId: 'Europe/Lisbon' },
   projects: [
     { name: 'portatil', use: { viewport: { width: 1280, height: 800 } } },
     { name: 'telemovel', use: { viewport: { width: 375, height: 812 }, hasTouch: true } },

@@ -25,6 +25,10 @@ npm run dev -- --host
 
 O terminal mostra um endereço em `Network`. Abre-o no telemóvel. Se o Windows perguntar, permite o acesso só em redes privadas. O progresso do telemóvel é separado do do portátil.
 
+## Usar como app
+
+Depois de publicado num endereço HTTPS, o Caudal instala-se no ecrã principal: em **Definições, Usar como app** estão os passos para Android e iPhone. Depois da primeira visita abre também sem internet, com os últimos dados recolhidos. O build escreve o `sw.js`, que guarda só ficheiros públicos do site. Em `npm run dev` isso está desligado.
+
 ## Gerir as tuas contas
 
 Em **Gerir** registas movimentos, saldos, objetivos e dívidas, vês o que resolver primeiro e escreves o teu plano.

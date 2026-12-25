@@ -49,7 +49,7 @@ test('fecha ao fim de 10 minutos sem uso e avisa um minuto antes', async ({ page
 test('nada legível fica no aparelho e nada sai para fora', async ({ page }) => {
   const fora: string[] = [], consola: string[] = [];
   page.on('request', (r) => { if (!/^(http:\/\/localhost:4329\/|blob:|data:)/.test(r.url())) fora.push(r.url()); });
-  page.on('console', (m) => consola.push(m.text()));
+  page.on('console', (m) => { if (m.text() !== 'Service Worker registration blocked by Playwright') consola.push(m.text()); }); // essa mensagem é da ferramenta de testes
   await abrirCofre(page, { objetivos: [{ id: 'o1', nome: 'Viagem Secreta', valor: 100000, ate: null, reforco: 0, taxa: 0 }] });
   const guardado = await page.evaluate(async () => {
     const bd = await new Promise<IDBDatabase>((c) => { const p = indexedDB.open('caudal-gestor'); p.onsuccess = () => c(p.result); });

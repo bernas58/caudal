@@ -26,6 +26,10 @@ O que ainda não foi verificado na origem. Nada desta lista é usado nas aulas c
 | Taxas máximas oficiais do crédito (TAEG) | A página do Banco de Portugal não abriu. O gestor não as usa. |
 | Cifra | Usa as funções do navegador e os valores da OWASP, mas não foi auditada por um especialista em segurança. |
 
+## Instalar no telemóvel
+
+Testado no Edge, incluindo sem internet. Falta experimentar a instalação num Android e num iPhone verdadeiros, o que só é possível depois de publicar. Também não confirmei se um cofre criado no Safari passa para a app instalada no iPhone.
+
 ## Ações e criptomoedas
 
 | Assunto | Situação |

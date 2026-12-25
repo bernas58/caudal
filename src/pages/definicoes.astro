@@ -1,5 +1,9 @@
 ---
 import Pagina from '../components/base/Pagina.astro';
+import Instalar from '../components/jogo/Instalar';
 import Definicoes from '../components/jogo/Definicoes';
 ---
-<Pagina titulo="Definições"><div class="coluna definicoes"><Definicoes client:only="react" /><noscript>Esta página precisa de JavaScript.</noscript></div></Pagina>
+<Pagina titulo="Definições"><script is:inline>
+  // Guarda o convite do navegador para o botão, em vez de o deixar aparecer sozinho.
+  addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); window.conviteInstalar = e; dispatchEvent(new Event('convite-instalar')); });
+</script><div class="coluna definicoes"><Definicoes client:only="react" /><Instalar client:only="react" /><noscript>Esta página precisa de JavaScript.</noscript></div></Pagina>
