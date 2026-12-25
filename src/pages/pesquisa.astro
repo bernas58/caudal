@@ -11,6 +11,8 @@ const paginas: Entrada[] = [
   { id: 's-juros', tipo: 'Simulador', titulo: 'Juros compostos', texto: 'Quanto cresce uma poupança ao longo dos anos.', url: rota('/simular/juros') },
   { id: 's-credito', tipo: 'Simulador', titulo: 'Crédito', texto: 'Prestação, TAEG e custo total de um empréstimo.', url: rota('/simular/credito') },
   { id: 'd-inflacao', tipo: 'Dados', titulo: 'Inflação em Portugal e no mundo', texto: 'Valores mais recentes do Eurostat e do Banco Mundial.', url: rota('/dados') },
+  { id: 'd-acoes', tipo: 'Dados', titulo: 'Ações em Portugal e no mundo', texto: 'Índices da bolsa, mês a mês, com as maiores quedas.', url: rota('/dados/acoes') },
+  { id: 'd-cripto', tipo: 'Dados', titulo: 'Criptomoedas: Bitcoin e Ethereum', texto: 'Preço em euros, dia a dia, com as maiores quedas.', url: rota('/dados/cripto') },
 ];
 ---
 <Pagina titulo="Procurar"><div class="coluna"><Pesquisa client:only="react" entradas={[...aulas, ...termos, ...paginas]} glossario={rota('/glossario')} /></div></Pagina>

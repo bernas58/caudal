@@ -26,6 +26,15 @@ O que ainda não foi verificado na origem. Nada desta lista é usado nas aulas c
 | Taxas máximas oficiais do crédito (TAEG) | A página do Banco de Portugal não abriu. O gestor não as usa. |
 | Cifra | Usa as funções do navegador e os valores da OWASP, mas não foi auditada por um especialista em segurança. |
 
+## Ações e criptomoedas
+
+| Assunto | Situação |
+|---|---|
+| Direitos sobre os índices de ações | Os índices pertencem às bolsas ou à STOXX. A OCDE publica médias mensais e os seus metadados não indicam restrições, mas avisa que alguns dados podem ter outros donos. A Reserva Federal de St. Louis republica as mesmas séries como "citação obrigatória". Não pedi confirmação a ninguém. |
+| Composição atual do índice da Zona Euro | A OCDE identifica o EURO STOXX, mas a descrição dela só vai até 2007. |
+| Condições completas da Coin Metrics | A licença CC BY-NC 4.0 foi lida no repositório oficial. Não encontrei o limite de pedidos. |
+| Preço das criptomoedas | É um preço de referência da Coin Metrics. Pode ser diferente do de cada plataforma. |
+
 ## Comissão de reembolso antecipado em 2027
 
 A imprensa noticia que o Orçamento do Estado para 2027 acaba com a comissão nos créditos à habitação com taxa variável. A Presidência confirma a promulgação do Orçamento, mas não consegui abrir um texto oficial com esta norma. O site usa os máximos do artigo 23.º, n.º 5, do Decreto-Lei n.º 74-A/2017, lidos a 24/12/2026. **Verificar em janeiro de 2027**, quando a lei estiver no Diário da República.

@@ -4,13 +4,13 @@ const MUNDIAL = process.env.CAUDAL_MUNDIAL ?? 'https://api.worldbank.org/v2/coun
 const AREAS = { PRT: 'PT', EMU: 'EA', USA: 'US', CHN: 'CN', WLD: 'WLD' };
 
 const esperar = (ms) => new Promise((r) => setTimeout(r, ms));
-/** Pede JSON com limite de 20 s e 3 tentativas. */
-export async function obter(url, { pedir = fetch, esperas = [2000, 8000] } = {}) {
+/** Pede JSON, ou texto, com limite de tempo e 3 tentativas. A língua vai indicada porque a OCDE responde com erro ao valor que o Node envia sozinho. */
+export async function obter(url, { pedir = fetch, esperas = [2000, 8000], formato = 'json', limite = 20_000 } = {}) {
   for (let i = 0; ; i++) {
     try {
-      const r = await pedir(url, { signal: AbortSignal.timeout(20_000) });
+      const r = await pedir(url, { signal: AbortSignal.timeout(limite), headers: { 'accept-language': 'en' } });
       if (!r.ok) throw new Error(`resposta ${r.status}`);
-      return await r.json();
+      return await r[formato]();
     } catch (e) {
       if (i >= esperas.length) throw e;
       await esperar(esperas[i]);

@@ -1,33 +1,17 @@
-import { useEffect, useRef, useState } from 'react';
-import { hojeLocal, porExtenso, somarDias } from '../../lib/datas';
 import { numero } from '../../lib/numeros';
+import { useEscolha } from './escolha';
 import GraficoLinhas from './GraficoLinhas';
+import Origem, { type EstadoFonte } from './Origem';
+import { escreverPeriodo } from './periodo';
 
 type Serie = { id: string; area: string; pontos: { periodo: string; valor: number }[] };
-type EstadoFonte = { id: string; ultimaTentativa: string; ultimoSucesso: string | null; atualizadoPelaFonte: string | null; erro: string | null };
 export type Inflacao = { fontes: EstadoFonte[]; series: Serie[] };
 
 const AREAS: Record<string, string> = { PT: 'Portugal', EA: 'Zona Euro', US: 'Estados Unidos', CN: 'China', WLD: 'Mundo' };
-const MESES = ['jan.', 'fev.', 'mar.', 'abr.', 'mai.', 'jun.', 'jul.', 'ago.', 'set.', 'out.', 'nov.', 'dez.'];
-const escreverPeriodo = (p: string) => (p.length === 4 ? p : `${MESES[+p.slice(5) - 1]} ${p.slice(0, 4)}`);
-const DIAS_SEM_VERIFICAR = 3;
-
-function Origem({ fonte, nome, url, indicador, licenca, periodo }: { fonte: EstadoFonte; nome: string; url: string; indicador: string; licenca: string; periodo: string }) {
-  const [antiga, setAntiga] = useState(false);
-  const verificada = fonte.ultimoSucesso?.slice(0, 10);
-  useEffect(() => setAntiga(!verificada || somarDias(verificada, DIAS_SEM_VERIFICAR) < hojeLocal()), [verificada]);
-  return <>
-    {(fonte.erro || antiga) && <p className="aviso-valores" role="note"><strong>Estes dados podem estar desatualizados.</strong> {fonte.erro ? 'A última recolha falhou' : `Não há uma recolha com sucesso há mais de ${DIAS_SEM_VERIFICAR} dias`}, por isso mostramos os últimos valores bons{verificada ? `, recolhidos a ${porExtenso(verificada)}` : ''}.</p>}
-    <p className="ajuda">Fonte: <a href={url} rel="noopener">{nome}</a>, {indicador}. Período: {periodo}. Atualizado pela fonte a {fonte.atualizadoPelaFonte ? porExtenso(fonte.atualizadoPelaFonte) : 'data desconhecida'}, recolhido a {verificada ? porExtenso(verificada) : 'data desconhecida'}. {licenca}</p>
-  </>;
-}
 
 export default function Painel({ dados }: { dados: Inflacao }) {
-  const [anos, setAnos] = useState(10);
-  const [area, setArea] = useState('US');
-  const escolhaAnos = useRef<HTMLSelectElement>(null), escolhaArea = useRef<HTMLSelectElement>(null);
-  // Com a rede lenta, alguém pode escolher antes de o React ligar os controlos: aproveita essa escolha.
-  useEffect(() => { setAnos(+escolhaAnos.current!.value); setArea(escolhaArea.current!.value); }, []);
+  const [escolhaAnos, caixaAnos] = useEscolha('10'), [area, caixaArea] = useEscolha('US');
+  const anos = +escolhaAnos;
   const serie = (id: string) => dados.series.find((s) => s.id === id)!;
   const fonte = (id: string) => dados.fontes.find((f) => f.id === id)!;
   const juntar = (ids: string[], porAno: number) => {
@@ -42,8 +26,8 @@ export default function Painel({ dados }: { dados: Inflacao }) {
   return <>
     <p className="destaque">Em {escreverPeriodo(pt.periodo)}, os preços em Portugal estavam <strong>{numero(Math.abs(pt.valor), 1)}% {pt.valor < 0 ? 'mais baixos' : 'mais altos'}</strong> do que um ano antes. Na Zona Euro, a variação foi de {numero(ea.valor, 1)}%{ea.periodo === pt.periodo ? '' : ` em ${escreverPeriodo(ea.periodo)}`}.</p>
     <div className="filtros">
-      <label>Mostrar <select ref={escolhaAnos} value={anos} onChange={(e) => setAnos(+e.target.value)}><option value={5}>últimos 5 anos</option><option value={10}>últimos 10 anos</option><option value={0}>tudo</option></select></label>
-      <label>Comparar Portugal com <select ref={escolhaArea} value={area} onChange={(e) => setArea(e.target.value)}>{['US', 'CN', 'WLD', 'EA'].map((a) => <option key={a} value={a}>{AREAS[a]}</option>)}</select></label>
+      <label>Mostrar <select {...caixaAnos}><option value={5}>últimos 5 anos</option><option value={10}>últimos 10 anos</option><option value={0}>tudo</option></select></label>
+      <label>Comparar Portugal com <select {...caixaArea}>{['US', 'CN', 'WLD', 'EA'].map((a) => <option key={a} value={a}>{AREAS[a]}</option>)}</select></label>
     </div>
     <section>
       <GraficoLinhas titulo="Mês a mês: Portugal e Zona Euro" unidade="Variação dos preços face ao mesmo mês do ano anterior" nomePonto="Mês" etiquetas={mensal.periodos.map(escreverPeriodo)} escrever={escrever} eixo={eixo}

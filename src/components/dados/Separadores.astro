@@ -1,0 +1,6 @@
+---
+import { rota } from '../../lib/rotas';
+interface Props { aqui: string }
+const paginas = [['/dados', 'Inflação'], ['/dados/acoes', 'Ações'], ['/dados/cripto', 'Criptomoedas']] as const;
+---
+<nav class="separadores" aria-label="Dados">{paginas.map(([c, nome]) => <a href={rota(c)} aria-current={c === Astro.props.aqui ? 'page' : undefined}>{nome}</a>)}</nav>

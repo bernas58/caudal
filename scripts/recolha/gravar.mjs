@@ -8,7 +8,7 @@ export function atualizar(anterior, resultados, agora) {
   const revisoes = [...anterior.revisoes];
   const fontes = resultados.map((r) => {
     const antes = anterior.fontes.find((f) => f.id === r.id);
-    const erro = r.erro ?? (r.series.flatMap((s) => validar(s, guardadas.get(s.id))).join('; ') || null);
+    const erro = r.erro ?? (r.series.flatMap((s) => validar(s, guardadas.get(s.id), r.regras)).join('; ') || null);
     if (erro) return { id: r.id, ultimaTentativa: instante, ultimoSucesso: antes?.ultimoSucesso ?? null, atualizadoPelaFonte: antes?.atualizadoPelaFonte ?? null, erro };
     for (const s of r.series) {
       const velhos = new Map((guardadas.get(s.id)?.pontos ?? []).map((p) => [p.periodo, p.valor]));

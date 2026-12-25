@@ -49,11 +49,13 @@ Taxas, impostos e limites estão todos em `src/dados/valores-legais.json`. Abre 
 
 O que falta confirmar está em `docs/por-confirmar.md`.
 
-## Atualizar os dados da inflação
+## Atualizar os dados da inflação, das ações e das criptomoedas
 
 ```powershell
 npm run recolher
 ```
+
+Demora até uns minutos, porque o Banco Central Europeu às vezes responde devagar. As fontes são o Eurostat, o Banco Mundial, a OCDE, a Coin Metrics e o Banco Central Europeu. Nenhuma pede chave. Os dados da Coin Metrics têm a licença CC BY-NC 4.0: não podem ser usados com fins comerciais.
 
 Se uma fonte falhar ou mandar valores estranhos, ficam os últimos valores bons e o painel mostra a falha.
 

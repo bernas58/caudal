@@ -1,0 +1,18 @@
+---
+import Pagina from '../../components/base/Pagina.astro';
+import Cripto from '../../components/dados/Cripto';
+import Separadores from '../../components/dados/Separadores.astro';
+import cripto from '../../dados/cripto.json';
+import { continua } from '../../lib/mercado';
+import '../../styles/grafico.css';
+const [btc, eth] = ['btc', 'eth'].map((a) => continua(cripto.series.find((s) => s.id === `cripto-${a}`)!.pontos));
+if (btc!.inicio !== eth!.inicio || btc!.valores.length !== eth!.valores.length) throw new Error('As séries de criptomoedas não cobrem os mesmos dias.');
+---
+<Pagina titulo="Criptomoedas" descricao="Preço da Bitcoin e da Ethereum em euros, com as maiores quedas.">
+  <div class="coluna larga" style="--cor: var(--cor-modulo-1)">
+    <Separadores aqui="/dados/cripto" />
+    <h1>Criptomoedas</h1>
+    <p>O preço da Bitcoin e da Ethereum em euros, com as maiores quedas à vista. É informação, não um conselho para comprar ou vender.</p>
+    <Cripto client:load dados={JSON.stringify({ inicio: btc!.inicio, btc: btc!.valores, eth: eth!.valores })} fonte={cripto.fontes[0]!} />
+  </div>
+</Pagina>

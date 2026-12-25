@@ -1,0 +1,17 @@
+---
+import Pagina from '../../components/base/Pagina.astro';
+import Acoes, { type DadosAcoes } from '../../components/dados/Acoes';
+import Separadores from '../../components/dados/Separadores.astro';
+import acoes from '../../dados/acoes.json';
+import '../../styles/grafico.css';
+const meses = [...new Set(acoes.series.flatMap((s) => s.pontos.map((p) => p.periodo)))].sort();
+const valores = Object.fromEntries((['pt', 'ea', 'us'] as const).map((a) => { const m = new Map(acoes.series.find((s) => s.id === `acoes-${a}`)!.pontos.map((p) => [p.periodo, p.valor])); return [a, meses.map((x) => m.get(x) ?? null)]; })) as DadosAcoes['valores'];
+---
+<Pagina titulo="Ações" descricao="Como evoluíram as ações em Portugal, na Zona Euro e nos Estados Unidos.">
+  <div class="coluna larga" style="--cor: var(--cor-modulo-1)">
+    <Separadores aqui="/dados/acoes" />
+    <h1>Ações</h1>
+    <p>Um índice junta muitas empresas num só número. Serve para ver como andou uma bolsa inteira, não para escolher o que comprar.</p>
+    <Acoes client:load dados={JSON.stringify({ meses, valores })} fonte={acoes.fontes[0]!} />
+  </div>
+</Pagina>
