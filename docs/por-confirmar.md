@@ -58,3 +58,12 @@ O site do Fundo de Garantia de Depósitos recusou a leitura automática. O limit
 | Imposto de 20% nas aulas 3.4 e no caso final | Inventado para a conta, e dito na aula. Os impostos reais ficam para o módulo 8. |
 | Livros da OpenStax | São manuais dos Estados Unidos, em inglês. Serviram para os conceitos, e não para regras portuguesas. |
 | Revisão por especialistas | Nenhum economista ou contabilista reviu as aulas. |
+
+## Sincronização
+
+| Assunto | Situação |
+|---|---|
+| Cartão no registo do Cloudflare | A documentação lida não diz se o plano gratuito pede cartão. |
+| Contas paradas | Não encontrei uma regra sobre contas gratuitas sem uso. |
+| Servidor publicado | Experimentado neste computador, no motor do Cloudflare. Ainda não na internet. |
+| iPhone e Android | Testado no Edge, com o tamanho de ecrã de um telemóvel. Não em aparelhos reais. |

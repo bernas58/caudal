@@ -1,0 +1,14 @@
+{
+  "name": "caudal-copias",
+  "main": "copias.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "send_metrics": false,
+  // Sem registos: o Cloudflare liga-os por defeito.
+  "observability": { "enabled": false },
+  // Sites que podem usar o servidor e número máximo de cópias guardadas.
+  "vars": { "ORIGENS": "https://bernas58.github.io", "MAX_COPIAS": "50" },
+  // O database_id aparece ao criar a base de dados. Vê o README.
+  "d1_databases": [{ "binding": "BD", "database_name": "caudal", "database_id": "POR_PREENCHER" }]
+}

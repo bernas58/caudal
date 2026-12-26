@@ -2,7 +2,7 @@
 
 Um site para aprender finanças do zero, com aulas curtas, revisão espaçada, simuladores e dados sobre a inflação. O conteúdo é educativo e não recomenda compras.
 
-O progresso fica só no navegador em que usas o site. Para o levar para outro aparelho, usa **Definições, Exportar** e depois **Importar**.
+O progresso fica no navegador em que usas o site. Para o levar para outro aparelho, usa **Definições, Exportar cópia**, ou liga a sincronização, que está desligada por defeito.
 
 ## Abrir no portátil
 
@@ -39,6 +39,30 @@ Em **Gerir** registas movimentos, saldos, objetivos e dívidas, vês o que resol
 - **Telemóvel:** o gestor só abre em `localhost` ou num endereço HTTPS. Pela rede Wi-Fi de casa, o resto do site funciona, mas o gestor não.
 
 Os números usados nas regras e nos planos estão em `src/dados/parametros-gestor.json`, com a fonte ou com `null` quando são uma escolha do projeto. Nunca juntes extratos nem cópias ao repositório: o Git já os ignora.
+
+## Sincronizar o telemóvel com o computador
+
+Em **Definições, Sincronizar**, um dispositivo cria um código e os outros ligam-se com ele. Vão as aulas, o XP, as revisões e o objetivo semanal. As contas de **Gerir** e a escolha do som não são enviadas.
+
+- O código tem 128 bits ao acaso. Dele saem a morada da cópia e a chave que a cifra (HKDF e AES-GCM). A chave nunca é enviada.
+- O servidor, em `servidor/`, guarda um bloco ilegível, o resumo da morada e um número de versão. Não escreve registos. O Cloudflare vê o endereço IP, a hora e o tamanho de cada pedido.
+- Quem tiver o código lê o progresso. Em **Trocar de código**, o antigo deixa de servir.
+- A secção só aparece quando `PUBLICADO`, em `src/lib/sincronizar/servidor.ts`, tem o endereço do servidor.
+
+### Pôr o servidor no ar
+
+Precisas de uma conta gratuita no [Cloudflare](https://dash.cloudflare.com/sign-up). Na pasta `servidor`, um comando de cada vez:
+
+```powershell
+npx wrangler@4 login
+npx wrangler@4 d1 create caudal --jurisdiction=eu
+npx wrangler@4 d1 execute caudal --remote --file esquema.sql
+npx wrangler@4 deploy
+```
+
+O segundo mostra um `database_id`: copia-o para `wrangler.jsonc` antes de continuar. A União Europeia só se pode escolher nesse momento. O último mostra o endereço do servidor, que vai para `PUBLICADO`.
+
+O servidor aceita pedidos só do endereço publicado do Caudal e guarda no máximo 50 cópias. Os dois limites estão em `wrangler.jsonc`. O primeiro trava outros sites, mas não quem faça pedidos fora de um navegador.
 
 ## Acrescentar uma aula
 

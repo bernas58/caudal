@@ -1,6 +1,6 @@
 # Sincronizar entre dispositivos: proposta
 
-Estado: à espera de aprovação. Nada disto está construído.
+Estado: aprovado em 2026-12-26. A etapa 1 está construída e testada, mas o servidor ainda não está no ar. A etapa 2 não começou.
 
 ## Porquê
 
@@ -35,7 +35,7 @@ Quando os dois dispositivos mudaram, o progresso junta-se com a regra que já ex
 
 ## O que o servidor sabe
 
-Um bloco ilegível, o seu tamanho e a hora a que mudou. O Cloudflare vê também o endereço IP de cada pedido, como qualquer site. O programa não guarda registos.
+Um bloco ilegível, o seu tamanho e quantas vezes mudou. O Cloudflare vê também a hora e o endereço IP de cada pedido, como qualquer site. O programa não guarda registos.
 
 ## Duas etapas
 

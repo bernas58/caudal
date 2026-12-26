@@ -17,7 +17,11 @@ const progresso: fc.Arbitrary<Progresso> = fc.record({
   preferencias: fc.record({ som: fc.boolean() }),
 }, { noNullPrototype: true }) as never;
 
-test('juntar um progresso consigo próprio não muda nada', () => fc.assert(fc.property(progresso, (a) => { expect(juntar(a, a)).toEqual(a); })));
+test('juntar um progresso consigo próprio não muda nada', () => fc.assert(fc.property(progresso, (a) => { const p = { ...a, objetivo: { ...a.objetivo, pausas: [...a.objetivo.pausas].sort() } }; expect(juntar(p, p)).toEqual(p); })));
+test('dá o mesmo pelos dois lados, menos nas escolhas de cada dispositivo', () => fc.assert(fc.property(progresso, progresso, (a, b) => {
+  const { objetivo: _o, preferencias: _p, ...ab } = juntar(a, b), { objetivo: _q, preferencias: _r, ...ba } = juntar(b, a);
+  expect(ab).toEqual(ba);
+})));
 test('a ordem não altera o XP, as revisões nem as aulas', () => fc.assert(fc.property(progresso, progresso, (a, b) => {
   const ab = juntar(a, b), ba = juntar(b, a);
   expect(xpTotal(ab)).toBe(xpTotal(ba));

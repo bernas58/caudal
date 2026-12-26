@@ -6,6 +6,7 @@ import '../../styles/tokens.css';
 import '../../styles/base.css';
 import Aviso from '../jogo/AvisoGuardar';
 import { rota } from '../../lib/rotas';
+import { SERVIDOR } from '../../lib/sincronizar/servidor';
 interface Props { titulo: string; descricao?: string; simples?: boolean; politica?: string }
 const { titulo, descricao = 'Aprende finanças, economia e gestão, do zero ao avançado.', simples = false, politica } = Astro.props;
 const seccoes = [['/', 'Aprender'], ['/rever', 'Rever'], ['/simular', 'Simular'], ['/dados', 'Dados'], ['/gerir', 'Gerir']] as const;
@@ -63,6 +64,12 @@ const aqui = Astro.url.pathname.replace(/\/?$/, '/');
       rotular();
       botao.hidden = false;
     </script>
+    {/* Desligada por defeito. As páginas com política própria, como a do cofre, nunca falam com o servidor. */}
+    {SERVIDOR && !politica && <script>
+      let ligada = false;
+      try { ligada = localStorage.getItem('caudal:sincronizar') !== null; } catch { /* sem armazenamento não há sincronização */ }
+      if (ligada) void import('../../lib/sincronizar/navegador').then((m) => m.arrancar());
+    </script>}
   </body>
 </html>
 <style>

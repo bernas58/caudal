@@ -4,6 +4,7 @@ import { xpTotal, type Progresso } from '../../lib/progresso/esquema';
 import { exportar, lerFicheiro } from '../../lib/progresso/ficheiro';
 import { juntar } from '../../lib/progresso/juntar';
 import { exportarCopia } from './descarregar';
+import { useSinc } from '../../lib/sincronizar/navegador';
 import { loja, useProgresso } from '../../lib/progresso/navegador';
 
 const ANTES = 'caudal:antes-de-importar';
@@ -17,6 +18,7 @@ const resumo = (p: Progresso) => {
 
 export default function Definicoes() {
   const p = useProgresso();
+  const { ligado } = useSinc();
   const [tema, setTema] = useState<Tema>('sistema');
   const [lido, setLido] = useState<Progresso | null>(null);
   const [mensagem, setMensagem] = useState('');
@@ -39,7 +41,7 @@ export default function Definicoes() {
   };
   const importar = (novo: Progresso) => {
     if (!guardar(ANTES, exportar(loja.ler(), hojeLocal()).conteudo)) { setMensagem('O navegador não deixou guardar uma cópia do progresso atual. Nada foi alterado. Liberta espaço ou sai do modo privado e tenta de novo.'); return; }
-    setDesfazer(true);
+    setDesfazer(!ligado);
     loja.mudar(() => novo);
     setLido(null);
     setMensagem(`Cópia importada. Tens agora ${resumo(novo)}.`);
@@ -72,22 +74,22 @@ export default function Definicoes() {
     </section>
     <section>
       <h2>Cópia do progresso</h2>
-      <p>O progresso fica só neste navegador ({resumo(p)}). Exporta uma cópia para não o perderes, ou para o levares para outro dispositivo.</p>
+      <p>{ligado ? 'O progresso fica neste navegador e, cifrado, na cópia sincronizada' : 'O progresso fica só neste navegador'} ({resumo(p)}). Exporta uma cópia para não o perderes, ou para o levares para outro dispositivo.</p>
       <div className="linha">
         <button type="button" className="botao" onClick={exportarCopia}>Exportar cópia</button>
         <label className="botao ficheiro">Escolher ficheiro<input type="file" accept=".json,application/json" onChange={escolher} /></label>
       </div>
       {lido && <div className="previa">
         <p>O ficheiro tem <strong>{resumo(lido)}</strong>. Aqui tens {resumo(p)}.</p>
-        <p><strong>Juntar</strong> fica com o melhor dos dois, sem contar nada a dobrar. <strong>Substituir</strong> deita fora o que está neste navegador.</p>
+        <p><strong>Juntar</strong> fica com o melhor dos dois, sem contar nada a dobrar. {ligado ? 'O resultado segue para os outros dispositivos e não dá para desfazer. Para substituir, desliga primeiro a sincronização.' : <><strong>Substituir</strong> deita fora o que está neste navegador.</>}</p>
         <div className="linha">
           <button type="button" className="botao principal" onClick={() => importar(juntar(loja.ler(), lido))}>Juntar</button>
-          <button type="button" className="botao" onClick={() => importar(lido)}>Substituir</button>
+          {!ligado && <button type="button" className="botao" onClick={() => importar(lido)}>Substituir</button>}
           <button type="button" className="ligacao" onClick={() => setLido(null)}>Cancelar</button>
         </div>
       </div>}
       <p role="status">{mensagem}</p>
-      {desfazer && <button type="button" className="botao" onClick={voltarAtras}>Desfazer importação</button>}
+      {desfazer && !ligado && <button type="button" className="botao" onClick={voltarAtras}>Desfazer importação</button>}
     </section>
   </>;
 }

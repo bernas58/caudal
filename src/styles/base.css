@@ -74,3 +74,9 @@ input[type='radio'], input[type='checkbox'] { width: 1.25rem; height: 1.25rem; a
 .glossario a { white-space: nowrap; }
 @media (max-width: 480px) { .glossario a { white-space: normal; } }
 .glossario > div:target { background: var(--superficie); padding-inline: 1rem; border-radius: 14px; }
+.codigo-sinc { font-size: 1.15rem; font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: .06em; overflow-wrap: anywhere; }
+[data-codigo] { user-select: all; }
+input.codigo-sinc { display: block; width: 100%; max-width: 27rem; margin-top: .5rem; }
+#sincronizar form { margin-top: 1.4rem; }
+#sincronizar details { margin: 1.4rem 0; }
+.qr { display: block; width: min(15rem, 100%); margin: 1rem 0; border-radius: 12px; }
