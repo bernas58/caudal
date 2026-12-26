@@ -1,0 +1,148 @@
+---
+id: 2-10
+modulo: 2
+ordem: 10
+titulo: Como se cria dinheiro
+minutos: 7
+objetivos:
+  - Explicar como um empréstimo cria um depósito
+  - Ler o balanço simplificado de um banco
+  - Dizer o que limita a criação de dinheiro
+prerequisitos:
+  - 2-09
+valoresLegais:
+  - reservas-minimas-bce
+fontes:
+  - titulo: What is money? (em inglês)
+    entidade: Banco Central Europeu
+    url: https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_money.pt.html
+    seccao: Página inteira
+    consultadaEm: '2026-12-26'
+  - titulo: Em que consistem as reservas mínimas obrigatórias?
+    entidade: Banco Central Europeu
+    url: https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/minimum_reserve_req.pt.html
+    seccao: Página inteira
+    consultadaEm: '2026-12-26'
+  - titulo: Money creation in the modern economy (em inglês)
+    entidade: Banco de Inglaterra
+    url: https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy
+    seccao: Quarterly Bulletin 2014 Q1
+    consultadaEm: '2026-12-26'
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/27-3-the-role-of-banks
+    seccao: Secção 27.3, "Banks as Financial Intermediaries" e "A Bank’s Balance Sheet"
+    consultadaEm: '2026-12-26'
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/27-4-how-banks-create-money
+    seccao: Secção 27.4, "Money Creation by a Single Bank" e "The Money Multiplier and a Multi-Bank System"
+    consultadaEm: '2026-12-26'
+---
+
+<Cartao tipo="explicacao" titulo="O que é o dinheiro">
+
+Dinheiro é o que se aceita para pagar, para medir preços e para guardar valor de um dia para o outro.
+
+As notas e as moedas são a parte pequena. A maior parte é o saldo das contas nos bancos: um registo no computador que podes usar para pagar.
+
+E quem cria esses saldos são, na maioria, os bancos comerciais.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Um empréstimo cria um depósito">
+
+Pensa-se muitas vezes que o banco pega no dinheiro de uns e o empresta a outros. Não é bem assim.
+
+Quando te concede um crédito de 5 000 €, o banco faz dois registos ao mesmo tempo:
+
+- Tu deves-lhe 5 000 €. É um ativo do banco.
+- A tua conta passa a ter mais 5 000 €. É uma dívida do banco para contigo.
+
+O saldo não saiu da conta de ninguém. É dinheiro novo. Quando pagas o crédito, acontece o contrário: esse dinheiro desaparece.
+
+<Pergunta id="2-10-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="O balanço de um banco">
+
+Valores em milhões de euros. As <Termo id="reservas-bancarias">reservas</Termo> são o dinheiro que o banco tem no banco central e em notas.
+
+| | Antes | Depois de emprestar 5 |
+|---|---|---|
+| Reservas | 20 | 20 |
+| Créditos | 80 | 85 |
+| **Total do que tem** | **100** | **105** |
+| Depósitos | 90 | 95 |
+| Capital próprio | 10 | 10 |
+| **Total do que deve, mais capital** | **100** | **105** |
+
+**1.** O balanço cresceu dos dois lados.
+
+**2.** Se o cliente pagar a alguém noutro banco, o banco entrega reservas a esse banco. É aí que precisa delas.
+
+<Interacao nome="banco" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Então pode criar sem limite?">
+
+Não. Há vários travões:
+
+- **Capital próprio.** As perdas saem daqui, e as regras exigem um mínimo em relação ao risco.
+- **Clientes que paguem.** Só compensa emprestar a quem devolve.
+- **Reservas** para pagar aos outros bancos.
+- **Taxas do banco central.** Se subirem, há menos quem queira crédito.
+
+Na área do euro, existe também uma reserva mínima obrigatória de <Valor id="reservas-minimas-bce" /> de certos passivos dos bancos, sobretudo depósitos.
+
+<Pergunta id="2-10-b" />
+
+<Aprofundar titulo="Moeda endógena e multiplicador: o debate">
+
+Muitos manuais contam a história pelo lado das reservas. Se os bancos guardarem uma fração <Formula tex="r" /> de cada depósito e emprestarem o resto:
+
+<Formula bloco tex="D = R\sum_{k=0}^{\infty}(1-r)^k = \frac{R}{r}" />
+
+Com <Formula tex="r = 10\%" />, 100 € de reservas levariam a 1 000 € de depósitos. É o **multiplicador monetário**. Supõe que o banco central fixa as reservas e que os bancos emprestam tudo o que podem.
+
+Na prática, a ordem costuma ser outra. O banco central fixa a **taxa de juro** e fornece as reservas que forem precisas a essa taxa. Os bancos emprestam quando há bons clientes e capital, e depois procuram as reservas. A moeda é **endógena**: resulta da procura de crédito.
+
+O Banco de Inglaterra defendeu esta leitura num artigo de 2014. O multiplicador continua a ser uma identidade, <Formula tex="m = D/R" />, mas não é estável nem descreve a causa. Em períodos com muitas reservas, elas podem crescer imenso sem que o crédito as acompanhe.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Quando os clientes não pagam">
+
+Se 4 milhões em créditos se perderem, os ativos descem 4. Os depósitos ficam iguais, porque o banco continua a dever às pessoas. Quem absorve a perda é o capital, que passa de 10 para 6.
+
+Com capital a zero, o banco está insolvente. É por isso que se vigia tanto o capital, e não só o dinheiro em caixa.
+
+<Pergunta id="2-10-c" />
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Achar que o crédito sai do depósito de outra pessoa.** Os saldos dos outros não mudam.
+
+**Achar que criar dinheiro é criar riqueza.** Com o crédito, ficas com mais dinheiro e com uma dívida igual.
+
+**Confundir reservas com capital.** As reservas são dinheiro que o banco tem. O capital é a diferença entre o que tem e o que deve.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Uma perda no balanço">
+
+<Pergunta id="2-10-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Pagar uma dívida">
+
+<Pergunta id="2-10-e" />
+
+</Cartao>

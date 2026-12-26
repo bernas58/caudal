@@ -1,0 +1,101 @@
+perguntas:
+  - id: 2-05-a
+    aula: 2-05
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Porque é que o monopólio do exemplo não cobra 8 €?
+    opcoes:
+      - texto: Porque a 8 € ninguém compra
+        certa: false
+        porque: A 8 € ainda se vendem 20 garrafões.
+      - texto: Porque perderia mais em vendas do que ganharia em cada unidade
+        certa: true
+        porque: A 6 € o lucro é 160 €, e a 8 € é 120 €. O ganho por unidade sobe, mas vende metade.
+      - texto: Porque o custo de produção sobe
+        certa: false
+        porque: O custo é sempre 2 €. O que muda é a quantidade vendida.
+  - id: 2-05-b
+    aula: 2-05
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Qual destas é uma barreira à entrada?
+    opcoes:
+      - texto: Haver muitos clientes interessados
+        certa: false
+        porque: Isso atrai concorrentes, não os afasta.
+      - texto: O produto ser barato
+        certa: false
+        porque: O preço, por si, não impede ninguém de entrar.
+      - texto: Precisar de uma rede de cabos por todo o país
+        certa: true
+        porque: O investimento inicial é tão grande que poucos conseguem ou querem entrar.
+  - id: 2-05-c
+    aula: 2-05
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Quatro empresas dominam um mercado e combinam subir os preços. Porque é que o acordo é instável?
+    opcoes:
+      - texto: Porque os clientes não reparam na subida
+        certa: false
+        porque: Se não reparassem, o acordo seria mais fácil de manter.
+      - texto: Porque cada uma ganha se baixar um pouco o preço às escondidas
+        certa: true
+        porque: Fica com os clientes das outras. Se todas pensarem assim, o acordo cai.
+      - texto: Porque os custos sobem com o preço
+        certa: false
+        porque: O preço de venda não muda o custo de produzir.
+  - id: 2-05-d
+    aula: 2-05
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Com a mesma procura, Q = 100 − 10P, e um custo de 2 € por garrafão, qual é o lucro a um preço de 7 €?
+    resposta: 150
+    tolerancia: 0.01
+    unidade: €
+    resolucao: "Vende 100 − 70 = 30 garrafões e ganha 5 € em cada um: 150 €."
+  - id: 2-05-e
+    aula: 2-05
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: O que perde a sociedade com um monopólio, para além do dinheiro que passa de quem compra para quem vende?
+    opcoes:
+      - texto: Nada, porque o dinheiro só muda de mãos
+        certa: false
+        porque: Isso é verdade para as unidades vendidas. Faltam as que deixaram de se vender.
+      - texto: As trocas que valiam mais do que custavam e que não acontecem
+        certa: true
+        porque: Havia quem pagasse 4 € por um garrafão que custa 2 €. A 6 €, essa troca perde-se.
+      - texto: Os custos fixos da empresa
+        certa: false
+        porque: Esses existem também com concorrência.
+  - id: 2-05-x
+    aula: 2-05
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: "Uma empresa sozinha no mercado tem estes lucros: 90 € a um preço de 5 €, 120 € a 6 €, 110 € a 7 € e 60 € a 8 €. Que preço deve escolher para ganhar mais?"
+    resposta: 6
+    tolerancia: 0.001
+    unidade: €
+    resolucao: O maior lucro é 120 €, com um preço de 6 €. O preço mais alto não é o que rende mais.
+  - id: 2-05-y
+    aula: 2-05
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Num mercado com muitos vendedores do mesmo produto, o que acontece a quem subir o preço sozinho?
+    opcoes:
+      - texto: Ganha mais, porque vende a um preço maior
+        certa: false
+        porque: Só se os clientes não tivessem para onde ir.
+      - texto: Perde quase todos os clientes
+        certa: true
+        porque: O produto é igual ao dos outros. É fácil comprar ao lado.
+      - texto: Os outros são obrigados a subir também
+        certa: false
+        porque: Ninguém os obriga. Ganham clientes se não subirem.

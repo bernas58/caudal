@@ -1,0 +1,139 @@
+---
+id: 2-08
+modulo: 2
+ordem: 8
+titulo: Desemprego
+minutos: 6
+objetivos:
+  - Calcular a taxa de desemprego
+  - Distinguir os tipos de desemprego
+  - Reconhecer o que a taxa esconde
+prerequisitos:
+  - 2-07
+valoresLegais: []
+fontes:
+  - titulo: Estatísticas do Emprego, 4.º trimestre de 2023
+    entidade: Instituto Nacional de Estatística (cópia publicada pela RTP)
+    url: https://cdn-images.rtp.pt/icm/noticias/docs/fc/fce1c7a21451e7f9ecd204cf0bb7b5fc_e2f965ade87280a31974b47ddd19b3ee.pdf
+    seccao: Página 18, definições de desempregado e de taxa de desemprego
+    consultadaEm: '2026-12-26'
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/21-1-how-economists-define-and-compute-unemployment-rate
+    seccao: Secção 21.1, "Who’s In or Out of the Labor Force?" e "Calculating the Unemployment Rate"
+    consultadaEm: '2026-12-26'
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/21-3-what-causes-changes-in-unemployment-over-the-short-run
+    seccao: Secção 21.3, "Cyclical Unemployment" e "Why Wages Might Be Sticky Downward"
+    consultadaEm: '2026-12-26'
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/21-4-what-causes-changes-in-unemployment-over-the-long-run
+    seccao: 'Secção 21.4, "The Long Run: The Natural Rate of Unemployment" e "Frictional Unemployment"'
+    consultadaEm: '2026-12-26'
+---
+
+<Cartao tipo="explicacao" titulo="Não ter trabalho não chega">
+
+Nas estatísticas, uma pessoa está <Termo id="desemprego">desempregada</Termo> se cumprir três condições ao mesmo tempo:
+
+- Não tem trabalho.
+- Procurou trabalho ativamente nas últimas semanas.
+- Está disponível para começar.
+
+Um estudante que não procura trabalho não é desempregado. É **inativo**, tal como muitos reformados.
+
+O INE usa esta definição para pessoas dos 16 aos 74 anos.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="A conta">
+
+A <Termo id="populacao-ativa">população ativa</Termo> são os empregados mais os desempregados.
+
+<Formula bloco tex="\text{taxa de desemprego} = \frac{\text{desempregados}}{\text{empregados} + \text{desempregados}}" />
+
+Repara no denominador. Não é a população toda.
+
+<Pergunta id="2-08-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Uma vila com 100 adultos">
+
+Há 57 pessoas a trabalhar, 3 à procura e 40 que não trabalham nem procuram.
+
+**1. População ativa:** 57 + 3 = 60.
+
+**2. Taxa de desemprego:** 3 ÷ 60 = **5%**.
+
+**3. Taxa de atividade**, em relação aos adultos: 60 ÷ 100 = **60%**.
+
+As duas juntas contam melhor a história. Uma taxa de desemprego baixa com pouca gente ativa não é um mercado de trabalho forte.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Quando a taxa desce por más razões">
+
+Se uma pessoa desiste de procurar, deixa de contar como desempregada. A taxa desce sem que ninguém tenha arranjado trabalho.
+
+Experimenta.
+
+<Interacao nome="desemprego" />
+
+<Pergunta id="2-08-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Três tipos de desemprego">
+
+- **Friccional:** o tempo normal entre um trabalho e outro. Existe sempre.
+- **Estrutural:** as competências ou o lugar das pessoas não batem com as vagas. Demora a resolver.
+- **Cíclico:** falta procura na economia, como numa recessão.
+
+Cada tipo pede respostas diferentes. Cursos ajudam pouco quando não há vagas, e estimular a procura ajuda pouco quando faltam competências.
+
+<Pergunta id="2-08-c" />
+
+<Aprofundar titulo="A curva de Phillips">
+
+Nos anos 50 e 60, vários países mostravam uma relação inversa entre inflação e desemprego. Parecia possível escolher menos desemprego em troca de mais inflação.
+
+Nos anos 70 subiram as duas ao mesmo tempo, e a relação simples quebrou-se. A versão atual inclui as **expectativas** e os choques nos custos:
+
+<Formula bloco tex="\pi_t = \pi_t^{e} - \beta\,(u_t - u_n) + \varepsilon_t" />
+
+- <Formula tex="\pi_t^{e}" /> é a inflação que as pessoas esperam.
+- <Formula tex="u_n" /> é a taxa natural: o desemprego friccional mais o estrutural.
+- <Formula tex="\varepsilon_t" /> é um choque, por exemplo no petróleo.
+
+Manter <Formula tex="u_t < u_n" /> faz a inflação ficar acima do esperado. As expectativas sobem, e no ano seguinte é preciso ainda mais inflação para o mesmo desemprego. A prazo, a troca desaparece.
+
+O problema prático é que <Formula tex="u_n" /> não se observa. Tem de ser estimada, com bastante incerteza.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Dividir pela população toda.** Crianças, reformados e estudantes que não procuram trabalho ficam fora da conta.
+
+**Achar que o melhor é 0%.** Haverá sempre pessoas entre dois trabalhos.
+
+**Ver só a taxa.** Não mostra quem trabalha menos horas do que queria, nem a qualidade dos empregos.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Calcula a taxa">
+
+<Pergunta id="2-08-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Uma fábrica muda de tecnologia">
+
+<Pergunta id="2-08-e" />
+
+</Cartao>

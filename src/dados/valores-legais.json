@@ -14,5 +14,21 @@
   {
     "id": "reembolso-taxa-fixa", "descricao": "Comissão máxima de reembolso antecipado no crédito à habitação, em taxa fixa", "valor": 2, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-24",
     "fonte": { "titulo": "Decreto-Lei n.º 74-A/2017, de 23 de junho", "entidade": "Procuradoria-Geral Regional de Lisboa", "url": "https://pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2842&tabela=leis", "seccao": "Artigo 23.º, n.º 5, alínea b)", "consultadaEm": "2026-12-24" }
+  },
+  {
+    "id": "defice-referencia", "descricao": "Valor de referência europeu para o défice público, em percentagem do PIB", "valor": 3, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-26",
+    "fonte": { "titulo": "Critérios de convergência", "entidade": "Banco Central Europeu", "url": "https://www.ecb.europa.eu/ecb/orga/escb/html/convergence-criteria.pt.html", "seccao": "Procedimento relativo aos défices excessivos, Protocolo n.º 12", "consultadaEm": "2026-12-26" }
+  },
+  {
+    "id": "divida-referencia", "descricao": "Valor de referência europeu para a dívida pública, em percentagem do PIB", "valor": 60, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-26",
+    "fonte": { "titulo": "Critérios de convergência", "entidade": "Banco Central Europeu", "url": "https://www.ecb.europa.eu/ecb/orga/escb/html/convergence-criteria.pt.html", "seccao": "Procedimento relativo aos défices excessivos, Protocolo n.º 12", "consultadaEm": "2026-12-26" }
+  },
+  {
+    "id": "objetivo-inflacao-bce", "descricao": "Objetivo de inflação do BCE a médio prazo", "valor": 2, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-26",
+    "fonte": { "titulo": "Two per cent inflation target (em inglês)", "entidade": "Banco Central Europeu", "url": "https://www.ecb.europa.eu/mopo/strategy/pricestab/html/index.en.html", "seccao": "Página inteira", "consultadaEm": "2026-12-26" }
+  },
+  {
+    "id": "reservas-minimas-bce", "descricao": "Reserva mínima obrigatória dos bancos na área do euro", "valor": 1, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-26",
+    "fonte": { "titulo": "Em que consistem as reservas mínimas obrigatórias?", "entidade": "Banco Central Europeu", "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/minimum_reserve_req.pt.html", "seccao": "Página inteira", "consultadaEm": "2026-12-26" }
   }
 ]

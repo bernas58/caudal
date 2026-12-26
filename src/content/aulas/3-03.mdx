@@ -1,0 +1,145 @@
+---
+id: 3-03
+modulo: 3
+ordem: 3
+titulo: Partidas dobradas
+minutos: 7
+objetivos:
+  - Explicar porque cada operação tem dois registos
+  - Saber quando uma conta aumenta a débito ou a crédito
+  - Verificar se os registos batem certo
+prerequisitos:
+  - 3-02
+valoresLegais: []
+fontes:
+  - titulo: "Principles of Accounting, Volume 1: Financial Accounting (em inglês)"
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-financial-accounting/pages/3-1-describe-principles-assumptions-and-concepts-of-accounting-and-their-relationship-to-financial-statements
+    seccao: Secção 3.1, "Accounting Principles, Assumptions, and Concepts" e "The Conceptual Framework"
+    consultadaEm: '2026-12-26'
+  - titulo: "Principles of Accounting, Volume 1: Financial Accounting (em inglês)"
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-financial-accounting/pages/3-5-use-journal-entries-to-record-transactions-and-post-to-t-accounts
+    seccao: Secção 3.5, "Journals" e "Recording Transactions"
+    consultadaEm: '2026-12-26'
+---
+
+<Cartao tipo="explicacao" titulo="Cada operação mexe em dois sítios">
+
+Se a oficina compra uma máquina, tem mais uma máquina e menos dinheiro. Se vende a crédito, tem uma venda e um cliente que lhe deve.
+
+Há sempre duas pontas: de onde veio e para onde foi. Registar as duas são as <Termo id="partidas-dobradas">partidas dobradas</Termo>.
+
+A vantagem é prática. Se um lado não bater com o outro, há um erro.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Débito e crédito são só esquerda e direita">
+
+Cada conta tem dois lados. O esquerdo chama-se <Termo id="debito">débito</Termo> e o direito <Termo id="credito-contabilistico">crédito</Termo>.
+
+Esquece o cartão de débito e o crédito do banco. Aqui não querem dizer bom, mau, entrada ou saída. São só dois lados.
+
+Em cada operação:
+
+<Formula bloco tex="\text{total a débito} = \text{total a crédito}" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="A regra, sem decorar">
+
+Lembra-te da equação do balanço. O ativo está à **esquerda**, por isso cresce à esquerda, a débito. O passivo e o capital próprio estão à **direita**, por isso crescem a crédito.
+
+| Conta | Aumenta a |
+|---|---|
+| Ativo | débito |
+| Gastos | débito |
+| Passivo | crédito |
+| Capital próprio | crédito |
+| Rendimentos | crédito |
+
+Os gastos diminuem a parte dos sócios, por isso ficam do lado contrário ao dela. Os rendimentos aumentam-na, por isso ficam do mesmo lado.
+
+<Interacao nome="debito" />
+
+<Pergunta id="3-03-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Os primeiros dias da oficina">
+
+| Operação | Débito | Crédito |
+|---|---|---|
+| Os sócios entram com 10 000 € | Dinheiro | Capital |
+| Compra uma máquina por 4 000 € | Máquinas | Dinheiro |
+| Faz um serviço de 1 500 €, a crédito | Clientes | Serviços prestados |
+| Paga 600 € de salários | Gastos com pessoal | Dinheiro |
+
+**Verificar.** Saldos a débito: dinheiro 5 400, máquinas 4 000, clientes 1 500, pessoal 600. Total: **11 500 €**.
+
+Saldos a crédito: capital 10 000, serviços 1 500. Total: **11 500 €**.
+
+Esta lista chama-se **balancete**. Bate certo.
+
+<Aprofundar titulo="Lançamentos completos de um mês">
+
+No fim do mês faltam ajustes, que não têm fatura nem pagamento:
+
+- **Depreciação da máquina, 50 €.** Débito em gastos de depreciação, crédito em depreciações acumuladas.
+- **Eletricidade usada e ainda sem fatura, 80 €.** Débito em fornecimentos e serviços, crédito em credores por acréscimos.
+
+Depois, os rendimentos e os gastos fecham-se contra o **resultado**:
+
+<Formula bloco tex="1\,500 - 600 - 50 - 80 = 770\ \text{euros}" />
+
+E o balanço, sem impostos:
+
+- Ativo: <Formula tex="5\,400 + 1\,500 + (4\,000 - 50) = 10\,850" />
+- Passivo: <Formula tex="80" />
+- Capital próprio: <Formula tex="10\,000 + 770 = 10\,770" />
+
+A soma é <Formula tex="10\,850" />. Podes ver o sistema como álgebra linear: cada lançamento é um vetor cujas componentes, com débito positivo e crédito negativo, somam zero. Uma soma de vetores desses também soma zero, e por isso o balancete bate sempre certo.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="O que o balancete não apanha">
+
+Se bater certo, os dois lados são iguais. Isso não garante que esteja tudo bem. Não apanha:
+
+- Uma operação que ninguém registou.
+- Um valor certo na conta errada.
+- Uma operação registada duas vezes.
+
+<Pergunta id="3-03-b" />
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Ler débito como mau e crédito como bom.** Mais dinheiro em caixa é um débito.
+
+**Usar o extrato do banco como guia.** Quando o banco diz que tens um crédito, fala do ponto de vista dele: ele deve-te.
+
+**Esquecer a segunda ponta.** Pergunta sempre: e o que mais mudou?
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Regista a compra">
+
+<Pergunta id="3-03-c" />
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="O saldo do dinheiro">
+
+<Pergunta id="3-03-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Verifica o balancete">
+
+<Pergunta id="3-03-e" />
+
+</Cartao>

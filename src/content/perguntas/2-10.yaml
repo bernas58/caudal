@@ -1,0 +1,101 @@
+perguntas:
+  - id: 2-10-a
+    aula: 2-10
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um banco concede-te um crédito de 2 000 € e põe-no na tua conta. O que acontece aos depósitos das outras pessoas?
+    opcoes:
+      - texto: Descem 2 000 €, porque o dinheiro veio delas
+        certa: false
+        porque: Ninguém perdeu saldo. O teu depósito foi criado com o crédito.
+      - texto: Ficam iguais
+        certa: true
+        porque: O banco registou uma dívida tua e um saldo teu. Os outros saldos não mudaram.
+      - texto: Descem um pouco cada um
+        certa: false
+        porque: Não há nenhuma repartição pelos clientes.
+  - id: 2-10-b
+    aula: 2-10
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O banco central sobe as taxas de juro. O que tende a acontecer à criação de dinheiro pelos bancos?
+    opcoes:
+      - texto: Acelera, porque os bancos ganham mais em cada crédito
+        certa: false
+        porque: Pode ganhar-se mais em cada um, mas há menos pessoas a querer e a poder pagar.
+      - texto: Abranda, porque há menos procura de crédito
+        certa: true
+        porque: Os créditos ficam mais caros, e pedem-se menos. Menos créditos novos são menos depósitos novos.
+      - texto: Não muda, porque só depende das notas impressas
+        certa: false
+        porque: As notas são uma parte pequena do dinheiro.
+  - id: 2-10-c
+    aula: 2-10
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um banco tem muitos créditos que não vão ser pagos, mas ainda tem notas no cofre. Qual é o problema principal?
+    opcoes:
+      - texto: Nenhum, enquanto houver notas
+        certa: false
+        porque: As notas resolvem os levantamentos de hoje. A perda continua lá.
+      - texto: As perdas gastam o capital, e o banco pode ficar a dever mais do que tem
+        certa: true
+        porque: É um problema de solvência, e não só de liquidez.
+      - texto: Os clientes com crédito deixam de ter dívida
+        certa: false
+        porque: A dívida deles continua a existir. O banco é que não espera recebê-la.
+  - id: 2-10-d
+    aula: 2-10
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Um banco tem 100 milhões em créditos e 8 milhões de capital próprio. Perde 5% dos créditos. Com quanto capital fica, em milhões?
+    resposta: 3
+    tolerancia: 0.001
+    unidade: milhões
+    resolucao: A perda é 5% de 100 = 5 milhões. O capital passa de 8 para 3 milhões.
+  - id: 2-10-e
+    aula: 2-10
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Pagas os últimos 1 000 € de um crédito com o saldo da tua conta. O que acontece à quantidade de dinheiro na economia?
+    opcoes:
+      - texto: Desce 1 000 €
+        certa: true
+        porque: O teu saldo diminui e a dívida desaparece. É o contrário do que aconteceu quando o crédito foi dado.
+      - texto: Fica igual, porque o banco guarda os 1 000 €
+        certa: false
+        porque: O teu depósito era uma dívida do banco para contigo. Ao pagares, as duas dívidas anulam-se.
+      - texto: Sobe 1 000 €
+        certa: false
+        porque: Isso acontece quando se concede um crédito novo.
+  - id: 2-10-x
+    aula: 2-10
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Quem cria a maior parte do dinheiro que as pessoas usam?
+    opcoes:
+      - texto: A casa da moeda, ao cunhar moedas
+        certa: false
+        porque: As moedas são uma parte mínima do total.
+      - texto: Os bancos comerciais, quando concedem crédito
+        certa: true
+        porque: Cada crédito cria um depósito novo, e os depósitos são a maior parte do dinheiro.
+      - texto: O Governo, quando aprova o orçamento
+        certa: false
+        porque: O orçamento decide receitas e despesas. Não cria os saldos das contas.
+  - id: 2-10-y
+    aula: 2-10
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Um banco tem 200 milhões em ativos e deve 188 milhões, quase tudo em depósitos. Qual é o seu capital próprio, em milhões?
+    resposta: 12
+    tolerancia: 0.001
+    unidade: milhões
+    resolucao: 200 − 188 = 12 milhões. É a perda máxima que consegue absorver antes de ficar insolvente.

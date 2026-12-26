@@ -1,0 +1,95 @@
+perguntas:
+  - id: 2-15-a
+    aula: 2-15
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O país A cresce 1% ao ano e o B cresce 3%. Porque é que a diferença ao fim de 50 anos é tão grande?
+    opcoes:
+      - texto: Porque 3% é o triplo, e por isso B fica com o triplo
+        certa: false
+        porque: O resultado não é proporcional. Em 10 anos, a diferença é bem menor do que o triplo.
+      - texto: Porque o crescimento de cada ano se aplica ao do ano anterior
+        certa: true
+        porque: "É composto: 1,03 elevado a 50 é 4,38, e 1,01 elevado a 50 é 1,64."
+      - texto: Porque o país B tem mais habitantes
+        certa: false
+        porque: Os valores são por pessoa. O tamanho não entra aqui.
+  - id: 2-15-b
+    aula: 2-15
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um país já tem muitas máquinas por trabalhador. Compra ainda mais do mesmo tipo. O que esperas?
+    opcoes:
+      - texto: Que a produção suba na mesma proporção das máquinas
+        certa: false
+        porque: Só se cada máquina nova ajudasse tanto como a primeira.
+      - texto: Que a produção suba pouco
+        certa: true
+        porque: São os rendimentos decrescentes. Para continuar a crescer, precisa de novas formas de produzir.
+      - texto: Que a produção desça
+        certa: false
+        porque: Mais uma máquina ajuda, só que cada vez menos.
+  - id: 2-15-c
+    aula: 2-15
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Porque é que tribunais lentos podem travar o crescimento?
+    opcoes:
+      - texto: Porque os juízes contam no PIB
+        certa: false
+        porque: Os serviços do Estado entram no PIB, mas não é por aí que travam o resto.
+      - texto: Porque há menos quem invista se não confiar que os contratos se cumprem
+        certa: true
+        porque: O risco de não receber afasta projetos que valeriam a pena.
+      - texto: Porque fazem subir a inflação
+        certa: false
+        porque: A ligação importante é com a confiança e o investimento.
+  - id: 2-15-d
+    aula: 2-15
+    uso: aula
+    tipo: numero
+    dificuldade: 1
+    enunciado: Um país cresce 2% ao ano por pessoa. Pela regra dos 72, em quantos anos duplica o rendimento por pessoa?
+    resposta: 36
+    tolerancia: 0.5
+    unidade: anos
+    resolucao: 72 ÷ 2 = 36 anos. O valor exato é 35.
+  - id: 2-15-e
+    aula: 2-15
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: A produção cresceu 2,5%. O capital contribuiu com 0,8 pontos e o trabalho com 0,5 pontos. Quanto se atribui à produtividade?
+    resposta: 1.2
+    tolerancia: 0.001
+    unidade: pontos
+    resolucao: 2,5 − 0,8 − 0,5 = 1,2 pontos.
+  - id: 2-15-x
+    aula: 2-15
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 1
+    enunciado: Pela regra dos 72, em quantos anos duplica uma economia que cresce 3% ao ano?
+    resposta: 24
+    tolerancia: 0.5
+    unidade: anos
+    resolucao: 72 ÷ 3 = 24 anos.
+  - id: 2-15-y
+    aula: 2-15
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: A longo prazo, o que sustenta o aumento do rendimento por pessoa?
+    opcoes:
+      - texto: Ter mais habitantes
+        certa: false
+        porque: Aumenta o total, mas divide-se por mais pessoas.
+      - texto: Aumentar a produtividade
+        certa: true
+        porque: As horas e as máquinas por pessoa têm limites práticos. Fazer melhor não tem.
+      - texto: Ter preços mais altos
+        certa: false
+        porque: Isso é inflação, e desconta-se no PIB real.

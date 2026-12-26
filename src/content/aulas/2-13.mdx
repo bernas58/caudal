@@ -1,0 +1,139 @@
+---
+id: 2-13
+modulo: 2
+ordem: 13
+titulo: Política orçamental
+minutos: 7
+objetivos:
+  - Distinguir défice de dívida
+  - Ler a dívida pública em percentagem do PIB
+  - Explicar como o orçamento amortece uma recessão
+prerequisitos:
+  - 2-07
+valoresLegais:
+  - defice-referencia
+  - divida-referencia
+fontes:
+  - titulo: Critérios de convergência
+    entidade: Banco Central Europeu
+    url: https://www.ecb.europa.eu/ecb/orga/escb/html/convergence-criteria.pt.html
+    seccao: Procedimento relativo aos défices excessivos (Protocolo n.º 12)
+    consultadaEm: '2026-12-26'
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/30-3-federal-deficits-and-the-national-debt
+    seccao: Secção 30.3, "Debt/GDP Ratio" e "The Path from Deficits to Surpluses to Deficits"
+    consultadaEm: '2026-12-26'
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/30-4-using-fiscal-policy-to-fight-recession-unemployment-and-inflation
+    seccao: Secção 30.4, "Expansionary Fiscal Policy" e "Contractionary Fiscal Policy"
+    consultadaEm: '2026-12-26'
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/30-5-automatic-stabilizers
+    seccao: Secção 30.5, "Counterbalancing Recession and Boom" e "The Standardized Employment Deficit or Surplus"
+    consultadaEm: '2026-12-26'
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/25-2-the-building-blocks-of-keynesian-analysis
+    seccao: Secção 25.2, "Wage and Price Stickiness" e "The Two Keynesian Assumptions in the AD/AS Model"
+    consultadaEm: '2026-12-26'
+---
+
+<Cartao tipo="explicacao" titulo="O orçamento de um país">
+
+O Estado recebe impostos e contribuições, e gasta em saúde, pensões, escolas, juros e obras. Escolher quanto recebe e quanto gasta é a <Termo id="politica-orcamental">política orçamental</Termo>.
+
+Quem a decide é o Governo e o Parlamento de cada país. A política monetária é do banco central. São duas alavancas diferentes, em mãos diferentes.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Défice é fluxo, dívida é stock">
+
+Há <Termo id="defice">défice</Termo> quando, num ano, o Estado gasta mais do que recebe. Há **excedente** quando é ao contrário.
+
+A <Termo id="divida-publica">dívida pública</Termo> é o que se deve, acumulado ao longo dos anos. Cada défice aumenta-a.
+
+É a mesma diferença que já viste entre a tua despesa e o teu passivo.
+
+<Pergunta id="2-13-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Pôr os números em proporção">
+
+Um país tem um PIB de 250 mil milhões. O Estado recebe 105 e gasta 110. A dívida é 240.
+
+**1. Défice:** 110 − 105 = 5 mil milhões, ou 5 ÷ 250 = **2%** do PIB.
+
+**2. Dívida:** 240 ÷ 250 = **96%** do PIB.
+
+**3. Referências europeias:** <Valor id="defice-referencia" /> do PIB para o défice e <Valor id="divida-referencia" /> para a dívida. Este país cumpre a primeira e está longe da segunda.
+
+Compara-se com o PIB porque é dele que saem os impostos. As regras europeias têm exceções e trajetórias próprias para cada país.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="A dívida pode descer com défice?">
+
+Pode. O que conta é a proporção. Se o PIB, com a inflação incluída, crescer mais depressa do que a dívida, o rácio desce.
+
+<Interacao nome="divida" />
+
+<Pergunta id="2-13-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Amortecedores automáticos">
+
+Numa recessão, as pessoas ganham menos e pagam menos impostos. Ao mesmo tempo, há mais subsídios de desemprego. O défice sobe sozinho, e esse dinheiro ajuda a segurar o consumo.
+
+São os <Termo id="estabilizadores">estabilizadores automáticos</Termo>. Funcionam sem ninguém votar nada.
+
+As medidas decididas de propósito, como uma obra, podem ajudar mais, mas demoram a aprovar e a executar.
+
+<Pergunta id="2-13-c" />
+
+<Aprofundar titulo="O multiplicador orçamental">
+
+Se o Estado gastar mais 100, alguém recebe 100. Dessa quantia, uma parte vai para impostos, outra é poupada, outra vai para importações, e o resto volta a ser gasto cá. Com propensão a consumir <Formula tex="c" />, taxa de imposto <Formula tex="t" /> e propensão a importar <Formula tex="m" />:
+
+<Formula bloco tex="k = \frac{\Delta Y}{\Delta G} = \frac{1}{1 - c(1-t) + m}" />
+
+Com <Formula tex="c = 0{,}8" />, <Formula tex="t = 0{,}25" /> e <Formula tex="m = 0{,}2" />:
+
+<Formula bloco tex="k = \frac{1}{1 - 0{,}6 + 0{,}2} \approx 1{,}67" />
+
+Este modelo supõe que há recursos parados e que as taxas de juro não mudam. Na realidade, o multiplicador depende do momento:
+
+- É maior numa recessão profunda, com taxas de juro presas perto de zero.
+- É menor numa economia muito aberta, ou perto do pleno emprego, onde a despesa empurra outra para fora.
+
+As estimativas variam muito entre estudos. Quem apresentar um único número como certo está a esconder a incerteza.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Dizer que a dívida desceu porque o défice desceu.** Com um défice menor, a dívida continua a crescer em euros, só que mais devagar.
+
+**Comparar o Estado com uma família em tudo.** O Estado cobra impostos e não tem idade de reforma. Mas também paga juros, e quem lhe empresta também pode desconfiar.
+
+**Ver só o total.** Interessa em que se gasta e quem paga.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Défice em percentagem">
+
+<Pergunta id="2-13-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Antes dos juros">
+
+<Pergunta id="2-13-e" />
+
+</Cartao>

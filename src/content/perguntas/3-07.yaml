@@ -1,0 +1,95 @@
+perguntas:
+  - id: 3-07-a
+    aula: 3-07
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: A empresa paga 5 000 € da dívida de um empréstimo. Em que grupo fica?
+    opcoes:
+      - texto: Operacional
+        certa: false
+        porque: Não é um gasto do dia a dia. É devolver dinheiro a quem o emprestou.
+      - texto: Investimento
+        certa: false
+        porque: Não se comprou nada que dure.
+      - texto: Financiamento
+        certa: true
+        porque: Tudo o que é receber e devolver capital a bancos e sócios fica aqui.
+  - id: 3-07-b
+    aula: 3-07
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Durante 3 anos, o fluxo operacional é negativo e o financiamento positivo. A empresa já é antiga. O que é mais provável?
+    opcoes:
+      - texto: Que esteja a investir em máquinas
+        certa: false
+        porque: Isso via-se no fluxo de investimento.
+      - texto: Que esteja a usar dinheiro emprestado para tapar o dia a dia
+        certa: true
+        porque: O negócio não gera dinheiro. Sem mudar, acaba quando os bancos deixarem de emprestar.
+      - texto: Que tenha muito lucro
+        certa: false
+        porque: Pode até mostrar lucro, mas o dinheiro não está a entrar.
+  - id: 3-07-c
+    aula: 3-07
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Porque se tira o aumento do inventário ao lucro, para chegar ao dinheiro?
+    opcoes:
+      - texto: Porque o inventário é um gasto do ano
+        certa: false
+        porque: Enquanto não se vender, é um ativo, e não entrou no lucro.
+      - texto: Porque foi mercadoria comprada que ainda não se vendeu
+        certa: true
+        porque: O dinheiro saiu, ou ficou-se a dever, e o lucro ainda não o mostra.
+      - texto: Porque o inventário perde sempre valor
+        certa: false
+        porque: Pode perder, mas não é essa a razão da conta.
+  - id: 3-07-d
+    aula: 3-07
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: A empresa começa o ano com 9 000 €. O fluxo operacional é +14 000 €, o de investimento −18 000 € e o de financiamento +2 000 €. Quanto dinheiro tem no fim?
+    resposta: 7000
+    tolerancia: 0.5
+    unidade: €
+    resolucao: 9 000 + 14 000 − 18 000 + 2 000 = 7 000 €.
+  - id: 3-07-e
+    aula: 3-07
+    uso: aula
+    tipo: numero
+    dificuldade: 3
+    enunciado: O lucro é 8 000 € e as depreciações 4 000 €. Os clientes aumentaram 6 000 €, o inventário 1 000 € e os fornecedores 2 000 €. Qual é o fluxo operacional?
+    resposta: 7000
+    tolerancia: 0.5
+    unidade: €
+    resolucao: 8 000 + 4 000 − 6 000 − 1 000 + 2 000 = 7 000 €.
+  - id: 3-07-x
+    aula: 3-07
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Comprar uma carrinha a pronto entra em que grupo?
+    opcoes:
+      - texto: Operacional
+        certa: false
+        porque: A carrinha dura vários anos. Não é um gasto do dia a dia.
+      - texto: Investimento
+        certa: true
+        porque: É a compra de um ativo que dura.
+      - texto: Financiamento
+        certa: false
+        porque: Seria financiamento se fosse o empréstimo para a comprar.
+  - id: 3-07-y
+    aula: 3-07
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: O lucro é 10 000 €, as depreciações 2 000 €, e os clientes aumentaram 3 000 €. Nada mais mudou. Qual é o fluxo operacional?
+    resposta: 9000
+    tolerancia: 0.5
+    unidade: €
+    resolucao: 10 000 + 2 000 − 3 000 = 9 000 €.

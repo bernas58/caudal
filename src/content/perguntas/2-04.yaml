@@ -1,0 +1,101 @@
+perguntas:
+  - id: 2-04-a
+    aula: 2-04
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Qual destes é um custo fixo para uma lavandaria, no mês?
+    opcoes:
+      - texto: O detergente
+        certa: false
+        porque: Quanto mais roupa lavas, mais detergente gastas. É variável.
+      - texto: A renda da loja
+        certa: true
+        porque: Paga-se o mesmo com muita ou pouca roupa.
+      - texto: A água das máquinas
+        certa: false
+        porque: Depende do número de lavagens, por isso é variável.
+  - id: 2-04-b
+    aula: 2-04
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: A padaria passa de 3 000 para 6 000 pães. Porque desce o custo por pão?
+    opcoes:
+      - texto: Porque a renda passa a ser menor
+        certa: false
+        porque: A renda é a mesma, 1 200 € no total.
+      - texto: Porque a farinha de cada pão fica mais barata
+        certa: false
+        porque: Neste exemplo, cada pão continua a gastar 0,40 €.
+      - texto: Porque os custos fixos se dividem por mais pães
+        certa: true
+        porque: Cada pão levava 0,40 € de custos fixos e passa a levar 0,20 €.
+  - id: 2-04-c
+    aula: 2-04
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Fazer mais uma cadeira custa 45 €. O custo médio é 60 € e há um cliente que paga 50 €, sem afetar outras vendas. O que ganha a oficina se aceitar, com os custos fixos já pagos?
+    opcoes:
+      - texto: Perde 10 €, porque 50 € é menos do que 60 €
+        certa: false
+        porque: O custo médio inclui custos que existem com ou sem esta cadeira.
+      - texto: Ganha 5 €
+        certa: true
+        porque: 50 − 45 = 5 €. Só conta o custo de fazer mais esta.
+      - texto: Ganha 50 €
+        certa: false
+        porque: Faltam os 45 € que a cadeira custa a fazer.
+  - id: 2-04-d
+    aula: 2-04
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O que são economias de escala?
+    opcoes:
+      - texto: Pagar menos imposto por ser uma empresa grande
+        certa: false
+        porque: Isso seria uma regra fiscal. A ideia aqui é o custo de produção.
+      - texto: O custo médio descer quando a empresa cresce
+        certa: true
+        porque: Compras maiores, tarefas divididas e máquinas melhores baixam o custo de cada unidade.
+      - texto: Vender mais caro por ter uma marca conhecida
+        certa: false
+        porque: Isso muda o preço, e não o custo.
+  - id: 2-04-e
+    aula: 2-04
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Uma gráfica tem 500 € de custos fixos e cada livro custa mais 3 €. Faz 250 livros. Qual é o custo médio de cada um?
+    resposta: 5
+    tolerancia: 0.001
+    unidade: €
+    resolucao: "Total: 500 + 250 × 3 = 1 250 €. Por livro: 1 250 ÷ 250 = 5 €."
+  - id: 2-04-x
+    aula: 2-04
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Fazer 50 camisolas custa 400 € no total. Fazer 51 custa 406 €. Qual é o custo marginal da 51.ª?
+    resposta: 6
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 406 − 400 = 6 €. O custo médio, perto de 8 €, não responde a esta pergunta.
+  - id: 2-04-y
+    aula: 2-04
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma empresa vende ao preço de mercado, de 5 €. A próxima unidade custa 6 € a produzir. O que deve fazer?
+    opcoes:
+      - texto: Não produzir essa unidade
+        certa: true
+        porque: Perderia 1 € com ela. Parar antes aumenta o lucro.
+      - texto: Produzir, porque vender mais é sempre melhor
+        certa: false
+        porque: Vender mais só ajuda se cada unidade render mais do que custa.
+      - texto: Produzir, se o custo médio for menor do que 5 €
+        certa: false
+        porque: O custo médio diz se há lucro no total. Para a próxima unidade conta o custo marginal.

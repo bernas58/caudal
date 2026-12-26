@@ -1,0 +1,145 @@
+---
+id: 3-07
+modulo: 3
+ordem: 7
+titulo: Fluxos de caixa
+minutos: 7
+objetivos:
+  - Arrumar cada movimento de dinheiro num de três grupos
+  - Reconciliar o dinheiro do início com o do fim
+  - Ler o que a combinação dos três grupos diz da empresa
+prerequisitos:
+  - 3-05
+valoresLegais: []
+fontes:
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/5-5-the-statement-of-cash-flows
+    seccao: Secção 5.5, "Learning Outcomes" e "Importance of the Statement of Cash Flows"
+    consultadaEm: '2026-12-26'
+  - titulo: "Principles of Accounting, Volume 1: Financial Accounting (em inglês)"
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-financial-accounting/pages/16-2-differentiate-between-operating-investing-and-financing-activities
+    seccao: Secção 16.2, "Cash Flows from Operating Activities" e "Cash Flows from Investing Activities"
+    consultadaEm: '2026-12-26'
+  - titulo: "Principles of Accounting, Volume 1: Financial Accounting (em inglês)"
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-financial-accounting/pages/16-3-prepare-the-statement-of-cash-flows-using-the-indirect-method
+    seccao: Secção 16.3, "Prepare the Operating Activities Section of the Statement of Cash Flows Using the Indirect Method" e "Add Back Noncash Expenses"
+    consultadaEm: '2026-12-26'
+  - titulo: IAS 7, Demonstração dos Fluxos de Caixa
+    entidade: Ordem dos Revisores Oficiais de Contas (texto da União Europeia)
+    url: https://www.oroc.pt/wp-content/uploads/2025/07/IAS-7.pdf
+    seccao: "Parágrafos 10 e 18 a 20: atividades, método direto e indireto"
+    consultadaEm: '2026-12-26'
+---
+
+<Cartao tipo="explicacao" titulo="De onde veio, para onde foi">
+
+A <Termo id="fluxos-de-caixa">demonstração dos fluxos de caixa</Termo> explica porque é que a conta tinha 9 000 € em janeiro e 7 000 € em dezembro.
+
+Só conta dinheiro que se moveu. Não há estimativas de vida útil nem vendas por receber. Por isso, é mais difícil de embelezar, embora não impossível.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Três grupos">
+
+- **Operacional:** o dia a dia. Receber de clientes, pagar a fornecedores, a trabalhadores e impostos.
+- **Investimento:** comprar e vender coisas que duram, como máquinas e edifícios.
+- **Financiamento:** lidar com quem põe dinheiro. Empréstimos recebidos e pagos, entradas dos sócios e dividendos.
+
+<Formula bloco tex="\text{variação do dinheiro} = \text{operacional} + \text{investimento} + \text{financiamento}" />
+
+<Interacao nome="fluxos" />
+
+<Pergunta id="3-07-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="O ano da oficina">
+
+| Fluxo | Valor |
+|---|---|
+| Operacional | +12 000 € |
+| Investimento (máquina nova) | −20 000 € |
+| Financiamento (empréstimo) | +15 000 € |
+| **Variação** | **+7 000 €** |
+
+**1.** O negócio gera dinheiro: 12 000 €.
+
+**2.** Investiu mais do que gerou: 20 000 €.
+
+**3.** A diferença veio do banco. E sobrou para reforçar a conta.
+
+É normal numa empresa a crescer. Seria preocupante se o operacional fosse negativo e o empréstimo servisse para pagar salários.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Ler os sinais">
+
+Pela ordem operacional, investimento e financiamento:
+
+- **+ − +** A crescer, com ajuda de fora.
+- **+ − −** Madura: investe e devolve dinheiro.
+- **− − +** A começar, ou em apuros.
+- **− + −** Vende o que tem para pagar dívidas.
+
+São pistas, e não veredictos. Um só ano pode enganar.
+
+<Pergunta id="3-07-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Do lucro ao dinheiro">
+
+Há um atalho para o fluxo operacional: começar no lucro e desfazer o que não foi dinheiro.
+
+- **Soma** as depreciações: foram gasto, mas não saíram da conta.
+- **Tira** o aumento de clientes e de inventários: dinheiro que ficou preso.
+- **Soma** o aumento de fornecedores: contas que ainda não pagaste.
+
+<Pergunta id="3-07-c" />
+
+<Aprofundar titulo="Método direto e indireto">
+
+O **método direto** lista recebimentos e pagamentos. É mais fácil de ler. O **método indireto** parte do resultado:
+
+<Formula bloco tex="FCO = RL + D - \Delta Cl - \Delta Inv + \Delta Forn" />
+
+Dão o mesmo número, por construção. Parte da identidade do balanço em variações, com dinheiro <Formula tex="Cx" />, ativos fixos <Formula tex="AF" />, dívida <Formula tex="B" /> e capital próprio <Formula tex="CP" />:
+
+<Formula bloco tex="\Delta Cx + \Delta Cl + \Delta Inv + \Delta AF = \Delta Forn + \Delta B + \Delta CP" />
+
+Substitui <Formula tex="\Delta AF = \text{investimento} - D" /> e <Formula tex="\Delta CP = RL + \text{entradas} - \text{dividendos}" />. Isolando <Formula tex="\Delta Cx" />:
+
+<Formula bloco tex="\Delta Cx = (RL + D - \Delta Cl - \Delta Inv + \Delta Forn) - \text{investimento} + (\Delta B + \text{entradas} - \text{dividendos})" />
+
+São os três grupos.
+
+A IAS 7 encoraja o direto e aceita os dois. O diploma do SNC pede o direto. O grupo onde entram os juros e os dividendos pode variar com as normas usadas, por isso confirma antes de comparar empresas.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Achar que investimento negativo é mau.** Quer dizer que se comprou equipamento, o que pode ser ótimo.
+
+**Contar o empréstimo como bom resultado.** É dinheiro que se tem de devolver.
+
+**Somar a depreciação por ser dinheiro que entra.** Soma-se só para anular um gasto que não foi pago.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="O dinheiro no fim do ano">
+
+<Pergunta id="3-07-d" />
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Do lucro ao dinheiro">
+
+<Pergunta id="3-07-e" />
+
+</Cartao>

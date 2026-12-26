@@ -1,11 +1,12 @@
 ---
 import type { CollectionEntry } from 'astro:content';
+import { BOSSES } from '../../content/bosses';
 import { rota } from '../../lib/rotas';
 interface Props { modulo: CollectionEntry<'modulos'>['data']; escritas: Set<string> }
 const { modulo, escritas } = Astro.props;
 const passos = [
   ...modulo.aulas.map((a) => ({ ...a, boss: false, aberta: escritas.has(a.id), numero: `${modulo.numero}.${Number(a.id.split('-')[1])}` })),
-  { id: 'boss', titulo: modulo.boss, boss: true, aberta: modulo.numero === 1 && modulo.aulas.every((a) => escritas.has(a.id)), numero: 'Caso final' },
+  { id: 'boss', titulo: modulo.boss, boss: true, aberta: String(modulo.numero) in BOSSES && modulo.aulas.every((a) => escritas.has(a.id)), numero: 'Caso final' },
 ];
 ---
 <ol class="rede" data-modulo={modulo.numero} data-mapa={JSON.stringify(modulo.aulas.map((a) => ({ ...a, escrita: escritas.has(a.id) })))} style={`--cor: var(--cor-modulo-${modulo.numero})`}>
@@ -55,15 +56,17 @@ const passos = [
   :is([data-estado='feita'], [data-estado='saltada']) .valvula .visto { display: block; stroke: var(--sobre-modulo); stroke-width: 7; }
 
   @media (min-width: 760px) {
-    /* A segunda fila corre da direita para a esquerda, como uma serpentina. */
+    /* As filas pares correm da direita para a esquerda, como uma serpentina. */
     li:nth-child(6) { grid-area: 2 / 5; } li:nth-child(7) { grid-area: 2 / 4; } li:nth-child(8) { grid-area: 2 / 3; }
     li:nth-child(9) { grid-area: 2 / 2; } li:nth-child(10) { grid-area: 2 / 1; }
-    li:nth-child(n + 7):nth-child(-n + 10)::before { left: 50%; }
-    li:nth-child(6)::before, li:nth-child(11)::before {
+    li:nth-child(16) { grid-area: 4 / 5; } li:nth-child(17) { grid-area: 4 / 4; } li:nth-child(18) { grid-area: 4 / 3; }
+    li:nth-child(19) { grid-area: 4 / 2; } li:nth-child(20) { grid-area: 4 / 1; }
+    li:is(:nth-child(n + 7):nth-child(-n + 10), :nth-child(n + 17):nth-child(-n + 20))::before { left: 50%; }
+    li:is(:nth-child(6), :nth-child(11), :nth-child(16))::before {
       top: calc(var(--eixo) - var(--conduta) / 2 - var(--fila)); height: calc(var(--fila) + var(--conduta)); width: 50%;
       background: none; border: var(--conduta) solid var(--cano);
     }
-    li:nth-child(6)::before { left: 50%; border-left: 0; border-radius: 0 54px 54px 0; }
+    li:is(:nth-child(6), :nth-child(16))::before { left: 50%; border-left: 0; border-radius: 0 54px 54px 0; }
     li:nth-child(11)::before { left: 0; border-right: 0; border-radius: 54px 0 0 54px; }
   }
   @media (max-width: 759px) {

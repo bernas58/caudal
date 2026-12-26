@@ -1,0 +1,101 @@
+perguntas:
+  - id: 2-13-a
+    aula: 2-13
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Em 2 anos seguidos, um país tem um défice de 5 e depois de 3 mil milhões. Sem mais nada, o que acontece à dívida em euros?
+    opcoes:
+      - texto: Desce, porque o défice melhorou
+        certa: false
+        porque: Um défice menor ainda é um défice. A dívida cresce, mas menos.
+      - texto: Sobe 8 mil milhões
+        certa: true
+        porque: "Cada défice soma-se à dívida: 5 + 3."
+      - texto: Sobe 3 mil milhões
+        certa: false
+        porque: Falta o défice do primeiro ano.
+  - id: 2-13-b
+    aula: 2-13
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: A dívida é 100% do PIB. O PIB nominal cresce 5% e a dívida em euros cresce 3%. O que acontece ao rácio?
+    opcoes:
+      - texto: Desce para cerca de 98%
+        certa: true
+        porque: 103 ÷ 105 = 98,1%. A dívida aumentou, mas o PIB aumentou mais.
+      - texto: Sobe para 103%
+        certa: false
+        porque: Só fizeste crescer a dívida. O PIB também mudou.
+      - texto: Fica em 100%
+        certa: false
+        porque: Só ficaria igual se os dois crescessem ao mesmo ritmo.
+  - id: 2-13-c
+    aula: 2-13
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Qual destes é um estabilizador automático?
+    opcoes:
+      - texto: Construir uma ponte para criar emprego
+        certa: false
+        porque: É uma decisão tomada de propósito, e demora a chegar.
+      - texto: O subsídio de desemprego
+        certa: true
+        porque: Aumenta sozinho quando há mais pessoas sem trabalho, e desce quando a economia melhora.
+      - texto: A taxa de juro do BCE
+        certa: false
+        porque: É política monetária, e é decidida reunião a reunião.
+  - id: 2-13-d
+    aula: 2-13
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: O PIB é 200 mil milhões. O Estado recebe 84 e gasta 92 mil milhões. Qual é o défice, em percentagem do PIB?
+    resposta: 4
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: "Défice: 92 − 84 = 8 mil milhões. 8 ÷ 200 = 4% do PIB."
+  - id: 2-13-e
+    aula: 2-13
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: O défice total é 1% do PIB, e os juros da dívida são 3% do PIB. Qual é o saldo primário, sem contar os juros?
+    opcoes:
+      - texto: Um défice de 4%
+        certa: false
+        porque: Somaste. Os juros já estão dentro do défice total.
+      - texto: Um excedente de 2%
+        certa: true
+        porque: Sem os 3% de juros, o défice de 1% passa a um excedente de 2%.
+      - texto: Um défice de 2%
+        certa: false
+        porque: O sinal está trocado. Sem juros, o Estado recebe mais do que gasta.
+  - id: 2-13-x
+    aula: 2-13
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Um país deve 270 mil milhões e tem um PIB de 300 mil milhões. Qual é a dívida em percentagem do PIB?
+    resposta: 90
+    tolerancia: 0.01
+    unidade: "%"
+    resolucao: 270 ÷ 300 = 0,90, ou 90%.
+  - id: 2-13-y
+    aula: 2-13
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Qual é a diferença entre défice e dívida?
+    opcoes:
+      - texto: São duas palavras para o mesmo
+        certa: false
+        porque: O défice é de um ano. A dívida é o total acumulado.
+      - texto: O défice é o que falta num ano, e a dívida é o que se deve ao todo
+        certa: true
+        porque: Um é um fluxo, a outra é um stock. Os défices vão aumentando a dívida.
+      - texto: O défice é do Estado, e a dívida é das empresas
+        certa: false
+        porque: Os dois termos usam-se para o Estado, e também para empresas e famílias.

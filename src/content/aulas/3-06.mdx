@@ -1,0 +1,138 @@
+---
+id: 3-06
+modulo: 3
+ordem: 6
+titulo: Depreciação e inventários
+minutos: 7
+objetivos:
+  - Repartir o custo de uma máquina pelos anos em que é usada
+  - Calcular o custo do que se vendeu com dois métodos
+  - Explicar como estas escolhas mudam o lucro
+prerequisitos:
+  - 3-04
+  - 3-05
+valoresLegais: []
+fontes:
+  - titulo: "Principles of Accounting, Volume 1: Financial Accounting (em inglês)"
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-financial-accounting/pages/11-3-explain-and-apply-depreciation-methods-to-allocate-capitalized-costs
+    seccao: Secção 11.3, "Fundamentals of Depreciation" e "Straight-Line Depreciation"
+    consultadaEm: '2026-12-26'
+  - titulo: IAS 16, Ativos Fixos Tangíveis
+    entidade: Ordem dos Revisores Oficiais de Contas (texto da União Europeia)
+    url: https://www.oroc.pt/wp-content/uploads/2025/07/IAS-16.pdf
+    seccao: "Depreciação: definições e quantia depreciável"
+    consultadaEm: '2026-12-26'
+  - titulo: "Principles of Accounting, Volume 1: Financial Accounting (em inglês)"
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-financial-accounting/pages/10-1-describe-and-demonstrate-the-basic-inventory-valuation-methods-and-their-cost-flow-assumptions
+    seccao: Secção 10.1, "Fundamentals of Inventory" e "Data for Demonstration of the Four Basic Inventory Valuation Methods"
+    consultadaEm: '2026-12-26'
+  - titulo: IAS 2, Inventários
+    entidade: Ordem dos Revisores Oficiais de Contas (texto da União Europeia)
+    url: https://www.oroc.pt/wp-content/uploads/2025/07/IAS-2.pdf
+    seccao: "Parágrafos 9 e 25: valor realizável líquido e fórmulas de custeio"
+    consultadaEm: '2026-12-26'
+---
+
+<Cartao tipo="explicacao" titulo="Uma máquina não se gasta num dia">
+
+A oficina compra uma máquina por 12 000 € e usa-a durante 5 anos. Se registasse tudo no primeiro ano, esse ano dava um prejuízo enorme, e os outros pareciam melhores do que são.
+
+Por isso, o custo reparte-se pelos anos de uso. É a <Termo id="depreciacao">depreciação</Termo>.
+
+Não é dinheiro a sair. Esse saiu na compra.
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="A mesma quantia todos os anos">
+
+O método mais simples é a linha reta. Precisa de três números:
+
+- Custo: 12 000 €.
+- Valor residual, o que se espera receber no fim: 2 000 €.
+- Vida útil: 5 anos.
+
+<Formula bloco tex="\frac{12\,000 - 2\,000}{5} = 2\,000\ \text{euros por ano}" />
+
+**Ao fim de 2 anos**, a máquina vale nas contas 12 000 − 4 000 = **8 000 €**. Não é o preço a que se vendia. É o custo que falta repartir.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Uma estimativa que mexe no lucro">
+
+A vida útil é uma previsão. Muda-a e vê o que acontece ao resultado de cada ano.
+
+<Interacao nome="depreciacao" />
+
+A soma dos anos todos é sempre a mesma. O que muda é a distribuição.
+
+<Pergunta id="3-06-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="E a mercadoria?">
+
+O que se comprou e ainda não se vendeu é o <Termo id="inventario">inventário</Termo>: um ativo. Só passa a gasto quando se vende.
+
+<Formula bloco tex="\text{custo das vendas} = \text{inventário inicial} + \text{compras} - \text{inventário final}" />
+
+<Pergunta id="3-06-b" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Que caixas se venderam?">
+
+A loja compra 100 caixas a 10 € e, mais tarde, 100 a 12 €. Vende 150. As caixas são iguais. Quanto custaram as que saíram?
+
+**FIFO**, primeiro a entrar, primeiro a sair: 100 × 10 + 50 × 12 = **1 600 €**. Ficam 50 × 12 = 600 €.
+
+**Custo médio:** 2 200 ÷ 200 = 11 € cada. 150 × 11 = **1 650 €**. Ficam 550 €.
+
+O total é sempre 2 200 €. Com preços a subir, o FIFO mostra um custo menor e um lucro maior.
+
+<Aprofundar titulo="FIFO, custo médio e imparidades">
+
+A norma internacional IAS 2 aceita o FIFO e o custo médio, e não aceita o LIFO, em que as últimas a entrar são as primeiras a sair. Nos Estados Unidos, o LIFO é permitido. Ao comparar empresas dos dois lados, confirma o método.
+
+A diferença entre métodos é só de momento. Com <Formula tex="S" /> para o custo das saídas e <Formula tex="F" /> para o inventário final:
+
+<Formula bloco tex="S + F = \text{inventário inicial} + \text{compras}" />
+
+Um <Formula tex="S" /> menor hoje é um <Formula tex="F" /> maior, que será gasto amanhã.
+
+Há ainda uma regra de prudência. O inventário fica pelo **menor** de dois valores: o custo, ou o valor realizável líquido, que é o preço de venda esperado menos os custos de acabar e vender. Se 50 caixas de 12 € só se conseguirem vender por 9 €, regista-se uma perda de 150 €.
+
+Com máquinas é parecido. Se já não conseguirem gerar o que valem nas contas, há uma **imparidade**: o valor desce de uma vez, com um gasto e sem saída de dinheiro.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Achar que a depreciação guarda dinheiro para a próxima máquina.** É só um registo. Se a empresa quiser esse dinheiro, tem de o guardar mesmo.
+
+**Achar que o valor nas contas é o preço de venda.** São coisas diferentes, e podem estar muito longe.
+
+**Contar as compras como gasto do ano.** O que ficou em armazém ainda é um ativo.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="A depreciação anual">
+
+<Pergunta id="3-06-c" />
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="As caixas que saíram">
+
+<Pergunta id="3-06-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Uma vida mais longa">
+
+<Pergunta id="3-06-e" />
+
+</Cartao>

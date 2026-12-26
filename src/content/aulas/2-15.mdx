@@ -1,0 +1,142 @@
+---
+id: 2-15
+modulo: 2
+ordem: 15
+titulo: Crescimento a longo prazo
+minutos: 6
+objetivos:
+  - Mostrar porque pequenas diferenças de crescimento contam muito
+  - Separar o papel do capital, das pessoas e da produtividade
+  - Explicar porque só acumular máquinas não chega
+prerequisitos:
+  - 1-04
+  - 2-07
+valoresLegais: []
+fontes:
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/20-2-labor-productivity-and-economic-growth
+    seccao: 'Secção 20.2, "Sources of Economic Growth: The Aggregate Production Function" e "Components of the Aggregate Production Function"'
+    consultadaEm: '2026-12-26'
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/20-3-components-of-economic-growth
+    seccao: Secção 20.3, "Capital Deepening" e "Growth Accounting Studies"
+    consultadaEm: '2026-12-26'
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/20-4-economic-convergence
+    seccao: Secção 20.4, "Arguments Favoring Convergence" e "Arguments That Convergence Is neither Inevitable nor Likely"
+    consultadaEm: '2026-12-26'
+  - titulo: 14.452 Economic Growth (em inglês)
+    entidade: MIT OpenCourseWare
+    url: https://ocw.mit.edu/courses/14-452-economic-growth-fall-2016/pages/lecture-notes/
+    seccao: Notas "The Solow Model"
+    consultadaEm: '2026-12-26'
+---
+
+<Cartao tipo="explicacao" titulo="Um ponto por ano muda um país">
+
+O crescimento é composto, como os juros. Dois países começam iguais, com 100 por pessoa. Um cresce 1% ao ano e o outro 3%.
+
+Ao fim de 50 anos, o primeiro está em 164 e o segundo em 438.
+
+Numa eleição ou num ano, a diferença quase não se vê. Numa vida, muda tudo.
+
+<Interacao nome="crescer" />
+
+<Pergunta id="2-15-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="De onde vem o crescimento">
+
+Um país produz mais por pessoa se tiver:
+
+- **Mais capital por trabalhador:** máquinas, estradas, computadores.
+- **Mais capital humano:** saúde, educação, experiência.
+- **Mais <Termo id="produtividade">produtividade</Termo>:** fazer mais com o mesmo, com melhor tecnologia e melhor organização.
+
+Também cresce no total se tiver mais pessoas a trabalhar, mas isso não aumenta, por si, o que toca a cada uma.
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Repartir o crescimento">
+
+A produção de um país cresceu 3% num ano. O capital cresceu 3% e o trabalho 0,6%. Neste exemplo, o capital pesa um terço e o trabalho dois terços.
+
+**1. Capital:** ⅓ × 3 = 1,0 ponto.
+
+**2. Trabalho:** ⅔ × 0,6 = 0,4 pontos.
+
+**3. O que sobra:** 3 − 1,0 − 0,4 = **1,6 pontos**.
+
+O que sobra atribui-se à produtividade. É um resto: apanha a tecnologia, a organização e também os erros de medição.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Mais uma máquina rende cada vez menos">
+
+O primeiro computador de um escritório muda tudo. O segundo por pessoa já ajuda pouco. São os <Termo id="rendimentos-decrescentes">rendimentos decrescentes</Termo>.
+
+Por isso, um país pobre em máquinas pode crescer depressa a investir. Um país já equipado precisa de ideias novas.
+
+É também a razão para se esperar que os mais pobres se aproximem dos mais ricos. Alguns fizeram-no. Muitos não, porque lhes faltava o resto.
+
+<Pergunta id="2-15-b" />
+
+<Aprofundar titulo="O modelo de Solow">
+
+A produção é <Formula tex="Y = K^{\alpha}(AL)^{1-\alpha}" />, com <Formula tex="0 < \alpha < 1" />. Uma parte <Formula tex="s" /> é investida, e uma parte <Formula tex="\delta" /> do capital gasta-se. Por trabalhador eficiente, com <Formula tex="k = K/(AL)" />:
+
+<Formula bloco tex="\dot{k} = s\,k^{\alpha} - (n + g + \delta)\,k" />
+
+O primeiro termo cresce cada vez menos, e o segundo é uma reta. Cruzam-se num ponto estável:
+
+<Formula bloco tex="k^* = \left(\frac{s}{n+g+\delta}\right)^{\frac{1}{1-\alpha}}" />
+
+É uma equação diferencial como a de um tanque que enche a caudal decrescente e perde água em proporção ao nível.
+
+O que se conclui:
+
+- Poupar mais sobe o **nível** de rendimento, e não o ritmo de crescimento a longo prazo.
+- A longo prazo, a produção por trabalhador cresce ao ritmo <Formula tex="g" /> da tecnologia.
+- Longe do equilíbrio cresce-se mais depressa: é a **convergência condicional**.
+
+O modelo não explica de onde vem <Formula tex="g" />. Trata-o como dado. Os modelos de crescimento endógeno tentam explicá-lo, com investigação, ideias e capital humano.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="As regras do jogo">
+
+Ninguém constrói uma fábrica se achar que lha podem tirar, ou se um contrato não valer nada. Tribunais que funcionam, regras estáveis, concorrência e pouca corrupção são as <Termo id="instituicoes">instituições</Termo>.
+
+Medir o seu efeito é difícil: países ricos podem pagar melhores instituições, e melhores instituições ajudam a enriquecer. Há causa nos dois sentidos.
+
+<Pergunta id="2-15-c" />
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Somar taxas de crescimento.** 2% durante 35 anos não são 70%. São 100%, porque é composto.
+
+**Confundir recuperar com crescer.** Depois de uma recessão, crescer 5% pode ser só voltar ao ponto de partida.
+
+**Achar que trabalhar mais horas é o caminho.** As horas têm limite. A produção por hora é que pode continuar a subir.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Duplicar">
+
+<Pergunta id="2-15-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Contas ao crescimento">
+
+<Pergunta id="2-15-e" />
+
+</Cartao>

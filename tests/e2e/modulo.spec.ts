@@ -2,13 +2,15 @@ import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 import { ativo, feitas, preparar } from './ajuda';
 
-const ids = Array.from({ length: 14 }, (_, i) => `1-${String(i + 1).padStart(2, '0')}`);
+const AULAS = { 1: 14, 2: 17, 3: 12 };
+const todas = Object.fromEntries(Object.entries(AULAS).flatMap(([m, n]) => Object.entries(feitas(n, +m))));
+const ids = Object.keys(todas);
 for (const id of ids) test(`aula ${id}: todos os cartões abrem, cabem no ecrã e são acessíveis`, async ({ page }) => {
   const erros: string[] = [];
   page.on('pageerror', (e) => erros.push(e.message));
   page.on('console', (m) => { if (m.type() === 'error') erros.push(m.text()); });
   await page.emulateMedia({ reducedMotion: 'reduce', colorScheme: Number(id.slice(2)) % 2 ? 'light' : 'dark' });
-  await preparar(page, { aulas: feitas(14) });
+  await preparar(page, { aulas: todas });
   await page.goto(`/aula/${id}/`);
   const total = await page.locator('[data-cartao]:not([hidden])').count();
   expect(total).toBeGreaterThanOrEqual(10); expect(total).toBeLessThanOrEqual(14);

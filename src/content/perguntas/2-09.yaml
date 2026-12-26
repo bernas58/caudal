@@ -1,0 +1,95 @@
+perguntas:
+  - id: 2-09-a
+    aula: 2-09
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Porque é que uma subida forte do petróleo é difícil para uma economia que o importa?
+    opcoes:
+      - texto: Porque faz subir a produção e os preços
+        certa: false
+        porque: A produção não sobe. Produzir ficou mais caro.
+      - texto: Porque sobe os preços e trava a produção ao mesmo tempo
+        certa: true
+        porque: Travar a inflação abranda ainda mais a economia, e apoiar a economia pode alimentar a inflação.
+      - texto: Porque só afeta quem tem carro
+        certa: false
+        porque: A energia entra nos transportes, na indústria e nos alimentos.
+  - id: 2-09-b
+    aula: 2-09
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um banco central é credível, e todos esperam que a inflação volte a ser baixa depois de um choque. O que muda?
+    opcoes:
+      - texto: O preço da energia desce
+        certa: false
+        porque: O preço mundial da energia não depende dessa confiança.
+      - texto: Há menos aumentos por precaução, e o choque tende a passar
+        certa: true
+        porque: Se ninguém contar com inflação alta, menos salários e preços sobem à conta dela.
+      - texto: Deixa de ser preciso medir a inflação
+        certa: false
+        porque: É preciso medi-la para saber se está mesmo a voltar.
+  - id: 2-09-c
+    aula: 2-09
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Os alimentos pesam 20% no cabaz e subiram 8%. Quantos pontos acrescentaram à inflação?
+    resposta: 1.6
+    tolerancia: 0.001
+    unidade: pontos
+    resolucao: 0,20 × 8 = 1,6 pontos percentuais.
+  - id: 2-09-d
+    aula: 2-09
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Um índice de preços passou de 100 para 108 no primeiro ano e para 110,16 no segundo. Qual foi a inflação do segundo ano?
+    resposta: 2
+    tolerancia: 0.01
+    unidade: "%"
+    resolucao: 110,16 ÷ 108 − 1 = 0,02, ou seja, 2%. Os preços continuam mais altos do que no início, mas subiram mais devagar.
+  - id: 2-09-e
+    aula: 2-09
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O desemprego está muito baixo, as lojas esgotam os produtos e o crédito cresce depressa. Qual é a causa mais provável da subida dos preços?
+    opcoes:
+      - texto: Procura a mais
+        certa: true
+        porque: Há mais vontade de comprar do que capacidade de produzir. Os três sinais apontam para aí.
+      - texto: Custos da energia
+        certa: false
+        porque: Nada no texto fala de custos. E um choque de custos tende a travar as vendas.
+      - texto: Um erro de medição
+        certa: false
+        porque: A escassez nas lojas é um sinal real de pressão.
+  - id: 2-09-x
+    aula: 2-09
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Os combustíveis pesam 5% no cabaz e subiram 60%. Quantos pontos acrescentaram à inflação?
+    resposta: 3
+    tolerancia: 0.001
+    unidade: pontos
+    resolucao: 0,05 × 60 = 3 pontos percentuais.
+  - id: 2-09-y
+    aula: 2-09
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O gás ficou caro no ano passado e este ano manteve o mesmo preço. Que efeito direto tem na inflação deste ano?
+    opcoes:
+      - texto: Um efeito grande, porque o gás continua caro
+        certa: false
+        porque: A inflação mede a variação. Um preço alto que não muda contribui com zero.
+      - texto: Nenhum, porque o preço não mudou
+        certa: true
+        porque: Contribuiu no ano em que subiu. Pode ainda haver efeitos indiretos, noutros preços.
+      - texto: Faz a inflação ficar negativa
+        certa: false
+        porque: Só contribuiria com um valor negativo se o preço descesse.

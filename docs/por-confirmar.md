@@ -45,3 +45,16 @@ A imprensa noticia que o Orçamento do Estado para 2027 acaba com a comissão no
 ## Garantia de depósitos
 
 O site do Fundo de Garantia de Depósitos recusou a leitura automática. O limite de 100 000 € foi confirmado no Decreto-Lei n.º 119/2011 e na Diretiva 2014/49/UE.
+
+## Módulos 2 e 3
+
+| Assunto | Situação |
+|---|---|
+| Texto atual das normas do SNC | Os Avisos 8254 a 8256/2015 não foram lidos. As aulas usam o Decreto-Lei n.º 158/2009, na versão original, e o texto europeu das normas internacionais publicado pela Ordem dos Revisores Oficiais de Contas. |
+| Regras europeias do défice e da dívida | Os 3% e 60% foram confirmados no BCE. As trajetórias próprias de cada país e as exceções não foram confirmadas em detalhe, porque o EUR-Lex e o Conselho não abriram. A aula 2.13 só diz que existem. |
+| Definição de desempregado | Lida num comunicado do INE sobre 2023, numa cópia publicada pela RTP. Não a encontrei no próprio site do INE. |
+| Peso de um terço do capital, na aula 2.15 | É um exemplo. Não é uma medida para Portugal. |
+| Taxa real neutra de 0,5% e hiatos | São exemplos. Estes valores não se observam, só se estimam. |
+| Imposto de 20% nas aulas 3.4 e no caso final | Inventado para a conta, e dito na aula. Os impostos reais ficam para o módulo 8. |
+| Livros da OpenStax | São manuais dos Estados Unidos, em inglês. Serviram para os conceitos, e não para regras portuguesas. |
+| Revisão por especialistas | Nenhum economista ou contabilista reviu as aulas. |

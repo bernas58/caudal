@@ -1,0 +1,95 @@
+perguntas:
+  - id: 2-07-a
+    aula: 2-07
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Consumo 130, investimento 40, consumo do Estado 40, exportações 90 e importações 95, em mil milhões de euros. Qual é o PIB?
+    resposta: 205
+    tolerancia: 0.01
+    unidade: mil milhões
+    resolucao: 130 + 40 + 40 + 90 − 95 = 205 mil milhões de euros.
+  - id: 2-07-b
+    aula: 2-07
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O PIB nominal subiu 5% e os preços subiram 5%. O que aconteceu à produção?
+    opcoes:
+      - texto: Subiu 10%
+        certa: false
+        porque: Somaste as duas. A subida dos preços já está dentro do valor nominal.
+      - texto: Subiu 5%
+        certa: false
+        porque: Isso é o valor em euros. Falta descontar os preços.
+      - texto: Ficou na mesma
+        certa: true
+        porque: 1,05 ÷ 1,05 = 1. Venderam-se as mesmas coisas, a preços mais altos.
+  - id: 2-07-c
+    aula: 2-07
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Uma pessoa deixa de pagar uma creche e passa a cuidar do filho em casa. O que acontece ao PIB?
+    opcoes:
+      - texto: Desce, embora o cuidado continue a existir
+        certa: true
+        porque: O trabalho não pago fica fora do PIB. É uma limitação da medida, e não um juízo sobre o que vale.
+      - texto: Sobe, porque a família poupa
+        certa: false
+        porque: Poupar não é produzir. A creche vendeu menos um serviço.
+      - texto: Não muda, porque alguém cuida da criança
+        certa: false
+        porque: O PIB só vê o serviço pago.
+  - id: 2-07-d
+    aula: 2-07
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: O PIB nominal subiu 6% e os preços 4%. Quanto cresceu o PIB real? Arredonda a uma casa decimal.
+    resposta: 1.9
+    tolerancia: 0.05
+    unidade: "%"
+    resolucao: 1,06 ÷ 1,04 − 1 = 1,92%, ou seja, 1,9%. Subtrair daria 2%, que é uma boa aproximação.
+  - id: 2-07-e
+    aula: 2-07
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O país A tem um PIB de 500 mil milhões e 50 milhões de pessoas. O país B tem 200 mil milhões e 10 milhões de pessoas. O que podes concluir?
+    opcoes:
+      - texto: O nível de vida médio é maior em A
+        certa: false
+        porque: A produz mais no total, mas divide por cinco vezes mais pessoas.
+      - texto: O PIB por pessoa é maior em B
+        certa: true
+        porque: "A: 10 000 € por pessoa. B: 20 000 €. Para comparar melhor, faltaria ainda ajustar aos preços."
+      - texto: Em B não há pobreza
+        certa: false
+        porque: É uma média. Não diz nada sobre como o rendimento se reparte.
+  - id: 2-07-x
+    aula: 2-07
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Um país tem um PIB de 250 mil milhões de euros e 10 milhões de pessoas. Qual é o PIB por pessoa, em euros?
+    resposta: 25000
+    tolerancia: 0.5
+    unidade: €
+    resolucao: 250 000 milhões ÷ 10 milhões = 25 000 € por pessoa.
+  - id: 2-07-y
+    aula: 2-07
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Qual destas entra no PIB deste ano?
+    opcoes:
+      - texto: A venda de um carro usado entre duas pessoas
+        certa: false
+        porque: O carro foi produzido, e contado, noutro ano.
+      - texto: A compra de ações na bolsa
+        certa: false
+        porque: Troca-se a propriedade de uma empresa. Não se produziu nada novo.
+      - texto: A construção de uma casa nova
+        certa: true
+        porque: É produção deste ano, e conta como investimento.

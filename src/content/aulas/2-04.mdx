@@ -1,0 +1,122 @@
+---
+id: 2-04
+modulo: 2
+ordem: 4
+titulo: Custos e produção
+minutos: 7
+objetivos:
+  - Separar custos fixos, variáveis e marginais
+  - Explicar porque o custo médio desce com a quantidade
+  - Decidir se vale a pena produzir mais uma unidade
+prerequisitos:
+  - 2-01
+valoresLegais: []
+fontes:
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run
+    seccao: Secção 7.3, "Average and Marginal Costs" e "Fixed and Variable Costs"
+    consultadaEm: '2026-12-26'
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/7-5-costs-in-the-long-run
+    seccao: Secção 7.5, "Choice of Production Technology" e "Economies of Scale"
+    consultadaEm: '2026-12-26'
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/8-2-how-perfectly-competitive-firms-make-output-decisions
+    seccao: Secção 8.2, "Determining the Highest Profit by Comparing Total Revenue and Total Cost" e "Comparing Marginal Revenue and Marginal Costs"
+    consultadaEm: '2026-12-26'
+---
+
+<Cartao tipo="explicacao" titulo="Dois tipos de custos">
+
+Uma padaria paga renda e forno mesmo que não faça um pão. São <Termo id="custo-fixo">custos fixos</Termo>: não mudam com a quantidade.
+
+A farinha e a energia dependem de quantos pães faz. São <Termo id="custo-variavel">custos variáveis</Termo>.
+
+<Formula bloco tex="\text{custo total} = \text{fixos} + \text{variáveis}" />
+
+A prazo, tudo pode mudar: a padaria pode sair da loja. Fixo quer dizer fixo durante um certo tempo.
+
+<Pergunta id="2-04-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Uma padaria com 1 200 € de custos fixos">
+
+Cada pão custa mais 0,40 € a fazer.
+
+| Pães por mês | Fixos | Variáveis | Total | Por pão |
+|---|---|---|---|---|
+| 1 000 | 1 200 € | 400 € | 1 600 € | 1,60 € |
+| 3 000 | 1 200 € | 1 200 € | 2 400 € | 0,80 € |
+| 6 000 | 1 200 € | 2 400 € | 3 600 € | 0,60 € |
+
+Os 1 200 € repartem-se por mais pães, e o custo médio desce. Nunca chega a 0,40 €, porque sobra sempre uma parte dos fixos.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Vê o custo médio a descer">
+
+Muda os custos fixos e repara na forma da curva.
+
+<Interacao nome="custo-medio" />
+
+<Pergunta id="2-04-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="O custo de mais uma unidade">
+
+O <Termo id="custo-marginal">custo marginal</Termo> é quanto custa fazer mais uma unidade.
+
+No exemplo é sempre 0,40 €. Na realidade, costuma subir a partir de certo ponto: o forno enche, pagam-se horas extra, as pessoas atrapalham-se.
+
+A regra é a da margem: produz mais enquanto a unidade seguinte render mais do que custa.
+
+<Pergunta id="2-04-c" />
+
+<Aprofundar titulo="Maximizar o lucro">
+
+O lucro é <Formula tex="\pi(q) = R(q) - C(q)" />. No máximo, a derivada é zero:
+
+<Formula bloco tex="\pi'(q) = 0 \;\Rightarrow\; R'(q) = C'(q), \qquad \pi''(q) < 0" />
+
+A receita marginal iguala o custo marginal. Uma empresa pequena vende tudo ao preço de mercado, por isso <Formula tex="R'(q) = P" />.
+
+Com <Formula tex="P = 8" /> e <Formula tex="C(q) = 100 + 2q + 0{,}05q^2" />:
+
+<Formula bloco tex="8 = 2 + 0{,}1q \;\Rightarrow\; q = 60, \qquad \pi = 480 - 100 - 120 - 180 = 80" />
+
+Os 100 de custos fixos desaparecem na derivada. Mudam o lucro, mas não a melhor quantidade. Só interessam para decidir se compensa ficar no negócio.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Quando ser grande ajuda">
+
+Há <Termo id="economias-de-escala">economias de escala</Termo> quando, a prazo, uma empresa maior produz cada unidade mais barata: compra melhor, divide tarefas, usa máquinas mais potentes.
+
+Mas o tamanho também traz custos: mais níveis de decisão, mais coordenação, mais lentidão. A partir de certo ponto, o custo médio pode voltar a subir.
+
+<Pergunta id="2-04-d" />
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Usar o custo médio para decidir a próxima unidade.** A decisão depende do custo marginal.
+
+**Achar que os custos fixos descem quando se produz mais.** O total é o mesmo. O que desce é a parte de cada unidade.
+
+**Esquecer os custos que ninguém fatura.** O teu tempo e a loja que é tua podiam render noutro lado.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Custo por unidade">
+
+<Pergunta id="2-04-e" />
+
+</Cartao>

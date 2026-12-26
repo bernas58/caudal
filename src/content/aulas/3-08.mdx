@@ -1,0 +1,139 @@
+---
+id: 3-08
+modulo: 3
+ordem: 8
+titulo: Como as três contas encaixam
+minutos: 7
+objetivos:
+  - Seguir uma operação pelos três mapas
+  - Usar as ligações entre mapas para verificar contas
+  - Explicar para onde foi o lucro
+prerequisitos:
+  - 3-04
+  - 3-06
+  - 3-07
+valoresLegais: []
+fontes:
+  - titulo: "Principles of Accounting, Volume 1: Financial Accounting (em inglês)"
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-financial-accounting/pages/2-1-describe-the-income-statement-statement-of-owners-equity-balance-sheet-and-statement-of-cash-flows-and-how-they-interrelate
+    seccao: Secção 2.1, "Types of Business Structure" e "The Four Financial Statements"
+    consultadaEm: '2026-12-26'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/5-3-the-relationship-between-the-balance-sheet-and-the-income-statement
+    seccao: Secção 5.3, "Learning Outcomes" e "Net Income and Retained Earnings"
+    consultadaEm: '2026-12-26'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/5-5-the-statement-of-cash-flows
+    seccao: Secção 5.5, "Learning Outcomes" e "Importance of the Statement of Cash Flows"
+    consultadaEm: '2026-12-26'
+---
+
+<Cartao tipo="explicacao" titulo="Um só conjunto de factos">
+
+Os três mapas não são três histórias. São três vistas da mesma empresa, com duas ligações fortes:
+
+- O **resultado líquido** entra no capital próprio do balanço.
+- A **variação do dinheiro** é a diferença entre o dinheiro dos dois balanços.
+
+Se uma destas ligações falhar, há um erro.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Segue uma operação">
+
+Escolhe uma operação e vê o que muda em cada mapa.
+
+<Interacao nome="tres-mapas" />
+
+<Pergunta id="3-08-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Um ano inteiro">
+
+A oficina vende 20 000 € e recebe 16 000 €. Paga 12 000 € de gastos. A máquina deprecia 2 000 €. Não há impostos neste exemplo.
+
+**1. Resultado:** 20 000 − 12 000 − 2 000 = **6 000 €**.
+
+**2. Dinheiro:** 16 000 − 12 000 = **+4 000 €**.
+
+**3. Balanço, do lado do ativo:** dinheiro +4 000, clientes +4 000, máquina −2 000. Total: +6 000 €.
+
+**4. Balanço, do outro lado:** capital próprio +6 000 €, que é o resultado.
+
+Os dois lados subiram o mesmo. Bate certo.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Então, onde está o lucro?">
+
+O lucro de 6 000 € não está num cofre. Está 4 000 € em dinheiro e 4 000 € em dívidas de clientes, menos 2 000 € que a máquina perdeu.
+
+Para seguir o capital próprio de um ano para o outro:
+
+<Formula bloco tex="\text{final} = \text{inicial} + \text{resultado} + \text{entradas dos sócios} - \text{dividendos}" />
+
+Os <Termo id="dividendos">dividendos</Termo> são a parte do lucro entregue aos sócios. O que fica são os **resultados retidos**.
+
+<Pergunta id="3-08-b" />
+
+<Aprofundar titulo="Construir um modelo de três mapas">
+
+Para prever o próximo ano, segue esta ordem:
+
+- **Vendas** e margens dão o resultado operacional.
+- **Prazos** dão clientes, inventários e fornecedores: <Formula tex="Cl = \text{vendas} \times \tfrac{\text{dias}}{365}" />.
+- **Investimento e depreciação** dão os ativos fixos.
+- **Dívida** dá os juros.
+- **Fluxos de caixa** dão o dinheiro final, que entra no balanço.
+
+O teste final é o ativo igualar o passivo mais o capital próprio. Não forces a igualdade com uma linha de acerto: esconde o erro.
+
+Há uma circularidade conhecida. Os juros dependem da dívida média, que depende do dinheiro, que depende dos juros:
+
+<Formula bloco tex="J = i\,\frac{B_0 + B_1}{2}, \qquad B_1 = B_0 - (F - J)" />
+
+Resolve-se por substituição, por iteração ou calculando os juros sobre a dívida inicial. A última é menos exata e muito mais fácil de verificar.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Verificar em um minuto">
+
+Quando receberes umas contas, confirma:
+
+- O balanço bate certo nos dois anos.
+- A variação do dinheiro é a mesma nos dois mapas.
+- O capital próprio mudou o que o resultado e os dividendos explicam.
+
+Se algo não fechar, pergunta antes de continuar.
+
+<Pergunta id="3-08-c" />
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Pôr o empréstimo nos resultados.** Muda o balanço e o dinheiro. Só os juros são gasto.
+
+**Achar que os dividendos baixam o lucro.** São uma distribuição do lucro, feita depois de o apurar.
+
+**Tratar o investimento como gasto do ano.** Entra nos resultados aos poucos, pela depreciação.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="O capital próprio no fim">
+
+<Pergunta id="3-08-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Uma máquina a crédito">
+
+<Pergunta id="3-08-e" />
+
+</Cartao>

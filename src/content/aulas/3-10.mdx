@@ -1,0 +1,137 @@
+---
+id: 3-10
+modulo: 3
+ordem: 10
+titulo: Rácios de rendibilidade
+minutos: 6
+objetivos:
+  - Calcular a margem, o ROA e o ROE
+  - Explicar porque a dívida pode aumentar o ROE
+  - Ver de onde vem a rendibilidade
+prerequisitos:
+  - 3-04
+  - 3-09
+valoresLegais: []
+fontes:
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/6-6-profitability-ratios-and-the-dupont-method
+    seccao: Secção 6.6, "Profit Margin" e "Return on Total Assets"
+    consultadaEm: '2026-12-26'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/6-4-solvency-ratios
+    seccao: Secção 6.4, "Debt-to-Assets Ratio" e "Debt-to-Equity Ratio"
+    consultadaEm: '2026-12-26'
+---
+
+<Cartao tipo="explicacao" titulo="Ganhar muito, em relação a quê?">
+
+Um lucro de 30 000 € é ótimo se foram precisos 100 000 €. É fraco se foram precisos 3 milhões.
+
+Há três comparações úteis:
+
+- Com as **vendas**: a margem.
+- Com tudo o que a empresa **usa**: o ROA.
+- Com o que os **sócios** lá têm: o ROE.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="As três contas">
+
+<Formula bloco tex="\text{margem} = \frac{\text{resultado líquido}}{\text{vendas}}" />
+
+<Formula bloco tex="\text{ROA} = \frac{\text{resultado líquido}}{\text{ativo}} \qquad \text{ROE} = \frac{\text{resultado líquido}}{\text{capital próprio}}" />
+
+O <Termo id="roa">ROA</Termo> pergunta se a empresa usa bem o que tem. O <Termo id="roe">ROE</Termo> pergunta quanto rende o dinheiro dos sócios.
+
+Existem outras versões destes rácios. Antes de comparar, confirma que foram calculados da mesma maneira.
+
+<Pergunta id="3-10-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="De onde vem o ROE?">
+
+Uma empresa tem resultado de 30, vendas de 600, ativo de 400 e capital próprio de 160, em milhares de euros.
+
+**1. Margem:** 30 ÷ 600 = 5%.
+
+**2. Rotação do ativo:** 600 ÷ 400 = 1,5. Cada euro de ativo gera 1,50 € de vendas.
+
+**3. Alavanca:** 400 ÷ 160 = 2,5. Por cada euro dos sócios há 2,50 € de ativo.
+
+**4. ROE:** 5% × 1,5 × 2,5 = **18,75%**.
+
+Confirma: 30 ÷ 160 = 18,75%. Esta divisão em três chama-se **DuPont**.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="A dívida como amplificador">
+
+Muda os três fatores e vê o ROE.
+
+<Interacao nome="dupont" />
+
+Com mais dívida, os mesmos ativos precisam de menos dinheiro dos sócios. Se renderem mais do que custa a dívida, o ROE sobe. Se renderem menos, desce, e mais depressa.
+
+Um ROE alto pode querer dizer uma boa empresa ou uma empresa muito endividada.
+
+<Pergunta id="3-10-b" />
+
+<Aprofundar titulo="Decomposição DuPont">
+
+<Formula bloco tex="ROE = \frac{RL}{V}\cdot\frac{V}{A}\cdot\frac{A}{CP}" />
+
+As vendas e o ativo cortam-se, por isso é uma identidade. Dá para ir mais longe e separar impostos e juros:
+
+<Formula bloco tex="ROE = \underbrace{\frac{RL}{RAI}}_{\text{impostos}}\cdot\underbrace{\frac{RAI}{EBIT}}_{\text{juros}}\cdot\underbrace{\frac{EBIT}{V}}_{\text{margem}}\cdot\underbrace{\frac{V}{A}}_{\text{rotação}}\cdot\underbrace{\frac{A}{CP}}_{\text{alavanca}}" />
+
+A dívida entra duas vezes: sobe a alavanca e baixa o fator dos juros. O efeito líquido vê-se melhor assim, com a rendibilidade dos ativos antes de juros <Formula tex="r_A = EBIT/A" />, o custo da dívida <Formula tex="i" />, a dívida <Formula tex="D" /> e a taxa de imposto <Formula tex="t" />. Supõe que todo o passivo é dívida com juros, ou seja, <Formula tex="A = D + CP" />:
+
+<Formula bloco tex="ROE = (1-t)\left[r_A + (r_A - i)\,\frac{D}{CP}\right]" />
+
+- Se <Formula tex="r_A > i" />, mais dívida aumenta o ROE.
+- Se <Formula tex="r_A < i" />, mais dívida diminui-o.
+- A variação de <Formula tex="r_A" /> passa para o ROE multiplicada por <Formula tex="1 + D/CP" />. É o preço: o risco também é amplificado.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Dois caminhos para o mesmo ROA">
+
+Uma joalharia vende pouco com margem grande. Uma mercearia vende muito com margem pequena.
+
+| | Margem | Rotação | ROA |
+|---|---|---|---|
+| Joalharia | 12% | 0,5 | 6% |
+| Mercearia | 2% | 3 | 6% |
+
+Nenhuma é melhor por causa disso. Mas os problemas são diferentes: uma teme perder margem, a outra teme parar as vendas.
+
+<Pergunta id="3-10-c" />
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Festejar um ROE alto sem ver a dívida.** Decompõe-no primeiro.
+
+**Comparar margens de setores diferentes.** Uma margem de 2% pode ser normal.
+
+**Usar um ROE com capital próprio quase a zero.** Dividir por um número minúsculo dá um resultado enorme e sem sentido.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Rendibilidade dos sócios">
+
+<Pergunta id="3-10-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="O ROE subiu. E então?">
+
+<Pergunta id="3-10-e" />
+
+</Cartao>

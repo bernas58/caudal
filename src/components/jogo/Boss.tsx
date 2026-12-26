@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { gerarCaso } from '../../content/bosses/modulo-1';
+import { BOSSES } from '../../content/bosses';
 import { avaliar, NOTA_MINIMA, type Caso } from '../../lib/boss';
 import { hojeLocal } from '../../lib/datas';
 import { bossAberto, type Passo } from '../../lib/desbloqueio';
@@ -18,11 +18,11 @@ export default function Boss({ modulo, titulo, passos, mapa, definicoes }: Props
   const topo = useRef<HTMLHeadingElement>(null);
   useEffect(() => { if (caso) topo.current?.focus(); }, [caso, n]);
 
-  const comecar = () => { setCaso(gerarCaso(loja.ler().bosses[modulo]?.tentativas ?? 0)); setRespostas([]); setN(0); setEscolha(null); };
+  const comecar = () => { setCaso(BOSSES[modulo]!.gerarCaso(loja.ler().bosses[modulo]?.tentativas ?? 0)); setRespostas([]); setN(0); setEscolha(null); };
 
   if (!bossAberto(passos, p, !loja.aGuardar())) return <><h1>{titulo}</h1><p>O caso final abre quando tiveres feito ou saltado as {passos.length} aulas do módulo.</p><a className="botao principal" href={mapa}>Voltar ao mapa</a></>;
   if (!caso) return <><h1>{titulo}</h1>
-    <p>Um ano, dez decisões, e cada uma depende das anteriores. Passas com {NOTA_MINIMA}%. Podes usar papel e calculadora.</p>
+    <p>{BOSSES[modulo]!.introducao} Passas com {NOTA_MINIMA}%. Podes usar papel e calculadora.</p>
     <p>Se falhares, não perdes nada. Voltas a tentar quando quiseres, com outros números.{p.bosses[modulo] && ` A tua melhor nota é ${p.bosses[modulo].melhor}%.`}</p>
     <div className="linha"><button type="button" className="botao principal" onClick={comecar}>Começar</button><a className="botao" href={mapa}>Agora não</a></div></>;
 

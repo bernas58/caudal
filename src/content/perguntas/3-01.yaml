@@ -1,0 +1,113 @@
+perguntas:
+  - id: 3-01-a
+    aula: 3-01
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Uma empresa quer comprar-te mercadoria e pagar daqui a 90 dias. O que te interessa mais nas contas dela?
+    opcoes:
+      - texto: Se tem uma marca conhecida
+        certa: false
+        porque: Uma marca conhecida pode estar sem dinheiro para pagar.
+      - texto: Se vai ter dinheiro para pagar o que deve nesse prazo
+        certa: true
+        porque: És um credor. O teu risco é não receber.
+      - texto: Quantos sócios tem
+        certa: false
+        porque: O número de sócios não diz se há dinheiro.
+  - id: 3-01-b
+    aula: 3-01
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Queres saber o que uma empresa devia no dia 31 de dezembro. Que mapa procuras?
+    opcoes:
+      - texto: O balanço
+        certa: true
+        porque: Mostra o que a empresa tem e deve num certo dia.
+      - texto: A demonstração dos resultados
+        certa: false
+        porque: Mostra ganhos e gastos ao longo de um período.
+      - texto: A demonstração dos fluxos de caixa
+        certa: false
+        porque: Mostra as entradas e saídas de dinheiro durante o período.
+  - id: 3-01-c
+    aula: 3-01
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O dono de uma pastelaria quer saber que bolo dá mais margem. Que contabilidade usa?
+    opcoes:
+      - texto: A financeira, porque é obrigatória
+        certa: false
+        porque: As contas obrigatórias mostram a empresa toda, e não cada bolo.
+      - texto: A de gestão
+        certa: true
+        porque: É feita à medida de quem decide, e pode separar por produto.
+      - texto: Nenhuma, porque isso é marketing
+        certa: false
+        porque: Sem os custos de cada bolo, não consegue saber a margem.
+  - id: 3-01-d
+    aula: 3-01
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: A empresa teve lucro, mas a conta bancária desceu. Que mapa explica melhor para onde foi o dinheiro?
+    opcoes:
+      - texto: O balanço de um só dia
+        certa: false
+        porque: Mostra quanto dinheiro há, e não o caminho que fez.
+      - texto: A demonstração dos resultados
+        certa: false
+        porque: Mostra o lucro, que não é o mesmo que dinheiro.
+      - texto: A demonstração dos fluxos de caixa
+        certa: true
+        porque: Separa o dinheiro das vendas, dos investimentos e dos empréstimos.
+  - id: 3-01-e
+    aula: 3-01
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Qual destas frases sobre a contabilidade financeira está certa?
+    opcoes:
+      - texto: Usa sobretudo previsões para o próximo ano
+        certa: false
+        porque: Olha sobretudo para o que já aconteceu, embora precise de estimativas.
+      - texto: Segue regras comuns, para se poderem comparar empresas
+        certa: true
+        porque: Sem regras comuns, os números de duas empresas não se podiam comparar.
+      - texto: Só pode ser vista pelos gestores
+        certa: false
+        porque: É feita precisamente para quem está de fora.
+  - id: 3-01-x
+    aula: 3-01
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Que mapa mostra se uma empresa ganhou ou perdeu durante o ano?
+    opcoes:
+      - texto: O balanço
+        certa: false
+        porque: Mostra a posição num dia, e não o desempenho do ano.
+      - texto: A demonstração dos resultados
+        certa: true
+        porque: Junta os rendimentos e tira os gastos do período.
+      - texto: O anexo
+        certa: false
+        porque: Explica as contas, mas o resultado apura-se noutro mapa.
+  - id: 3-01-y
+    aula: 3-01
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Para que serve o anexo às contas?
+    opcoes:
+      - texto: Para guardar as faturas
+        certa: false
+        porque: As faturas ficam no arquivo da empresa.
+      - texto: Para explicar as escolhas e o que não se vê nos números
+        certa: true
+        porque: Diz, por exemplo, como se calculou a depreciação e que processos há em tribunal.
+      - texto: Para fazer publicidade à empresa
+        certa: false
+        porque: O anexo segue regras. A promoção faz-se noutros documentos.

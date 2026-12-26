@@ -1,0 +1,89 @@
+perguntas:
+  - id: 3-10-a
+    aula: 3-10
+    uso: aula
+    tipo: numero
+    dificuldade: 1
+    enunciado: O resultado líquido é 20 000 € e o ativo 400 000 €. Qual é o ROA, em percentagem?
+    resposta: 5
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: 20 000 ÷ 400 000 = 5%.
+  - id: 3-10-b
+    aula: 3-10
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Os ativos de uma empresa rendem 4% antes de juros, e a dívida custa 6%. O que faz mais dívida ao ROE?
+    opcoes:
+      - texto: Aumenta-o, porque há menos capital próprio
+        certa: false
+        porque: Há menos capital, mas cada euro emprestado perde 2 cêntimos por ano.
+      - texto: Diminui-o, porque a dívida custa mais do que os ativos rendem
+        certa: true
+        porque: A diferença sai do resultado dos sócios.
+      - texto: Não o muda
+        certa: false
+        porque: A dívida muda os juros e a alavanca. O ROE muda com eles.
+  - id: 3-10-c
+    aula: 3-10
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Uma empresa tem uma margem líquida de 4% e uma rotação do ativo de 2. Qual é o ROA, em percentagem?
+    resposta: 8
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: 4% × 2 = 8%.
+  - id: 3-10-d
+    aula: 3-10
+    uso: aula
+    tipo: numero
+    dificuldade: 1
+    enunciado: O resultado líquido é 12 000 € e o capital próprio 80 000 €. Qual é o ROE, em percentagem?
+    resposta: 15
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: 12 000 ÷ 80 000 = 15%.
+  - id: 3-10-e
+    aula: 3-10
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: O ROE passou de 10% para 16%. A margem e a rotação ficaram iguais. O que aconteceu?
+    opcoes:
+      - texto: A empresa tornou-se mais eficiente
+        certa: false
+        porque: A eficiência via-se na margem ou na rotação, que não mudaram.
+      - texto: A empresa passou a usar mais dívida em relação ao capital próprio
+        certa: true
+        porque: Só a alavanca mudou, de um fator para 1,6 vezes esse fator. O risco também subiu.
+      - texto: As vendas cresceram
+        certa: false
+        porque: Com a rotação igual, o ativo cresceu ao mesmo ritmo. Isso não explica o ROE.
+  - id: 3-10-x
+    aula: 3-10
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Margem líquida de 3%, rotação do ativo de 2 e alavanca (ativo a dividir pelo capital próprio) de 2. Qual é o ROE, em percentagem?
+    resposta: 12
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: 3% × 2 × 2 = 12%.
+  - id: 3-10-y
+    aula: 3-10
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Porque é que o ROE costuma ser maior do que o ROA?
+    opcoes:
+      - texto: Porque usa um lucro maior
+        certa: false
+        porque: O resultado líquido é o mesmo nos dois.
+      - texto: Porque o capital próprio é menor do que o ativo, quando há dívida
+        certa: true
+        porque: Dividir o mesmo resultado por um número menor dá um valor maior.
+      - texto: Porque não conta os impostos
+        certa: false
+        porque: Os dois usam o resultado depois de impostos.

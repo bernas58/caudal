@@ -1,0 +1,145 @@
+---
+id: 2-17
+modulo: 2
+ordem: 17
+titulo: Câmbios
+minutos: 6
+objetivos:
+  - Converter valores entre moedas sem trocar o sentido
+  - Explicar o que faz uma moeda subir ou descer
+  - Dizer quem ganha com um euro mais forte
+prerequisitos:
+  - 2-11
+  - 2-16
+valoresLegais: []
+fontes:
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/29-1-how-the-foreign-exchange-market-works
+    seccao: Secção 29.1, "The Extraordinary Size of the Foreign Exchange Markets" e "Demanders and Suppliers of Currency in Foreign Exchange Markets"
+    consultadaEm: '2026-12-26'
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/29-2-demand-and-supply-shifts-in-foreign-exchange-markets
+    seccao: Secção 29.2, "Expectations about Future Exchange Rates" e "Differences across Countries in Rates of Return"
+    consultadaEm: '2026-12-26'
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/29-3-macroeconomic-effects-of-exchange-rates
+    seccao: Secção 29.3, "Exchange Rates, Aggregate Demand, and Aggregate Supply" e "Fluctuations in Exchange Rates"
+    consultadaEm: '2026-12-26'
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/29-4-exchange-rate-policies
+    seccao: Secção 29.4, "Floating Exchange Rates" e "Using Soft Pegs and Hard Pegs"
+    consultadaEm: '2026-12-26'
+---
+
+<Cartao tipo="explicacao" titulo="O preço de uma moeda">
+
+A <Termo id="taxa-de-cambio">taxa de câmbio</Termo> é o preço de uma moeda noutra. Se 1 euro vale 1,20 dólares, escreve-se EUR/USD = 1,20.
+
+Para converter:
+
+- De euros para dólares, **multiplica**: 100 € × 1,20 = 120 dólares.
+- De dólares para euros, **divide**: 120 ÷ 1,20 = 100 €.
+
+Confirma sempre o sentido. Com o câmbio acima de 1, a quantia em dólares tem de ser a maior.
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Um portátil de 600 dólares">
+
+| EUR/USD | Conta | Custa |
+|---|---|---|
+| 1,20 | 600 ÷ 1,20 | 500 € |
+| 1,00 | 600 ÷ 1,00 | 600 € |
+
+**1.** O preço em dólares não mudou.
+
+**2.** O euro ficou mais fraco: compra menos dólares.
+
+**3.** Para ti, o portátil ficou 20% mais caro.
+
+É assim que o câmbio traz inflação de fora. O petróleo e muitas matérias-primas têm preço em dólares.
+
+<Pergunta id="2-17-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Forte e fraco, para quem?">
+
+Um euro mais **forte** (apreciação) embaratece as importações e as viagens fora da área do euro. Também torna as exportações mais caras para os outros.
+
+Um euro mais **fraco** (depreciação) faz o contrário: ajuda quem exporta e encarece o que vem de fora.
+
+Não há um lado bom. Depende de estares a comprar ou a vender.
+
+<Interacao nome="cambio" />
+
+<Pergunta id="2-17-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="O que move uma moeda">
+
+As moedas compram-se e vendem-se, e o preço segue a oferta e a procura:
+
+- **Taxas de juro.** Se subirem na área do euro, há mais quem queira ter euros.
+- **Inflação.** Uma moeda que perde poder de compra depressa tende a desvalorizar.
+- **Comércio e investimento.** Quem compra produtos ou ativos de cá precisa de euros.
+- **Expectativas e medo.** Em crises, muitos procuram moedas que acham seguras.
+
+A curto prazo, estas forças misturam-se e o câmbio é muito difícil de prever.
+
+<Pergunta id="2-17-c" />
+
+<Aprofundar titulo="Paridades de taxas de juro e de poder de compra">
+
+Com <Formula tex="E" /> dólares por euro, taxa <Formula tex="i" /> em euros e <Formula tex="i^*" /> em dólares, podes aplicar 1 € de duas formas: em euros, ou em dólares com o câmbio de regresso <Formula tex="F" /> fixado hoje. Sem oportunidades de ganho sem risco:
+
+<Formula bloco tex="1 + i = \frac{E\,(1+i^*)}{F} \;\Rightarrow\; F = E\,\frac{1+i^*}{1+i}" />
+
+É a **paridade coberta**. Com <Formula tex="E = 1{,}10" />, <Formula tex="i = 3\%" /> e <Formula tex="i^* = 5\%" />, o câmbio a um ano é <Formula tex="F \approx 1{,}1214" />. O juro maior em dólares é compensado por um dólar mais barato a prazo.
+
+A **paridade descoberta** troca <Formula tex="F" /> pelo câmbio esperado. Os dados não a confirmam bem a curto prazo.
+
+A **paridade de poder de compra** diz que, a longo prazo, o câmbio segue os preços:
+
+<Formula bloco tex="\frac{\Delta E}{E} \approx \pi^* - \pi" />
+
+Serve como âncora para prazos de muitos anos. De um mês para o outro, quase não ajuda.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Câmbio fixo ou a flutuar">
+
+O euro flutua: o preço muda a cada momento. Outros países prendem a sua moeda a outra. Ganham estabilidade, mas perdem a liberdade de escolher as próprias taxas de juro.
+
+Os países da área do euro foram mais longe e partilham a moeda. Entre Portugal e a Alemanha não há risco de câmbio. Em troca, Portugal não pode desvalorizar a moeda para ajudar as exportações.
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Multiplicar quando devias dividir.** Faz uma conta de cabeça antes, para veres se o resultado faz sentido.
+
+**Achar que uma moeda que vale mais é melhor.** 1 euro vale muitos ienes, e isso não diz nada sobre a força das economias.
+
+**Ignorar a margem de quem troca.** O câmbio das notícias raramente é o que te cobram. Compara o total que pagas.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Converte">
+
+<Pergunta id="2-17-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Quanto perdeu o euro?">
+
+<Pergunta id="2-17-e" />
+
+</Cartao>

@@ -1,0 +1,97 @@
+perguntas:
+  - id: 2-12-a
+    aula: 2-12
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O BCE sobe as taxas, como toda a gente esperava, e a Euribor quase não mexe nesse dia. Porquê?
+    opcoes:
+      - texto: Porque a Euribor não tem relação com o BCE
+        certa: false
+        porque: Tem, e muito próxima. Mas antecipa.
+      - texto: Porque já tinha subido antes, à conta dessa expectativa
+        certa: true
+        porque: O mercado negoceia o que espera. A surpresa é que faz mexer no dia.
+      - texto: Porque os bancos se recusam a segui-la
+        certa: false
+        porque: Se fosse mais barato pedir emprestado no mercado do que ao BCE, todos o fariam, e a diferença desaparecia.
+  - id: 2-12-b
+    aula: 2-12
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Tens taxa variável indexada à Euribor a 12 meses, revista em janeiro. A Euribor sobe em março. Quando notas?
+    opcoes:
+      - texto: Em março
+        certa: false
+        porque: Só se a data de revisão fosse em março.
+      - texto: Nunca, porque o contrato está assinado
+        certa: false
+        porque: O contrato prevê a revisão. Na taxa fixa é que não mudaria.
+      - texto: Em janeiro seguinte, na data de revisão
+        certa: true
+        porque: Até lá, a prestação fica igual. Se entretanto a Euribor descer, conta o valor usado na revisão.
+  - id: 2-12-c
+    aula: 2-12
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: As taxas sobem. Quem é mais prejudicado, à partida?
+    opcoes:
+      - texto: Uma família com um crédito grande a taxa variável
+        certa: true
+        porque: A prestação sobe na próxima revisão, e o efeito cresce com a dívida.
+      - texto: Uma família sem dívidas e com depósitos
+        certa: false
+        porque: Tende a ganhar, se o banco lhe pagar mais juros.
+      - texto: Uma família com um crédito a taxa fixa
+        certa: false
+        porque: A prestação é a mesma até ao fim do período fixo.
+  - id: 2-12-d
+    aula: 2-12
+    uso: aula
+    tipo: numero
+    dificuldade: 1
+    enunciado: O teu spread é 0,9%. Na revisão, a Euribor passa de 2,5% para 3,25%. Qual é a tua nova taxa?
+    resposta: 4.15
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: 3,25 + 0,9 = 4,15%. Antes era 3,4%.
+  - id: 2-12-e
+    aula: 2-12
+    uso: aula
+    tipo: ordenar
+    dificuldade: 2
+    enunciado: Ordena o caminho mais direto de uma subida de taxas do BCE até aos preços.
+    itens:
+      - O BCE sobe as taxas diretoras
+      - Os bancos cobram mais pelo crédito
+      - As famílias e as empresas gastam menos
+      - As lojas têm mais dificuldade em subir preços
+    porque: Cada passo demora. Entre o primeiro e o último passam muitos meses, e pelo caminho outras coisas também mexem com os preços.
+  - id: 2-12-x
+    aula: 2-12
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 1
+    enunciado: A Euribor está em 2,6% e o teu spread é de 1,1%. Que taxa pagas?
+    resposta: 3.7
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: 2,6 + 1,1 = 3,7%.
+  - id: 2-12-y
+    aula: 2-12
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Porque é que o BCE decide a pensar na inflação futura?
+    opcoes:
+      - texto: Porque a inflação de hoje não se consegue medir
+        certa: false
+        porque: Mede-se todos os meses. O problema é outro.
+      - texto: Porque as suas decisões demoram a chegar aos preços
+        certa: true
+        porque: Quando o efeito chega, a inflação já é outra. Por isso, trabalha com previsões.
+      - texto: Porque o tratado o proíbe de olhar para o passado
+        certa: false
+        porque: Não existe essa proibição.

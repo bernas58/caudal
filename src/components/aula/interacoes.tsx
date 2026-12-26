@@ -1,37 +1,11 @@
-import { useId, useState, type ReactNode } from 'react';
+import { useId, useState } from 'react';
 import { mapaDaDivida, mtic, prestacao, taeg } from '../../lib/credito';
 import { pagarDividas } from '../../lib/dividas';
 import { simularPoupanca } from '../../lib/juros';
 import { euros, numero, percentagem } from '../../lib/numeros';
 import GraficoLinhas from '../dados/GraficoLinhas';
 import Crescimento from './Crescimento';
-
-type Regua = { nome: string; valor: number; mudar: (v: number) => void; min: number; max: number; passo?: number; escrever: (v: number) => string };
-function Reguas({ de }: { de: Regua[] }) {
-  const id = useId();
-  return <div className="reguas">{de.map((r, i) => <div key={r.nome}>
-    <label htmlFor={`${id}${i}`}>{r.nome} <span className="valor">{r.escrever(r.valor)}</span></label>
-    <input id={`${id}${i}`} aria-label={r.nome} aria-valuetext={r.escrever(r.valor)} type="range" min={r.min} max={r.max} step={r.passo ?? 1} value={r.valor} onChange={(e) => r.mudar(+e.target.value)} />
-  </div>)}</div>;
-}
-const Leitura = ({ children }: { children: ReactNode }) => <div className="leitura" role="status">{children}</div>;
-const pct = (casas = 0) => (v: number) => `${numero(v, casas)}%`;
-const eur = (v: number) => euros(v, 0);
-
-type Item = { texto: string; certa: string; porque: string };
-/** Atribuir cada item a um grupo, com o porquê logo a seguir. */
-function Classificar({ grupos, itens }: { grupos: string[]; itens: Item[] }) {
-  const [escolhas, setEscolhas] = useState<Record<number, string>>({});
-  const id = useId();
-  const feitas = Object.keys(escolhas).length, certas = itens.filter((x, i) => escolhas[i] === x.certa).length;
-  return <div className="classificar">
-    {itens.map((x, i) => <fieldset key={x.texto}><legend>{x.texto}</legend>
-      <div className="grupos">{grupos.map((g) => <label key={g}><input type="radio" name={`${id}${i}`} checked={escolhas[i] === g} onChange={() => setEscolhas((e) => ({ ...e, [i]: g }))} />{g}</label>)}</div>
-      <p role="status">{escolhas[i] && <><strong>{escolhas[i] === x.certa ? 'Certo.' : `Não. É ${x.certa.toLowerCase()}.`}</strong> {x.porque}</>}</p>
-    </fieldset>)}
-    {feitas === itens.length && <Leitura>{certas} de {itens.length} certas.</Leitura>}
-  </div>;
-}
+import { Classificar, eur, Leitura, pct, Reguas } from './interacoes-base';
 
 const Balanco = () => <Classificar grupos={['Ativo', 'Passivo', 'Rendimento', 'Despesa']} itens={[
   { texto: 'Bolsa de 350 € que entra todos os meses', certa: 'Rendimento', porque: 'Entra ao longo do tempo. Medes em euros por mês.' },
@@ -130,7 +104,5 @@ const Guardar = () => <Classificar grupos={['Conta à ordem', 'Depósito mobiliz
   { texto: '2 000 € para um curso daqui a 2 anos', certa: 'Depósito a 2 anos', porque: 'A data é conhecida e o prazo coincide com ela. Podes abdicar de mexer no dinheiro.' },
 ]} />;
 
-const TODAS = { crescimento: Crescimento, balanco: Balanco, orcamento: Orcamento, 'custo-anual': CustoAnual, taxas: Taxas, 'comecar-cedo': ComecarCedo, cabaz: Cabaz, real: Real, propostas: Propostas, 'mapa-divida': MapaDivida, esforco: Esforco, ordem: Ordem, fundo: Fundo, guardar: Guardar };
-export type NomeInteracao = keyof typeof TODAS;
-export const nomesInteracoes = Object.keys(TODAS);
-export default function Interacoes({ nome }: { nome: NomeInteracao }) { const C = TODAS[nome]; return <C />; }
+export const DE_BASE = { crescimento: Crescimento, balanco: Balanco, orcamento: Orcamento, 'custo-anual': CustoAnual, taxas: Taxas, 'comecar-cedo': ComecarCedo, cabaz: Cabaz, real: Real, propostas: Propostas, 'mapa-divida': MapaDivida, esforco: Esforco, ordem: Ordem, fundo: Fundo, guardar: Guardar };
+export default function InteracoesBase({ nome }: { nome: string }) { const C = DE_BASE[nome as keyof typeof DE_BASE]; return <C />; }

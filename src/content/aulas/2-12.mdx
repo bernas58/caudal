@@ -1,0 +1,136 @@
+---
+id: 2-12
+modulo: 2
+ordem: 12
+titulo: Das taxas do BCE à tua vida
+minutos: 7
+objetivos:
+  - Seguir uma decisão do BCE até à prestação da casa
+  - Dizer quem ganha e quem perde quando as taxas sobem
+  - Explicar porque os efeitos demoram
+prerequisitos:
+  - 1-11
+  - 2-11
+valoresLegais: []
+fontes:
+  - titulo: Transmission mechanism of monetary policy (em inglês)
+    entidade: Banco Central Europeu
+    url: https://www.ecb.europa.eu/mopo/intro/transmission/html/index.en.html
+    seccao: Canais e desfasamentos
+    consultadaEm: '2026-12-26'
+  - titulo: Em que consiste a taxa de juro da facilidade permanente de depósito?
+    entidade: Banco Central Europeu
+    url: https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/what-is-the-deposit-facility-rate.pt.html
+    seccao: Página inteira
+    consultadaEm: '2026-12-26'
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/28-4-monetary-policy-and-economic-outcomes
+    seccao: Secção 28.4, "The Effect of Monetary Policy on Interest Rates" e "The Effect of Monetary Policy on Aggregate Demand"
+    consultadaEm: '2026-12-26'
+---
+
+<Cartao tipo="explicacao" titulo="Uma cadeia de reações">
+
+O BCE não telefona às lojas a pedir preços mais baixos. Muda o preço do dinheiro para os bancos, e o resto vai reagindo:
+
+- Os bancos cobram e pagam outras taxas.
+- As famílias e as empresas pedem mais ou menos crédito, e gastam mais ou menos.
+- As empresas contratam e sobem preços de outra maneira.
+
+A este caminho chama-se <Termo id="transmissao">transmissão da política monetária</Termo>.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="A primeira paragem: a Euribor">
+
+A <Termo id="euribor">Euribor</Termo> é uma taxa do mercado entre bancos. Anda muito perto do que o BCE faz e, sobretudo, do que se **espera** que venha a fazer.
+
+Por isso, pode subir antes da reunião do BCE. E, no dia da decisão, pode quase não mexer, se todos já contavam com ela.
+
+<Pergunta id="2-12-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Uma subida de 1 ponto num crédito">
+
+Deves 100 000 €, a 25 anos, com taxa variável. O spread é 1%.
+
+**1. Antes.** Euribor a 2%. A tua taxa é 3%, e a prestação é 474,21 €.
+
+**2. Depois.** Euribor a 3%. A tua taxa é 4%, e a prestação é 527,84 €.
+
+**3. O efeito.** São mais **53,63 €** por mês, que deixas de gastar noutras coisas.
+
+Só notas na data de revisão do contrato: a cada 3, 6 ou 12 meses, conforme o indexante. Com taxa fixa, a prestação não muda.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta com a tua situação">
+
+<Interacao nome="transmissao" />
+
+<Pergunta id="2-12-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Quem ganha e quem perde">
+
+Quando as taxas sobem:
+
+- **Perde** quem tem dívida a taxa variável ou vai pedir um crédito.
+- **Ganha** quem tem poupanças em depósitos, se o banco subir a taxa que paga. Muitas vezes sobe menos e mais tarde.
+- As **empresas** adiam investimentos, e pode haver menos contratações.
+- O **euro** tende a ficar mais forte, o que embaratece as importações.
+
+Uma descida de taxas faz o contrário.
+
+<Pergunta id="2-12-c" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Porque demora tanto">
+
+Há contratos que só são revistos daqui a meses, obras já começadas e salários negociados uma vez por ano. O próprio BCE descreve os efeitos como longos, variáveis e incertos.
+
+Quem decide tem de reagir à inflação que prevê, e não só à de hoje.
+
+<Aprofundar titulo="Desfasamentos da política monetária">
+
+Podes pensar na economia como um sistema com atraso. Um modelo muito simples:
+
+<Formula bloco tex="\pi_{t+2} = \pi_{t+1} + \alpha\,h_{t+1}, \qquad h_{t+1} = \rho\,h_t - \beta\,(i_t - \pi_t - r^*)" />
+
+A taxa <Formula tex="i_t" /> mexe no hiato <Formula tex="h" /> um período depois, e na inflação só dois períodos depois.
+
+Quem reagir com força à inflação observada, sem contar com o atraso, faz o que acontece a um termóstato mal regulado: o sistema oscila. Trava de mais, depois acelera de mais.
+
+É por isso que os bancos centrais trabalham com **previsões**, mexem nas taxas por passos e avisam antes. O aviso já faz efeito, porque a taxa a 10 anos reflete o que se espera para as taxas curtas:
+
+<Formula bloco tex="i_{10} \approx \frac{1}{10}\sum_{k=0}^{9} i^{e}_{t+k} + \text{prémio de prazo}" />
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Confundir a taxa do BCE com a do teu crédito.** A tua é a Euribor mais o spread.
+
+**Achar que a prestação muda no dia da decisão.** Muda na próxima revisão do contrato.
+
+**Achar que uma subida de taxas baixa os preços.** O objetivo é que subam mais devagar.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="A tua nova taxa">
+
+<Pergunta id="2-12-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Segue a cadeia">
+
+<Pergunta id="2-12-e" />
+
+</Cartao>

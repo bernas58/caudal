@@ -1,0 +1,95 @@
+perguntas:
+  - id: 3-02-a
+    aula: 3-02
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma empresa recebe um empréstimo de 10 000 €. O que muda no balanço?
+    opcoes:
+      - texto: O capital próprio sobe 10 000 €
+        certa: false
+        porque: O dinheiro não é dos sócios. Tem de ser devolvido.
+      - texto: O ativo e o passivo sobem 10 000 €
+        certa: true
+        porque: Há mais dinheiro e mais dívida. O capital próprio não muda.
+      - texto: Só o ativo sobe
+        certa: false
+        porque: Então a igualdade falhava. Falta registar a dívida.
+  - id: 3-02-b
+    aula: 3-02
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Qual destes é um passivo corrente?
+    opcoes:
+      - texto: As máquinas da fábrica
+        certa: false
+        porque: São um ativo, e não corrente.
+      - texto: A fatura de um fornecedor, a pagar em 60 dias
+        certa: true
+        porque: É uma dívida e vence dentro de um ano.
+      - texto: Um empréstimo a pagar todo daqui a 8 anos
+        certa: false
+        porque: É um passivo, mas não corrente.
+  - id: 3-02-c
+    aula: 3-02
+    uso: aula
+    tipo: numero
+    dificuldade: 1
+    enunciado: Uma empresa tem 90 000 € de ativo e 55 000 € de passivo. Qual é o capital próprio?
+    resposta: 35000
+    tolerancia: 0.5
+    unidade: €
+    resolucao: 90 000 − 55 000 = 35 000 €.
+  - id: 3-02-d
+    aula: 3-02
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: O ativo é 50 000 €. A empresa paga 4 000 € a um fornecedor com o dinheiro da conta. Qual passa a ser o ativo?
+    resposta: 46000
+    tolerancia: 0.5
+    unidade: €
+    resolucao: "Saem 4 000 € de dinheiro: 50 000 − 4 000 = 46 000 €. O passivo desce o mesmo valor, e o capital próprio não muda."
+  - id: 3-02-e
+    aula: 3-02
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma empresa tem 80 000 € de ativo e 95 000 € de passivo. O que quer dizer?
+    opcoes:
+      - texto: Que há um erro, porque o balanço não bate certo
+        certa: false
+        porque: "Bate: 80 000 = 95 000 − 15 000. O capital próprio pode ser negativo."
+      - texto: Que deve mais do que tem, com um capital próprio de −15 000 €
+        certa: true
+        porque: As perdas já gastaram tudo o que os sócios puseram. É uma situação frágil.
+      - texto: Que não tem dinheiro na conta
+        certa: false
+        porque: Pode ter algum. O balanço diz que não chega, com o resto, para pagar tudo.
+  - id: 3-02-x
+    aula: 3-02
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 1
+    enunciado: O passivo é 25 000 € e o capital próprio 35 000 €. Qual é o ativo?
+    resposta: 60000
+    tolerancia: 0.5
+    unidade: €
+    resolucao: Ativo = 25 000 + 35 000 = 60 000 €.
+  - id: 3-02-y
+    aula: 3-02
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que é o capital próprio?
+    opcoes:
+      - texto: O dinheiro que está na conta da empresa
+        certa: false
+        porque: Esse é uma parte do ativo.
+      - texto: O ativo menos o passivo
+        certa: true
+        porque: É a parte que cabe aos sócios depois de descontar as dívidas.
+      - texto: O que a empresa vende num ano
+        certa: false
+        porque: Isso são as vendas, que estão na demonstração dos resultados.

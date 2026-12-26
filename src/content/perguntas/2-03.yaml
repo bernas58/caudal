@@ -1,0 +1,95 @@
+perguntas:
+  - id: 2-03-a
+    aula: 2-03
+    uso: aula
+    tipo: numero
+    dificuldade: 1
+    enunciado: O preço de um gelado sobe 5% e a quantidade vendida desce 8%. Qual é a elasticidade? Escreve com o sinal.
+    resposta: -1.6
+    tolerancia: 0.001
+    unidade: ""
+    resolucao: −8 ÷ 5 = −1,6. É maior do que 1 em tamanho, por isso a procura é elástica.
+  - id: 2-03-b
+    aula: 2-03
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: A procura de um produto tem elasticidade de −0,3. A empresa sobe o preço. O que acontece à receita?
+    opcoes:
+      - texto: Sobe, porque a quantidade cai menos do que o preço sobe
+        certa: true
+        porque: Com 10% no preço, perdes cerca de 3% das vendas. O que ganhas em cada unidade compensa.
+      - texto: Desce, porque se vende menos
+        certa: false
+        porque: Vende-se menos, mas pouco. Falta contar o preço maior nas que se vendem.
+      - texto: Fica igual
+        certa: false
+        porque: Só ficaria igual com uma elasticidade perto de −1.
+  - id: 2-03-c
+    aula: 2-03
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Qual destas procuras deve ser mais elástica?
+    opcoes:
+      - texto: Insulina para quem tem diabetes
+        certa: false
+        porque: Não há substituto e é vital. A quantidade quase não muda.
+      - texto: Sal de cozinha
+        certa: false
+        porque: Pesa muito pouco no orçamento, e quase ninguém repara no preço.
+      - texto: Uma marca de iogurte entre dez parecidas
+        certa: true
+        porque: Trocar de marca é fácil. Um pequeno aumento afasta muitos clientes.
+  - id: 2-03-d
+    aula: 2-03
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: A elasticidade é −0,5 e o preço sobe 20%. Quanto varia a quantidade? Escreve com o sinal.
+    resposta: -10
+    tolerancia: 0.01
+    unidade: "%"
+    resolucao: −0,5 × 20% = −10%.
+  - id: 2-03-e
+    aula: 2-03
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: O Estado cria um imposto sobre um produto com procura muito inelástica e oferta elástica. Quem suporta a maior parte?
+    opcoes:
+      - texto: Quem vende, porque é quem entrega o dinheiro ao Estado
+        certa: false
+        porque: Entregar não é suportar. Quem vende pode passar o imposto para o preço.
+      - texto: Quem compra, porque quase não reduz as compras
+        certa: true
+        porque: O preço sobe quase todo o imposto. O lado que menos consegue fugir é o que mais paga.
+      - texto: Metade cada um, por regra
+        certa: false
+        porque: A divisão depende das elasticidades. Só por acaso seria metade.
+  - id: 2-03-x
+    aula: 2-03
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Vendes 10 000 bilhetes a 10 €. Sobes o preço 10% e a elasticidade é −0,4. Qual é a nova receita?
+    resposta: 105600
+    tolerancia: 0.5
+    unidade: €
+    resolucao: A quantidade desce 4%, para 9 600. O preço passa a 11 €. 9 600 × 11 = 105 600 €.
+  - id: 2-03-y
+    aula: 2-03
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Porque é que a procura de gasolina é mais elástica a 5 anos do que a 5 dias?
+    opcoes:
+      - texto: Porque o preço desce sempre com o tempo
+        certa: false
+        porque: O preço pode subir ou descer. A diferença está nas opções que tens.
+      - texto: Porque há tempo para mudar de carro, de casa ou de hábitos
+        certa: true
+        porque: Com mais tempo aparecem substitutos que não existem de um dia para o outro.
+      - texto: Porque em 5 anos a gasolina se gasta toda
+        certa: false
+        porque: A elasticidade mede a reação ao preço, e não as reservas.

@@ -1,0 +1,147 @@
+---
+id: 2-07
+modulo: 2
+ordem: 7
+titulo: O PIB
+minutos: 7
+objetivos:
+  - Explicar o que o PIB mede e o que deixa de fora
+  - Separar o crescimento real da subida dos preços
+  - Comparar países sem cair em erros comuns
+prerequisitos:
+  - 1-08
+valoresLegais: []
+fontes:
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/19-1-measuring-the-size-of-the-economy-gross-domestic-product
+    seccao: Secção 19.1, "GDP Measured by Components of Demand" e "GDP Measured by What is Produced"
+    consultadaEm: '2026-12-26'
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/19-2-adjusting-nominal-values-to-real-values
+    seccao: Secção 19.2, "Converting Nominal to Real GDP"
+    consultadaEm: '2026-12-26'
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/19-4-comparing-gdp-among-countries
+    seccao: Secção 19.4, "Converting Currencies with Exchange Rates" e "GDP Per Capita"
+    consultadaEm: '2026-12-26'
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/19-5-how-well-gdp-measures-the-well-being-of-society
+    seccao: Secção 19.5, "Limitations of GDP as a Measure of the Standard of Living" e "Does a Rise in GDP Overstate or Understate the Rise in the Standard of Living?"
+    consultadaEm: '2026-12-26'
+---
+
+<Cartao tipo="explicacao" titulo="Medir a economia num número">
+
+O <Termo id="pib">PIB</Termo>, produto interno bruto, é o valor de tudo o que se produz num país durante um período, normalmente um ano ou um trimestre.
+
+Três palavras importam:
+
+- **Interno:** conta o que se produz dentro do país, mesmo por empresas estrangeiras.
+- **Produzido:** vender uma casa antiga não é produção nova.
+- **Período:** é um fluxo, como o teu rendimento. Não é a riqueza acumulada.
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Não contar duas vezes">
+
+Um agricultor vende trigo por 0,20 €. O moinho faz farinha e vende-a por 0,50 €. A padaria faz pão e vende-o por 1,20 €.
+
+**1. Somar tudo** daria 1,90 €. Está errado, porque o trigo aparece três vezes.
+
+**2. Contar só o produto final:** 1,20 €.
+
+**3. Somar o que cada um acrescentou:** 0,20 + 0,30 + 0,70 = **1,20 €**. É o <Termo id="valor-acrescentado">valor acrescentado</Termo>, e bate certo.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Quem compra o que se produz">
+
+O PIB também se pode somar pelo lado de quem gasta:
+
+<Formula bloco tex="PIB = C + I + G + (X - M)" />
+
+- <Formula tex="C" />: consumo das famílias.
+- <Formula tex="I" />: investimento, em máquinas, casas novas e outros bens que duram. Comprar ações não conta.
+- <Formula tex="G" />: consumo do Estado.
+- <Formula tex="X - M" />: exportações menos importações.
+
+As importações subtraem-se porque já estão dentro das outras parcelas e não foram produzidas cá.
+
+<Pergunta id="2-07-a" />
+
+<Aprofundar titulo="As três óticas e a paridade de poder de compra">
+
+O mesmo PIB obtém-se por três caminhos:
+
+- **Produção:** soma dos valores acrescentados, mais impostos menos subsídios sobre produtos.
+- **Despesa:** <Formula tex="C + I + G + X - M" />.
+- **Rendimento:** salários, excedentes das empresas e rendimentos mistos, mais impostos líquidos de subsídios sobre a produção e a importação.
+
+São iguais por construção, porque o que alguém gasta é o que outro recebe. Na prática, usam fontes diferentes e há pequenas discrepâncias.
+
+Para comparar países, converter pelo câmbio engana: o mesmo dinheiro compra mais num país barato. A **paridade de poder de compra** usa o câmbio que igualaria o preço de um mesmo cabaz:
+
+<Formula bloco tex="\text{câmbio PPC} = \frac{P_{\text{cabaz}}^{A}}{P_{\text{cabaz}}^{B}}" />
+
+Se um cabaz custa 90 € num país e 60 € noutro, 1 € no segundo compra o mesmo que 1,50 € no primeiro.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="O que é que conta?">
+
+<Interacao nome="pib" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Nominal e real">
+
+Uma vila só produz pão. No primeiro ano vende 100 pães a 1,00 €. No segundo, 110 pães a 1,05 €.
+
+- PIB **nominal**: de 100 € para 115,50 €. Subiu 15,5%.
+- PIB **real**, com os preços do primeiro ano: de 100 € para 110 €. Subiu 10%.
+
+A diferença é só subida de preços. Quando ouves que a economia cresceu, é quase sempre em termos reais.
+
+<Pergunta id="2-07-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="O que fica de fora">
+
+O PIB não conta o trabalho em casa sem salário, nem a economia não declarada que não se consegue estimar. Também não diz como o rendimento se reparte, nem se o ar está limpo.
+
+Reparar estragos de uma cheia faz subir o PIB, mas ninguém ficou melhor do que antes da cheia.
+
+É uma boa medida de produção. Nunca foi pensado como medida de felicidade.
+
+<Pergunta id="2-07-c" />
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Comparar o total de países com tamanhos diferentes.** Para o nível de vida médio, divide pela população. É o PIB por pessoa.
+
+**Juntar crescimento trimestral com anual.** Crescer 0,5% num trimestre são cerca de 2% se se repetir durante um ano.
+
+**Ler a primeira estimativa como definitiva.** Os números são revistos quando chegam mais dados.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Tirar a inflação">
+
+<Pergunta id="2-07-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Uma conta completa">
+
+<Pergunta id="2-07-e" />
+
+</Cartao>

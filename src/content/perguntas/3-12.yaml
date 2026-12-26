@@ -1,0 +1,101 @@
+perguntas:
+  - id: 3-12-a
+    aula: 3-12
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Há 4 anos que o lucro é positivo e o fluxo operacional é negativo. O que fazes?
+    opcoes:
+      - texto: Concluis que há fraude
+        certa: false
+        porque: É um sinal sério, mas há outras explicações. Ainda não é uma prova.
+      - texto: Ignoras, porque o lucro é o que conta
+        certa: false
+        porque: O lucro só tem valor se um dia se transformar em dinheiro.
+      - texto: Procuras onde fica preso o dinheiro, nos clientes e no inventário
+        certa: true
+        porque: É aí que o lucro costuma ficar parado. Depois perguntas porquê.
+  - id: 3-12-b
+    aula: 3-12
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma empresa passa a registar a manutenção das máquinas como ativo, em vez de gasto. O que acontece este ano?
+    opcoes:
+      - texto: O lucro sobe, e o ativo também
+        certa: true
+        porque: O gasto sai dos resultados e entra no balanço. Volta mais tarde, como depreciação.
+      - texto: O lucro desce
+        certa: false
+        porque: Tirar um gasto dos resultados faz subir o lucro.
+      - texto: Nada, porque o dinheiro gasto é o mesmo
+        certa: false
+        porque: O dinheiro é o mesmo, mas a imagem do ano muda muito.
+  - id: 3-12-c
+    aula: 3-12
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O auditor deu uma opinião sem reservas. O que podes concluir?
+    opcoes:
+      - texto: Que é uma boa empresa para investir
+        certa: false
+        porque: O auditor não avalia se o negócio é bom nem se o preço compensa.
+      - texto: Que, na opinião dele, as contas seguem as regras no que é importante
+        certa: true
+        porque: É uma garantia razoável sobre as contas, e não sobre o futuro.
+      - texto: Que não há nenhum erro
+        certa: false
+        porque: Trabalha com amostras e com limites. Pode haver erros pequenos ou escondidos.
+  - id: 3-12-d
+    aula: 3-12
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: As vendas subiram 10%. Os clientes por pagar passaram de 20 000 € para 30 000 €. Quanto subiram os clientes, em percentagem?
+    resposta: 50
+    tolerancia: 0.01
+    unidade: "%"
+    resolucao: 30 000 ÷ 20 000 − 1 = 50%. Subiram cinco vezes mais depressa do que as vendas. Merece uma pergunta.
+  - id: 3-12-e
+    aula: 3-12
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Todos os anos, há 5 anos, a empresa retira do resultado ajustado os seus custos não recorrentes de reestruturação. O que está mal?
+    opcoes:
+      - texto: Nada, porque são custos reais
+        certa: false
+        porque: São reais. O problema é o nome que lhes dão.
+      - texto: Se aparecem todos os anos, são recorrentes
+        certa: true
+        porque: Fazem parte do custo normal desta empresa. Retirá-los mostra um lucro que nunca acontece.
+      - texto: Deviam estar no balanço
+        certa: false
+        porque: São gastos do período. O que está em causa é serem apresentados como exceção.
+  - id: 3-12-x
+    aula: 3-12
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O lucro cresce, mas o dinheiro das operações cai. Os clientes devem o dobro. Qual é a pergunta mais útil?
+    opcoes:
+      - texto: Quantas máquinas tem a empresa?
+        certa: false
+        porque: As máquinas não explicam o dinheiro preso nos clientes.
+      - texto: Os clientes vão mesmo pagar, e quando?
+        certa: true
+        porque: O lucro depende disso. Se não pagarem, transforma-se em perda.
+      - texto: Quanto recebem os sócios?
+        certa: false
+        porque: Os dividendos não entram no fluxo operacional do nosso exemplo.
+  - id: 3-12-y
+    aula: 3-12
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: O resultado líquido foi 45 000 € e o fluxo de caixa operacional 15 000 €. Quanto do resultado não se transformou em dinheiro das operações?
+    resposta: 30000
+    tolerancia: 0.5
+    unidade: €
+    resolucao: 45 000 − 15 000 = 30 000 €. Convém ver em que contas do balanço ficou.

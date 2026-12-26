@@ -1,0 +1,129 @@
+---
+id: 3-04
+modulo: 3
+ordem: 4
+titulo: A demonstração de resultados
+minutos: 7
+objetivos:
+  - Descer das vendas até ao resultado líquido
+  - Separar o resultado do negócio do efeito da dívida e dos impostos
+  - Calcular margens
+prerequisitos:
+  - 3-02
+valoresLegais: []
+fontes:
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/5-1-the-income-statement
+    seccao: Secção 5.1, "Learning Outcomes" e "Functionality of the Income Statement"
+    consultadaEm: '2026-12-26'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/6-6-profitability-ratios-and-the-dupont-method
+    seccao: Secção 6.6, "Profit Margin" e "Return on Total Assets"
+    consultadaEm: '2026-12-26'
+---
+
+<Cartao tipo="explicacao" titulo="O filme do ano">
+
+A <Termo id="demonstracao-resultados">demonstração dos resultados</Termo> começa no que se vendeu e vai tirando gastos, até chegar ao que sobra para os sócios.
+
+Cada paragem responde a uma pergunta. Não saltes logo para a última linha: o caminho diz de onde vem o lucro.
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Do que se vende ao que sobra">
+
+| Linha | Valor |
+|---|---|
+| Vendas | 100 000 € |
+| − Custo do que se vendeu | 55 000 € |
+| **= Margem bruta** | **45 000 €** |
+| − Pessoal | 22 000 € |
+| − Rendas e outros gastos | 8 000 € |
+| **= EBITDA** | **15 000 €** |
+| − Depreciações | 4 000 € |
+| **= Resultado operacional** | **11 000 €** |
+| − Juros | 1 000 € |
+| **= Resultado antes de impostos** | **10 000 €** |
+| − Imposto, a 20% neste exemplo | 2 000 € |
+| **= Resultado líquido** | **8 000 €** |
+
+A taxa de 20% é inventada para a conta. Os impostos a sério ficam para o módulo 8.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="O que diz cada paragem">
+
+- <Termo id="margem-bruta">Margem bruta</Termo>: o que sobra de cada venda para pagar tudo o resto.
+- <Termo id="ebitda">EBITDA</Termo>: o resultado antes de juros, impostos e depreciações.
+- <Termo id="resultado-operacional">Resultado operacional</Termo>, ou EBIT: o que o negócio rende, seja qual for a forma como foi financiado.
+- <Termo id="resultado-liquido">Resultado líquido</Termo>: o que fica para os sócios.
+
+Duas empresas iguais, uma com dívida e outra sem, têm o mesmo resultado operacional e resultados líquidos diferentes.
+
+<Pergunta id="3-04-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+Baixa as vendas e repara: os gastos que não mudam comem o resultado muito depressa.
+
+<Interacao nome="resultados" />
+
+<Pergunta id="3-04-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Margens: comparar tamanhos diferentes">
+
+Uma **margem** divide um resultado pelas vendas:
+
+<Formula bloco tex="\text{margem líquida} = \frac{8\,000}{100\,000} = 8\%" />
+
+De cada 100 € vendidos, ficam 8 €. Serve para comparar empresas do mesmo setor. Um supermercado vive com margens pequenas e muitas vendas. Um software costuma ser ao contrário.
+
+<Pergunta id="3-04-c" />
+
+<Aprofundar titulo="EBITDA: utilidade e limites">
+
+O EBITDA tira do caminho três coisas que mudam muito entre empresas: a dívida, os impostos e a idade das máquinas. Por isso é usado para comparar e avaliar.
+
+Mas não é dinheiro. Para lá chegar faltam, pelo menos:
+
+<Formula bloco tex="\text{caixa disponível} \approx \text{EBITDA} - \text{impostos} - \Delta\text{fundo de maneio} - \text{investimento}" />
+
+Os cuidados principais:
+
+- **Ignora o investimento.** Uma transportadora precisa de camiões novos. A depreciação lembra esse custo, e o EBITDA apaga-o.
+- **Ignora as vendas por receber.**
+- **Não está definido de forma única.** Muitas empresas publicam um EBITDA ajustado, sem gastos que consideram não recorrentes. Confirma sempre o que foi retirado, e se volta todos os anos.
+
+Se o investimento necessário para manter o negócio for parecido com as depreciações, o resultado operacional conta melhor a história.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Confundir vendas com lucro.** Vender 1 milhão e gastar 1,1 milhões é perder dinheiro.
+
+**Confundir gasto com pagamento.** A depreciação é um gasto sem saída de dinheiro. Pagar a dívida de um empréstimo é saída sem gasto.
+
+**Aceitar todos os ganhos como iguais.** Vender um terreno dá lucro uma vez. Não se repete no ano seguinte.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Resultado antes de impostos">
+
+<Pergunta id="3-04-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Uma venda que não se repete">
+
+<Pergunta id="3-04-e" />
+
+</Cartao>

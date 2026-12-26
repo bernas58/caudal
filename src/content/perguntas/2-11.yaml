@@ -1,0 +1,101 @@
+perguntas:
+  - id: 2-11-a
+    aula: 2-11
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: A inflação sobe durante dois meses por causa de um inverno rigoroso, e espera-se que volte logo ao normal. O que diz a ideia de médio prazo?
+    opcoes:
+      - texto: Subir as taxas de imediato, porque passou o objetivo
+        certa: false
+        porque: O efeito só chegava quando o problema já tivesse passado.
+      - texto: Pode não ser preciso reagir, se for mesmo passageiro
+        certa: true
+        porque: As taxas demoram a fazer efeito. Interessa para onde vai a inflação, e não um mês isolado.
+      - texto: Mudar o objetivo para um valor mais alto
+        certa: false
+        porque: Mudar o objetivo a cada choque destruía a confiança nele.
+  - id: 2-11-b
+    aula: 2-11
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Um banco tem dinheiro a mais e deixa-o no BCE até amanhã. Que taxa recebe?
+    opcoes:
+      - texto: A da facilidade de depósito
+        certa: true
+        porque: É a taxa paga aos bancos pelo dinheiro que deixam de um dia para o outro.
+      - texto: A da cedência de liquidez
+        certa: false
+        porque: Essa é paga pelo banco quando pede dinheiro de um dia para o outro.
+      - texto: A Euribor
+        certa: false
+        porque: A Euribor é uma referência do mercado entre bancos. Não é fixada pelo BCE.
+  - id: 2-11-c
+    aula: 2-11
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Na regra de Taylor, a inflação sobe 1 ponto. Porque é que a taxa sobe mais do que 1 ponto?
+    opcoes:
+      - texto: Para castigar quem tem dívidas
+        certa: false
+        porque: Quem tem dívidas é afetado, mas não é esse o objetivo.
+      - texto: Para a taxa real também subir
+        certa: true
+        porque: Se subisse só 1 ponto, o custo real do crédito ficava igual e não travava a procura.
+      - texto: Porque a regra foi feita para taxas altas
+        certa: false
+        porque: O coeficiente é o mesmo com taxas altas ou baixas.
+  - id: 2-11-d
+    aula: 2-11
+    uso: aula
+    tipo: numero
+    dificuldade: 3
+    enunciado: Usa i = neutra + inflação + 0,5 × (inflação − 2) + 0,5 × hiato. A neutra é 0,5%, a inflação 3% e o hiato −1%. Que taxa indica a regra?
+    resposta: 3.5
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: 0,5 + 3 + 0,5 × 1 + 0,5 × (−1) = 0,5 + 3 + 0,5 − 0,5 = 3,5%.
+  - id: 2-11-e
+    aula: 2-11
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Porque é que o BCE prefere uma inflação de 2% a uma de 0%?
+    opcoes:
+      - texto: Porque assim os preços duplicam mais depressa, e isso é bom
+        certa: false
+        porque: Preços a subir não são o objetivo. A 2%, demoram cerca de 35 anos a duplicar.
+      - texto: Porque o tratado europeu fixa o número
+        certa: false
+        porque: O tratado fala em estabilidade de preços. O número foi definido pelo BCE.
+      - texto: Para ter margem contra a deflação e espaço para baixar taxas
+        certa: true
+        porque: Com zero, qualquer choque levava à deflação, e as taxas tinham menos para onde descer.
+  - id: 2-11-x
+    aula: 2-11
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Qual é o objetivo principal do BCE?
+    opcoes:
+      - texto: Dar lucro aos bancos
+        certa: false
+        porque: Trabalha com os bancos, mas não para os enriquecer.
+      - texto: Manter os preços estáveis
+        certa: true
+        porque: É o mandato que o tratado lhe dá.
+      - texto: Pagar a dívida dos países
+        certa: false
+        porque: Os tratados não lhe dão essa função.
+  - id: 2-11-y
+    aula: 2-11
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 3
+    enunciado: Usa i = neutra + inflação + 0,5 × (inflação − 2) + 0,5 × hiato. A neutra é 0,5%, a inflação 4% e o hiato 0. Que taxa indica a regra?
+    resposta: 5.5
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: 0,5 + 4 + 0,5 × 2 + 0 = 5,5%.

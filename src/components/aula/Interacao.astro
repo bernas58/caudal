@@ -1,7 +1,12 @@
 ---
-import Interacoes, { nomesInteracoes, type NomeInteracao } from './interacoes';
+// Um ficheiro por módulo, para cada aula só carregar as interações do seu.
+import Base, { DE_BASE } from './interacoes';
+import Contabilidade, { DE_CONTABILIDADE } from './interacoes-contabilidade';
+import Economia, { DE_ECONOMIA } from './interacoes-economia';
 import '../../styles/grafico.css';
-const { nome } = Astro.props as { nome: NomeInteracao };
-if (!nomesInteracoes.includes(nome)) throw new Error(`Interação inexistente: ${nome}`);
+const { nome } = Astro.props as { nome: string };
+if (![DE_BASE, DE_ECONOMIA, DE_CONTABILIDADE].some((d) => nome in d)) throw new Error(`Interação inexistente: ${nome}`);
 ---
-<Interacoes client:visible nome={nome} />
+{nome in DE_BASE && <Base client:visible nome={nome} />}
+{nome in DE_ECONOMIA && <Economia client:visible nome={nome} />}
+{nome in DE_CONTABILIDADE && <Contabilidade client:visible nome={nome} />}

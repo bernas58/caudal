@@ -1,11 +1,11 @@
-import { sequencia, type Caso, type Decisao } from '../../lib/boss';
+import { certo, errado, rodarOpcoes, sequencia, sorteio, type Caso, type Decisao } from '../../lib/boss';
 import { mapaDaDivida, mtic, prestacao, taeg } from '../../lib/credito';
 import { euros, numero, percentagem } from '../../lib/numeros';
 
 /** "O primeiro ano de trabalho": dez decisões encadeadas, com números diferentes em cada tentativa. */
 export function gerarCaso(tentativa: number): Caso {
   const s = sequencia(tentativa);
-  const entre = (min: number, max: number, passo: number) => min + passo * Math.floor(s() * (Math.floor((max - min) / passo) + 1));
+  const entre = sorteio(s);
   const e0 = (v: number) => euros(v, Number.isInteger(v) ? 0 : 2);
 
   const conta = entre(1000, 2200, 100), portatil = entre(400, 700, 50), divida = entre(200, 600, 100);
@@ -25,7 +25,6 @@ export function gerarCaso(tentativa: number): Caso {
   const falta = mapaDaDivida(semCustos)[11]!.saldo, carro = montante - 600, portatilFim = portatil - 150;
   const final = contaFim + carro + portatilFim - falta - divida;
 
-  const certo = (texto: string, porque: string) => ({ texto, porque, certa: true }), errado = (texto: string, porque: string) => ({ texto, porque, certa: false });
   const decisoes: Decisao[] = [
     { titulo: 'O ponto de partida', situacao: `É janeiro e começas a trabalhar. Tens ${e0(conta)} na conta e um portátil que vendias por ${e0(portatil)}. Deves ${e0(divida)} aos teus pais, sem juros.`, pergunta: 'Qual é o teu património líquido?', opcoes: [
       certo(e0(conta + portatil - divida), `Ativos menos dívidas: ${e0(conta)} + ${e0(portatil)} − ${e0(divida)}.`),
@@ -68,8 +67,6 @@ export function gerarCaso(tentativa: number): Caso {
       errado(euros(final + falta), 'Faltou a dívida do carro. O carro conta como ativo, e o que falta pagar conta como passivo.'),
       errado(euros(contaFim - divida), 'Só contaste a conta e uma das dívidas. Faltam o carro, o portátil e o crédito.') ] },
   ];
-  // Roda as opções para a certa não ficar sempre no mesmo sítio.
-  const rodar = Math.floor(s() * 3);
-  decisoes.forEach((d, i) => { const n = (i * 2 + rodar + (i % 4 === 3 ? 1 : 0)) % 3; d.opcoes = [...d.opcoes.slice(n), ...d.opcoes.slice(0, n)]; });
+  rodarOpcoes(decisoes, s);
   return { decisoes, contas: { conta, salario, fixas, variaveis, irregulares, sobra, prestacao: parcela, reparacao, contaMeio, contaFim, folga, final, falta, fundo } };
 }

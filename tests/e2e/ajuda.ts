@@ -14,7 +14,7 @@ export const irPara = async (page: Page, titulo: string) => {
 };
 const feita = { estado: 'feita', cartao: 0, dia: '2027-01-01' };
 export const vazio = { versao: 1, xp: {}, revisao: {}, aulas: {}, bosses: {}, sessoes: {}, objetivo: { porSemana: 3, pausas: [], alteradoEm: '2000-01-01' }, preferencias: { som: false } };
-export const feitas = (n: number) => Object.fromEntries(Array.from({ length: n }, (_, i) => [`1-${String(i + 1).padStart(2, '0')}`, feita]));
+export const feitas = (n: number, modulo = 1) => Object.fromEntries(Array.from({ length: n }, (_, i) => [`${modulo}-${String(i + 1).padStart(2, '0')}`, feita]));
 
 /** Prepara o progresso guardado antes de a página abrir. Só escreve na primeira vez. */
 export const preparar = (page: Page, parte: Record<string, unknown> = { aulas: feitas(3) }) =>

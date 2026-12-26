@@ -1,11 +1,11 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
-import { gerarCaso } from '../../src/content/bosses/modulo-1';
+import { BOSSES } from '../../src/content/bosses';
 import { feitas, preparar, progresso } from './ajuda';
 
 /** Faz o caso inteiro só com o teclado. `erros` é o número de decisões erradas de propósito. */
-async function jogar(page: Page, tentativa: number, erros: number) {
-  const caso = gerarCaso(tentativa);
+async function jogar(page: Page, tentativa: number, erros: number, modulo = 1) {
+  const caso = BOSSES[modulo]!.gerarCaso(tentativa);
   for (const [i, d] of caso.decisoes.entries()) {
     await expect(page.getByRole('heading', { level: 1, name: d.titulo })).toBeFocused();
     const certa = d.opcoes.findIndex((o) => o.certa), alvo = i < erros ? (certa + 1) % 3 : certa;
@@ -39,15 +39,27 @@ test('falhar não tira nada; passar com o teclado dá 100 XP uma vez', async ({ 
   expect(p.bosses['1']).toEqual({ tentativas: 2, melhor: 70, passou: true });
   expect(p.xp['boss:1'].valor).toBe(100);
   await page.getByRole('link', { name: 'Terminar por hoje' }).click();
-  await expect(page.locator('[data-passo="boss"]')).toHaveAttribute('data-estado', 'feita');
+  await expect(page.locator('[data-modulo="1"] [data-passo="boss"]')).toHaveAttribute('data-estado', 'feita');
 });
 test('as páginas do caso e do diagnóstico são acessíveis e cabem no ecrã', async ({ page }) => {
+  test.setTimeout(45_000);
   await page.emulateMedia({ reducedMotion: 'reduce' });
-  await preparar(page, { aulas: feitas(14) });
-  for (const u of ['/boss/1/', '/diagnostico/1/']) {
+  await preparar(page, { aulas: { ...feitas(14), ...feitas(17, 2), ...feitas(12, 3) } });
+  for (const u of ['/boss/1/', '/boss/2/', '/boss/3/', '/diagnostico/1/', '/diagnostico/2/', '/diagnostico/3/']) {
     if (u.startsWith('/diag')) await page.evaluate(() => localStorage.clear());
     await page.goto(u); await page.getByRole('button', { name: 'Começar' }).click();
     expect((await new AxeBuilder({ page }).analyze()).violations.map((v) => `${u} ${v.id}: ${v.nodes[0]?.html}`)).toEqual([]);
     expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0);
   }
+});
+for (const [modulo, n] of [[2, 17], [3, 12]] as const) test(`o caso final do módulo ${modulo} faz-se até ao fim e volta ao mapa certo`, async ({ page }) => {
+  test.setTimeout(45_000);
+  await preparar(page, { aulas: feitas(n, modulo) });
+  await page.goto(`/boss/${modulo}/`);
+  await page.getByRole('button', { name: 'Começar' }).press('Enter');
+  await jogar(page, 0, 0, modulo);
+  await expect(page.getByText('+100 XP')).toBeVisible();
+  await page.getByRole('link', { name: 'Terminar por hoje' }).click();
+  await expect(page.locator(`[data-modulo="${modulo}"] [data-passo="boss"]`)).toHaveAttribute('data-estado', 'feita');
+  await expect(page.locator(`[data-modulo="${modulo}"]`)).toBeVisible();
 });

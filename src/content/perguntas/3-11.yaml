@@ -1,0 +1,95 @@
+perguntas:
+  - id: 3-11-a
+    aula: 3-11
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma empresa já passou o ponto crítico do mês. O que acontece com cada unidade a mais que vende?
+    opcoes:
+      - texto: O lucro aumenta o preço inteiro
+        certa: false
+        porque: Falta tirar o custo variável dessa unidade.
+      - texto: O lucro aumenta a margem de contribuição
+        certa: true
+        porque: Os custos fixos já estão pagos. O que sobra do preço, depois do custo variável, é lucro.
+      - texto: O lucro não muda
+        certa: false
+        porque: Isso aconteceria se o preço só cobrisse o custo variável.
+  - id: 3-11-b
+    aula: 3-11
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: As aulas passam de 25 € para 20 €. O custo variável continua em 10 € e os custos fixos em 6 000 €. Qual é o novo ponto crítico?
+    resposta: 600
+    tolerancia: 0.5
+    unidade: alunos
+    resolucao: 6 000 ÷ (20 − 10) = 600 alunos. Um desconto de 20% obriga a ter mais 50% de alunos para não perder dinheiro.
+  - id: 3-11-c
+    aula: 3-11
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma fábrica com capacidade livre recebe um pedido único a 9 € por peça. O custo variável é 7 € e o custo total por peça é 11 €. O que pesa a favor de aceitar?
+    opcoes:
+      - texto: Nada, porque 9 € é menos do que 11 €
+        certa: false
+        porque: Os 11 € incluem custos fixos que existem com ou sem o pedido.
+      - texto: Cada peça acrescenta 2 € ao resultado
+        certa: true
+        porque: 9 − 7 = 2 €. Falta confirmar que não estraga outras vendas.
+      - texto: Cada peça acrescenta 9 € ao resultado
+        certa: false
+        porque: Falta tirar os 7 € de custo variável.
+  - id: 3-11-d
+    aula: 3-11
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Custos fixos de 4 500 €, preço de 20 € e custo variável de 11 € por unidade. Qual é o ponto crítico?
+    resposta: 500
+    tolerancia: 0.5
+    unidade: unidades
+    resolucao: 4 500 ÷ (20 − 11) = 4 500 ÷ 9 = 500 unidades.
+  - id: 3-11-e
+    aula: 3-11
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Um produto tem 5 000 € de margem de contribuição e leva 7 000 € de custos fixos comuns, que se mantêm se ele acabar. A empresa deve acabar com ele por causa deste prejuízo?
+    opcoes:
+      - texto: Sim, porque perde 2 000 €
+        certa: false
+        porque: Os 7 000 € continuam a existir. Sem o produto, a empresa perde ainda a margem.
+      - texto: Não, porque sem ele o resultado da empresa desce 5 000 €
+        certa: true
+        porque: O produto ajuda a pagar custos que não desaparecem. Só compensa acabar com ele se der para usar melhor essa capacidade.
+      - texto: É indiferente
+        certa: false
+        porque: Os custos ficam, mas os 5 000 € de margem perdem-se.
+  - id: 3-11-x
+    aula: 3-11
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Custos fixos de 2 000 €, preço de 14 € e custo variável de 6 €. Qual é o ponto crítico?
+    resposta: 250
+    tolerancia: 0.5
+    unidade: unidades
+    resolucao: 2 000 ÷ (14 − 6) = 250 unidades.
+  - id: 3-11-y
+    aula: 3-11
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que é a margem de contribuição de uma unidade?
+    opcoes:
+      - texto: O preço menos todos os custos da empresa
+        certa: false
+        porque: Isso seria o lucro. Aqui só se tira o custo variável.
+      - texto: O preço menos o custo variável
+        certa: true
+        porque: É o que cada unidade deixa para pagar os custos fixos e, depois, dar lucro.
+      - texto: O lucro a dividir pelas vendas
+        certa: false
+        porque: Isso é a margem líquida.

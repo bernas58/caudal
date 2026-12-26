@@ -1,0 +1,95 @@
+perguntas:
+  - id: 2-17-a
+    aula: 2-17
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O câmbio passa de 1,05 para 1,15 dólares por euro. O que aconteceu ao euro?
+    opcoes:
+      - texto: Ficou mais forte
+        certa: true
+        porque: Cada euro compra mais dólares do que antes.
+      - texto: Ficou mais fraco
+        certa: false
+        porque: Seria mais fraco se comprasse menos dólares.
+      - texto: Ficou igual, e o dólar é que mudou
+        certa: false
+        porque: O câmbio é o preço de uma na outra. Se um sobe, o outro desce.
+  - id: 2-17-b
+    aula: 2-17
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma fábrica portuguesa vende azulejos nos Estados Unidos com preço em euros. O euro fica mais forte. O que acontece?
+    opcoes:
+      - texto: Vende mais, porque o euro vale mais
+        certa: false
+        porque: Para o cliente americano, o mesmo preço em euros passa a custar mais dólares.
+      - texto: Os azulejos ficam mais caros para o cliente americano
+        certa: true
+        porque: Precisa de mais dólares para pagar os mesmos euros, e pode comprar menos.
+      - texto: Nada, porque o preço está em euros
+        certa: false
+        porque: O preço em euros é igual, mas o cliente pensa em dólares.
+  - id: 2-17-c
+    aula: 2-17
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: As taxas de juro sobem na área do euro e ficam iguais nos Estados Unidos. Com o resto igual, o que tende a acontecer?
+    opcoes:
+      - texto: O euro fica mais forte
+        certa: true
+        porque: Aplicar dinheiro em euros rende mais, e há mais procura da moeda. Se a subida já era esperada, o efeito pode ter vindo antes.
+      - texto: O euro fica mais fraco
+        certa: false
+        porque: Seria o efeito de as taxas descerem, com o resto igual.
+      - texto: O câmbio não pode mudar
+        certa: false
+        porque: O câmbio do euro flutua, e muda a cada momento.
+  - id: 2-17-d
+    aula: 2-17
+    uso: aula
+    tipo: numero
+    dificuldade: 1
+    enunciado: Um voo custa 240 dólares, e o câmbio é 1,20 dólares por euro. Quanto custa em euros?
+    resposta: 200
+    tolerancia: 0.01
+    unidade: €
+    resolucao: 240 ÷ 1,20 = 200 €. A quantia em euros é menor, porque cada euro vale mais do que um dólar.
+  - id: 2-17-e
+    aula: 2-17
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: O câmbio desce de 1,20 para 1,08 dólares por euro. Quanto variou o valor do euro em dólares, em percentagem? Escreve com o sinal.
+    resposta: -10
+    tolerancia: 0.01
+    unidade: "%"
+    resolucao: 1,08 ÷ 1,20 − 1 = −0,10, ou −10%. O euro perdeu 10% face ao dólar.
+  - id: 2-17-x
+    aula: 2-17
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 1
+    enunciado: Tens 250 €, e o câmbio é 1,10 dólares por euro. Quantos dólares recebes, sem comissões?
+    resposta: 275
+    tolerancia: 0.01
+    unidade: dólares
+    resolucao: 250 × 1,10 = 275 dólares.
+  - id: 2-17-y
+    aula: 2-17
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O euro enfraquece face ao dólar. Quem fica a ganhar, com o resto igual?
+    opcoes:
+      - texto: Quem vai de férias a Nova Iorque
+        certa: false
+        porque: Cada euro compra menos dólares. A viagem fica mais cara.
+      - texto: Quem importa petróleo
+        certa: false
+        porque: O petróleo tem preço em dólares, e passa a custar mais euros.
+      - texto: Quem exporta vinho para os Estados Unidos com preço em euros
+        certa: true
+        porque: O vinho fica mais barato para quem paga em dólares, e pode vender mais.

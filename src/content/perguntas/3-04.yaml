@@ -1,0 +1,89 @@
+perguntas:
+  - id: 3-04-a
+    aula: 3-04
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Duas empresas têm vendas e gastos iguais, mas uma tem um empréstimo grande. Onde aparece a diferença?
+    opcoes:
+      - texto: Na margem bruta
+        certa: false
+        porque: Os juros não fazem parte do custo do que se vendeu.
+      - texto: No resultado operacional
+        certa: false
+        porque: É calculado antes dos juros, por isso é igual nas duas.
+      - texto: No resultado antes de impostos e no resultado líquido
+        certa: true
+        porque: Os juros entram depois do resultado operacional.
+  - id: 3-04-b
+    aula: 3-04
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: As vendas caem 10%, e a empresa tem muitos gastos fixos. O que acontece ao resultado?
+    opcoes:
+      - texto: Cai 10%
+        certa: false
+        porque: Só se todos os gastos caíssem na mesma proporção.
+      - texto: Cai mais de 10%
+        certa: true
+        porque: Uma parte dos gastos fica igual, e a quebra das vendas passa quase toda para o resultado.
+      - texto: Fica igual
+        certa: false
+        porque: Entra menos dinheiro das vendas, e parte dos gastos mantém-se.
+  - id: 3-04-c
+    aula: 3-04
+    uso: aula
+    tipo: numero
+    dificuldade: 1
+    enunciado: Uma empresa vende 250 000 € e tem um resultado líquido de 30 000 €. Qual é a margem líquida, em percentagem?
+    resposta: 12
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: 30 000 ÷ 250 000 = 0,12, ou 12%.
+  - id: 3-04-d
+    aula: 3-04
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Vendas de 80 000 €, custo do que se vendeu 48 000 €, outros gastos 20 000 €, depreciações 3 000 € e juros 1 000 €. Qual é o resultado antes de impostos?
+    resposta: 8000
+    tolerancia: 0.5
+    unidade: €
+    resolucao: 80 000 − 48 000 − 20 000 − 3 000 − 1 000 = 8 000 €.
+  - id: 3-04-e
+    aula: 3-04
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O lucro duplicou, porque a empresa vendeu o edifício onde trabalhava. Como deves ler este resultado?
+    opcoes:
+      - texto: O negócio está duas vezes melhor
+        certa: false
+        porque: O ganho veio de uma venda única, e não dos clientes.
+      - texto: É preciso separar esse ganho para ver como vai o negócio
+        certa: true
+        porque: No ano seguinte já não há edifício para vender, e passa a haver renda para pagar.
+      - texto: O lucro é falso
+        certa: false
+        porque: Pode ser verdadeiro. Só não se repete.
+  - id: 3-04-x
+    aula: 3-04
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 1
+    enunciado: Uma loja vende 100 000 €. A mercadoria que vendeu custou-lhe 60 000 €. Qual é a margem bruta, em euros?
+    resposta: 40000
+    tolerancia: 0.5
+    unidade: €
+    resolucao: 100 000 − 60 000 = 40 000 €.
+  - id: 3-04-y
+    aula: 3-04
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: O EBITDA é 20 000 €. As depreciações são 8 000 € e os juros 3 000 €. Qual é o resultado antes de impostos?
+    resposta: 9000
+    tolerancia: 0.5
+    unidade: €
+    resolucao: 20 000 − 8 000 − 3 000 = 9 000 €.

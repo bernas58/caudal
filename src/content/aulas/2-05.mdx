@@ -1,0 +1,143 @@
+---
+id: 2-05
+modulo: 2
+ordem: 5
+titulo: Concorrência e monopólio
+minutos: 7
+objetivos:
+  - Comparar um mercado concorrencial com um monopólio
+  - Explicar porque um monopólio cobra mais e vende menos
+  - Reconhecer barreiras que afastam concorrentes
+prerequisitos:
+  - 2-02
+  - 2-04
+valoresLegais: []
+fontes:
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/8-1-perfect-competition-and-why-it-matters
+    seccao: Secção 8.1
+    consultadaEm: '2026-12-26'
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/9-1-how-monopolies-form-barriers-to-entry
+    seccao: Secção 9.1, "Natural Monopoly" e "Control of a Physical Resource"
+    consultadaEm: '2026-12-26'
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/9-2-how-a-profit-maximizing-monopoly-chooses-output-and-price
+    seccao: Secção 9.2, "Demand Curves Perceived by a Perfectly Competitive Firm and by a Monopoly" e "Total Cost and Total Revenue for a Monopolist"
+    consultadaEm: '2026-12-26'
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/10-2-oligopoly
+    seccao: Secção 10.2, "Why Do Oligopolies Exist?" e "Collusion or Competition?"
+    consultadaEm: '2026-12-26'
+---
+
+<Cartao tipo="explicacao" titulo="Quem manda no preço?">
+
+Num mercado com muita <Termo id="concorrencia">concorrência</Termo>, há muitos vendedores do mesmo produto. Quem pedir mais do que os outros perde os clientes. O preço aproxima-se do custo.
+
+Num <Termo id="monopolio">monopólio</Termo> há um só vendedor e nada que o substitua bem. Pode escolher o preço, mas não pode obrigar ninguém a comprar: se subir muito, vende menos.
+
+A maioria dos mercados está no meio.
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="A mesma água, dois mercados">
+
+Produzir cada garrafão custa 2 €. A procura é <Formula tex="Q = 100 - 10P" />.
+
+| Preço | Vende | Ganha por unidade | Lucro |
+|---|---|---|---|
+| 2 € | 80 | 0 € | 0 € |
+| 4 € | 60 | 2 € | 120 € |
+| **6 €** | **40** | **4 €** | **160 €** |
+| 8 € | 20 | 6 € | 120 € |
+
+**1.** Com muita concorrência, o preço desce até perto dos 2 €. Vendem-se 80 garrafões.
+
+**2.** Um monopólio escolhe 6 €. Vende metade e ganha o máximo.
+
+**3.** Há 40 garrafões que alguém comprava por mais do que custam, e que ninguém vende.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Escolhe tu o preço">
+
+És a única empresa. Procura o preço que dá mais lucro, e depois vê quem fica sem água.
+
+<Interacao nome="monopolio" />
+
+<Pergunta id="2-05-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="O que mantém os outros de fora">
+
+Um lucro alto atrai concorrentes. Se não aparecem, há uma **barreira à entrada**:
+
+- **Custos iniciais enormes.** Não compensa construir uma segunda rede de água.
+- **Controlo de um recurso** que os outros não têm.
+- **A lei**, como as patentes e as licenças.
+- **Efeito de rede:** todos usam a aplicação onde já estão os amigos.
+
+Uma patente é uma escolha: aceita-se um monopólio temporário para haver mais invenções.
+
+<Pergunta id="2-05-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Poucos vendedores">
+
+Num <Termo id="oligopolio">oligopólio</Termo>, poucas empresas dominam. Cada uma decide a pensar no que as outras vão fazer.
+
+Combinar preços entre concorrentes prejudica quem compra, e é proibido na União Europeia. Mesmo sem lei, o acordo é frágil: cada empresa ganha em furá-lo.
+
+<Pergunta id="2-05-c" />
+
+<Aprofundar titulo="Um jogo entre duas bombas de gasolina">
+
+Cada bomba escolhe um preço alto ou baixo. O quadro mostra o lucro diário (primeiro o da A, depois o da B):
+
+| | B: alto | B: baixo |
+|---|---|---|
+| **A: alto** | 100, 100 | 40, 130 |
+| **A: baixo** | 130, 40 | 70, 70 |
+
+Se a B escolher alto, a A ganha mais com baixo (130 contra 100). Se a B escolher baixo, a A também ganha mais com baixo (70 contra 40). O preço baixo é uma **estratégia dominante** para as duas.
+
+Acabam em 70 e 70, quando podiam ter 100 e 100. É o **dilema do prisioneiro**, e o resultado é um **equilíbrio de Nash**: nenhuma melhora se mudar sozinha.
+
+Se o jogo se repetir sem fim à vista, cooperar pode aguentar-se. Com um fator de desconto <Formula tex="\delta" />, compensa manter o preço alto se:
+
+<Formula bloco tex="\frac{100}{1-\delta} \geq 130 + \frac{70\,\delta}{1-\delta} \;\Rightarrow\; \delta \geq 0{,}5" />
+
+Por isso é que mercados com poucas empresas e preços visíveis preocupam quem defende a concorrência.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Achar que o monopólio cobra o preço mais alto possível.** Cobra o que dá mais lucro. Acima disso, perde vendas a mais.
+
+**Chamar monopólio a qualquer empresa grande.** Interessa se há alternativas, e não só o tamanho.
+
+**Achar que preços iguais provam um acordo.** Num mercado muito concorrido, os preços também ficam iguais.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="O lucro a um preço">
+
+<Pergunta id="2-05-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Medir o prejuízo">
+
+<Pergunta id="2-05-e" />
+
+</Cartao>

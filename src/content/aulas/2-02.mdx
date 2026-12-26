@@ -1,0 +1,144 @@
+---
+id: 2-02
+modulo: 2
+ordem: 2
+titulo: Procura e oferta
+minutos: 7
+objetivos:
+  - Explicar porque a procura desce e a oferta sobe com o preço
+  - Encontrar o preço de equilíbrio
+  - Prever o que acontece ao preço quando algo muda no mercado
+prerequisitos:
+  - 2-01
+valoresLegais: []
+fontes:
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services
+    seccao: Secção 3.1, "Demand for Goods and Services" e "Supply of Goods and Services"
+    consultadaEm: '2026-12-26'
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/3-3-changes-in-equilibrium-price-and-quantity-the-four-step-process
+    seccao: Secção 3.3, "Good Weather for Salmon Fishing" e "Newspapers and the Internet"
+    consultadaEm: '2026-12-26'
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/3-4-price-ceilings-and-price-floors
+    seccao: Secção 3.4, "Price Ceilings" e "Price Floors"
+    consultadaEm: '2026-12-26'
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/3-5-demand-supply-and-efficiency
+    seccao: Secção 3.5, "Consumer Surplus, Producer Surplus, Social Surplus" e "Inefficiency of Price Floors and Price Ceilings"
+    consultadaEm: '2026-12-26'
+---
+
+<Cartao tipo="explicacao" titulo="Quem compra e quem vende">
+
+A <Termo id="procura">procura</Termo> é a quantidade que as pessoas querem comprar a cada preço. Quando o preço sobe, compram menos: umas trocam por outra coisa, outras deixam de poder.
+
+A <Termo id="oferta">oferta</Termo> é a quantidade que os vendedores querem vender a cada preço. Quando o preço sobe, compensa produzir mais.
+
+São duas listas de intenções, e não um único número.
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="O mercado de laranjas numa vila">
+
+| Preço por saco | Querem comprar | Querem vender |
+|---|---|---|
+| 3 € | 70 | 40 |
+| **4 €** | **60** | **60** |
+| 5 € | 50 | 80 |
+
+**1.** A 3 €, faltam 30 sacos. Há quem ofereça mais para não ficar sem laranjas, e o preço sobe.
+
+**2.** A 5 €, sobram 30 sacos. Os vendedores baixam o preço para os escoar.
+
+**3.** A 4 €, tudo o que se quer vender é comprado. É o <Termo id="equilibrio">preço de equilíbrio</Termo>.
+
+Ninguém decidiu os 4 €. Saíram de muitas escolhas separadas.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="O equilíbrio em duas contas">
+
+Neste mercado, <Formula tex="Q" /> é a quantidade e <Formula tex="P" /> é o preço:
+
+<Formula bloco tex="\text{procura: } Q = 100 - 10P \qquad \text{oferta: } Q = -20 + 20P" />
+
+No equilíbrio são iguais:
+
+<Formula bloco tex="100 - 10P = -20 + 20P \;\Rightarrow\; P = 4,\; Q = 60" />
+
+<Pergunta id="2-02-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Mudar de ponto ou mudar de curva">
+
+Quando só muda o preço, andas **ao longo** da mesma curva.
+
+Quando muda outra coisa, é a **curva inteira** que se desloca:
+
+- A procura muda com o rendimento, os gostos, o número de pessoas e o preço de produtos parecidos.
+- A oferta muda com os custos, a tecnologia e o clima.
+
+Mexe nos dois lados e vê para onde vão o preço e a quantidade.
+
+<Interacao nome="mercado" />
+
+<Pergunta id="2-02-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Quando o preço não pode subir">
+
+Se a lei fixar um preço máximo de 3 €, a procura fica em 70 e a oferta em 40. Os 40 sacos vendidos ficam mais baratos, mas há pessoas que saem de mãos vazias.
+
+O preço deixou de distribuir os sacos, e outra coisa passa a fazê-lo: filas, conhecimentos ou sorte. Pode haver boas razões para um limite, mas a escassez não desaparece.
+
+<Pergunta id="2-02-c" />
+
+<Aprofundar titulo="Excedentes do consumidor e do produtor">
+
+Quem pagaria 7 € e paga 4 € ganha 3 €. Somando estes ganhos obténs o **excedente do consumidor**, a área entre a procura e o preço:
+
+<Formula bloco tex="EC = \int_0^{60}\left(10 - \tfrac{Q}{10}\right)dQ - 4\times 60 = \tfrac{(10-4)\times 60}{2} = 180" />
+
+Do lado da venda, a área entre o preço e a oferta é o **excedente do produtor**:
+
+<Formula bloco tex="EP = \tfrac{(4-1)\times 60}{2} = 90" />
+
+A soma, 270, é o máximo possível neste mercado. Com o preço máximo de 3 €, só se vendem 40 sacos. Perdem-se as trocas entre 40 e 60:
+
+<Formula bloco tex="\tfrac{(6-3)\times 20}{2} = 30" />
+
+Chama-se **perda de bem-estar**. Mede o tamanho do ganho, e não como se reparte. Um valor alto não garante que a distribuição seja justa.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Dizer que a procura subiu porque o preço baixou.** Subiu a quantidade procurada. A curva é a mesma.
+
+**Achar que o preço reflete o mérito ou a utilidade.** Reflete a escassez face ao que se quer comprar. A água é vital e barata, porque é abundante.
+
+**Esquecer o outro lado.** Uma seca reduz a oferta. O preço sobe, e depois é a quantidade procurada que desce.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Encontra o equilíbrio">
+
+<Pergunta id="2-02-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Más colheitas">
+
+<Pergunta id="2-02-e" />
+
+</Cartao>

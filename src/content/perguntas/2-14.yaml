@@ -1,0 +1,101 @@
+perguntas:
+  - id: 2-14-a
+    aula: 2-14
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O PIB real cresceu 3%, depois 2%, depois 1%. O que se passa?
+    opcoes:
+      - texto: Recessão, porque o número desce
+        certa: false
+        porque: O que desce é o ritmo. A produção aumentou nos três períodos.
+      - texto: Abrandamento, porque ainda cresce
+        certa: true
+        porque: Cada vez cresce menos, mas cresce. Numa recessão, a produção diminui.
+      - texto: Expansão a acelerar
+        certa: false
+        porque: Para acelerar, o ritmo teria de subir.
+  - id: 2-14-b
+    aula: 2-14
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Qual destes costuma mexer primeiro, antes do resto da economia?
+    opcoes:
+      - texto: O desemprego de longa duração
+        certa: false
+        porque: Só sobe quando as pessoas já estão há muito sem trabalho. É atrasado.
+      - texto: As licenças para construir casas
+        certa: true
+        porque: Quem pede uma licença está a planear obra futura. Sinaliza o que aí vem.
+      - texto: O PIB do trimestre passado
+        certa: false
+        porque: Descreve o que já aconteceu.
+  - id: 2-14-c
+    aula: 2-14
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Porque faz sentido construir o fundo de emergência durante uma expansão?
+    opcoes:
+      - texto: Porque se sabe a data da próxima recessão
+        certa: false
+        porque: Ninguém a sabe com segurança.
+      - texto: Porque é quando há mais rendimento, e o fundo faz falta numa quebra
+        certa: true
+        porque: Na recessão, o risco de perder rendimento sobe, e poupar fica mais difícil.
+      - texto: Porque na recessão os depósitos perdem valor em euros
+        certa: false
+        porque: Os depósitos garantidos mantêm o valor em euros.
+  - id: 2-14-d
+    aula: 2-14
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: O produto potencial é 250 mil milhões, e o PIB é 245 mil milhões. Qual é o hiato, em percentagem? Escreve com o sinal.
+    resposta: -2
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: (245 − 250) ÷ 250 = −2%. A economia está a produzir abaixo do que conseguiria.
+  - id: 2-14-e
+    aula: 2-14
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Os preços aceleram e a produção cai. Qual foi o choque mais provável?
+    opcoes:
+      - texto: Uma queda da procura
+        certa: false
+        porque: Com menos procura, os preços tendiam a abrandar.
+      - texto: Uma subida dos custos, como a energia
+        certa: true
+        porque: "É o sinal de um choque na oferta: preços e produção em sentidos contrários."
+      - texto: Uma subida da procura
+        certa: false
+        porque: A produção subiria com os preços.
+  - id: 2-14-x
+    aula: 2-14
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que é uma expansão?
+    opcoes:
+      - texto: O período entre um pico e um fundo
+        certa: false
+        porque: Isso é a recessão.
+      - texto: O período em que a produção e o emprego sobem
+        certa: true
+        porque: Vai do fundo ao pico seguinte.
+      - texto: Um ano com inflação alta
+        certa: false
+        porque: A inflação pode ser alta ou baixa numa expansão.
+  - id: 2-14-y
+    aula: 2-14
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: O PIB está em 203 e o produto potencial em 200. Qual é o hiato, em percentagem?
+    resposta: 1.5
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: (203 − 200) ÷ 200 = +1,5%. A economia está acima do que consegue manter sem pressão sobre os preços.

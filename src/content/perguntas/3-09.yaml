@@ -1,0 +1,95 @@
+perguntas:
+  - id: 3-09-a
+    aula: 3-09
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma empresa tem liquidez geral de 1,8 e reduzida de 0,6. O que quer dizer?
+    opcoes:
+      - texto: Que tem muito dinheiro na conta
+        certa: false
+        porque: Se tivesse, a reduzida também seria alta.
+      - texto: Que depende de vender o inventário para pagar o que deve em breve
+        certa: true
+        porque: A diferença entre os dois rácios é a mercadoria em armazém.
+      - texto: Que há um erro, porque deviam ser iguais
+        certa: false
+        porque: Só são iguais se não houver inventários.
+  - id: 3-09-b
+    aula: 3-09
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Uma empresa tem 200 000 € de ativo e 150 000 € de passivo. Qual é a autonomia financeira, em percentagem?
+    resposta: 25
+    tolerancia: 0.01
+    unidade: "%"
+    resolucao: "Capital próprio: 50 000 €. 50 000 ÷ 200 000 = 25%."
+  - id: 3-09-c
+    aula: 3-09
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Porque é que um balanço de 31 de dezembro pode dar uma ideia errada da liquidez?
+    opcoes:
+      - texto: Porque nesse dia os bancos estão fechados
+        certa: false
+        porque: O balanço faz-se com os registos, estejam os bancos abertos ou não.
+      - texto: Porque esse dia pode não representar o resto do ano
+        certa: true
+        porque: Com vendas de Natal ou pagamentos adiados, a fotografia sai melhor do que o normal.
+      - texto: Porque o balanço não inclui dívidas
+        certa: false
+        porque: Inclui. São o passivo.
+  - id: 3-09-d
+    aula: 3-09
+    uso: aula
+    tipo: numero
+    dificuldade: 1
+    enunciado: O ativo corrente é 45 000 € e o passivo corrente 30 000 €. Qual é a liquidez geral?
+    resposta: 1.5
+    tolerancia: 0.001
+    unidade: ""
+    resolucao: 45 000 ÷ 30 000 = 1,5. Há 1,50 € a transformar-se em dinheiro por cada euro a pagar.
+  - id: 3-09-e
+    aula: 3-09
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: A empresa A tem resultado operacional de 30 000 € e juros de 20 000 €. A empresa B tem 12 000 € e 2 000 €. Qual aguenta melhor um mau ano?
+    opcoes:
+      - texto: A, porque ganha mais
+        certa: false
+        porque: Ganha mais, mas dois terços vão para juros. Se cair um terço, fica sem folga.
+      - texto: B, porque o resultado cobre 6 vezes os juros
+        certa: true
+        porque: Em A cobre só 1,5 vezes. B pode perder muito mais antes de falhar os juros.
+      - texto: São iguais, porque a ambas sobram 10 000 €
+        certa: false
+        porque: Sobra o mesmo, mas uma quebra igual em percentagem pesa muito mais em A.
+  - id: 3-09-x
+    aula: 3-09
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Ativo corrente de 80 000 €, com 20 000 € em inventários. Passivo corrente de 50 000 €. Qual é a liquidez reduzida?
+    resposta: 1.2
+    tolerancia: 0.001
+    unidade: ""
+    resolucao: (80 000 − 20 000) ÷ 50 000 = 1,2.
+  - id: 3-09-y
+    aula: 3-09
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que mede a autonomia financeira?
+    opcoes:
+      - texto: Quanto a empresa vende sem ajuda
+        certa: false
+        porque: Isso não é um rácio de estrutura. As vendas não entram na conta.
+      - texto: Que parte do ativo é financiada pelos sócios
+        certa: true
+        porque: É o capital próprio a dividir pelo ativo.
+      - texto: Quantos dias os clientes demoram a pagar
+        certa: false
+        porque: Isso é o prazo médio de recebimento.

@@ -1,0 +1,101 @@
+perguntas:
+  - id: 2-06-a
+    aula: 2-06
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O teu vizinho planta um jardim e a rua fica mais bonita. O que é isto, em economia?
+    opcoes:
+      - texto: Uma externalidade positiva
+        certa: true
+        porque: Ganhas com uma decisão em que não participaste e pela qual não pagas.
+      - texto: Uma externalidade negativa
+        certa: false
+        porque: O efeito sobre ti é bom, e não um dano.
+      - texto: Um monopólio do jardim
+        certa: false
+        porque: Não há aqui nenhum vendedor único. Há um efeito sobre terceiros.
+  - id: 2-06-b
+    aula: 2-06
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Porque é que um farol é difícil de vender a cada navio?
+    opcoes:
+      - texto: Porque a luz custa muito a produzir
+        certa: false
+        porque: O custo não é o problema. Há coisas caras que se vendem bem.
+      - texto: Porque a luz serve também quem não paga
+        certa: true
+        porque: Não se consegue excluir ninguém, e por isso cada um espera que os outros paguem.
+      - texto: Porque os navios não precisam dela
+        certa: false
+        porque: Se não precisassem, não havia problema nenhum para resolver.
+  - id: 2-06-c
+    aula: 2-06
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Uma pedreira produz 200 toneladas. Cada uma custa-lhe 10 € e causa 3 € de dano aos vizinhos. Qual é o custo social total?
+    resposta: 2600
+    tolerancia: 0.01
+    unidade: €
+    resolucao: "Por tonelada: 10 + 3 = 13 €. No total: 200 × 13 = 2 600 €."
+  - id: 2-06-d
+    aula: 2-06
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma seguradora sobe o preço para todos porque não sabe quem conduz mal. Os bons condutores começam a desistir. Que falha é esta?
+    opcoes:
+      - texto: Bem público
+        certa: false
+        porque: O seguro pode excluir quem não paga. Não é isso que falha.
+      - texto: Informação assimétrica
+        certa: true
+        porque: Os condutores sabem mais sobre si do que a seguradora. Os de menor risco saem, e os de maior risco ficam.
+      - texto: Externalidade positiva
+        certa: false
+        porque: Ninguém recebe um benefício de graça. O problema é a seguradora não distinguir os clientes.
+  - id: 2-06-e
+    aula: 2-06
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um imposto igual ao dano de cada unidade poluente serve para quê?
+    opcoes:
+      - texto: Acabar com toda a poluição
+        certa: false
+        porque: A poluição desce, mas fica a das unidades que valem mais do que tudo o que custam.
+      - texto: Fazer quem polui contar com o custo que causa aos outros
+        certa: true
+        porque: O preço passa a incluir o dano, e só se produz o que vale esse custo total.
+      - texto: Garantir que a empresa não tem lucro
+        certa: false
+        porque: A empresa pode ter lucro na mesma. O objetivo é mudar a quantidade.
+  - id: 2-06-x
+    aula: 2-06
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Metade das máquinas usadas à venda vale 8 000 € e a outra metade vale 3 000 €. Quem compra não as distingue. Qual é o valor médio que faz sentido oferecer?
+    resposta: 5500
+    tolerancia: 0.01
+    unidade: €
+    resolucao: (8 000 + 3 000) ÷ 2 = 5 500 €. Quem tem uma das boas não aceita, e é assim que o mercado se estraga.
+  - id: 2-06-y
+    aula: 2-06
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Qual destes é um exemplo de externalidade negativa?
+    opcoes:
+      - texto: Pagar mais por um café numa esplanada
+        certa: false
+        porque: É um preço combinado entre ti e o café. Não há terceiros.
+      - texto: Perder dinheiro num mau negócio
+        certa: false
+        porque: O prejuízo é de quem decidiu.
+      - texto: O ruído de um bar para quem mora por cima
+        certa: true
+        porque: Quem mora por cima suporta um custo de uma troca entre outros.

@@ -11,7 +11,7 @@ import Fecho from '../../components/aula/Fecho';
 import Interacao from '../../components/aula/Interacao.astro';
 import Repetir from '../../components/aula/Repetir';
 import Pergunta from '../../components/aula/Pergunta.astro';
-import { rota } from '../../lib/rotas';
+import { mapaDoModulo, rota } from '../../lib/rotas';
 import { valorLegal } from '../../lib/valores-legais';
 import '../../styles/aula.css';
 
@@ -26,17 +26,18 @@ const perguntas = (await getCollection('perguntas')).flatMap((f) => f.data.pergu
 const modulo = (await getCollection('modulos')).find((m) => m.data.numero === aula.data.modulo)!.data;
 const escritas = new Set((await getCollection('aulas')).map((a) => a.data.id));
 const passos = modulo.aulas.map((a) => ({ id: a.id, titulo: a.titulo, escrita: escritas.has(a.id) }));
+const mapa = mapaDoModulo(modulo.numero);
 const data = (d: string) => d.split('-').reverse().join('/');
 ---
 <Pagina titulo={aula.data.titulo} simples>
   <section class="bloqueio" data-bloqueio hidden>
     <h1>Esta aula ainda está fechada</h1>
     <p>Primeiro faz a aula <a data-falta href={rota('/')}></a>. Se já sabes a matéria, o <a href={rota(`/diagnostico/${modulo.numero}`)}>teste de diagnóstico</a> deixa-te saltar o que dominas.</p>
-    <a class="botao" href={rota('/')}>Voltar ao mapa</a>
+    <a class="botao" href={mapa}>Voltar ao mapa</a>
   </section>
   <aula-baralho data-aula={aula.data.id} data-passos={JSON.stringify(passos)} data-perguntas={JSON.stringify(perguntas.map((p) => p.id))} data-raiz={rota('/aula')} style={`--cor: var(--cor-modulo-${aula.data.modulo})`}>
     <div class="topo">
-      <a href={rota('/')} class="sair">Sair da aula</a>
+      <a href={mapa} class="sair">Sair da aula</a>
       <h1>{aula.data.titulo}</h1>
       <p data-posicao aria-live="polite"></p>
       <div class="conduta" aria-hidden="true"></div>
@@ -65,7 +66,7 @@ const data = (d: string) => d.split('-').reverse().join('/');
         <p>O que trabalhaste:</p>
         <ul class="objetivos">{aula.data.objetivos.map((o) => <li>{o}</li>)}</ul>
         <div class="linha">
-          <a class="botao principal" href={rota('/')}>Terminar por hoje</a>
+          <a class="botao principal" href={mapa}>Terminar por hoje</a>
           <button type="button" class="botao" data-inicio>Voltar ao início da aula</button>
         </div>
       </Cartao>

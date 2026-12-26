@@ -1,4 +1,5 @@
 import { expect, test } from 'vitest';
+import { BOSSES } from '../../src/content/bosses';
 import { gerarCaso } from '../../src/content/bosses/modulo-1';
 import { avaliar } from '../../src/lib/boss';
 import { terminarBoss } from '../../src/lib/progresso/acoes';
@@ -14,8 +15,8 @@ test('a mesma tentativa dá os mesmos números e a seguinte dá outros', () => {
   expect(gerarCaso(3)).toEqual(gerarCaso(3));
   expect(gerarCaso(4)).not.toEqual(gerarCaso(3));
 });
-test('50 tentativas: 10 decisões, uma certa, opções diferentes e nenhum número impossível', () => {
-  for (let t = 0; t < 50; t++) {
+for (const [m, { gerarCaso }] of Object.entries(BOSSES)) test(`módulo ${m}, 200 tentativas: 10 decisões, uma certa, opções diferentes e nenhum número impossível`, () => {
+  for (let t = 0; t < 200; t++) {
     const c = gerarCaso(t);
     expect(c.decisoes).toHaveLength(10);
     for (const d of c.decisoes) {
@@ -44,4 +45,15 @@ test('passar duas vezes dá 100 XP uma vez, e falhar não tira nada', () => {
 });
 test('o texto do fundo não se contradiz quando a conta já chega', () => {
   for (let t = 0; t < 3000; t++) { const { contas: k, decisoes } = gerarCaso(t); if (k.conta! >= k.fundo!) expect(decisoes[4]!.situacao, String(t)).not.toContain('juntar mais'); }
+});
+test('módulo 3: as contas fecham entre si', () => {
+  for (let t = 0; t < 200; t++) {
+    const k = BOSSES[3]!.gerarCaso(t).contas;
+    expect(k.caixa1).toBeCloseTo(k.caixa0! - k.gastoOperacional! - k.maquinas! + k.emprestimo!, 6);
+    expect(k.gastoOperacional).toBeCloseTo(-(k.resultado! + k.depreciacao! - k.aumento! - k.inventarios! + k.fornecedores!), 6);
+    expect(k.corrente! / k.aPagar!).toBeGreaterThan(1); expect(k.aumento).toBeGreaterThan(k.maquinas!);
+  }
+});
+test('módulo 2: a inflação sem energia fica acima do objetivo e a regra aponta para subir', () => {
+  for (let t = 0; t < 200; t++) { const k = BOSSES[2]!.gerarCaso(t).contas; expect(k.resto).toBeGreaterThan(2); expect(k.taylor).toBeGreaterThan(k.nova!); }
 });

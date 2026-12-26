@@ -1,0 +1,101 @@
+perguntas:
+  - id: 2-16-a
+    aula: 2-16
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: No exemplo, o país A é melhor nas duas coisas. Porque lhe compensa comprar peças a B?
+    opcoes:
+      - texto: Porque as peças de B têm melhor qualidade
+        certa: false
+        porque: O exemplo não fala de qualidade. São iguais.
+      - texto: Porque cada peça feita em A custa 2 camisas, e em B custa meia
+        certa: true
+        porque: Se A pagar, por exemplo, uma camisa por peça, fica melhor do que a produzi-la. E B também ganha.
+      - texto: Não lhe compensa
+        certa: false
+        porque: "Compensa: as horas gastas em peças rendem mais em camisas."
+  - id: 2-16-b
+    aula: 2-16
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um país põe uma tarifa sobre o aço importado. Quem ganha, à partida?
+    opcoes:
+      - texto: As fábricas de automóveis que usam aço
+        certa: false
+        porque: Passam a pagar mais pela matéria-prima.
+      - texto: Quem compra frigoríficos
+        certa: false
+        porque: O aço mais caro tende a passar para o preço.
+      - texto: Os produtores nacionais de aço
+        certa: true
+        porque: Podem vender mais e a um preço maior. O Estado também recebe a receita.
+  - id: 2-16-c
+    aula: 2-16
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um país tem um défice na balança corrente. O que quer dizer?
+    opcoes:
+      - texto: Que o Estado gasta mais do que recebe
+        certa: false
+        porque: Isso é o défice orçamental. São contas diferentes.
+      - texto: Que o país gasta no exterior mais do que recebe de lá
+        certa: true
+        porque: A diferença é coberta com dívida ao exterior ou com venda de ativos.
+      - texto: Que o país deixou de exportar
+        certa: false
+        porque: Pode exportar muito e importar ainda mais.
+  - id: 2-16-d
+    aula: 2-16
+    uso: aula
+    tipo: numero
+    dificuldade: 1
+    enunciado: Um país exporta 90 e importa 100 mil milhões de euros em bens. Qual é o saldo da balança comercial? Escreve com o sinal.
+    resposta: -10
+    tolerancia: 0.001
+    unidade: mil milhões
+    resolucao: 90 − 100 = −10 mil milhões. É um défice comercial.
+  - id: 2-16-e
+    aula: 2-16
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Numa hora, o país X faz 8 mesas ou 4 portas. O país Y faz 3 mesas ou 3 portas. Quem tem vantagem comparativa nas portas?
+    opcoes:
+      - texto: X, porque faz 4 e Y só faz 3
+        certa: false
+        porque: Isso é vantagem absoluta. Falta ver de que abdica cada um.
+      - texto: Y, porque cada porta lhe custa 1 mesa, e a X custa 2
+        certa: true
+        porque: Y abdica de menos por cada porta. X deve fazer mesas.
+      - texto: Nenhum, porque X é melhor em tudo
+        certa: false
+        porque: Há sempre vantagem comparativa quando os custos de oportunidade são diferentes.
+  - id: 2-16-x
+    aula: 2-16
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Numa hora, um país faz 9 camisas ou 3 chapéus. Quantas camisas custa cada chapéu?
+    resposta: 3
+    tolerancia: 0.001
+    unidade: camisas
+    resolucao: 9 ÷ 3 = 3 camisas por chapéu. É o custo de oportunidade, e é ele que define a vantagem comparativa.
+  - id: 2-16-y
+    aula: 2-16
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que é uma tarifa?
+    opcoes:
+      - texto: Um limite à quantidade que se pode importar
+        certa: false
+        porque: Isso é uma quota.
+      - texto: Um imposto sobre produtos importados
+        certa: true
+        porque: Encarece o que vem de fora e dá receita ao Estado.
+      - texto: Um desconto para quem exporta
+        certa: false
+        porque: Isso seria um subsídio à exportação.

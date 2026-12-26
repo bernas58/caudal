@@ -1,0 +1,144 @@
+---
+id: 2-11
+modulo: 2
+ordem: 11
+titulo: Bancos centrais
+minutos: 7
+objetivos:
+  - Explicar o mandato do Banco Central Europeu
+  - Distinguir as três taxas diretoras
+  - Ler uma decisão de taxas com os seus prós e contras
+prerequisitos:
+  - 2-10
+valoresLegais:
+  - objetivo-inflacao-bce
+fontes:
+  - titulo: Two per cent inflation target (em inglês)
+    entidade: Banco Central Europeu
+    url: https://www.ecb.europa.eu/mopo/strategy/pricestab/html/index.en.html
+    seccao: Página "Two per cent inflation target"
+    consultadaEm: '2026-12-26'
+  - titulo: Key ECB interest rates (em inglês)
+    entidade: Banco Central Europeu
+    url: https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html
+    seccao: As três taxas diretoras e os valores atuais
+    consultadaEm: '2026-12-26'
+  - titulo: Em que consiste a taxa de juro da facilidade permanente de depósito?
+    entidade: Banco Central Europeu
+    url: https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/what-is-the-deposit-facility-rate.pt.html
+    seccao: Página inteira
+    consultadaEm: '2026-12-26'
+  - titulo: Funcionamento do programa do BCE de compra de ativos
+    entidade: Banco Central Europeu
+    url: https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/app.pt.html
+    seccao: Página inteira
+    consultadaEm: '2026-12-26'
+  - titulo: Policy Rules and How Policymakers Use Them (em inglês)
+    entidade: Reserva Federal dos Estados Unidos
+    url: https://www.federalreserve.gov/monetarypolicy/policy-rules-and-how-policymakers-use-them.htm
+    seccao: Regra de Taylor de 1993
+    consultadaEm: '2026-12-26'
+---
+
+<Cartao tipo="explicacao" titulo="O banco dos bancos">
+
+Um <Termo id="banco-central">banco central</Termo> emite a moeda e serve os bancos, e não as pessoas. Os bancos têm lá conta, como tu tens no teu banco.
+
+Na área do euro, a <Termo id="politica-monetaria">política monetária</Termo> é decidida pelo Banco Central Europeu, o BCE. O Banco de Portugal faz parte do sistema e participa na decisão, mas não fixa taxas só para Portugal.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="O mandato: preços estáveis">
+
+O objetivo principal do BCE é manter a estabilidade dos preços. O tratado não diz o que isso é em números. Foi o próprio BCE que o definiu: uma inflação de <Valor id="objetivo-inflacao-bce" /> a médio prazo, para o conjunto da área do euro.
+
+Porque não zero?
+
+- Fica uma margem para evitar a <Termo id="deflacao">deflação</Termo>.
+- Há espaço para baixar as taxas quando a economia abranda.
+
+A médio prazo quer dizer que não reage a cada subida passageira.
+
+<Pergunta id="2-11-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="As três taxas">
+
+O BCE decide três <Termo id="taxas-diretoras">taxas diretoras</Termo>:
+
+- **Facilidade de depósito:** o que os bancos recebem por deixar dinheiro no BCE de um dia para o outro. Hoje é a que mais orienta as outras.
+- **Operações principais de refinanciamento:** o que pagam por empréstimos de uma semana.
+- **Cedência de liquidez:** o que pagam por empréstimos de um dia para o outro. É a mais alta.
+
+Os valores mudam ao longo do ano, por isso não os escrevemos aqui. Estão na página do BCE, nas fontes desta aula.
+
+<Pergunta id="2-11-b" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Ler uma situação">
+
+Um país imaginário tem um banco central próprio, com um objetivo de inflação de 2%.
+
+| Indicador | Valor | Aponta para |
+|---|---|---|
+| Inflação | 4% | Subir taxas |
+| Produção face ao normal | 1% abaixo | Baixar taxas |
+| Expectativas de inflação | 2,1% | Esperar |
+
+**1.** A inflação está alta, mas a economia já está fraca.
+
+**2.** As pessoas confiam que a inflação vai descer. Isso dá tempo.
+
+**3.** Subir muito arrisca uma recessão. Não fazer nada arrisca perder a confiança.
+
+Não há uma resposta única. O que se pode exigir é que a decisão seja explicada e ligada ao mandato.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Uma regra para comparar">
+
+John Taylor propôs em 1993 uma conta simples. A taxa sobe quando a inflação passa o objetivo e desce quando a economia está abaixo do normal. Serve para comparar, e não para decidir sozinha.
+
+<Interacao nome="decisao" />
+
+<Pergunta id="2-11-c" />
+
+<Aprofundar titulo="Regra de Taylor e compra de ativos">
+
+<Formula bloco tex="i = r^* + \pi + 0{,}5\,(\pi - \pi^*) + 0{,}5\,h" />
+
+Aqui <Formula tex="r^*" /> é a taxa real neutra, <Formula tex="\pi^*" /> o objetivo e <Formula tex="h" /> o hiato do produto, em percentagem.
+
+Repara no coeficiente total da inflação: <Formula tex="1 + 0{,}5 = 1{,}5" />. Se a inflação subir 1 ponto, a taxa sobe 1,5. Só assim sobe também a taxa **real**. É o chamado princípio de Taylor.
+
+Os limites são sérios: <Formula tex="r^*" /> e <Formula tex="h" /> não se observam, e os dados são revistos meses depois.
+
+E quando a taxa já está perto de zero? O banco central pode comprar obrigações em grande quantidade. O preço delas sobe, a taxa de longo prazo desce, e o crédito fica mais barato. O BCE já o fez, com o programa de compra de ativos. A eficácia e os efeitos secundários, como a subida do preço dos ativos, continuam a ser discutidos.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Achar que o BCE fixa a taxa do teu crédito.** Fixa as suas. As outras reagem.
+
+**Pensar que olha só para Portugal.** Decide para a média da área do euro. Para um país em particular, a taxa pode ser alta ou baixa de mais.
+
+**Esperar efeitos imediatos.** Uma decisão de hoje demora muitos meses a chegar aos preços.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Aplica a regra">
+
+<Pergunta id="2-11-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Um choque passageiro">
+
+<Pergunta id="2-11-e" />
+
+</Cartao>

@@ -1,0 +1,137 @@
+---
+id: 2-16
+modulo: 2
+ordem: 16
+titulo: Comércio internacional
+minutos: 7
+objetivos:
+  - Explicar porque dois países ganham em trocar, mesmo que um seja melhor em tudo
+  - Calcular o efeito de uma tarifa
+  - Ler o saldo das contas com o exterior
+prerequisitos:
+  - 2-01
+  - 2-02
+valoresLegais: []
+fontes:
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/33-1-absolute-and-comparative-advantage
+    seccao: Secção 33.1, "A Numerical Example of Absolute and Comparative Advantage" e "Gains from Trade"
+    consultadaEm: '2026-12-26'
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/34-1-protectionism-an-indirect-subsidy-from-consumers-to-producers
+    seccao: Secção 34.1, "Demand and Supply Analysis of Protectionism" e "Who Benefits and Who Pays?"
+    consultadaEm: '2026-12-26'
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/23-1-measuring-trade-balances
+    seccao: Secção 23.1, "Components of the U.S. Current Account Balance"
+    consultadaEm: '2026-12-26'
+---
+
+<Cartao tipo="explicacao" titulo="Porque trocam os países?">
+
+Portugal podia produzir as próprias bananas em estufas. Gastava energia e trabalho que rendem mais a fazer outra coisa.
+
+A ideia é a mesma de quando trocas com outra pessoa: cada um faz o que lhe custa menos e compra o resto.
+
+A pergunta difícil é: e se um país for pior em tudo? Ainda assim, compensa.
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Melhor em tudo, e mesmo assim troca">
+
+Numa hora de trabalho, cada país produz:
+
+| | Camisas | ou peças |
+|---|---|---|
+| País A | 6 | 3 |
+| País B | 1 | 2 |
+
+**1.** O país A é melhor nas duas. Tem **vantagem absoluta**.
+
+**2. O que custa uma peça?** Em A, 2 camisas. Em B, meia camisa. B é o que abdica de menos: tem <Termo id="vantagem-comparativa">vantagem comparativa</Termo> nas peças.
+
+**3. Reorganizar.** A passa 1 hora de peças para camisas: +6 camisas e −3 peças. B passa 2 horas de camisas para peças: −2 camisas e +4 peças.
+
+**4. No total:** mais 4 camisas e mais 1 peça, com as mesmas horas.
+
+<Pergunta id="2-16-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Ganhar no conjunto não é ganharem todos">
+
+Quem trabalhava na fábrica de peças do país A pode perder o emprego. O ganho reparte-se por milhões de compradores, e a perda concentra-se em poucas pessoas e lugares.
+
+As duas coisas são verdade ao mesmo tempo. Se a sociedade quiser que o comércio beneficie mais gente, tem de pensar em quem perde.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="O que faz uma tarifa">
+
+Uma <Termo id="tarifa">tarifa</Termo> é um imposto sobre o que vem de fora. O produto importado encarece, e quem produz cá pode subir também o preço.
+
+<Interacao nome="tarifa" />
+
+<Pergunta id="2-16-b" />
+
+<Aprofundar titulo="Quem ganha e quem perde com uma tarifa">
+
+Num país pequeno, que não influencia o preço mundial <Formula tex="P_m" />, a tarifa <Formula tex="t" /> leva o preço interno a <Formula tex="P_m + t" />. Com procura <Formula tex="D" /> e oferta <Formula tex="S" />:
+
+<Formula bloco tex="\Delta EC = -\int_{P_m}^{P_m+t} D(P)\,dP, \qquad \Delta EP = \int_{P_m}^{P_m+t} S(P)\,dP" />
+
+A receita do Estado é <Formula tex="t\,(D_1 - S_1)" />. Com <Formula tex="D = 100 - 10P" />, <Formula tex="S = -20 + 20P" />, <Formula tex="P_m = 2" /> e <Formula tex="t = 1" />:
+
+| Grupo | Efeito |
+|---|---|
+| Consumidores | −75 |
+| Produtores nacionais | +30 |
+| Estado | +30 |
+| **Total** | **−15** |
+
+A perda são dois triângulos. Um é produção nacional mais cara do que a importada: 10. O outro é consumo que deixou de acontecer: 5.
+
+Um país **grande** pode baixar <Formula tex="P_m" /> com a sua tarifa e fazer os outros pagar uma parte. Mas isso convida a retaliação, e o resultado pode ser pior para todos.
+
+Há argumentos para proteger, como a segurança ou uma indústria nascente. O modelo mostra o custo, e a decisão depende de se achar que o benefício o compensa.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="As contas com o resto do mundo">
+
+A **balança comercial** é a diferença entre exportações e importações de bens. A <Termo id="balanca-corrente">balança corrente</Termo> junta os serviços, como o turismo, e os rendimentos e transferências, como as remessas.
+
+Um défice quer dizer que o país gasta mais do que recebe do exterior. A diferença é financiada com empréstimos ou com a venda de ativos.
+
+Não é bom nem mau por si. Depende de para que serve: comprar máquinas ou pagar consumo.
+
+<Pergunta id="2-16-c" />
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Achar que exportar é ganhar e importar é perder.** Exporta-se para poder pagar o que se importa.
+
+**Achar que a tarifa é paga pelo outro país.** Em grande parte, sente-a quem compra cá, através do preço.
+
+**Confundir vantagem absoluta com comparativa.** O que conta é aquilo de que se abdica.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="O saldo">
+
+<Pergunta id="2-16-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Quem se especializa em quê?">
+
+<Pergunta id="2-16-e" />
+
+</Cartao>

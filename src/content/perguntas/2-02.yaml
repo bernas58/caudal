@@ -1,0 +1,101 @@
+perguntas:
+  - id: 2-02-a
+    aula: 2-02
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: No mercado das laranjas, o preço está em 5 €. O que deve acontecer?
+    opcoes:
+      - texto: O preço desce, porque sobram sacos
+        certa: true
+        porque: A 5 € querem vender-se 80 sacos e comprar-se só 50. Para escoar os 30 que sobram, o preço baixa.
+      - texto: O preço sobe, porque há poucos sacos
+        certa: false
+        porque: "A 5 € é ao contrário: há mais sacos à venda do que compradores."
+      - texto: Nada, porque os vendedores escolhem o preço
+        certa: false
+        porque: Podem pedir 5 €, mas ficam com sacos por vender.
+  - id: 2-02-b
+    aula: 2-02
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Sai um estudo que faz mais pessoas quererem laranjas. Os custos não mudam. O que acontece no novo equilíbrio?
+    opcoes:
+      - texto: O preço sobe e a quantidade desce
+        certa: false
+        porque: Isso acontece quando é a oferta que encolhe. Aqui há mais compradores.
+      - texto: O preço e a quantidade sobem
+        certa: true
+        porque: A procura desloca-se para cima. O preço sobe, e isso leva os vendedores a produzir mais.
+      - texto: Só o preço sobe
+        certa: false
+        porque: Com um preço maior, compensa vender mais. A quantidade também sobe.
+  - id: 2-02-c
+    aula: 2-02
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma cidade fixa um preço máximo para as casas arrendadas, abaixo do que o mercado pedia. O que prevê este modelo simples?
+    opcoes:
+      - texto: Mais casas para arrendar, porque são mais baratas
+        certa: false
+        porque: Mais pessoas querem casa, mas quem arrenda tem menos razões para a pôr no mercado.
+      - texto: Nada muda, porque as casas são as mesmas
+        certa: false
+        porque: "Mudam as decisões: vender, usar para outra coisa ou não construir."
+      - texto: Mais procura do que oferta, e casas mais difíceis de encontrar
+        certa: true
+        porque: Quem já tem contrato ganha. Quem procura encontra menos casas. O efeito real depende também das regras e do prazo.
+  - id: 2-02-d
+    aula: 2-02
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Num mercado, a procura é Q = 80 − 5P e a oferta é Q = 20 + 5P. Qual é o preço de equilíbrio?
+    resposta: 6
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 80 − 5P = 20 + 5P, logo 60 = 10P e P = 6 €. A quantidade é 80 − 30 = 50.
+  - id: 2-02-e
+    aula: 2-02
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma geada destrói parte dos olivais. O que acontece ao azeite, com o resto igual?
+    opcoes:
+      - texto: A procura desce, por isso o preço desce
+        certa: false
+        porque: Os gostos não mudaram. O que encolheu foi a oferta.
+      - texto: A oferta desce, o preço sobe e vende-se menos
+        certa: true
+        porque: A curva da oferta recua. Ao novo preço, mais alto, as pessoas compram menos.
+      - texto: A oferta desce, e o preço fica na mesma
+        certa: false
+        porque: Ao preço antigo, faltaria azeite. É isso que o faz subir.
+  - id: 2-02-x
+    aula: 2-02
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: A procura é Q = 60 − 4P e a oferta é Q = 10 + 6P. Qual é o preço de equilíbrio?
+    resposta: 5
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 60 − 4P = 10 + 6P, logo 50 = 10P e P = 5 €.
+  - id: 2-02-y
+    aula: 2-02
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O preço dos bilhetes de comboio sobe, e nada mais muda. O que acontece?
+    opcoes:
+      - texto: A curva da procura de comboio desloca-se
+        certa: false
+        porque: Uma mudança no próprio preço não desloca a curva. Só te leva a outro ponto dela.
+      - texto: A quantidade procurada de comboio desce
+        certa: true
+        porque: "É um movimento ao longo da mesma curva: preço maior, menos viagens."
+      - texto: A oferta de comboio desce
+        certa: false
+        porque: Um preço maior é uma razão para oferecer mais, e não menos.

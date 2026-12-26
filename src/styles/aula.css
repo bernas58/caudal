@@ -105,6 +105,7 @@ fieldset:disabled .opcao { cursor: default; }
 .reguas input { width: 100%; min-height: 36px; accent-color: var(--cor); }
 .leitura { margin-top: 1rem; padding: .9rem 1.1rem; border-radius: 16px; background: var(--fundo); font-variant-numeric: tabular-nums; }
 .escolha-linha { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin: .8rem 0 0; }
+.escolha-linha select { max-width: 100%; }
 .classificar fieldset { border: 0; padding: 0; margin: 0 0 .9rem; }
 .classificar legend { font-weight: 650; padding: 0; }
 .classificar p { margin: 0; }

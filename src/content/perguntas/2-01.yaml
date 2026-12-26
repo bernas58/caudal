@@ -1,0 +1,101 @@
+perguntas:
+  - id: 2-01-a
+    aula: 2-01
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Já pagaste 30 € por um concerto, sem devolução. No dia, estás com febre. O que deves comparar?
+    opcoes:
+      - texto: Os 30 € com o prazer do concerto
+        certa: false
+        porque: Os 30 € já saíram, vás ou não vás. Não ajudam a escolher.
+      - texto: O que ganhas em ir com o que ganhas em ficar a descansar
+        certa: true
+        porque: É a única diferença entre as duas escolhas. O bilhete está pago nos dois casos.
+      - texto: Nada, porque quem paga deve ir
+        certa: false
+        porque: Isso é deixar um custo que não volta decidir por ti.
+  - id: 2-01-b
+    aula: 2-01
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma cidade paga 1 € por cada rato morto entregue, para acabar com a praga. Qual é o risco deste incentivo?
+    opcoes:
+      - texto: Ninguém entregar ratos, porque 1 € é pouco
+        certa: false
+        porque: Pode acontecer, mas aí a medida só não faz efeito. Há um risco pior.
+      - texto: Haver quem crie ratos para receber o prémio
+        certa: true
+        porque: O prémio paga ratos mortos, e não menos ratos na rua. As pessoas respondem ao que é pago.
+      - texto: A cidade deixar de ter ratos depressa demais
+        certa: false
+        porque: Esse seria o objetivo cumprido, e não um problema do incentivo.
+  - id: 2-01-c
+    aula: 2-01
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Vendes a bicicleta que já não usas por 80 €. Quem ganhou com a troca?
+    opcoes:
+      - texto: Só tu, porque ficaste com o dinheiro
+        certa: false
+        porque: Quem comprou podia ter ficado com os 80 €. Se os trocou, é porque queria mais a bicicleta.
+      - texto: Só quem comprou, porque a bicicleta vale mais
+        certa: false
+        porque: Para ti, valia menos de 80 €. Por isso é que a vendeste.
+      - texto: Os dois, porque cada um recebeu o que preferia
+        certa: true
+        porque: A troca é voluntária. Cada um dá o que valoriza menos e recebe o que valoriza mais.
+  - id: 2-01-d
+    aula: 2-01
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Ter a banca aberta mais um dia na feira rende 190 € em vendas. Custa mais 90 € em material e 60 € em aluguer desse dia. Já tinhas pago 100 € de inscrição. Quanto ganhas por abrir mais um dia?
+    resposta: 40
+    tolerancia: 0.01
+    unidade: €
+    resolucao: 190 − 90 − 60 = 40 €. A inscrição de 100 € já foi paga e não muda com a decisão, por isso não entra.
+  - id: 2-01-e
+    aula: 2-01
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma pastelaria vende bolos a 2 €. Cada bolo a mais custa 1,20 € em ingredientes e trabalho. Contando com a renda, o custo médio é de 2,30 €. A renda está paga e há clientes à espera. Deve fazer mais um bolo hoje?
+    opcoes:
+      - texto: Não, porque 2 € é menos do que 2,30 €
+        certa: false
+        porque: O custo médio inclui a renda, que já está paga. Ela não muda por fazeres mais um bolo.
+      - texto: Sim, porque esse bolo acrescenta 0,80 €
+        certa: true
+        porque: 2,00 − 1,20 = 0,80 €. Na decisão de hoje só conta o que muda. Se o preço ficar sempre abaixo do custo médio, o negócio não se aguenta a prazo.
+      - texto: É indiferente, porque a renda se paga na mesma
+        certa: false
+        porque: A renda paga-se na mesma, mas com mais 0,80 € a pastelaria fica melhor.
+  - id: 2-01-x
+    aula: 2-01
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 1
+    enunciado: Trabalhas à hora por 15 €. Passas 2 horas numa fila para poupar 10 € num artigo, em vez de trabalhar. Qual é o custo de oportunidade do tempo na fila?
+    resposta: 30
+    tolerancia: 0.01
+    unidade: €
+    resolucao: 2 horas × 15 € = 30 €. Para poupares 10 €, abdicaste de 30 €.
+  - id: 2-01-y
+    aula: 2-01
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O que quer dizer decidir na margem?
+    opcoes:
+      - texto: Escolher a opção mais barata
+        certa: false
+        porque: O custo é só metade. Falta comparar com o benefício.
+      - texto: Olhar para o custo médio de tudo o que já fizeste
+        certa: false
+        porque: A média mistura o passado com a decisão de agora.
+      - texto: Comparar o benefício e o custo de mais uma unidade
+        certa: true
+        porque: É o que muda com a decisão, e por isso é o que interessa.

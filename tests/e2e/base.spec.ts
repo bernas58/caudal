@@ -38,7 +38,7 @@ test('sem deslocamento horizontal', async ({ page }) => {
 test('o mapa leva à aula disponível e distingue as que faltam', async ({ page }) => {
   await page.goto('/');
   await expect(page.getByRole('listitem').filter({ hasText: 'Fazer um orçamento' })).toContainText('Fechada');
-  await expect(page.getByRole('listitem').filter({ hasText: 'Contabilidade' })).toContainText('Em preparação');
+  await expect(page.getByRole('listitem').filter({ hasText: 'Gestão' })).toContainText('Em preparação');
   await page.getByRole('link', { name: /O teu balanço pessoal/ }).first().click();
   await expect(page).toHaveURL(/\/aula\/1-01\/$/);
 });

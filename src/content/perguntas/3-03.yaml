@@ -1,0 +1,101 @@
+perguntas:
+  - id: 3-03-a
+    aula: 3-03
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: A empresa paga 200 € a um fornecedor a quem devia. O que se regista a débito?
+    opcoes:
+      - texto: O dinheiro
+        certa: false
+        porque: O dinheiro diminui. Um ativo diminui a crédito.
+      - texto: A conta do fornecedor
+        certa: true
+        porque: A dívida diminui, e um passivo diminui a débito.
+      - texto: Uma venda
+        certa: false
+        porque: Não se vendeu nada.
+  - id: 3-03-b
+    aula: 3-03
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O balancete bate certo. O que podes concluir?
+    opcoes:
+      - texto: Que não há erros
+        certa: false
+        porque: Pode faltar uma operação inteira, e bate certo na mesma.
+      - texto: Que o total a débito é igual ao total a crédito
+        certa: true
+        porque: É só isso que garante. Outros erros têm de se procurar de outra forma.
+      - texto: Que a empresa teve lucro
+        certa: false
+        porque: Um balancete bate certo com lucro ou com prejuízo.
+  - id: 3-03-c
+    aula: 3-03
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: A empresa compra mercadoria por 900 €, para pagar em 30 dias. Qual é o registo?
+    opcoes:
+      - texto: Débito em mercadorias, crédito em fornecedores
+        certa: true
+        porque: Aumenta um ativo e aumenta uma dívida.
+      - texto: Débito em fornecedores, crédito em mercadorias
+        certa: false
+        porque: Está ao contrário. Isso seria devolver a mercadoria.
+      - texto: Débito em mercadorias, crédito em dinheiro
+        certa: false
+        porque: Ainda não saiu dinheiro. Só sai daqui a 30 dias.
+  - id: 3-03-d
+    aula: 3-03
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: "A conta do dinheiro tem estes movimentos: débito de 5 000 €, crédito de 1 200 €, crédito de 800 € e débito de 300 €. Qual é o saldo a débito?"
+    resposta: 3300
+    tolerancia: 0.01
+    unidade: €
+    resolucao: "Débitos: 5 000 + 300 = 5 300 €. Créditos: 1 200 + 800 = 2 000 €. Saldo: 3 300 €."
+  - id: 3-03-e
+    aula: 3-03
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Num balancete, os saldos a débito são dinheiro 4 000 €, equipamento 6 000 € e gastos 1 500 €. A crédito há vendas de 2 500 €, fornecedores de 2 000 € e o capital. Quanto tem de ser o capital?
+    resposta: 7000
+    tolerancia: 0.01
+    unidade: €
+    resolucao: "Débitos: 4 000 + 6 000 + 1 500 = 11 500 €. Créditos conhecidos: 4 500 €. Capital: 11 500 − 4 500 = 7 000 €."
+  - id: 3-03-x
+    aula: 3-03
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Quais destas contas aumentam a débito?
+    opcoes:
+      - texto: Empréstimos e capital
+        certa: false
+        porque: Estão do lado direito do balanço, e aumentam a crédito.
+      - texto: Dinheiro e gastos com pessoal
+        certa: true
+        porque: Ativos e gastos aumentam a débito.
+      - texto: Vendas e fornecedores
+        certa: false
+        porque: Rendimentos e passivos aumentam a crédito.
+  - id: 3-03-y
+    aula: 3-03
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma empresa recebe 700 € que um cliente lhe devia. Qual é o registo?
+    opcoes:
+      - texto: Débito em dinheiro, crédito em vendas
+        certa: false
+        porque: A venda já tinha sido registada quando aconteceu. Assim, contava duas vezes.
+      - texto: Débito em dinheiro, crédito em clientes
+        certa: true
+        porque: Entra dinheiro, e desaparece o que o cliente devia.
+      - texto: Débito em clientes, crédito em dinheiro
+        certa: false
+        porque: "Está trocado: o dinheiro entrou, por isso é a débito."

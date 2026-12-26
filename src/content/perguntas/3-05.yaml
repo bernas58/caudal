@@ -1,0 +1,89 @@
+perguntas:
+  - id: 3-05-a
+    aula: 3-05
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Em março, um ginásio recebe 240 € por uma anuidade que começa em abril. Em março, quanto é rendimento?
+    opcoes:
+      - texto: 240 €, porque já entrou
+        certa: false
+        porque: Entrou o dinheiro, mas ainda não se prestou nenhum serviço.
+      - texto: 20 €
+        certa: false
+        porque: Seria o valor de um mês de serviço. Em março ainda não houve nenhum.
+      - texto: 0 €
+        certa: true
+        porque: O serviço só começa em abril. Até lá, o ginásio deve esse serviço ao cliente.
+  - id: 3-05-b
+    aula: 3-05
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma empresa com lucro cresce depressa, a vender com 90 dias de prazo. Os fornecedores querem receber em 30. O que pode acontecer?
+    opcoes:
+      - texto: Nada, porque tem lucro
+        certa: false
+        porque: O lucro não paga faturas. Só o dinheiro paga.
+      - texto: Ficar sem dinheiro para pagar, apesar do lucro
+        certa: true
+        porque: Paga aos 30 dias e recebe aos 90. Quanto mais vende, mais dinheiro tem de adiantar.
+      - texto: O lucro transformar-se em prejuízo só por causa do prazo
+        certa: false
+        porque: O prazo, por si, não muda o lucro. Pode é obrigar a pedir crédito, com juros.
+  - id: 3-05-c
+    aula: 3-05
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Uma empresa vende 200 000 € por ano e tem 40 000 € por receber de clientes. Qual é o prazo médio de recebimento?
+    resposta: 73
+    tolerancia: 0.5
+    unidade: dias
+    resolucao: 40 000 ÷ 200 000 × 365 = 73 dias.
+  - id: 3-05-d
+    aula: 3-05
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: No início do ano, os clientes deviam 5 000 €. A empresa vendeu 40 000 € e recebeu 38 000 €. Quanto lhe devem no fim?
+    resposta: 7000
+    tolerancia: 0.5
+    unidade: €
+    resolucao: 5 000 + 40 000 − 38 000 = 7 000 €.
+  - id: 3-05-e
+    aula: 3-05
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Em 1 de outubro, uma empresa paga 1 200 € por um seguro de 12 meses. Quanto é gasto desse ano, que acaba em 31 de dezembro?
+    resposta: 300
+    tolerancia: 0.01
+    unidade: €
+    resolucao: "1 200 ÷ 12 = 100 € por mês. De outubro a dezembro são 3 meses: 300 €."
+  - id: 3-05-x
+    aula: 3-05
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: As vendas do ano foram 50 000 €. O que os clientes devem aumentou 3 000 €. Quanto recebeu a empresa dos clientes?
+    resposta: 47000
+    tolerancia: 0.5
+    unidade: €
+    resolucao: 50 000 − 3 000 = 47 000 €.
+  - id: 3-05-y
+    aula: 3-05
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: No regime de acréscimo, quando conta um gasto?
+    opcoes:
+      - texto: Quando se paga
+        certa: false
+        porque: Isso é o regime de caixa.
+      - texto: Quando acontece, mesmo que se pague noutra altura
+        certa: true
+        porque: A eletricidade de dezembro é gasto de dezembro, ainda que a fatura se pague em janeiro.
+      - texto: Quando se quer
+        certa: false
+        porque: Há regras, para as contas se poderem comparar.

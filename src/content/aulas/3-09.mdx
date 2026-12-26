@@ -1,0 +1,136 @@
+---
+id: 3-09
+modulo: 3
+ordem: 9
+titulo: Rácios de liquidez e dívida
+minutos: 7
+objetivos:
+  - Avaliar se uma empresa consegue pagar o que deve em breve
+  - Medir o peso da dívida
+  - Usar os rácios como perguntas, e não como notas
+prerequisitos:
+  - 3-02
+  - 3-04
+valoresLegais: []
+fontes:
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/6-3-liquidity-ratios
+    seccao: Secção 6.3, "Current Ratio" e "Quick Ratio"
+    consultadaEm: '2026-12-26'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/6-4-solvency-ratios
+    seccao: Secção 6.4, "Debt-to-Assets Ratio" e "Debt-to-Equity Ratio"
+    consultadaEm: '2026-12-26'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/19-1-what-is-working-capital
+    seccao: Secção 19.1, "Goal of Working Capital Management" e "Components of Working Capital Management"
+    consultadaEm: '2026-12-26'
+---
+
+<Cartao tipo="explicacao" titulo="Um número sozinho diz pouco">
+
+Dever 30 000 € é muito? Para um café, talvez. Para uma fábrica, não.
+
+Um <Termo id="racio">rácio</Termo> divide um valor por outro, para dar proporção. Fica útil quando o comparas: com o ano anterior, ou com empresas do mesmo setor.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Chega para os próximos meses?">
+
+A <Termo id="liquidez-geral">liquidez geral</Termo> compara o que se transforma em dinheiro dentro de um ano com o que se tem de pagar nesse ano:
+
+<Formula bloco tex="\text{liquidez geral} = \frac{\text{ativo corrente}}{\text{passivo corrente}}" />
+
+A **liquidez reduzida** é mais exigente. Tira o inventário, que pode demorar a vender:
+
+<Formula bloco tex="\text{liquidez reduzida} = \frac{\text{ativo corrente} - \text{inventários}}{\text{passivo corrente}}" />
+
+A diferença entre os dois é o **fundo de maneio**, mas em euros: ativo corrente menos passivo corrente.
+
+<Pergunta id="3-09-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Duas leituras da mesma loja">
+
+Ativo corrente: 60 000 €, dos quais 25 000 € em mercadoria. Passivo corrente: 40 000 €.
+
+**1. Liquidez geral:** 60 000 ÷ 40 000 = **1,5**.
+
+**2. Liquidez reduzida:** 35 000 ÷ 40 000 = **0,875**.
+
+**3. Leitura:** a loja só paga tudo a tempo se vender uma parte da mercadoria. Se for pão, vende amanhã. Se for a coleção do verão passado, é um problema.
+
+Um supermercado vive bem com um rácio baixo, porque recebe a pronto e paga a prazo.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Quem financiou a empresa?">
+
+A <Termo id="autonomia-financeira">autonomia financeira</Termo> diz que parte do ativo é dos sócios:
+
+<Formula bloco tex="\frac{\text{capital próprio}}{\text{ativo}}" />
+
+Com 40%, os outros 60% são dívida. Quanto menor, menos perdas a empresa aguenta antes de dever mais do que tem.
+
+E os juros? A **cobertura de juros** é o resultado operacional a dividir pelos juros. Um valor de 11 quer dizer que o negócio rende 11 vezes o que precisa para os pagar. Perto de 1, não há folga nenhuma.
+
+<Interacao nome="liquidez" />
+
+<Pergunta id="3-09-b" />
+
+<Aprofundar titulo="Cobertura de juros e fundo de maneio">
+
+O negócio tem de financiar o tempo entre pagar e receber. É o **ciclo de caixa**:
+
+<Formula bloco tex="CC = \underbrace{\tfrac{Inv}{CMV}\,365}_{\text{dias em armazém}} + \underbrace{\tfrac{Cl}{V}\,365}_{\text{dias a receber}} - \underbrace{\tfrac{Forn}{Compras}\,365}_{\text{dias a pagar}}" />
+
+Se vender mais 20% com os mesmos prazos, as **necessidades de fundo de maneio** também sobem 20%. É dinheiro que tem de vir de algum lado antes de o lucro chegar.
+
+Na dívida, separa dois riscos:
+
+- **Quantidade:** dívida líquida ÷ EBITDA diz, por alto, quantos anos de EBITDA seriam precisos para a pagar.
+- **Custo:** EBIT ÷ juros diz a folga em cada ano.
+
+Uma empresa pode passar num e falhar no outro. Com taxa variável, a cobertura piora sem nenhuma dívida nova. Vale a pena recalculá-la com mais 2 pontos de taxa.
+
+Não há limites universais. Os contratos de crédito fixam muitas vezes os seus, e quebrá-los pode obrigar a pagar tudo mais cedo.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Uma fotografia pode ser retocada">
+
+O balanço é de um só dia. Uma loja mede-se em 31 de dezembro, logo depois das vendas de Natal, com a conta cheia. Em outubro, a história era outra.
+
+Se pagar a fornecedores na véspera, o rácio também muda. Olha para vários períodos.
+
+<Pergunta id="3-09-c" />
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Achar que mais liquidez é sempre melhor.** Muito dinheiro parado também pode querer dizer que não se sabe o que fazer com ele.
+
+**Comparar setores diferentes.** Um supermercado e um estaleiro têm prazos que não se comparam.
+
+**Usar um valor de tabela como sentença.** 1,5 pode ser bom ou mau, conforme o que está dentro.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Calcula a liquidez geral">
+
+<Pergunta id="3-09-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Quem está mais frágil?">
+
+<Pergunta id="3-09-e" />
+
+</Cartao>

@@ -13,8 +13,37 @@
     { id: 1-12, titulo: Dívidas caras },
     { id: 1-13, titulo: Fundo de emergência },
     { id: 1-14, titulo: Onde guardar o que não podes perder } ] }
-- { id: '2', numero: 2, titulo: Economia, resumo: 'Preços, bancos centrais, ciclos e comércio', boss: Conselho do banco central, aulas: [] }
-- { id: '3', numero: 3, titulo: Contabilidade, resumo: 'Balanço, resultados, fluxos de caixa e rácios', boss: A empresa que dava lucro e faliu, aulas: [] }
+- { id: '2', numero: 2, titulo: Economia, resumo: 'Preços, bancos centrais, ciclos e comércio', boss: Conselho do banco central, aulas: [
+    { id: 2-01, titulo: Escassez e incentivos },
+    { id: 2-02, titulo: Procura e oferta },
+    { id: 2-03, titulo: Elasticidade },
+    { id: 2-04, titulo: Custos e produção },
+    { id: 2-05, titulo: Concorrência e monopólio },
+    { id: 2-06, titulo: Quando o mercado falha },
+    { id: 2-07, titulo: O PIB },
+    { id: 2-08, titulo: Desemprego },
+    { id: 2-09, titulo: Causas da inflação },
+    { id: 2-10, titulo: Como se cria dinheiro },
+    { id: 2-11, titulo: Bancos centrais },
+    { id: 2-12, titulo: Das taxas do BCE à tua vida },
+    { id: 2-13, titulo: Política orçamental },
+    { id: 2-14, titulo: Ciclos económicos },
+    { id: 2-15, titulo: Crescimento a longo prazo },
+    { id: 2-16, titulo: Comércio internacional },
+    { id: 2-17, titulo: Câmbios } ] }
+- { id: '3', numero: 3, titulo: Contabilidade, resumo: 'Balanço, resultados, fluxos de caixa e rácios', boss: A empresa que dava lucro e faliu, aulas: [
+    { id: 3-01, titulo: Para que serve a contabilidade },
+    { id: 3-02, titulo: O balanço },
+    { id: 3-03, titulo: Partidas dobradas },
+    { id: 3-04, titulo: A demonstração de resultados },
+    { id: 3-05, titulo: Lucro não é dinheiro },
+    { id: 3-06, titulo: Depreciação e inventários },
+    { id: 3-07, titulo: Fluxos de caixa },
+    { id: 3-08, titulo: Como as três contas encaixam },
+    { id: 3-09, titulo: Rácios de liquidez e dívida },
+    { id: 3-10, titulo: Rácios de rendibilidade },
+    { id: 3-11, titulo: Custos para decidir },
+    { id: 3-12, titulo: Sinais de alerta nas contas } ] }
 - { id: '4', numero: 4, titulo: Gestão, resumo: 'Estratégia, marketing, operações e pessoas', boss: Lançar um produto industrial, aulas: [] }
 - { id: '5', numero: 5, titulo: Finanças empresariais, resumo: 'VAL, TIR, custo de capital e avaliação', boss: Comprar ou não a fábrica, aulas: [] }
 - { id: '6', numero: 6, titulo: Investimentos, resumo: 'Ações, obrigações, ETFs, risco e carteiras', boss: Uma carteira para três vidas, aulas: [] }

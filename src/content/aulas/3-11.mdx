@@ -1,0 +1,140 @@
+---
+id: 3-11
+modulo: 3
+ordem: 11
+titulo: Custos para decidir
+minutos: 7
+objetivos:
+  - Calcular quantas unidades é preciso vender para não perder dinheiro
+  - Decidir uma encomenda especial com os custos certos
+  - Reconhecer custos que não contam para a decisão
+prerequisitos:
+  - 2-04
+  - 3-04
+valoresLegais: []
+fontes:
+  - titulo: "Principles of Accounting, Volume 2: Managerial Accounting (em inglês)"
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-managerial-accounting/pages/2-2-identify-and-apply-basic-cost-behavior-patterns
+    seccao: Secção 2.2, "Major Cost Behavior Patterns" e "Effects of Changes in Activity Level on Unit Costs and Total Costs"
+    consultadaEm: '2026-12-26'
+  - titulo: "Principles of Accounting, Volume 2: Managerial Accounting (em inglês)"
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-managerial-accounting/pages/3-1-explain-contribution-margin-and-calculate-contribution-margin-per-unit-contribution-margin-ratio-and-total-contribution-margin
+    seccao: Secção 3.1, "Unit Contribution Margin" e "Contribution Margin Ratio"
+    consultadaEm: '2026-12-26'
+  - titulo: "Principles of Accounting, Volume 2: Managerial Accounting (em inglês)"
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-managerial-accounting/pages/3-2-calculate-a-break-even-point-in-units-and-dollars
+    seccao: Secção 3.2, "Basics of the Break-Even Point" e "Examples of the Effects of Variable and Fixed Costs in Determining the Break-Even Point"
+    consultadaEm: '2026-12-26'
+  - titulo: "Principles of Accounting, Volume 2: Managerial Accounting (em inglês)"
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-managerial-accounting/pages/6-1-calculate-predetermined-overhead-and-total-cost-under-the-traditional-allocation-method
+    seccao: Secção 6.1, "Component Categories under Traditional Allocation" e "Estimated Total Manufacturing Overhead Costs"
+    consultadaEm: '2026-12-26'
+---
+
+<Cartao tipo="explicacao" titulo="Outra forma de olhar para os mesmos custos">
+
+As contas publicadas separam os gastos por tipo: pessoal, energia, rendas. Para decidir, ajuda mais separá-los pelo comportamento:
+
+- **Variáveis:** crescem com cada unidade.
+- **Fixos:** existem mesmo sem vendas.
+
+A pergunta deixa de ser quanto gastámos e passa a ser o que muda se fizermos isto.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="A margem de contribuição">
+
+Cada unidade vendida deixa o preço menos o custo variável. É a <Termo id="margem-contribuicao">margem de contribuição</Termo>. Primeiro paga os custos fixos. Depois de os pagar, é lucro.
+
+<Formula bloco tex="\text{margem de contribuição} = \text{preço} - \text{custo variável}" />
+
+<Formula bloco tex="\text{ponto crítico} = \frac{\text{custos fixos}}{\text{margem de contribuição}}" />
+
+O <Termo id="ponto-critico">ponto crítico</Termo> é a quantidade em que não há lucro nem prejuízo.
+
+<Pergunta id="3-11-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Aulas de cerâmica">
+
+Cada aula custa 25 € ao aluno. O barro e o forno são 10 € por aluno. A sala e a professora custam 6 000 € por mês.
+
+**1. Margem de contribuição:** 25 − 10 = 15 €.
+
+**2. Ponto crítico:** 6 000 ÷ 15 = **400 alunos** por mês.
+
+**3. Com 500 alunos:** 100 acima do ponto crítico × 15 € = **1 500 €** de lucro.
+
+**4. Folga:** pode perder 100 dos 500 alunos, ou 20%, antes de ter prejuízo. É a **margem de segurança**.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta com os teus números">
+
+<Interacao nome="ponto-critico" />
+
+Repara no efeito de um desconto pequeno. O preço desce pouco, mas a margem desce muito.
+
+<Pergunta id="3-11-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Só conta o que muda">
+
+Uma empresa pede 50 lugares a 15 €, num dia com a sala vazia. O custo por aluno, com tudo incluído, é 22 €. Aceitas?
+
+Cada aluno custa mais 10 €. A sala e a professora estão pagas. Ganhas 5 € por aluno, ou 250 € no total.
+
+Antes de aceitar, pensa no resto: ocupa lugares de quem pagaria 25 €? Os outros clientes vão pedir o mesmo preço?
+
+<Pergunta id="3-11-c" />
+
+<Aprofundar titulo="Imputação de custos indiretos">
+
+Para saber quanto custa um produto, é preciso repartir custos comuns, como a renda e a direção. Escolhe-se uma **base**, por exemplo as horas de máquina:
+
+<Formula bloco tex="\text{taxa} = \frac{\text{custos indiretos}}{\text{total de horas}} = \frac{12\,000}{1\,000} = 12\ \text{euros por hora}" />
+
+Um produto que usa 2 horas leva 24 € de custos indiretos.
+
+O resultado depende da base. Imagina dois produtos com as mesmas horas de máquina, em que um exige dez vezes mais preparações de máquina. Repartir por horas esconde essa diferença, e o simples paga pelo complicado. O **custeio baseado em atividades** usa várias bases, uma por tipo de trabalho. É mais exato e dá mais trabalho a manter.
+
+Há um erro clássico, a **espiral da morte**:
+
+- Um produto parece dar prejuízo, porque leva muitos custos fixos.
+- A empresa acaba com ele.
+- Os custos fixos continuam e repartem-se pelos outros.
+- Outro produto passa a parecer mau.
+
+Antes de fechar um produto, pergunta que custos desaparecem mesmo.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Usar o custo total por unidade para uma decisão pequena.** Inclui custos que não mudam.
+
+**Aplicar o raciocínio da encomenda especial a todas as vendas.** Se todas pagarem só o custo variável, ninguém paga a renda.
+
+**Achar que os custos fixos são fixos para sempre.** Com 2 000 alunos, precisas de outra sala.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="O teu ponto crítico">
+
+<Pergunta id="3-11-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="O efeito de um desconto">
+
+<Pergunta id="3-11-e" />
+
+</Cartao>

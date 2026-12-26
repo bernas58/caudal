@@ -1,0 +1,101 @@
+perguntas:
+  - id: 2-08-a
+    aula: 2-08
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: A Rita acabou o curso e está a descansar. Começa a procurar trabalho daqui a dois meses. Hoje, como conta?
+    opcoes:
+      - texto: Como desempregada
+        certa: false
+        porque: Falta procurar ativamente. Só passa a contar quando o fizer.
+      - texto: Como inativa
+        certa: true
+        porque: Não trabalha nem procura, por isso está fora da população ativa.
+      - texto: Como empregada, porque tem um curso
+        certa: false
+        porque: O curso não é um trabalho.
+  - id: 2-08-b
+    aula: 2-08
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: A taxa de desemprego desceu de 8% para 7%. O que é preciso saber antes de festejar?
+    opcoes:
+      - texto: Se os preços subiram
+        certa: false
+        porque: É útil, mas não te diz porque desceu a taxa.
+      - texto: Se o emprego subiu ou se as pessoas deixaram de procurar
+        certa: true
+        porque: As duas coisas baixam a taxa. Só a primeira é uma boa notícia.
+      - texto: Nada, porque descer é sempre bom
+        certa: false
+        porque: Desce também quando as pessoas desistem.
+  - id: 2-08-c
+    aula: 2-08
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Numa recessão, os restaurantes despedem porque há menos clientes. Que tipo de desemprego é?
+    opcoes:
+      - texto: Friccional
+        certa: false
+        porque: Isso seria a passagem normal entre empregos. Aqui há falta de procura.
+      - texto: Estrutural
+        certa: false
+        porque: As competências continuam a servir. O que falta são clientes.
+      - texto: Cíclico
+        certa: true
+        porque: Vem de uma queda da procura na economia. Tende a descer com a recuperação.
+  - id: 2-08-d
+    aula: 2-08
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Há 4 700 mil pessoas empregadas e 300 mil desempregadas. Qual é a taxa de desemprego, em percentagem?
+    resposta: 6
+    tolerancia: 0.01
+    unidade: "%"
+    resolucao: 300 ÷ (4 700 + 300) = 300 ÷ 5 000 = 6%.
+  - id: 2-08-e
+    aula: 2-08
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma fábrica automatiza-se, e quem lá trabalhava não tem as competências pedidas nas vagas da zona. O que responde melhor a este problema?
+    opcoes:
+      - texto: Esperar pela próxima expansão
+        certa: false
+        porque: A procura maior ajuda pouco se as vagas pedirem outras competências.
+      - texto: Formação ou apoio para mudar de zona
+        certa: true
+        porque: "É desemprego estrutural: o problema é o desencontro entre pessoas e vagas."
+      - texto: Nada, porque é a passagem normal entre empregos
+        certa: false
+        porque: Isso é o friccional, que costuma ser curto. Este pode durar anos.
+  - id: 2-08-x
+    aula: 2-08
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Numa vila, 180 pessoas trabalham, 20 procuram trabalho e 100 não trabalham nem procuram. Qual é a taxa de desemprego?
+    resposta: 10
+    tolerancia: 0.01
+    unidade: "%"
+    resolucao: 20 ÷ (180 + 20) = 10%. As 100 pessoas inativas não entram.
+  - id: 2-08-y
+    aula: 2-08
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Quem está na população ativa?
+    opcoes:
+      - texto: Toda a gente com mais de 16 anos
+        certa: false
+        porque: Faltam as condições. Quem não trabalha nem procura é inativo.
+      - texto: Só quem tem trabalho
+        certa: false
+        porque: Os desempregados também fazem parte.
+      - texto: Quem trabalha e quem procura trabalho
+        certa: true
+        porque: É a soma dos empregados com os desempregados.

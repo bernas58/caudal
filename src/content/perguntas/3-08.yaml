@@ -1,0 +1,101 @@
+perguntas:
+  - id: 3-08-a
+    aula: 3-08
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: A empresa regista a depreciação de uma máquina. Que mapas mudam, de forma direta, sem impostos?
+    opcoes:
+      - texto: Os três
+        certa: false
+        porque: Não há movimento de dinheiro. O total dos fluxos de caixa não muda.
+      - texto: Os resultados e o balanço
+        certa: true
+        porque: Há um gasto, e a máquina e o capital próprio descem no balanço.
+      - texto: Só o balanço
+        certa: false
+        porque: O gasto também aparece nos resultados.
+  - id: 3-08-b
+    aula: 3-08
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma empresa teve 50 000 € de lucro, e o dinheiro não mudou. Isto é possível?
+    opcoes:
+      - texto: Não, porque o lucro é dinheiro
+        certa: false
+        porque: O lucro conta vendas por receber e gastos por pagar.
+      - texto: Sim, se tiver, por exemplo, comprado uma máquina ou se os clientes ainda deverem
+        certa: true
+        porque: O lucro pode estar em máquinas, mercadoria ou dívidas de clientes.
+      - texto: Só se houver fraude
+        certa: false
+        porque: É muito comum em empresas honestas a crescer.
+  - id: 3-08-c
+    aula: 3-08
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O balanço diz que o dinheiro subiu 3 000 €, e os fluxos de caixa somam 5 000 €. O que concluis?
+    opcoes:
+      - texto: Que a empresa teve 2 000 € de prejuízo
+        certa: false
+        porque: O resultado não explica uma diferença entre estes dois mapas.
+      - texto: Que há um erro ou algo por explicar
+        certa: true
+        porque: A variação tem de ser a mesma. Falta um movimento, ou há um valor errado.
+      - texto: Que é normal, porque são mapas diferentes
+        certa: false
+        porque: São vistas diferentes do mesmo dinheiro. O total tem de coincidir.
+  - id: 3-08-d
+    aula: 3-08
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: O capital próprio era 50 000 €. O resultado do ano foi 10 000 € e pagaram-se 3 000 € de dividendos. Qual é o capital próprio no fim?
+    resposta: 57000
+    tolerancia: 0.5
+    unidade: €
+    resolucao: 50 000 + 10 000 − 3 000 = 57 000 €.
+  - id: 3-08-e
+    aula: 3-08
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: A empresa compra uma máquina de 5 000 € com um empréstimo do mesmo valor. O que acontece nesse dia?
+    opcoes:
+      - texto: O resultado desce 5 000 €
+        certa: false
+        porque: A máquina é um ativo. Só vira gasto aos poucos.
+      - texto: O capital próprio desce 5 000 €
+        certa: false
+        porque: Ganhou um ativo e uma dívida do mesmo valor. A parte dos sócios não muda.
+      - texto: O ativo e o passivo sobem 5 000 €
+        certa: true
+        porque: Os juros e as depreciações vêm depois, ao longo do tempo.
+  - id: 3-08-x
+    aula: 3-08
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: O capital próprio passou de 80 000 € para 94 000 €. Pagaram-se 10 000 € de dividendos, e os sócios não puseram dinheiro. Qual foi o resultado do ano?
+    resposta: 24000
+    tolerancia: 0.5
+    unidade: €
+    resolucao: 94 000 = 80 000 + resultado − 10 000, logo o resultado foi 24 000 €.
+  - id: 3-08-y
+    aula: 3-08
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que liga a demonstração dos resultados ao balanço?
+    opcoes:
+      - texto: As vendas, que entram no passivo
+        certa: false
+        porque: As vendas não são uma dívida.
+      - texto: O resultado líquido, que entra no capital próprio
+        certa: true
+        porque: O que se ganha pertence aos sócios, até ser distribuído.
+      - texto: O número de trabalhadores
+        certa: false
+        porque: Não é um valor dos mapas.

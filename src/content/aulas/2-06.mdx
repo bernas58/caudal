@@ -1,0 +1,145 @@
+---
+id: 2-06
+modulo: 2
+ordem: 6
+titulo: Quando o mercado falha
+minutos: 7
+objetivos:
+  - Reconhecer uma externalidade, um bem público e um problema de informação
+  - Calcular o custo social de uma produção
+  - Explicar o que um imposto ou uma regra tentam corrigir
+prerequisitos:
+  - 2-02
+valoresLegais: []
+fontes:
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/12-1-the-economics-of-pollution
+    seccao: Secção 12.1, "Externalities" e "Pollution as a Negative Externality"
+    consultadaEm: '2026-12-26'
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/12-3-market-oriented-environmental-tools
+    seccao: Secção 12.3, "Pollution Charges" e "Marketable Permits"
+    consultadaEm: '2026-12-26'
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/13-3-public-goods
+    seccao: Secção 13.3, "The Definition of a Public Good" e "The Role of Government in Paying for Public Goods"
+    consultadaEm: '2026-12-26'
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/16-1-the-problem-of-imperfect-information-and-asymmetric-information
+    seccao: Secção 16.1, "“Lemons” and Other Examples of Imperfect Information" e "How Imperfect Information Can Affect Equilibrium Price and Quantity"
+    consultadaEm: '2026-12-26'
+---
+
+<Cartao tipo="explicacao" titulo="Quando o preço não conta tudo">
+
+Um mercado funciona bem quando quem decide paga todos os custos e recebe todos os ganhos. Às vezes isso não acontece, e o resultado é mau para o conjunto. Chama-se <Termo id="falha-de-mercado">falha de mercado</Termo>.
+
+Além do poder de monopólio, há três casos importantes:
+
+- Os efeitos sobre quem não participou na troca.
+- Os bens que ninguém quer pagar, mas todos usam.
+- A informação que só um dos lados tem.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Efeitos sobre terceiros">
+
+Uma fábrica suja o rio. Quem pesca a jusante paga uma conta que não é sua. É uma <Termo id="externalidade">externalidade</Termo> negativa.
+
+<Formula bloco tex="\text{custo social} = \text{custo privado} + \text{dano a terceiros}" />
+
+Como a fábrica não sente o dano, produz de mais.
+
+Também há externalidades positivas. Quem se vacina protege os outros. Como não recebe por isso, há menos vacinação do que seria melhor para todos.
+
+<Pergunta id="2-06-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Pôr o dano no preço">
+
+Cada saco de tinta custa 10 € a produzir e causa 3 € de dano no rio. A procura é <Formula tex="Q = 100 - 5P" />.
+
+**1. Sem regra.** O preço fica nos 10 €. Vendem-se 50 sacos, com 150 € de dano.
+
+**2. Imposto de 3 € por saco.** O preço sobe para 13 €. Vendem-se 35 sacos, e o dano desce para 105 €.
+
+**3. O que se ganhou.** Os 15 sacos que desapareceram valiam menos para quem os comprava do que os 13 € que custavam a todos.
+
+O dano não chegou a zero. Os sacos que restam valem mais do que tudo o que custam.
+
+<Aprofundar titulo="Imposto de Pigou e mercado de licenças">
+
+A quantidade eficiente verifica benefício marginal igual a custo marginal **social**. Um imposto <Formula tex="t" /> igual ao dano marginal leva lá:
+
+<Formula bloco tex="P(Q^*) = CMg(Q^*) + D'(Q^*), \qquad t = D'(Q^*)" />
+
+No exemplo, a perda evitada é o triângulo <Formula tex="\tfrac{3 \times 15}{2} = 22{,}5" /> €.
+
+Em alternativa, o Estado fixa a quantidade total de poluição e distribui **licenças** que se podem vender. Imagina que é preciso cortar 10 toneladas:
+
+- A empresa A corta por 10 € a tonelada.
+- A empresa B corta por 30 € a tonelada.
+
+Com 5 toneladas para cada uma, o custo é <Formula tex="50 + 150 = 200" /> €. Com licenças, a B paga à A para cortar por ela. O corte é o mesmo e o custo desce para 100 €.
+
+O imposto fixa o preço e deixa incerta a quantidade. As licenças fixam a quantidade e deixam incerto o preço. O difícil, nos dois casos, é medir o dano.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Bens públicos">
+
+Um <Termo id="bem-publico">bem público</Termo> tem duas características:
+
+- Não se consegue excluir quem não paga.
+- O uso de um não tira nada aos outros.
+
+A defesa contra cheias é um exemplo. Cada pessoa tem vontade de esperar que os outros paguem. Se todos esperarem, não se faz. É uma das razões para haver bens pagos com impostos.
+
+Nem tudo o que o Estado fornece é um bem público neste sentido. Uma consulta médica ocupa o médico e podia ser cobrada. As razões para a oferecer são outras, como a igualdade.
+
+<Pergunta id="2-06-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Um dos lados sabe mais">
+
+Quem vende um carro usado conhece os defeitos. Quem compra não.
+
+Se metade dos carros valer 6 000 € e a outra metade 2 000 €, um comprador que não os distingue oferece cerca de 4 000 €. Quem tem um carro bom não aceita e desiste. Ficam os maus.
+
+É a <Termo id="informacao-assimetrica">informação assimétrica</Termo>. Garantias, inspeções, marcas e regras de transparência existem para a reduzir.
+
+<Interacao nome="falhas" />
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Achar que qualquer resultado de que não gostas é uma falha de mercado.** Um preço alto pode refletir só escassez.
+
+**Assumir que a intervenção corrige sempre.** O Estado também erra, tem pouca informação e pode ser pressionado.
+
+**Querer zero poluição a qualquer custo.** A pergunta é até onde o corte vale mais do que custa.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="O custo social">
+
+<Pergunta id="2-06-c" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Que falha é esta?">
+
+<Pergunta id="2-06-d" />
+
+<Pergunta id="2-06-e" />
+
+</Cartao>

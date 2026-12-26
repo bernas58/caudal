@@ -1,0 +1,128 @@
+---
+id: 2-03
+modulo: 2
+ordem: 3
+titulo: Elasticidade
+minutos: 6
+objetivos:
+  - Medir quanto muda a quantidade quando o preço muda
+  - Dizer se subir o preço aumenta ou diminui a receita
+  - Reconhecer o que torna uma procura mais sensível
+prerequisitos:
+  - 2-02
+valoresLegais: []
+fontes:
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/5-1-price-elasticity-of-demand-and-price-elasticity-of-supply
+    seccao: Secção 5.1, "Calculating Price Elasticity of Demand" e "Calculating the Price Elasticity of Supply"
+    consultadaEm: '2026-12-26'
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing
+    seccao: Secção 5.3, "Does Raising Price Bring in More Revenue?" e "Can Businesses Pass Costs on to Consumers?"
+    consultadaEm: '2026-12-26'
+---
+
+<Cartao tipo="explicacao" titulo="Subir o preço: ganhar ou perder?">
+
+Sabes que, com um preço maior, se vende menos. Falta saber **quanto** menos.
+
+Se o passe subir, quase toda a gente continua a comprá-lo. Se uma marca de café subir, muitos trocam de marca.
+
+A <Termo id="elasticidade">elasticidade</Termo> mede essa sensibilidade.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Uma divisão de percentagens">
+
+<Formula bloco tex="\text{elasticidade} = \frac{\text{variação da quantidade em \%}}{\text{variação do preço em \%}}" />
+
+Como quantidade e preço andam em sentidos contrários, o resultado é negativo. Olha para o tamanho:
+
+- Maior do que 1: procura **elástica**. A quantidade reage mais do que o preço.
+- Menor do que 1: procura **inelástica**. A quantidade reage menos.
+
+<Pergunta id="2-03-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="O mesmo aumento, dois resultados">
+
+Dois preços sobem 10%.
+
+| | Passe | Marca de café |
+|---|---|---|
+| Preço | 30 € para 33 € | 10 € para 11 € |
+| Quantidade | 2 000 para 1 920 | 1 000 para 850 |
+| Variação da quantidade | −4% | −15% |
+| **Elasticidade** | **−0,4** | **−1,5** |
+| Receita antes | 60 000 € | 10 000 € |
+| Receita depois | 63 360 € | 9 350 € |
+
+O passe é inelástico, e a receita sobe. O café é elástico, e a receita desce.
+
+<Aprofundar titulo="A elasticidade como derivada logarítmica">
+
+Para variações pequenas:
+
+<Formula bloco tex="\varepsilon = \frac{dQ}{dP}\,\frac{P}{Q} = \frac{d\ln Q}{d\ln P}" />
+
+A receita é <Formula tex="R = PQ" />. Ao derivar:
+
+<Formula bloco tex="\frac{dR}{dP} = Q + P\,\frac{dQ}{dP} = Q\,(1 + \varepsilon)" />
+
+O sinal muda exatamente em <Formula tex="\varepsilon = -1" />, e é aí que a receita é máxima.
+
+Numa procura em linha reta, <Formula tex="Q = a - bP" />, a elasticidade não é constante: <Formula tex="\varepsilon = -bP/(a - bP)" />. É pequena quando o preço é baixo e enorme perto do preço a que ninguém compra.
+
+Uma procura <Formula tex="Q = kP^{\varepsilon}" /> tem elasticidade constante e é uma reta em escala logarítmica. Por isso, os economistas costumam estimá-la com uma regressão em logaritmos.
+
+Com variações grandes, a percentagem depende do ponto de partida. A **fórmula do ponto médio** divide pela média dos dois valores e dá o mesmo resultado nos dois sentidos.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta com a receita">
+
+Uma loja vende 1 000 unidades a 10 €. Muda a elasticidade e o preço.
+
+<Interacao nome="elasticidade" />
+
+<Pergunta id="2-03-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="O que torna uma procura mais sensível">
+
+- **Haver substitutos.** É fácil trocar de marca de café, e difícil trocar de água.
+- **Pesar muito no orçamento.** Notas mais um aumento de 10% num carro do que no sal.
+- **Ter tempo.** Se a gasolina subir, esta semana conduzes na mesma. Em cinco anos, podes mudar de carro ou de casa.
+- **Não ser essencial.** Corta-se primeiro no que se pode dispensar.
+
+<Pergunta id="2-03-c" />
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Confundir pontos com percentagens.** Passar de 2 € para 3 € é uma subida de 50%, e não de 1%.
+
+**Achar que subir o preço dá sempre mais dinheiro.** Só dá mais receita se a procura for inelástica.
+
+**Confundir receita com lucro.** Vender menos unidades também custa menos. O lucro pode subir mesmo que a receita desça.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Prevê a quantidade">
+
+<Pergunta id="2-03-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Quem paga um imposto">
+
+<Pergunta id="2-03-e" />
+
+</Cartao>

@@ -1,0 +1,89 @@
+perguntas:
+  - id: 3-06-a
+    aula: 3-06
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: A máquina deprecia 2 000 € este ano. Quanto dinheiro sai da conta por causa dessa depreciação?
+    opcoes:
+      - texto: 2 000 €
+        certa: false
+        porque: A depreciação é um gasto nas contas. O dinheiro saiu quando a máquina foi paga.
+      - texto: Nada
+        certa: true
+        porque: Reparte-se um custo já pago. Baixa o lucro e o valor da máquina, e não a caixa.
+      - texto: 12 000 €
+        certa: false
+        porque: Esse foi o preço, pago na compra.
+  - id: 3-06-b
+    aula: 3-06
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Uma loja começa o ano com 6 000 € em mercadoria, compra 30 000 € e acaba com 5 000 €. Qual foi o custo do que vendeu?
+    resposta: 31000
+    tolerancia: 0.5
+    unidade: €
+    resolucao: 6 000 + 30 000 − 5 000 = 31 000 €.
+  - id: 3-06-c
+    aula: 3-06
+    uso: aula
+    tipo: numero
+    dificuldade: 1
+    enunciado: Uma carrinha custa 9 000 €, dura 4 anos e no fim deve valer 1 000 €. Qual é a depreciação por ano, em linha reta?
+    resposta: 2000
+    tolerancia: 0.01
+    unidade: €
+    resolucao: (9 000 − 1 000) ÷ 4 = 2 000 € por ano.
+  - id: 3-06-d
+    aula: 3-06
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Compras 10 unidades a 5 € e depois 10 a 7 €. Vendes 12. Com o método FIFO, qual é o custo das que vendeste?
+    resposta: 64
+    tolerancia: 0.01
+    unidade: €
+    resolucao: "Saem primeiro as 10 de 5 €, que são 50 €, e depois 2 de 7 €, que são 14 €. Total: 64 €."
+  - id: 3-06-e
+    aula: 3-06
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Uma empresa passa a dizer que as máquinas duram 10 anos em vez de 5. O que muda este ano?
+    opcoes:
+      - texto: Entra mais dinheiro
+        certa: false
+        porque: Nenhum cliente pagou mais por causa disso.
+      - texto: O lucro sobe, sem mudar nada no negócio
+        certa: true
+        porque: A depreciação anual desce. Pode ser justificado, mas é preciso ler o anexo para saber porquê.
+      - texto: O lucro desce
+        certa: false
+        porque: Repartir por mais anos baixa o gasto de cada ano, e o lucro sobe.
+  - id: 3-06-x
+    aula: 3-06
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Uma máquina custou 10 000 €, dura 5 anos e não tem valor residual. Quanto vale nas contas ao fim de 2 anos, em linha reta?
+    resposta: 6000
+    tolerancia: 0.5
+    unidade: €
+    resolucao: 10 000 ÷ 5 = 2 000 € por ano. 10 000 − 4 000 = 6 000 €.
+  - id: 3-06-y
+    aula: 3-06
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Com preços de compra a subir, que método mostra um lucro maior este ano?
+    opcoes:
+      - texto: FIFO
+        certa: true
+        porque: Dá como vendidas as unidades mais antigas, que custaram menos.
+      - texto: Custo médio
+        certa: false
+        porque: A média já inclui as compras mais caras, e o custo sai maior do que no FIFO.
+      - texto: São iguais
+        certa: false
+        porque: Só seriam iguais se os preços de compra não mudassem.

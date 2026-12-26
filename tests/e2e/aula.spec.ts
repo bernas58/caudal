@@ -71,6 +71,7 @@ test('as setas dentro do gráfico mexem nos anos e não mudam de cartão', async
   await page.goto(AULA);
   await irPara(page, 'Mexe no tempo e na taxa');
   const anos = ativo(page).getByRole('slider', { name: 'Anos' });
+  await expect(ativo(page).locator('astro-island[ssr]')).toHaveCount(0); // o cartão já responde
   await anos.focus();
   const antes = await anos.inputValue();
   await page.keyboard.press('ArrowRight');
