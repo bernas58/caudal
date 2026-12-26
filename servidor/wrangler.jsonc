@@ -9,6 +9,6 @@
   "observability": { "enabled": false },
   // Sites que podem usar o servidor e número máximo de cópias guardadas.
   "vars": { "ORIGENS": "https://bernas58.github.io", "MAX_COPIAS": "50" },
-  // O database_id aparece ao criar a base de dados. Vê o README.
-  "d1_databases": [{ "binding": "BD", "database_name": "caudal", "database_id": "POR_PREENCHER" }]
+  // O database_id não é segredo: só serve a quem tiver acesso à conta.
+  "d1_databases": [{ "binding": "BD", "database_name": "caudal", "database_id": "1e08c1a5-0c43-41a2-a928-cbc2d5a634e8" }]
 }

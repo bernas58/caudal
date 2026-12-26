@@ -1,6 +1,6 @@
 # Sincronizar entre dispositivos: proposta
 
-Estado: aprovado em 2026-12-26. A etapa 1 está construída e testada, mas o servidor ainda não está no ar. A etapa 2 não começou.
+Estado: aprovado em 2026-12-26. A etapa 1 está construída e testada, e o servidor está no ar desde o mesmo dia. A etapa 2 não começou.
 
 ## Porquê
 

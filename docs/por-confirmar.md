@@ -63,7 +63,6 @@ O site do Fundo de Garantia de Depósitos recusou a leitura automática. O limit
 
 | Assunto | Situação |
 |---|---|
-| Cartão no registo do Cloudflare | A documentação lida não diz se o plano gratuito pede cartão. |
 | Contas paradas | Não encontrei uma regra sobre contas gratuitas sem uso. |
-| Servidor publicado | Experimentado neste computador, no motor do Cloudflare. Ainda não na internet. |
+| Servidor publicado | No ar desde 2026-12-26, com a base de dados limitada à União Europeia. |
 | iPhone e Android | Testado no Edge, com o tamanho de ecrã de um telemóvel. Não em aparelhos reais. |
