@@ -1,0 +1,149 @@
+---
+id: 4-13
+modulo: 4
+ordem: 13
+titulo: Gerir projetos
+minutos: 7
+objetivos:
+  - Dividir um projeto em tarefas com ordem
+  - Encontrar o caminho crítico
+  - Ler o avanço sem te deixares enganar pelo gasto
+prerequisitos:
+  - 4-08
+valoresLegais: []
+fontes:
+  - titulo: Introduction to Business (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/introduction-business/pages/10-5-production-and-operations-control
+    seccao: 'Secção 10.5, "Routing: Where to Next?" e "Scheduling: When Do We Do It?"'
+    consultadaEm: '2026-12-30'
+  - titulo: NASA EVM Tutorial (em inglês)
+    entidade: NASA
+    url: https://www.nasa.gov/ocfo/ppc-corner/evm/tutorial/
+    seccao: '"Baseline Plan" e "Schedule Variance"'
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Management (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-management/pages/2-4-barriers-to-effective-decision-making
+    seccao: Secção 2.4, "Bounded Rationality" e "Escalation of Commitment"
+    consultadaEm: '2026-12-30'
+---
+
+<Cartao tipo="explicacao" titulo="Uma vez, com princípio e fim">
+
+Um projeto faz-se uma vez: abrir uma loja, mudar de sistema. Tem três limites ligados entre si: **âmbito** (o que se entrega), **prazo** e **custo**.
+
+Se um aperta, outro tem de ceder. "Mais funções, na mesma data, com o mesmo dinheiro" costuma pagar-se em qualidade.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Do objetivo às tarefas">
+
+1. Escreve o que tem de estar pronto no fim.
+2. Divide em tarefas com um responsável e uma duração.
+3. Diz quais dependem de quais.
+
+A terceira parte decide a data. Pintar só começa depois de o estuque secar, mesmo com dez pintores.
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Abrir uma loja">
+
+| Tarefa | Dias | Depois de |
+|---|---|---|
+| A. Obras | 10 | — |
+| B. Encomendar móveis | 14 | — |
+| C. Pintar | 4 | A |
+| D. Montar | 3 | B e C |
+
+**1.** Obras e pintura: 10 + 4 = 14 dias.
+
+**2.** Móveis: 14 dias também.
+
+**3.** A montagem começa no dia 14 e acaba no 17.
+
+**4.** Se os móveis se atrasarem 2 dias, a loja abre 2 dias depois. Se as obras se atrasarem 2 dias, também. Aqui, os dois caminhos são críticos.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="O caminho crítico">
+
+O <Termo id="caminho-critico">caminho crítico</Termo> é a sequência mais longa de tarefas dependentes. Um atraso numa delas atrasa tudo.
+
+As outras têm **folga**: podem escorregar um pouco. É por isso que vale a pena saber quais são.
+
+<Interacao nome="caminho-critico" />
+
+<Pergunta id="4-13-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Planear com otimismo">
+
+As pessoas tendem a achar que desta vez corre bem. Um remédio simples é olhar para fora: quanto demoraram os projetos parecidos?
+
+Guarda uma reserva à vista, para o projeto todo, em vez de esconder dias em cada tarefa. E trata cedo do que é mais incerto.
+
+<Pergunta id="4-13-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Gastar não é avançar">
+
+Gastaste metade do orçamento. O projeto vai a meio? Só se metade do trabalho estiver feito.
+
+Desconfia do "está 90% pronto", que se pode manter durante semanas. Conta tarefas acabadas e verificadas.
+
+<Pergunta id="4-13-c" />
+
+<Aprofundar titulo="Valor ganho">
+
+O método do valor ganho compara três números, todos em euros, numa data:
+
+- **Valor planeado (VP):** o custo previsto do trabalho que devia estar feito.
+- **Valor ganho (VG):** o custo previsto do trabalho que está mesmo feito.
+- **Custo real (CR):** o que se gastou.
+
+Os índices são:
+
+<Formula bloco tex="IDC = \frac{VG}{CR} \qquad IDP = \frac{VG}{VP}" />
+
+Um projeto de 100 000 € devia ir a 50%. Fez 40% e gastou 50 000 €. Então <Formula tex="VP = 50\,000" />, <Formula tex="VG = 40\,000" />, <Formula tex="CR = 50\,000" />.
+
+<Formula tex="IDC = 0{,}8" />: cada euro gasto produziu 80 cêntimos de trabalho. <Formula tex="IDP = 0{,}8" />: está atrasado.
+
+Quem só comparasse o gasto com o plano (50 000 € contra 50 000 €) diria que estava tudo bem.
+
+Se a eficiência se mantiver, o custo final estimado é
+
+<Formula tex="\frac{100\,000}{0{,}8} = 125\,000" />
+
+O <Formula tex="IDP" /> tem um defeito conhecido: no fim do projeto, o trabalho está todo feito, e ele volta a 1 mesmo que se tenha acabado tarde. Para o prazo, o caminho crítico diz mais.
+
+E tudo depende de medir bem o que está feito. Contar 0% até acabar e 100% depois é grosseiro, mas difícil de falsear.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Apressar uma tarefa com folga.** Gasta-se dinheiro e a data final não muda.
+
+**Juntar pessoas a um projeto atrasado, sem mais.** Quem já lá está tem de parar para as ensinar.
+
+**Continuar porque já se gastou muito.** O que foi gasto não volta. Conta o que falta gastar e o que ainda se ganha.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="A data de entrega">
+
+<Pergunta id="4-13-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Onde pôr o dinheiro">
+
+<Pergunta id="4-13-e" />
+
+</Cartao>

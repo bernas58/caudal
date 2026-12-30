@@ -1,0 +1,101 @@
+perguntas:
+  - id: 5-08-a
+    aula: 5-08
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma empresa tem um empréstimo antigo a 2%. Hoje, o banco pedir-lhe-ia 6%. Que taxa usa para avaliar um projeto novo?
+    opcoes:
+      - texto: 2%, porque é o que paga
+        certa: false
+        porque: O contrato antigo não financia o projeto novo nas mesmas condições.
+      - texto: 6%, antes de imposto
+        certa: true
+        porque: É o custo atual de pedir dinheiro.
+      - texto: 4%, a média
+        certa: false
+        porque: A média mistura uma decisão passada com a de agora.
+  - id: 5-08-b
+    aula: 5-08
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma empresa muda de pouca para muita dívida, com o mesmo negócio. O que acontece ao retorno que os sócios exigem?
+    opcoes:
+      - texto: Desce, porque a dívida é mais barata
+        certa: false
+        porque: A dívida é mais barata por receber primeiro. Isso deixa mais risco aos sócios.
+      - texto: Fica igual, porque o negócio é o mesmo
+        certa: false
+        porque: O negócio é o mesmo, mas a parte deles oscila mais.
+      - texto: Sobe, porque a parte deles fica mais arriscada
+        certa: true
+        porque: Os juros pagam-se sempre. O que sobra varia mais.
+  - id: 5-08-c
+    aula: 5-08
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Porque é que os sócios costumam exigir mais do que os bancos?
+    opcoes:
+      - texto: Porque são mais gananciosos
+        certa: false
+        porque: Não é uma questão de feitio.
+      - texto: Porque são os últimos a receber
+        certa: true
+        porque: Ficam com o que sobra, e pode não sobrar nada.
+      - texto: Porque o seu dinheiro paga mais impostos
+        certa: false
+        porque: Pode acontecer, mas a razão principal é o risco.
+  - id: 5-08-d
+    aula: 5-08
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Uma empresa financia-se a 7%, e a taxa de imposto é 20%. Qual é o custo da dívida depois de imposto?
+    resposta: 5.6
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: 7 × (1 − 0,20) = 5,6%.
+  - id: 5-08-e
+    aula: 5-08
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma empresa teve lucro de 20 000 €. Os sócios puseram 500 000 €, e podiam ganhar 7% com o mesmo risco noutro lado. Criou valor para eles?
+    opcoes:
+      - texto: Sim, teve lucro
+        certa: false
+        porque: Falta comparar com o que podiam ter ganho.
+      - texto: "Não: precisavam de 35 000 € para ficar iguais"
+        certa: true
+        porque: 500 000 × 7%. O lucro foi de 4%.
+      - texto: Não se sabe, porque falta o preço das ações
+        certa: false
+        porque: Com os dados dados, já se vê que rendeu menos do que a alternativa.
+  - id: 5-08-x
+    aula: 5-08
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O capital dos sócios tem custo?
+    opcoes:
+      - texto: Não, porque não se pagam juros
+        certa: false
+        porque: Não haver juros não quer dizer que seja grátis.
+      - texto: "Sim: o que podiam ganhar noutro investimento parecido"
+        certa: true
+        porque: É um custo de oportunidade.
+      - texto: Só se a empresa pagar dividendos
+        certa: false
+        porque: O custo existe com ou sem dividendos.
+  - id: 5-08-y
+    aula: 5-08
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Uma ação custa 50 €. O próximo dividendo é 3 € e espera-se que cresça 3% por ano. Qual é o custo do capital próprio por este método?
+    resposta: 9
+    tolerancia: 0.01
+    unidade: "%"
+    resolucao: 3 ÷ 50 + 3% = 6% + 3% = 9%.

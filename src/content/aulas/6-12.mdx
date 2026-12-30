@@ -1,0 +1,137 @@
+---
+id: 6-12
+modulo: 6
+ordem: 12
+titulo: Gestão ativa e passiva
+minutos: 7
+objetivos:
+  - Explicar o argumento aritmético a favor dos custos baixos
+  - Separar sorte de talento
+  - Saber o que quer dizer um mercado eficiente
+prerequisitos:
+  - 6-11
+valoresLegais: []
+fontes:
+  - titulo: The Arithmetic of Active Management (em inglês)
+    entidade: William F. Sharpe, Stanford University
+    url: https://web.stanford.edu/~wfsharpe/art/active/active.htm
+    seccao: Artigo inteiro
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/11-5-efficient-markets
+    seccao: Secção 11.5, "Learning Outcomes" e "Efficient Markets"
+    consultadaEm: '2026-12-30'
+  - titulo: Prémio de Ciências Económicas de 2013, comunicado (em inglês)
+    entidade: The Nobel Prize
+    url: https://www.nobelprize.org/prizes/economic-sciences/2013/press-release/
+    seccao: Contributos de Fama, Hansen e Shiller
+    consultadaEm: '2026-12-30'
+  - titulo: Index Funds (em inglês)
+    entidade: Investor.gov, SEC
+    url: https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-4
+    seccao: '"What are some risks of index funds?"'
+    consultadaEm: '2026-12-30'
+---
+
+<Cartao tipo="explicacao" titulo="Duas formas de investir">
+
+**Gestão passiva:** seguir um índice, sem tentar adivinhar quem ganha.
+
+**<Termo id="gestao-ativa">Gestão ativa</Termo>:** escolher títulos ou momentos para fazer melhor do que o índice.
+
+A pergunta é se os melhores resultados da segunda, depois de custos, são frequentes e se se conseguem reconhecer antes.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Uma conta que tem de dar certo">
+
+O mercado é a soma de todos os investidores. Se os passivos têm a média do mercado, os ativos, todos juntos, também a têm. Por cada um que ganha ao mercado, outro perde.
+
+Depois tiram-se os custos. Como os ativos pagam mais, **em média** ficam atrás. O argumento é de William Sharpe e só usa somas.
+
+Não diz que ninguém ganha. Diz que o grupo não pode ganhar.
+
+<Pergunta id="6-12-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="O mercado rendeu 8%">
+
+**1.** Investidores passivos, com 0,2% de custos: 7,8%.
+
+**2.** Investidores ativos, com 1,5% de custos: em média, 6,5%.
+
+**3.** Um fundo ativo rendeu 11%. Foi muito bom.
+
+**4.** Nesse ano, outros tiveram de render menos do que a média para isso ser possível.
+
+**5.** A pergunta difícil: sabias em janeiro qual ia ser?
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Sorte ou talento?">
+
+<Interacao nome="sorte" />
+
+<Pergunta id="6-12-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo={`O que quer dizer "mercado eficiente"`}>
+
+Num <Termo id="mercado-eficiente">mercado eficiente</Termo>, os preços já refletem a informação conhecida. Se toda a gente sabe que uma empresa vai crescer, o preço já subiu.
+
+Não quer dizer que os preços estejam sempre certos. Quer dizer que é difícil saber, com antecedência, para que lado estão errados.
+
+Há quem discorde sobre quanto. Em 2013, o prémio de economia em memória de Alfred Nobel distinguiu Eugene Fama, que mostrou como os preços são difíceis de prever a curto prazo, e Robert Shiller, que encontrou alguma previsibilidade a longo prazo.
+
+<Pergunta id="6-12-c" />
+
+<Aprofundar titulo="Eficiência e fatores">
+
+A hipótese tem três versões, conforme a informação que já está no preço:
+
+- **Fraca:** os preços passados. Então os gráficos não ajudam a prever.
+- **Semiforte:** toda a informação pública.
+- **Forte:** também a privada. Poucos a defendem.
+
+**O problema do teste conjunto.** Para dizer que um retorno foi "anormal", é preciso um modelo do que seria normal. Se o teste falha, o culpado pode ser o mercado ou o modelo.
+
+**O paradoxo.** Se todos fossem passivos, ninguém procuraria informação e os preços deixariam de a refletir. Tem de haver algum ganho para quem a procura.
+
+**Fatores.** Juntando ao mercado o tamanho das empresas e o preço face ao valor contabilístico, explica-se melhor o retorno:
+
+<Formula bloco tex="r_i - r_f = \alpha + \beta_m(r_m-r_f) + \beta_s\,SMB + \beta_v\,HML + \varepsilon" />
+
+Um gestor com bom resultado pode só ter mais exposição a um fator. O <Formula tex="\alpha" /> é o que sobra. Há quem leia os fatores como risco extra e quem os leia como erros dos investidores.
+
+**Muitos testes.** Com 100 ideias sem valor nenhum e um critério de 5%, espera-se que 5 pareçam boas. Uma estratégia que só funciona em dados antigos pode ser uma dessas.
+
+**Quanto tempo para ter a certeza?** Um gestor que ganha 2 pontos por ano, com desvio de 6 pontos face ao índice, precisa de cerca de <Formula tex="(2\times 6/2)^2 = 36" /> anos para o provar com a confiança habitual.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Escolher o fundo que ficou em primeiro.** Com milhares de fundos, há sempre um primeiro, com ou sem talento.
+
+**Achar que passivo é sem risco.** Segue o mercado para baixo também.
+
+**Achar que o mercado é tolo.** Do outro lado de cada troca está alguém que pensa o contrário de ti.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Quantos por sorte?">
+
+<Pergunta id="6-12-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="O que prova isto?">
+
+<Pergunta id="6-12-e" />
+
+</Cartao>

@@ -1,0 +1,107 @@
+perguntas:
+  - id: 6-13-a
+    aula: 6-13
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Porque não se pode avaliar a bitcoin como uma ação?
+    opcoes:
+      - texto: Porque é digital
+        certa: false
+        porque: Muitas empresas digitais avaliam-se sem problema.
+      - texto: Porque não gera pagamentos que se possam descontar
+        certa: true
+        porque: O preço depende só do que outros derem por ela.
+      - texto: Porque é proibida
+        certa: false
+        porque: Não é, mas não vem ao caso para a avaliação.
+  - id: 6-13-b
+    aula: 6-13
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma plataforma onde tens criptoativos fecha. O que te pode acontecer?
+    opcoes:
+      - texto: O fundo de garantia de depósitos paga-te
+        certa: false
+        porque: Esse fundo cobre depósitos em bancos.
+      - texto: Podes perder tudo, ou esperar anos por uma parte
+        certa: true
+        porque: A plataforma tinha as chaves por ti.
+      - texto: Nada, porque está tudo na cadeia de blocos
+        certa: false
+        porque: Está lá, mas quem controla as chaves é a plataforma.
+  - id: 6-13-c
+    aula: 6-13
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O que fazes antes de abrir conta num prestador de criptoativos?
+    opcoes:
+      - texto: Vejo se um influenciador o recomenda
+        certa: false
+        porque: Pode estar a ser pago para isso.
+      - texto: Verifico se está autorizado na União Europeia
+        certa: true
+        porque: O registo público da ESMA ajuda. Autorizado não quer dizer sem risco.
+      - texto: Confirmo que promete rendimento garantido
+        certa: false
+        porque: Isso é um sinal de alerta.
+  - id: 6-13-d
+    aula: 6-13
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Tens 6 000 € num criptoativo que cai 80%. Quanto fica?
+    resposta: 1200
+    tolerancia: 0.5
+    unidade: €
+    resolucao: 6 000 × 0,20 = 1 200 €.
+  - id: 6-13-e
+    aula: 6-13
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: '"Apoio técnico: a sua carteira tem um problema. Envie a frase de recuperação." O que fazes?'
+    opcoes:
+      - texto: Envio, porque é o apoio
+        certa: false
+        porque: Com ela, levam tudo, e não se pode anular.
+      - texto: Envio só metade
+        certa: false
+        porque: Nenhum apoio verdadeiro pede sequer uma palavra.
+      - texto: Não envio e apago a mensagem
+        certa: true
+        porque: É uma burla. Se tiveres dúvidas, entra tu no site oficial.
+  - id: 6-13-x
+    aula: 6-13
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que é uma cadeia de blocos?
+    opcoes:
+      - texto: Um banco na internet
+        certa: false
+        porque: Não há um banco no centro.
+      - texto: Um registo partilhado por muitos computadores
+        certa: true
+        porque: Cada bloco liga-se ao anterior.
+      - texto: Uma aplicação para comprar ações
+        certa: false
+        porque: É outra coisa.
+  - id: 6-13-y
+    aula: 6-13
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Os criptoativos têm a garantia dos depósitos bancários?
+    opcoes:
+      - texto: Sim, até ao mesmo limite
+        certa: false
+        porque: A garantia é só para depósitos em bancos.
+      - texto: Não
+        certa: true
+        porque: Mesmo com regras europeias, a proteção é limitada.
+      - texto: Só se forem criptomoedas estáveis
+        certa: false
+        porque: Também não são depósitos.

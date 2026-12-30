@@ -44,9 +44,54 @@
     { id: 3-10, titulo: Rácios de rendibilidade },
     { id: 3-11, titulo: Custos para decidir },
     { id: 3-12, titulo: Sinais de alerta nas contas } ] }
-- { id: '4', numero: 4, titulo: Gestão, resumo: 'Estratégia, marketing, operações e pessoas', boss: Lançar um produto industrial, aulas: [] }
-- { id: '5', numero: 5, titulo: Finanças empresariais, resumo: 'VAL, TIR, custo de capital e avaliação', boss: Comprar ou não a fábrica, aulas: [] }
-- { id: '6', numero: 6, titulo: Investimentos, resumo: 'Ações, obrigações, ETFs, risco e carteiras', boss: Uma carteira para três vidas, aulas: [] }
+- { id: '4', numero: 4, titulo: Gestão, resumo: 'Estratégia, marketing, operações e pessoas', boss: Lançar um produto industrial, aulas: [
+    { id: 4-01, titulo: O que faz um gestor },
+    { id: 4-02, titulo: Estratégia e vantagem competitiva },
+    { id: 4-03, titulo: Analisar um setor },
+    { id: 4-04, titulo: Objetivos e indicadores },
+    { id: 4-05, titulo: Conhecer o cliente },
+    { id: 4-06, titulo: 'Preço, produto, canal e comunicação' },
+    { id: 4-07, titulo: Valor de um cliente },
+    { id: 4-08, titulo: Processos e gargalos },
+    { id: 4-09, titulo: Stocks e cadeia de abastecimento },
+    { id: 4-10, titulo: Qualidade e melhoria contínua },
+    { id: 4-11, titulo: Pessoas e equipas },
+    { id: 4-12, titulo: Negociar },
+    { id: 4-13, titulo: Gerir projetos },
+    { id: 4-14, titulo: Da ideia ao negócio },
+    { id: 4-15, titulo: Financiar uma empresa nova } ] }
+- { id: '5', numero: 5, titulo: Finanças empresariais, resumo: 'VAL, TIR, custo de capital e avaliação', boss: Comprar ou não a fábrica, aulas: [
+    { id: 5-01, titulo: Valor do dinheiro no tempo },
+    { id: 5-02, titulo: Fluxos de caixa de um projeto },
+    { id: 5-03, titulo: Valor atual líquido },
+    { id: 5-04, titulo: Taxa interna de rentabilidade },
+    { id: 5-05, titulo: Prazo de recuperação e outros critérios },
+    { id: 5-06, titulo: Incerteza num projeto },
+    { id: 5-07, titulo: Risco e retorno exigido },
+    { id: 5-08, titulo: Custo da dívida e do capital próprio },
+    { id: 5-09, titulo: Custo médio ponderado do capital },
+    { id: 5-10, titulo: Estrutura de capital },
+    { id: 5-11, titulo: Dividendos e recompras },
+    { id: 5-12, titulo: Tesouraria e ciclo de conversão de caixa },
+    { id: 5-13, titulo: Avaliar por múltiplos },
+    { id: 5-14, titulo: Avaliar por fluxos descontados },
+    { id: 5-15, titulo: Fusões e aquisições } ] }
+- { id: '6', numero: 6, titulo: Investimentos, resumo: 'Ações, obrigações, ETFs, risco e carteiras', boss: Uma carteira para três vidas, aulas: [
+    { id: 6-01, titulo: Antes de investir },
+    { id: 6-02, titulo: Como funcionam os mercados },
+    { id: 6-03, titulo: Ações },
+    { id: 6-04, titulo: Obrigações },
+    { id: 6-05, titulo: Risco de uma obrigação },
+    { id: 6-06, titulo: Medir retorno },
+    { id: 6-07, titulo: Medir risco },
+    { id: 6-08, titulo: Diversificar },
+    { id: 6-09, titulo: Construir uma carteira },
+    { id: 6-10, titulo: Fundos e ETFs },
+    { id: 6-11, titulo: O peso dos custos },
+    { id: 6-12, titulo: Gestão ativa e passiva },
+    { id: 6-13, titulo: Criptoativos },
+    { id: 6-14, titulo: Imobiliário e matérias-primas },
+    { id: 6-15, titulo: Fraudes e promessas fáceis } ] }
 - { id: '7', numero: 7, titulo: Avançado, resumo: 'Derivados, modelos de risco, vieses e crises', boss: Comité de risco, aulas: [] }
 - { id: '8', numero: 8, titulo: Portugal, resumo: 'Impostos, Segurança Social, PPR e Certificados de Aforro', boss: O teu primeiro contrato, aulas: [] }
 - { id: '9', numero: 9, titulo: Economia mundial, resumo: 'EUA, China, UE, Índia, dólar, energia e dívida', boss: Choque global, aulas: [] }

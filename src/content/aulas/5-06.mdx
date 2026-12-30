@@ -1,0 +1,135 @@
+---
+id: 5-06
+modulo: 5
+ordem: 6
+titulo: Incerteza num projeto
+minutos: 7
+objetivos:
+  - Fazer uma análise de sensibilidade
+  - Juntar probabilidades em cenários
+  - Ler uma simulação sem lhe dar precisão a mais
+prerequisitos:
+  - 5-03
+valoresLegais: []
+fontes:
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/18-5-forecasting-cash-flow-and-assessing-the-value-of-growth
+    seccao: Secção 18.5, "Learning Outcomes" e "Create a Cash Flow Forecast"
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/13-5-probability-distributions
+    seccao: Secção 13.5, "Calculate Portfolio Weights" e "Calculate and Interpret Expected Values"
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/20-1-the-importance-of-risk-management
+    seccao: Secção 20.1, "Learning Outcomes" e "What Is Risk?"
+    consultadaEm: '2026-12-30'
+---
+
+<Cartao tipo="explicacao" titulo="Uma previsão é um palpite com contas">
+
+O VAL usa vendas, custos e preços que ninguém conhece ao certo. O número final parece exato, e não é.
+
+Em vez de procurar a previsão perfeita, pergunta: **o que teria de acontecer para isto correr mal?**
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Uma variável de cada vez">
+
+Na análise de <Termo id="sensibilidade">sensibilidade</Termo>, muda-se um valor e mantém-se o resto.
+
+| Se piorar 10% | O VAL passa de 20 000 € para |
+|---|---|
+| Preço | −14 000 € |
+| Unidades vendidas | 6 000 € |
+| Custo da matéria-prima | 12 000 € |
+| Renda | 18 000 € |
+
+O preço é o que mais pesa. É aí que vale a pena estudar melhor, e não na renda.
+
+<Pergunta id="5-06-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Três cenários">
+
+Na vida real, várias coisas mudam ao mesmo tempo. Se o produto falhar, vendem-se menos unidades **e** baixa-se o preço.
+
+| Cenário | Probabilidade | VAL |
+|---|---|---|
+| Fraco | 25% | −40 000 € |
+| Médio | 50% | 20 000 € |
+| Forte | 25% | 90 000 € |
+
+**1.** Valor esperado: 0,25 × (−40) + 0,50 × 20 + 0,25 × 90 = 22,5 mil euros.
+
+**2.** Há uma hipótese em quatro de perder 40 000 €.
+
+**3.** Se essa perda fechasse a empresa, um valor esperado positivo não chegava para avançar.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Muda as probabilidades">
+
+<Interacao nome="cenarios" />
+
+<Pergunta id="5-06-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Decidir por etapas">
+
+Muitos projetos podem ser testados, parados ou alargados. Essa liberdade vale dinheiro.
+
+Um teste de 5 000 € numa cidade pode evitar a perda de 40 000 €. Pergunta sempre se há uma forma barata de descobrir em que cenário estás.
+
+<Pergunta id="5-06-c" />
+
+<Aprofundar titulo="Simulação de Monte Carlo">
+
+Em vez de três cenários, sorteiam-se milhares. Para cada variável, escolhe-se uma distribuição. Em cada volta, sorteia-se um valor para cada uma e calcula-se o VAL. No fim, tem-se uma distribuição de resultados.
+
+Exemplo: o VAL é a soma de 5 anos de margem incerta. Se cada ano tem média 6 000 € e desvio-padrão 2 000 €, com anos independentes e sem descontar, a soma tem média 30 000 € e desvio-padrão
+
+<Formula bloco tex="2\,000 \times \sqrt{5} = 4\,472" />
+
+Se os anos forem totalmente correlacionados (um mau começo arrasta os outros), o desvio-padrão é <Formula tex="2\,000 \times 5 = 10\,000" /> €. A média é a mesma, e o risco é mais do dobro. Esquecer a correlação é o erro mais comum nestas simulações.
+
+O erro da média simulada desce com a raiz do número de voltas, <Formula tex="N" />:
+
+<Formula bloco tex="\frac{\sigma}{\sqrt{N}}" />
+
+Com <Formula tex="\sigma = 10\,000" /> e <Formula tex="N = 10\,000" /> voltas, o erro-padrão é 100 €.
+
+Mais voltas reduzem o erro da **simulação**. Não melhoram os pressupostos. Um milhão de voltas com uma distribuição inventada dá uma resposta precisa à pergunta errada.
+
+Outro cuidado: se já descontas a uma taxa com prémio de risco, a distribuição dos VAL não deve ser lida como "a probabilidade de perder dinheiro" sem pensar no que a taxa já inclui.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Três cenários iguais com nomes diferentes.** O fraco tem de ser mesmo mau.
+
+**Mudar uma variável e esquecer as que se mexem com ela.** Preço e quantidade raramente são independentes.
+
+**Ficar pela média.** Pergunta também qual é a pior perda que aguentas.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="O valor esperado">
+
+<Pergunta id="5-06-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Vale a pena testar?">
+
+<Pergunta id="5-06-e" />
+
+</Cartao>

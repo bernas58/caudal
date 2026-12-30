@@ -1,0 +1,119 @@
+---
+id: 5-09
+modulo: 5
+ordem: 9
+titulo: Custo médio ponderado do capital
+minutos: 6
+objetivos:
+  - Juntar o custo da dívida e do capital próprio
+  - Usar pesos a valores de mercado
+  - Saber quando esta taxa não serve
+prerequisitos:
+  - 5-08
+valoresLegais: []
+fontes:
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/17-3-calculating-the-weighted-average-cost-of-capital
+    seccao: Secção 17.3, "WACC Equation" e "Calculating WACC in Practice"
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/17-1-the-concept-of-capital-structure
+    seccao: Secção 17.1, "The Basic Balance Sheet" e "Attracting Capital"
+    consultadaEm: '2026-12-30'
+---
+
+<Cartao tipo="explicacao" titulo="Uma mistura">
+
+Uma empresa usa dinheiro de bancos e de sócios. O custo do conjunto é uma média, em que cada um pesa o que lá pôs. É o <Termo id="cmpc">custo médio ponderado do capital</Termo> (CMPC).
+
+<Formula bloco tex="CMPC = \frac{E}{V}\,k_e + \frac{D}{V}\,k_d\,(1-t)" />
+
+<Formula tex="E" /> é o valor do capital próprio, <Formula tex="D" /> o da dívida e <Formula tex="V" /> a soma.
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Uma fábrica de bolachas">
+
+Capital próprio: 600 000 €, a 10%. Dívida: 400 000 €, a 5%. Imposto, neste exemplo: 20%.
+
+**1.** Pesos: 60% e 40%.
+
+**2.** Dívida depois de imposto: 5% × 0,8 = 4%.
+
+**3.** CMPC: 0,6 × 10% + 0,4 × 4% = 6% + 1,6% = **7,6%**.
+
+**4.** Por ano, os financiadores esperam 76 000 € sobre 1 milhão. Um projeto normal desta fábrica tem de render mais do que 7,6%.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Que valores usar">
+
+Usa **valores de mercado**, e não os das contas.
+
+Os sócios puseram 100 000 € há vinte anos, e hoje a sua parte vale 600 000 €. O que podem exigir é sobre os 600 000 €, porque é o que receberiam se vendessem.
+
+<Pergunta id="5-09-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Muda a mistura">
+
+<Interacao nome="cmpc" />
+
+<Pergunta id="5-09-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Quando serve">
+
+O CMPC serve para projetos com o risco **médio** da empresa e com um financiamento parecido.
+
+Se a fábrica de bolachas quiser abrir uma discoteca, a taxa certa é a das discotecas. Com uma taxa única, uma empresa vai enchendo-se de projetos arriscados que parecem bons.
+
+<Pergunta id="5-09-c" />
+
+<Aprofundar titulo="A circularidade">
+
+Para calcular o CMPC, precisas do valor de mercado do capital próprio. Para calcular esse valor, precisas do CMPC. É um círculo.
+
+Supõe um fluxo de caixa livre de 80 000 € por ano, para sempre, dívida de 400 000 €, <Formula tex="k_e = 10\%" /> e dívida depois de imposto a 4%.
+
+**Por repetição.** Começa com pesos de 60/40: CMPC de 7,6%, valor de <Formula tex="80\,000/0{,}076 = 1\,052\,632" /> €. Capital próprio: 652 632 €, ou seja, 62%. O novo CMPC é 7,72%. Repete até deixar de mudar.
+
+**De uma vez.** Os sócios e o banco dividem os 80 000 €:
+
+<Formula bloco tex="0{,}10\,E + 0{,}04 \times 400\,000 = 80\,000 \Rightarrow E = 640\,000" />
+
+O valor é 1 040 000 € e o CMPC é <Formula tex="80\,000/1\,040\,000 = 7{,}69\%" />.
+
+Há um problema escondido: manteve-se <Formula tex="k_e" /> em 10%, embora a proporção de dívida mudasse. Com rigor, <Formula tex="k_e" /> também se ajusta, como viste com os betas.
+
+**Duas saídas habituais.** Fixar uma proporção-alvo de dívida, em vez de um montante. Ou usar o valor atual ajustado (VAA): avaliar o negócio sem dívida e somar à parte a poupança fiscal. Este método é mais limpo quando a dívida muda muito ao longo dos anos.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Usar os pesos do balanço.** O capital próprio contabilístico pode estar muito longe do valor atual.
+
+**Descontar juros nos fluxos e usar o CMPC.** O custo da dívida entrava duas vezes.
+
+**Usar a mesma taxa em todos os ramos.** Cada negócio tem o seu risco.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Faz a média">
+
+<Pergunta id="5-09-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Que taxa usar?">
+
+<Pergunta id="5-09-e" />
+
+</Cartao>

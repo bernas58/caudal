@@ -1,0 +1,101 @@
+perguntas:
+  - id: 4-13-a
+    aula: 4-13
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma tarefa tem 5 dias de folga e atrasa-se 3. O que acontece à data final?
+    opcoes:
+      - texto: Nada, se o resto correr como previsto
+        certa: true
+        porque: Ainda sobram 2 dias de folga.
+      - texto: Atrasa 3 dias
+        certa: false
+        porque: Isso aconteceria se estivesse no caminho crítico.
+      - texto: Adianta 2 dias
+        certa: false
+        porque: Um atraso nunca adianta a data final.
+  - id: 4-13-b
+    aula: 4-13
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: A tua equipa prevê 3 meses. Os últimos cinco projetos parecidos demoraram entre 5 e 7. O que é mais prudente?
+    opcoes:
+      - texto: Confiar nos 3 meses, porque este é diferente
+        certa: false
+        porque: Também se pensou isso dos outros cinco.
+      - texto: Partir dos 5 a 7 meses e só descer com uma razão concreta
+        certa: true
+        porque: O histórico inclui imprevistos que ninguém se lembra de listar.
+      - texto: Prometer 3 meses, para motivar
+        certa: false
+        porque: Motiva até à primeira data falhada.
+  - id: 4-13-c
+    aula: 4-13
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Gastaram-se 60% do orçamento e está feito 40% do trabalho. Como vai o projeto?
+    opcoes:
+      - texto: Bem, passou da metade
+        certa: false
+        porque: Passou da metade do dinheiro, e não do trabalho.
+      - texto: Não se pode dizer nada
+        certa: false
+        porque: "Pode-se: cada euro rendeu menos trabalho do que o previsto."
+      - texto: Está a custar mais do que o previsto
+        certa: true
+        porque: Cada euro produziu 40 ÷ 60 = 0,67 € de trabalho.
+  - id: 4-13-d
+    aula: 4-13
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: As tarefas A (6 dias) e B (9 dias) começam juntas. C (5 dias) vem depois de A, e D (4 dias) depois de B. E (3 dias) precisa de C e D. Quantos dias dura o projeto?
+    resposta: 16
+    tolerancia: 0.01
+    unidade: dias
+    resolucao: "A + C = 11. B + D = 13. O mais longo é 13. Com E: 13 + 3 = 16 dias."
+  - id: 4-13-e
+    aula: 4-13
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Podes pagar horas extra numa única tarefa para acabar mais cedo. Qual escolhes?
+    opcoes:
+      - texto: A mais longa do projeto
+        certa: false
+        porque: Pode ter folga, e então não muda nada.
+      - texto: A mais barata de acelerar
+        certa: false
+        porque: Só interessa se estiver no caminho crítico.
+      - texto: Uma do caminho crítico que seja barata de acelerar
+        certa: true
+        porque: É a única que faz avançar a data final.
+  - id: 4-13-x
+    aula: 4-13
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que é o caminho crítico?
+    opcoes:
+      - texto: A tarefa mais cara
+        certa: false
+        porque: O custo não decide a data.
+      - texto: A sequência mais longa de tarefas dependentes
+        certa: true
+        porque: É ela que determina quando o projeto acaba.
+      - texto: A lista das tarefas mais arriscadas
+        certa: false
+        porque: O risco vê-se à parte. Uma tarefa segura pode ser crítica.
+  - id: 4-13-y
+    aula: 4-13
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: A dura 5 dias e B dura 8, e começam juntas. C dura 4 dias e precisa das duas. Quantos dias dura tudo?
+    resposta: 12
+    tolerancia: 0.01
+    unidade: dias
+    resolucao: "C espera pela mais longa: 8 + 4 = 12 dias."

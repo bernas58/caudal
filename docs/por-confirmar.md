@@ -59,6 +59,18 @@ O site do Fundo de Garantia de Depósitos recusou a leitura automática. O limit
 | Livros da OpenStax | São manuais dos Estados Unidos, em inglês. Serviram para os conceitos, e não para regras portuguesas. |
 | Revisão por especialistas | Nenhum economista ou contabilista reviu as aulas. |
 
+## Módulos 4, 5 e 6
+
+| Assunto | Situação |
+|---|---|
+| CMVM, Banco de Portugal e Todos Contam | Os sites não me deixaram ler as páginas. As aulas usam o investor.gov, o BCE, a ESMA e a Comissão Europeia. Que a CMVM é o supervisor português foi confirmado na ESMA. |
+| Compensação de investidores em Portugal | Só confirmei o mínimo europeu de 20 000 €. O limite português não. |
+| Programas de apoio a empresas | O IAPMEI, o Banco de Fomento e o Portugal 2030 só abriram a página de entrada. As aulas não nomeiam nenhum programa. |
+| Fundos geridos contra índices | O estudo da S&P (SPIVA) não abriu. A aula 6.12 usa o argumento de Sharpe e contas de exemplo, sem percentagens reais. |
+| Beta, prémio do mercado, imposto de 20% e volatilidades | Inventados para as contas. Não são previsões nem valores de Portugal. |
+| Fontes dos Estados Unidos | O investor.gov, a CFTC e a OpenStax servem para os conceitos. As regras portuguesas ficam para o módulo 8. |
+| Revisão por especialistas | Nenhum gestor, contabilista ou consultor financeiro reviu as aulas. |
+
 ## Sincronização
 
 | Assunto | Situação |

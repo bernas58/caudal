@@ -57,3 +57,25 @@ test('módulo 3: as contas fecham entre si', () => {
 test('módulo 2: a inflação sem energia fica acima do objetivo e a regra aponta para subir', () => {
   for (let t = 0; t < 200; t++) { const k = BOSSES[2]!.gerarCaso(t).contas; expect(k.resto).toBeGreaterThan(2); expect(k.taylor).toBeGreaterThan(k.nova!); }
 });
+test('módulo 4: o preço certo é mesmo o melhor com a capacidade que existe, e lançar dá lucro', () => {
+  for (let t = 0; t < 200; t++) {
+    const k = BOSSES[4]!.gerarCaso(t).contas, ganha = (margem: number, procura: number) => margem * Math.min(procura, k.capacidade!);
+    expect(ganha(k.margem!, k.procura!)).toBeGreaterThan(ganha(k.margem! - 10, k.procuraBarato!)); expect(ganha(k.margem!, k.procura!)).toBeGreaterThan(ganha(k.margem! + 10, k.procuraCaro!));
+    expect(k.capacidadeInicial).toBeLessThan(k.equilibrio!); expect(k.capacidade).toBeLessThan(k.procura!);
+    expect(k.resultado).toBeCloseTo(k.margem! * k.capacidade! - k.fixos! - k.posto!, 6);
+  }
+});
+test('módulo 5: o projeto cria pouco valor, o cenário fraco perde e 90% de dívida não se paga num ano fraco', () => {
+  for (let t = 0; t < 200; t++) {
+    const k = BOSSES[5]!.gerarCaso(t).contas;
+    expect(k.val).toBeCloseTo(-k.investimento! + [1, 2, 3, 4, 5].reduce((s, n) => s + k.fluxo! / (1 + k.taxa!) ** n, 0), 6);
+    expect(k.esperado).toBeCloseTo(0.5 * k.central! + 0.2 * k.forte! - 0.3 * k.perdaFraco!, 6);
+    expect(k.pedidoAMais).toBeGreaterThan(k.esperado!); expect(k.prestacao90).toBeGreaterThan(k.fluxoFraco!); expect(k.prestacao40).toBeLessThan(k.fluxoFraco!);
+  }
+});
+test('módulo 6: a entrada da casa não aguenta a queda e reequilibrar volta aos 60%', () => {
+  for (let t = 0; t < 200; t++) {
+    const k = BOSSES[6]!.gerarCaso(t).contas;
+    expect(k.fica).toBeLessThan(k.casa!); expect((k.acoesDepois! + k.mover!) / k.totalDepois!).toBeCloseTo(0.6, 9); expect(k.risco).toBeLessThan(k.riscoSomado!);
+  }
+});

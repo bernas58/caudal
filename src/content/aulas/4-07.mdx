@@ -1,0 +1,128 @@
+---
+id: 4-07
+modulo: 4
+ordem: 7
+titulo: Valor de um cliente
+minutos: 6
+objetivos:
+  - Calcular o custo de conquistar um cliente
+  - Estimar quanto ele deixa enquanto fica
+  - Ver porque reter pesa mais do que parece
+prerequisitos:
+  - 4-06
+valoresLegais: []
+fontes:
+  - titulo: Principles of Marketing (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-marketing/pages/1-6-customer-relationship-management-crm
+    seccao: Secção 1.6, "Learning Outcomes" e "The Impact of CRM on Customer Loyalty and Retention"
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Marketing (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-marketing/pages/2-4-marketing-plan-progress-using-metrics
+    seccao: Secção 2.4, "Learning Outcomes" e "Marketing Metrics Explained"
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/9-1-timing-of-cash-flows
+    seccao: 'Secção 9.1, "Learning Outcomes" e "Multiple Payments or Receipts of Unequal Value: The Mixed Stream"'
+    consultadaEm: '2026-12-30'
+---
+
+<Cartao tipo="explicacao" titulo="Um cliente é um investimento">
+
+Gastas dinheiro para o conquistar, e ele devolve-to aos poucos. A pergunta é a mesma de qualquer investimento: volta mais do que saiu?
+
+**<Termo id="custo-de-aquisicao">Custo de aquisição</Termo>** é tudo o que se gastou em vendas e marketing a dividir pelos clientes novos.
+
+Se gastaste 6 000 € e vieram 100 clientes, cada um custou 60 €.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Quanto tempo fica">
+
+Se todos os meses sai 5% dos clientes, um cliente fica, em média, 1 ÷ 0,05 = 20 meses.
+
+<Formula bloco tex="\text{valor do cliente} = \frac{\text{margem por mês}}{\text{taxa de saída}}" />
+
+A conta supõe que a saída é sempre igual e que a margem não muda. É uma primeira estimativa.
+
+<Pergunta id="4-07-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Um ginásio de bairro">
+
+Mensalidade: 30 €. Custo variável por sócio: 10 €. Saem 5% por mês. Conquistar um sócio custa 60 €.
+
+**1.** Margem por mês: 30 − 10 = 20 €. Usa-se a margem, e não a mensalidade.
+
+**2.** Valor: 20 ÷ 0,05 = 400 €.
+
+**3.** Recupera os 60 € em 3 meses.
+
+**4.** Se a saída subir para 10%, o valor cai para 200 €. Metade, sem mexer no preço.
+
+O ginásio pode gastar em anúncios ou em fazer com que as pessoas não desistam em fevereiro. As contas ajudam a comparar.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Mexe na saída">
+
+<Interacao nome="valor-cliente" />
+
+<Pergunta id="4-07-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Médias que enganam">
+
+O cliente médio pode não existir. Muitos saem no primeiro mês, e alguns ficam dez anos.
+
+Por isso, segue-se cada grupo que entrou na mesma altura, a que se chama <Termo id="coorte">coorte</Termo>: dos 100 que entraram em janeiro, quantos ainda cá estão em junho?
+
+Também convém separar por origem. Os clientes que vieram por um grande desconto podem sair mais depressa.
+
+<Pergunta id="4-07-c" />
+
+<Aprofundar titulo="Valor atual de uma coorte">
+
+O dinheiro que chega mais tarde vale menos. Com margem anual <Formula tex="m" /> paga no início de cada ano, retenção <Formula tex="r" /> e taxa de desconto <Formula tex="i" />, o valor atual de um cliente é
+
+<Formula bloco tex="V = \sum_{t=0}^{\infty} m\left(\frac{r}{1+i}\right)^t = m\,\frac{1+i}{1+i-r}" />
+
+Com <Formula tex="m = 100" /> €, <Formula tex="r = 0{,}8" /> e <Formula tex="i = 0{,}1" />: <Formula tex="V = 100 \times 1{,}1 / 0{,}3 = 366{,}67" /> €. Sem descontar, seriam 500 €.
+
+A sensibilidade à retenção cresce à medida que ela sobe:
+
+<Formula bloco tex="\frac{\partial V}{\partial r} = m\,\frac{1+i}{(1+i-r)^2}" />
+
+Passar de 80% para 85% aumenta o valor para 440 €, mais 20%.
+
+Duas cautelas. A retenção raramente é constante: os que ficam são os mais satisfeitos, e a taxa de saída desce com o tempo. E a fórmula avalia clientes que já tens. Para decidir gastar mais, conta o custo do **próximo** cliente, que costuma ser maior do que a média.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Usar a receita em vez da margem.** Servir o cliente também custa.
+
+**Esquecer salários no custo de aquisição.** A equipa de vendas faz parte da conta.
+
+**Confiar num valor a dez anos numa empresa com dois.** Ainda ninguém viu esses clientes ficarem tanto tempo.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Quanto custou cada um?">
+
+<Pergunta id="4-07-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Onde gastar">
+
+<Pergunta id="4-07-e" />
+
+</Cartao>

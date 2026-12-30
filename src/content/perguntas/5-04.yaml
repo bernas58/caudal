@@ -1,0 +1,107 @@
+perguntas:
+  - id: 5-04-a
+    aula: 5-04
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Um projeto normal (paga-se primeiro, recebe-se depois) tem TIR de 11%. Exigem-se 9%. O VAL a 9% é...
+    opcoes:
+      - texto: Positivo
+        certa: true
+        porque: Abaixo da TIR, os fluxos futuros descontam-se menos.
+      - texto: Negativo
+        certa: false
+        porque: Seria negativo com uma taxa acima de 11%.
+      - texto: Zero
+        certa: false
+        porque: Só é zero com 11%.
+  - id: 5-04-b
+    aula: 5-04
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O projeto X tem TIR de 40% e VAL de 200 €. O Y tem TIR de 15% e VAL de 9 000 €. São alternativas, com o mesmo risco e com dinheiro para qualquer um. Qual preferes?
+    opcoes:
+      - texto: X, porque rende 40%
+        certa: false
+        porque: 40% de uma quantia pequena.
+      - texto: Y, porque cria mais valor em euros
+        certa: true
+        porque: O VAL conta com o tamanho.
+      - texto: É indiferente, porque os dois superam a taxa exigida
+        certa: false
+        porque: Os dois servem, mas só podes ficar com um.
+  - id: 5-04-c
+    aula: 5-04
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Os fluxos são −500 €, +1 200 € e −710 €. Que cuidado tens com a TIR?
+    opcoes:
+      - texto: "Nenhum: calcula-se como sempre"
+        certa: false
+        porque: O sinal muda duas vezes.
+      - texto: Pode haver duas TIR, ou nenhuma, e é melhor usar o VAL
+        certa: true
+        porque: Cada mudança de sinal pode trazer mais uma solução.
+      - texto: Tirar o último valor, porque é negativo
+        certa: false
+        porque: É dinheiro que vai mesmo sair.
+  - id: 5-04-d
+    aula: 5-04
+    uso: aula
+    tipo: numero
+    dificuldade: 1
+    enunciado: Um projeto custa 2 500 € hoje e paga 2 800 € daqui a um ano. Qual é a TIR?
+    resposta: 12
+    tolerancia: 0.01
+    unidade: "%"
+    resolucao: 2 800 ÷ 2 500 − 1 = 0,12, ou seja, 12%.
+  - id: 5-04-e
+    aula: 5-04
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma proposta anuncia "TIR de 25%", durante três meses, e depois devolve o dinheiro. Outra dá 9% ao ano, durante dez anos. O que falta para comparar?
+    opcoes:
+      - texto: "Nada: 25% é mais"
+        certa: false
+        porque: Falta saber o que fazes com o dinheiro nos nove anos e nove meses seguintes.
+      - texto: O que rende o dinheiro depois dos três meses, e o risco de cada uma
+        certa: true
+        porque: Uma taxa alta por pouco tempo pode deixar menos no fim.
+      - texto: O nome da empresa
+        certa: false
+        porque: Pode ajudar a avaliar o risco, mas não resolve a diferença de prazo.
+  - id: 5-04-x
+    aula: 5-04
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que é a TIR de um projeto?
+    opcoes:
+      - texto: O lucro a dividir pelo investimento
+        certa: false
+        porque: Isso ignora o tempo.
+      - texto: A taxa de desconto que põe o VAL a zero
+        certa: true
+        porque: Compara-se com a taxa exigida.
+      - texto: A taxa de juro do empréstimo
+        certa: false
+        porque: O empréstimo não entra no cálculo da TIR do projeto.
+  - id: 5-04-y
+    aula: 5-04
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Dois projetos excluem-se um ao outro. Que critério é mais seguro?
+    opcoes:
+      - texto: A TIR mais alta
+        certa: false
+        porque: Pode favorecer o mais pequeno.
+      - texto: O VAL mais alto
+        certa: true
+        porque: Mede quanto valor cada um cria.
+      - texto: O mais rápido a recuperar
+        certa: false
+        porque: Ignora o que vem depois.

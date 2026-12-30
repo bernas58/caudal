@@ -1,0 +1,101 @@
+perguntas:
+  - id: 4-15-a
+    aula: 4-15
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma oficina com clientes certos precisa de 20 000 € para uma máquina que se paga em três anos. Que fonte combina melhor?
+    opcoes:
+      - texto: Um investidor de risco
+        certa: false
+        porque: Procura crescimento enorme, e ficaria com parte da oficina para sempre.
+      - texto: Um empréstimo
+        certa: true
+        porque: As receitas são previsíveis e chegam para a prestação.
+      - texto: "Nenhuma: nunca se deve usar dinheiro alheio"
+        certa: false
+        porque: Se a máquina rende mais do que os juros, pode compensar.
+  - id: 4-15-b
+    aula: 4-15
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma empresa vale 3 000 000 € antes de receber 1 000 000 €. Com que parte fica o investidor?
+    opcoes:
+      - texto: 33%
+        certa: false
+        porque: Dividiste pelo valor antes. O dinheiro dele também passa a fazer parte.
+      - texto: 25%
+        certa: true
+        porque: 1 000 000 ÷ 4 000 000.
+      - texto: 20%
+        certa: false
+        porque: Seria assim se o valor antes fosse 4 000 000 €.
+  - id: 4-15-c
+    aula: 4-15
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Duas propostas têm o mesmo valor. Uma dá ao investidor o direito de receber primeiro numa venda. São iguais?
+    opcoes:
+      - texto: Sim, porque o valor da empresa é o mesmo
+        certa: false
+        porque: Se a venda correr mal, a repartição muda muito.
+      - texto: "Não: a segunda vale menos para os fundadores"
+        certa: true
+        porque: Numa venda fraca, o investidor recebe antes deles.
+      - texto: Sim, porque os direitos só contam em tribunal
+        certa: false
+        porque: São um contrato, e aplicam-se na venda.
+  - id: 4-15-d
+    aula: 4-15
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Um fundador tem 100%. Numa primeira ronda, vende 10% em ações novas. Numa segunda, 30%. Com que percentagem fica?
+    resposta: 63
+    tolerancia: 0.01
+    unidade: "%"
+    resolucao: 100% × 0,90 × 0,70 = 63%.
+  - id: 4-15-e
+    aula: 4-15
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma fundadora quer crescer devagar, manter o controlo e já tem lucro. O que combina melhor?
+    opcoes:
+      - texto: Reinvestir lucros e, se for preciso, um empréstimo pequeno
+        certa: true
+        porque: Mantém a propriedade e não promete um crescimento que não quer.
+      - texto: Uma ronda grande com investidores de risco
+        certa: false
+        porque: Eles precisam de crescimento rápido e de uma venda futura.
+      - texto: Fechar, porque sem investidores não se cresce
+        certa: false
+        porque: Muitas empresas crescem com o que ganham.
+  - id: 4-15-x
+    aula: 4-15
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que dá uma empresa em troca de dinheiro de novos sócios?
+    opcoes:
+      - texto: Juros mensais
+        certa: false
+        porque: Isso é num empréstimo.
+      - texto: Parte da propriedade e das decisões
+        certa: true
+        porque: Não tem de devolver, mas passa a partilhar.
+      - texto: Nada, porque é um apoio
+        certa: false
+        porque: Um sócio espera ganhar com a sua parte.
+  - id: 4-15-y
+    aula: 4-15
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Uma empresa vale 800 000 € antes de entrarem 200 000 €. Que percentagem fica para o investidor?
+    resposta: 20
+    tolerancia: 0.01
+    unidade: "%"
+    resolucao: 200 000 ÷ (800 000 + 200 000) = 20%.

@@ -1,0 +1,132 @@
+---
+id: 5-13
+modulo: 5
+ordem: 13
+titulo: Avaliar por múltiplos
+minutos: 7
+objetivos:
+  - Estimar um valor por comparação
+  - Distinguir valor da empresa de valor das ações
+  - Escolher empresas mesmo comparáveis
+prerequisitos:
+  - 5-09
+valoresLegais: []
+fontes:
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/11-1-multiple-approaches-to-stock-valuation
+    seccao: Secção 11.1, "Learning Outcomes" e "The Price-to Earnings (P/E) Ratio"
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/11-3-discounted-cash-flow-dcf-model
+    seccao: Secção 11.3, "Learning Outcomes" e "Understanding How the DCF Model Differs from DDMs"
+    consultadaEm: '2026-12-30'
+---
+
+<Cartao tipo="explicacao" titulo="Quanto vale uma casa?">
+
+Para avaliar um T2, olhas para o preço por metro quadrado de casas parecidas na mesma rua. Com empresas faz-se o mesmo, usando o lucro ou as vendas em vez dos metros.
+
+Um <Termo id="multiplo">múltiplo</Termo> é um preço a dividir por uma medida do negócio.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Dois valores diferentes">
+
+- **Valor das ações:** o que cabe aos sócios.
+- **<Termo id="valor-da-empresa">Valor da empresa</Termo>:** o negócio inteiro, seja quem for que o financia.
+
+<Formula bloco tex="\text{valor da empresa} = \text{valor das ações} + \text{dívida} - \text{dinheiro em caixa}" />
+
+É como uma casa com hipoteca. Vale 200 000 €, deve 120 000 €, e a parte do dono vale 80 000 €.
+
+<Pergunta id="5-13-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Cada múltiplo com o seu par">
+
+- **Preço / lucro (PER):** o lucro é dos sócios, por isso usa-se o valor das ações.
+- **Valor da empresa / EBITDA:** o EBITDA é antes de juros, serve a todos, e usa-se o valor da empresa.
+- **Valor da empresa / vendas:** quando ainda não há lucro. Diz pouco sobre a margem.
+
+Misturar os pares dá números sem sentido.
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Uma cadeia de lavandarias">
+
+EBITDA: 1 000 000 €. Dívida: 2 300 000 €. Dinheiro: 300 000 €. Empresas parecidas valem 7 vezes o EBITDA.
+
+**1.** Valor da empresa: 7 × 1 000 000 = 7 000 000 €.
+
+**2.** Dívida menos dinheiro: 2 000 000 €.
+
+**3.** Valor das ações: **5 000 000 €**.
+
+**4.** Com 6 vezes, seriam 4 000 000 €. Um múltiplo 14% menor baixou o valor das ações 20%. A dívida amplia a incerteza.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+<Interacao nome="multiplos" />
+
+<Pergunta id="5-13-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Comparar com quem?">
+
+Duas empresas com o mesmo ramo podem merecer múltiplos diferentes: crescimento, margem, risco, necessidade de investir.
+
+Usa a mediana de várias, e não a média, para um caso extremo não mandar. E verifica se o lucro deste ano é normal: a venda de um prédio pode tê-lo inflacionado.
+
+<Pergunta id="5-13-c" />
+
+<Aprofundar titulo="O que está dentro de um múltiplo">
+
+Um múltiplo é uma avaliação por fluxos descontados com as hipóteses escondidas. Com dividendos que crescem <Formula tex="g" /> por ano e uma fração <Formula tex="q" /> do lucro distribuída:
+
+<Formula bloco tex="\frac{P_0}{L_1} = \frac{q}{k_e - g}" />
+
+Com <Formula tex="q = 50\%" />, <Formula tex="k_e = 10\%" /> e <Formula tex="g = 4\%" />: <Formula tex="0{,}5/0{,}06 = 8{,}3" />. Se <Formula tex="g" /> fosse 6%, seria 12,5.
+
+Mas não se pode subir <Formula tex="g" /> sem mexer em <Formula tex="q" />. Como <Formula tex="g = (1-q)\,ROE" />:
+
+<Formula bloco tex="\frac{P_0}{L_1} = \frac{1-g/ROE}{k_e-g}" />
+
+Para o mesmo crescimento de 4%, uma empresa com <Formula tex="ROE" /> de 8% merece 8,3 e uma com <Formula tex="ROE" /> de 16% merece 12,5. A segunda precisa de reter menos para crescer o mesmo.
+
+Se <Formula tex="ROE = k_e" />, o múltiplo é <Formula tex="1/k_e" />, seja qual for o crescimento. Crescer sem retorno acima do exigido não vale nada.
+
+**Ler ao contrário.** Um múltiplo observado de 25 com <Formula tex="k_e = 10\%" /> e <Formula tex="ROE = 16\%" /> implica um <Formula tex="g" />: resolvendo <Formula tex="25(0{,}10-g) = 1-g/0{,}16" />, dá <Formula tex="g = 8\%" /> para sempre. É uma pergunta útil: acreditas nesse crescimento?
+
+Os múltiplos dizem quanto se está a pagar por empresas parecidas. Se o setor inteiro estiver caro, a tua conta também estará.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Aplicar o múltiplo do EBITDA e esquecer a dívida.** Dá o valor da empresa, e não o das ações.
+
+**Escolher as comparáveis que dão o número desejado.** Define os critérios antes de ver os múltiplos.
+
+**Achar que um PER baixo é uma pechincha.** Pode ser uma empresa cujo lucro vai cair.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Valor das ações">
+
+<Pergunta id="5-13-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Qual está certo?">
+
+<Pergunta id="5-13-e" />
+
+</Cartao>

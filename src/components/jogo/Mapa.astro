@@ -35,7 +35,7 @@ const passos = [
   /* O primeiro troço desce do reservatório, que está centrado sobre esta coluna. */
   li:first-child::before { left: calc(50% - var(--conduta) / 2); width: var(--conduta); top: -70px; height: calc(var(--eixo) + 70px); background: var(--cor); }
   li:is([data-estado='feita'], [data-estado='saltada'], [data-estado='aberta'], [data-estado='em-curso']) { --cano: var(--cor); }
-  a, .passo { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; text-align: center; text-decoration: none; padding: 0 .4rem .4rem; border-radius: 18px; }
+  a, .passo { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; text-align: center; text-wrap: balance; text-decoration: none; padding: 0 .4rem .4rem; border-radius: 18px; }
   .valvula { width: 72px; height: 72px; flex: none; overflow: visible; }
   .valvula circle, .valvula rect { fill: var(--fundo); stroke: var(--conduta-vazia); stroke-width: 10; }
   .valvula path { fill: none; stroke: var(--conduta-vazia); stroke-width: 6; }

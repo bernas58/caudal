@@ -1,0 +1,101 @@
+perguntas:
+  - id: 5-15-a
+    aula: 5-15
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: As sinergias valem 3 000 000 €, e o prémio é 2 200 000 €. Quem fica com o quê?
+    opcoes:
+      - texto: Quem compra fica com 3 000 000 €
+        certa: false
+        porque: Teve de pagar o prémio.
+      - texto: Quem compra ganha 800 000 €, e quem vende 2 200 000 €
+        certa: true
+        porque: As sinergias repartem-se pelo prémio.
+      - texto: Quem vende não ganha nada
+        certa: false
+        porque: O prémio é o seu ganho.
+  - id: 5-15-b
+    aula: 5-15
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Que sinergia costuma ser mais fiável?
+    opcoes:
+      - texto: '"Os clientes deles vão comprar os nossos produtos"'
+        certa: false
+        porque: Depende de pessoas que ainda não disseram que sim.
+      - texto: Fechar um de dois armazéns meio vazios na mesma cidade
+        certa: true
+        porque: O custo é conhecido e está sob o controlo da empresa.
+      - texto: '"Vamos ser líderes de mercado"'
+        certa: false
+        porque: É uma posição, e não um ganho que se possa contar.
+  - id: 5-15-c
+    aula: 5-15
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Cinco empresas disputam a compra de outra, com informação parecida. Quem ganha arrisca-se a...
+    opcoes:
+      - texto: Ter sido a que mais sobrestimou o valor
+        certa: true
+        porque: "É a maldição do vencedor: o preço mais alto vem da previsão mais otimista."
+      - texto: Ter pago o preço justo de certeza
+        certa: false
+        porque: O leilão escolhe o mais otimista, e não o mais certeiro.
+      - texto: Pagar menos do que vale
+        certa: false
+        porque: É possível, mas é o menos provável com tantos concorrentes.
+  - id: 5-15-d
+    aula: 5-15
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Compras uma empresa que vale 1 000 000 € com um prémio de 25%. As sinergias valem 100 000 €. Qual é o teu ganho? Se for uma perda, usa o sinal menos.
+    resposta: -150000
+    tolerancia: 1
+    unidade: €
+    resolucao: "Prémio: 250 000 €. 100 000 − 250 000 = −150 000 €."
+  - id: 5-15-e
+    aula: 5-15
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Já gastaste 400 000 € em advogados e estudos. Descobres que as sinergias são metade do previsto e o ganho passa a negativo. O que fazes?
+    opcoes:
+      - texto: Avanças, para não perder os 400 000 €
+        certa: false
+        porque: Já estão perdidos nos dois casos.
+      - texto: Desistes ou renegocias o preço
+        certa: true
+        porque: A decisão depende só do que vem a seguir.
+      - texto: Avanças e procuras outras sinergias depois
+        certa: false
+        porque: É inventar uma razão para uma decisão já tomada.
+  - id: 5-15-x
+    aula: 5-15
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Quando é que uma aquisição cria valor para quem compra?
+    opcoes:
+      - texto: Quando a empresa fica maior
+        certa: false
+        porque: O tamanho não paga o prémio.
+      - texto: Quando as sinergias valem mais do que o prémio
+        certa: true
+        porque: Só a diferença lhe pertence.
+      - texto: Quando se paga com dívida
+        certa: false
+        porque: A forma de pagar não cria sinergias.
+  - id: 5-15-y
+    aula: 5-15
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: As sinergias valem 900 000 €, e pagaste um prémio de 600 000 €. Quanto ganhaste?
+    resposta: 300000
+    tolerancia: 1
+    unidade: €
+    resolucao: 900 000 − 600 000 = 300 000 €.

@@ -1,0 +1,107 @@
+perguntas:
+  - id: 6-08-a
+    aula: 6-08
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Juntas dois ativos com correlação de 1. O que ganhas em risco?
+    opcoes:
+      - texto: Fica para metade
+        certa: false
+        porque: Só se reduz quando não mexem juntos.
+      - texto: "Nada: o risco é a média dos dois"
+        certa: true
+        porque: Sobem e descem ao mesmo tempo.
+      - texto: Desaparece
+        certa: false
+        porque: Isso podia acontecer com correlação de −1.
+  - id: 6-08-b
+    aula: 6-08
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Passas de 1 para 10 ações, e depois de 100 para 110. Em qual das mudanças reduzes mais risco?
+    opcoes:
+      - texto: De 1 para 10
+        certa: true
+        porque: Os primeiros ativos diluem quase todo o risco próprio.
+      - texto: De 100 para 110
+        certa: false
+        porque: O risco próprio já estava quase diluído.
+      - texto: É igual
+        certa: false
+        porque: O efeito de cada ação a mais vai diminuindo.
+  - id: 6-08-c
+    aula: 6-08
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: 'Tens três fundos: "Tecnologia Global", "Inovação" e "Maiores Empresas do Mundo". O que convém verificar?'
+    opcoes:
+      - texto: Se os nomes são diferentes
+        certa: false
+        porque: Nomes diferentes podem esconder as mesmas empresas.
+      - texto: Que empresas têm em comum e com que peso
+        certa: true
+        porque: Pode haver uma só aposta repetida três vezes.
+      - texto: Se foram criados no mesmo ano
+        certa: false
+        porque: A data não diz o que têm lá dentro.
+  - id: 6-08-d
+    aula: 6-08
+    uso: aula
+    tipo: numero
+    dificuldade: 1
+    enunciado: Tens 25% num ativo com retorno esperado de 8% e 75% noutro com 4%. Qual é o retorno esperado do conjunto?
+    resposta: 5
+    tolerancia: 0.01
+    unidade: "%"
+    resolucao: 0,25 × 8 + 0,75 × 4 = 2 + 3 = 5%.
+  - id: 6-08-e
+    aula: 6-08
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Trabalhas num hotel no Algarve, tens lá um apartamento arrendado a turistas e ações de companhias aéreas. O que fazia cair tudo?
+    opcoes:
+      - texto: Uma quebra do turismo
+        certa: true
+        porque: As três fontes de rendimento dependem do mesmo.
+      - texto: Uma subida do preço do trigo
+        certa: false
+        porque: Quase não toca em nenhuma das três.
+      - texto: Nada, porque são três coisas diferentes
+        certa: false
+        porque: São diferentes, mas têm a mesma causa por trás.
+  - id: 6-08-x
+    aula: 6-08
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que faz a diversificação?
+    opcoes:
+      - texto: Aumenta o retorno esperado
+        certa: false
+        porque: O retorno esperado é a média dos ativos.
+      - texto: Reduz o risco que é próprio de cada ativo
+        certa: true
+        porque: O risco comum a todos fica.
+      - texto: Garante que não se perde
+        certa: false
+        porque: Numa crise geral, pode descer tudo.
+  - id: 6-08-y
+    aula: 6-08
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Que correlação reduz mais o risco de uma carteira de dois ativos?
+    opcoes:
+      - texto: 0,9
+        certa: false
+        porque: Mexem quase juntos.
+      - texto: "0"
+        certa: false
+        porque: Ajuda bastante, mas há melhor.
+      - texto: −0,5
+        certa: true
+        porque: Quando um desce, o outro tende a subir.

@@ -30,5 +30,9 @@
   {
     "id": "reservas-minimas-bce", "descricao": "Reserva mínima obrigatória dos bancos na área do euro", "valor": 1, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-26",
     "fonte": { "titulo": "Em que consistem as reservas mínimas obrigatórias?", "entidade": "Banco Central Europeu", "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/minimum_reserve_req.pt.html", "seccao": "Página inteira", "consultadaEm": "2026-12-26" }
+  },
+  {
+    "id": "compensacao-investidores-ue", "descricao": "Compensação mínima por investidor nos sistemas da União Europeia, se o intermediário falhar", "valor": 20000, "unidade": "€", "vigenteDesde": null, "verificadoEm": "2026-12-30",
+    "fonte": { "titulo": "Investor compensation schemes (em inglês)", "entidade": "Comissão Europeia", "url": "https://finance.ec.europa.eu/capital-markets-union-and-financial-markets/financial-markets/securities-markets/investor-compensation-schemes_en", "seccao": "EU rules to protect investors", "consultadaEm": "2026-12-30" }
   }
 ]

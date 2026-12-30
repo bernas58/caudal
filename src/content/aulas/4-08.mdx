@@ -1,0 +1,136 @@
+---
+id: 4-08
+modulo: 4
+ordem: 8
+titulo: Processos e gargalos
+minutos: 7
+objetivos:
+  - Encontrar a etapa que limita um processo
+  - Relacionar clientes à espera, ritmo e tempo
+  - Perceber porque a espera dispara perto do limite
+prerequisitos:
+  - 4-04
+valoresLegais: []
+fontes:
+  - titulo: Introduction to Business (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/introduction-business/pages/10-2-the-production-process-how-do-we-make-it
+    seccao: 'Secção 10.2, "One for All: Mass Production" e "Just for You: Customizing Goods"'
+    consultadaEm: '2026-12-30'
+  - titulo: Introduction to Business (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/introduction-business/pages/10-5-production-and-operations-control
+    seccao: 'Secção 10.5, "Routing: Where to Next?" e "Scheduling: When Do We Do It?"'
+    consultadaEm: '2026-12-30'
+  - titulo: 15.760A Operations Management (em inglês)
+    entidade: MIT OpenCourseWare
+    url: https://ocw.mit.edu/courses/15-760a-operations-management-spring-2002/pages/lecture-notes/
+    seccao: Aulas 8 e 10, "Process Flow Models" e "Queueing Systems"
+    consultadaEm: '2026-12-30'
+---
+
+<Cartao tipo="explicacao" titulo="A etapa mais lenta manda">
+
+Um processo é uma sequência de etapas. A <Termo id="capacidade">capacidade</Termo> é o máximo que cada uma faz por hora.
+
+O processo inteiro nunca anda mais depressa do que a etapa mais lenta, o <Termo id="gargalo">gargalo</Termo>.
+
+Melhorar qualquer outra etapa não faz sair nem mais uma peça.
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Uma oficina de camisolas">
+
+| Etapa | Capacidade por hora |
+|---|---|
+| Cortar | 30 |
+| **Coser** | **12** |
+| Embalar | 20 |
+
+**1.** Saem 12 por hora. É a costura que decide.
+
+**2.** Se o corte trabalhar a 30, acumulam-se 18 por hora à porta da costura. Isso é dinheiro parado.
+
+**3.** Uma segunda máquina de costura dá 24. O gargalo passa para a embalagem, com 20.
+
+Resolvido um gargalo, aparece outro. Convém saber qual é antes de gastar.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Procura o gargalo">
+
+<Interacao nome="gargalo" />
+
+<Pergunta id="4-08-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Três números que andam juntos">
+
+Numa fila ou numa fábrica que já estabilizou:
+
+<Formula bloco tex="L = \lambda \times W" />
+
+- <Formula tex="L" />: quantos estão lá dentro.
+- <Formula tex="\lambda" />: quantos entram por hora.
+- <Formula tex="W" />: quanto tempo cada um lá fica.
+
+É a <Termo id="lei-de-little">lei de Little</Termo>. Se entram 12 clientes por hora e cada um fica meia hora, há em média 6 na loja.
+
+<Pergunta id="4-08-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Para que serve">
+
+A fórmula permite medir o que é difícil a partir do que é fácil. Contar encomendas abertas e encomendas por dia é simples, e diz-te o prazo.
+
+Também mostra um caminho: para entregar mais depressa ao mesmo ritmo, tem menos trabalho começado ao mesmo tempo.
+
+<Pergunta id="4-08-c" />
+
+<Aprofundar titulo="Porque as filas explodem">
+
+Num balcão com chegadas ao acaso (<Formula tex="\lambda" /> por hora) e atendimento também irregular (<Formula tex="\mu" /> por hora), o modelo mais simples dá um tempo médio no sistema de
+
+<Formula bloco tex="W = \frac{1}{\mu - \lambda}" />
+
+Com <Formula tex="\mu = 20" /> por hora:
+
+- <Formula tex="\lambda = 10" /> (metade da capacidade): 6 minutos.
+- <Formula tex="\lambda = 18" /> (90%): 30 minutos.
+- <Formula tex="\lambda = 19" /> (95%): 60 minutos.
+
+Passar de 90% para 95% de ocupação duplica a espera. A razão é a variação: quando aparecem três pessoas juntas, quase não há folga para recuperar.
+
+Sem variação, um balcão a 95% não teria fila nenhuma. Por isso, há três formas de cortar a espera: mais capacidade, menos ocupação ou menos variação, por exemplo com marcações.
+
+As hipóteses são fortes (chegadas de Poisson, serviço exponencial, uma só fila). O valor exato muda noutros casos. A forma da curva mantém-se.
+
+A lei de Little, <Formula tex="L = \lambda W" />, não precisa delas. Vale para médias de longo prazo em qualquer sistema estável.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Manter todos ocupados.** Trabalhar mais antes do gargalo só cria montes.
+
+**Planear para 100% de ocupação.** Sem folga, qualquer imprevisto vira atraso.
+
+**Melhorar a etapa que se queixa mais.** Mede primeiro.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Quanto demora?">
+
+<Pergunta id="4-08-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Onde investir">
+
+<Pergunta id="4-08-e" />
+
+</Cartao>

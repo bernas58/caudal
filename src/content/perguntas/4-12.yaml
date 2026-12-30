@@ -1,0 +1,107 @@
+perguntas:
+  - id: 4-12-a
+    aula: 4-12
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O comprador paga até 500 €. O vendedor não vende por menos de 560 €. O que se passa?
+    opcoes:
+      - texto: Devem fechar nos 530 €
+        certa: false
+        porque: A esse preço, os dois ficavam pior do que com a alternativa.
+      - texto: Não há zona de acordo só com o preço
+        certa: true
+        porque: Ou se junta outra coisa à conversa, ou cada um segue o seu caminho.
+      - texto: O vendedor tem de ceder
+        certa: false
+        porque: Não tem, se a alternativa dele vale 560 €.
+  - id: 4-12-b
+    aula: 4-12
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: 'Um cliente diz: "Não pago mais do que 2 000 €." Qual é a melhor pergunta a seguir?'
+    opcoes:
+      - texto: '"E 2 100 €?"'
+        certa: false
+        porque: Fica-se a discutir a posição, sem saber a razão.
+      - texto: '"Esse limite vem do orçamento deste mês ou do valor do trabalho?"'
+        certa: true
+        porque: Procura o interesse. Pagar em duas vezes pode resolver o primeiro caso.
+      - texto: '"Sabe quanto os outros cobram?"'
+        certa: false
+        porque: Põe o cliente à defesa e não diz porque tem aquele limite.
+  - id: 4-12-c
+    aula: 4-12
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Vais vender um carro e não fazes ideia de quanto vale. O que fazes primeiro?
+    opcoes:
+      - texto: Propões um valor muito alto, para ancorar
+        certa: false
+        porque: Sem informação, podes afastar quem comprava ou, sem saber, pedir pouco.
+      - texto: Procuras preços de carros parecidos antes de falar em números
+        certa: true
+        porque: Dá-te uma referência para propor e para avaliar propostas.
+      - texto: Pedes ao comprador que decida sozinho
+        certa: false
+        porque: Ele tem interesse num preço baixo.
+  - id: 4-12-d
+    aula: 4-12
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Um comprador paga até 6 200 € e o vendedor aceita a partir de 5 500 €. Qual é o tamanho da zona de acordo?
+    resposta: 700
+    tolerancia: 0.01
+    unidade: €
+    resolucao: 6 200 − 5 500 = 700 €.
+  - id: 4-12-e
+    aula: 4-12
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Tens uma proposta escrita de 1 450 € noutra empresa. A tua oferece 1 400 € e mais cinco dias de férias. O que deves comparar?
+    opcoes:
+      - texto: "Só o salário: 1 450 € é mais"
+        certa: false
+        porque: Deixas de fora coisas a que podes dar valor.
+      - texto: "Nada: já trabalhas aqui"
+        certa: false
+        porque: A outra proposta é a tua alternativa. Vale a pena usá-la.
+      - texto: O pacote inteiro com a alternativa inteira
+        certa: true
+        porque: Férias, deslocações, estabilidade e aprendizagem também contam.
+  - id: 4-12-x
+    aula: 4-12
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: De onde vem, sobretudo, a força numa negociação?
+    opcoes:
+      - texto: De falar mais alto
+        certa: false
+        porque: Pode acabar com a conversa.
+      - texto: De ter uma boa alternativa se não houver acordo
+        certa: true
+        porque: Permite recusar sem receio.
+      - texto: De esconder que se quer negociar
+        certa: false
+        porque: Não muda o que acontece se falhar.
+  - id: 4-12-y
+    aula: 4-12
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Porque é que uma garantia longa num carro usado ajuda o comprador a decidir?
+    opcoes:
+      - texto: Porque seria cara para quem vende um carro mau
+        certa: true
+        porque: O sinal é credível por custar mais a quem mente.
+      - texto: Porque torna o carro mais novo
+        certa: false
+        porque: O carro é o mesmo. Muda a informação.
+      - texto: Porque a garantia baixa o preço
+        certa: false
+        porque: Costuma acontecer o contrário.

@@ -1,0 +1,101 @@
+perguntas:
+  - id: 6-14-a
+    aula: 6-14
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma casa tem rendimento bruto de 6%. O que falta para a comparar com um depósito a 3%?
+    opcoes:
+      - texto: "Nada: 6% é o dobro"
+        certa: false
+        porque: O bruto esquece os gastos e os meses vazios.
+      - texto: Tirar os gastos e os meses vazios, e contar com o risco e o trabalho
+        certa: true
+        porque: Só depois se comparam.
+      - texto: Saber a cor da casa
+        certa: false
+        porque: Não muda o rendimento.
+  - id: 6-14-b
+    aula: 6-14
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Compraste uma casa de 150 000 € com 30 000 € teus. O preço desce 10%. Que parte dos teus 30 000 € perdeste?
+    opcoes:
+      - texto: 10%
+        certa: false
+        porque: 10% é da casa inteira, e não da tua parte.
+      - texto: 50%
+        certa: true
+        porque: 15 000 € em 30 000 €. A dívida não desce.
+      - texto: Nada, enquanto não a venderes
+        certa: false
+        porque: O valor desceu na mesma, e pode impedir-te de mudar.
+  - id: 6-14-c
+    aula: 6-14
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O que distingue o ouro de uma ação, como investimento?
+    opcoes:
+      - texto: O ouro nunca desce
+        certa: false
+        porque: Já teve descidas longas e grandes.
+      - texto: "O ouro não gera rendimento: só ganhas se o preço subir"
+        certa: true
+        porque: Uma empresa pode ter lucros e distribuí-los.
+      - texto: O ouro é garantido pelo Estado
+        certa: false
+        porque: Não tem garantia de valor.
+  - id: 6-14-d
+    aula: 6-14
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Uma casa custa 160 000 €. A renda é 7 200 € por ano, e os gastos e meses vazios somam 2 400 €. Qual é o rendimento líquido, antes de impostos?
+    resposta: 3
+    tolerancia: 0.01
+    unidade: "%"
+    resolucao: (7 200 − 2 400) ÷ 160 000 = 4 800 ÷ 160 000 = 3%.
+  - id: 6-14-e
+    aula: 6-14
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: O preço do petróleo ficou igual durante um ano, e um fundo de petróleo perdeu 12%. Qual é a explicação mais provável?
+    opcoes:
+      - texto: O gestor roubou
+        certa: false
+        porque: Há uma razão mais comum.
+      - texto: Os futuros seguintes eram mais caros, e o fundo perdeu ao trocar de contrato
+        certa: true
+        porque: É o efeito do contango.
+      - texto: O fundo tinha pouco petróleo guardado
+        certa: false
+        porque: A maioria não guarda nenhum.
+  - id: 6-14-x
+    aula: 6-14
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que é o rendimento líquido de uma casa arrendada?
+    opcoes:
+      - texto: A renda anual a dividir pelo preço
+        certa: false
+        porque: Esse é o bruto.
+      - texto: O que sobra da renda depois dos gastos, a dividir pelo preço
+        certa: true
+        porque: É o que se deve comparar com outras aplicações.
+      - texto: O valor a que se vende
+        certa: false
+        porque: Isso é o preço.
+  - id: 6-14-y
+    aula: 6-14
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Uma casa de 120 000 € é arrendada por 500 € por mês. Qual é o rendimento bruto anual?
+    resposta: 5
+    tolerancia: 0.01
+    unidade: "%"
+    resolucao: 500 × 12 = 6 000 €. 6 000 ÷ 120 000 = 5%.

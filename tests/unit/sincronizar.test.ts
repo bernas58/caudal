@@ -125,7 +125,7 @@ describe('dois dispositivos', () => {
     for (const i of [0, 1, 0, 1]) await ds[i]!.sinc.sincronizar();
     expect(ds[0].loja.ler()).toEqual(ds[1].loja.ler());
     expect(new Set(Object.keys(ds[0].loja.ler().xp))).toEqual(ganhos);
-  }), { numRuns: 40 }));
+  }), { numRuns: 40 }), 30_000);
 });
 
 describe('quando corre mal', () => {

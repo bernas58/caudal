@@ -1,0 +1,107 @@
+perguntas:
+  - id: 4-03-a
+    aula: 4-03
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um fabricante vende 80% da produção a uma só cadeia de lojas. Que força é mais forte?
+    opcoes:
+      - texto: O poder dos fornecedores
+        certa: false
+        porque: Aqui ele é o fornecedor. O problema está em quem lhe compra.
+      - texto: O poder dos clientes
+        certa: true
+        porque: Se a cadeia exigir um desconto, é difícil recusar.
+      - texto: A ameaça de substitutos
+        certa: false
+        porque: Pode existir, mas o enunciado fala de dependência de um comprador.
+  - id: 4-03-b
+    aula: 4-03
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Numa cadeia há 300 confeções parecidas e 4 marcas muito conhecidas. Onde esperas margens maiores?
+    opcoes:
+      - texto: Nas marcas, porque são mais difíceis de substituir
+        certa: true
+        porque: Uma confeção troca-se por outra. A marca não.
+      - texto: Nas confeções, porque fazem o trabalho
+        certa: false
+        porque: O trabalho é necessário, mas muitos o podem fazer.
+      - texto: São iguais, porque uma precisa da outra
+        certa: false
+        porque: Precisam, mas a marca escolhe entre 300 e a confeção entre 4.
+  - id: 4-03-c
+    aula: 4-03
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Qual destes é um efeito de rede?
+    opcoes:
+      - texto: Um hotel dá pontos a quem volta
+        certa: false
+        porque: "Isso cria um custo de mudança: perdes os pontos se fores a outro."
+      - texto: Uma fábrica maior produz mais barato
+        certa: false
+        porque: Isso são economias de escala.
+      - texto: Um site de anúncios tem mais compradores porque tem mais vendedores
+        certa: true
+        porque: Cada utilizador novo torna o site mais útil para os outros.
+  - id: 4-03-d
+    aula: 4-03
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Um programa rival custa 15 € por mês. Mudar custa-te 96 €, que repartes por 12 meses. Até que preço mensal te compensa ficar no programa atual?
+    resposta: 23
+    tolerancia: 0.01
+    unidade: €
+    resolucao: 96 ÷ 12 = 8 € por mês. 15 + 8 = 23 €. Acima disso, compensa mudar.
+  - id: 4-03-e
+    aula: 4-03
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um setor tem lucros altos. Qual destas razões torna mais provável que continuem?
+    opcoes:
+      - texto: O setor está na moda
+        certa: false
+        porque: Isso atrai concorrentes, que fazem descer os lucros.
+      - texto: Entrar exige uma rede cara e licenças difíceis
+        certa: true
+        porque: As barreiras travam quem os lucros iam atrair.
+      - texto: Os clientes mudam de fornecedor sem custo
+        certa: false
+        porque: Isso aumenta a pressão sobre os preços.
+  - id: 4-03-x
+    aula: 4-03
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Qual destes é um substituto de um cinema?
+    opcoes:
+      - texto: Outro cinema na mesma cidade
+        certa: false
+        porque: Esse é um rival direto.
+      - texto: Uma plataforma de filmes em casa
+        certa: true
+        porque: Resolve a mesma necessidade de outra forma.
+      - texto: A distribuidora que fornece os filmes
+        certa: false
+        porque: É um fornecedor.
+  - id: 4-03-y
+    aula: 4-03
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Porque é que uma ameaça de entrada forte baixa os lucros, mesmo antes de alguém entrar?
+    opcoes:
+      - texto: Porque preços altos atrairiam concorrentes
+        certa: true
+        porque: As empresas contêm o preço para não tornar a entrada apetecível.
+      - texto: Porque obriga a pagar mais impostos
+        certa: false
+        porque: Os impostos não dependem de quem pode entrar.
+      - texto: "Não baixa: só conta quem já entrou"
+        certa: false
+        porque: A possibilidade já limita as decisões.

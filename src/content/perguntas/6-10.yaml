@@ -1,0 +1,107 @@
+perguntas:
+  - id: 6-10-a
+    aula: 6-10
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que distingue um ETF de um fundo tradicional?
+    opcoes:
+      - texto: É sempre mais seguro
+        certa: false
+        porque: O risco vem do que tem dentro.
+      - texto: Compra-se e vende-se em bolsa durante o dia
+        certa: true
+        porque: Por isso tem spread e um preço que muda.
+      - texto: Garante o capital
+        certa: false
+        porque: Nenhum dos dois o garante, em geral.
+  - id: 6-10-b
+    aula: 6-10
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um fundo de índice cobra 0,2% por ano. O índice cai 25%. O que esperas do fundo?
+    opcoes:
+      - texto: Que caia menos, porque alguém o gere
+        certa: false
+        porque: Um fundo de índice segue-o, também na descida.
+      - texto: Que caia cerca de 25,2%
+        certa: true
+        porque: Acompanha o índice, menos o custo.
+      - texto: Que caia 0,2%
+        certa: false
+        porque: Esse é o custo, e não o risco.
+  - id: 6-10-c
+    aula: 6-10
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um ETF cota em euros e só tem empresas dos Estados Unidos. O dólar cai 10% face ao euro. O que te acontece?
+    opcoes:
+      - texto: Nada, porque comprei em euros
+        certa: false
+        porque: A moeda da cotação não muda o que está lá dentro.
+      - texto: Perdes cerca de 10%, se as ações não mexerem em dólares
+        certa: true
+        porque: O risco de câmbio vem dos ativos.
+      - texto: Ganhas 10%
+        certa: false
+        porque: Um dólar mais fraco vale menos euros.
+  - id: 6-10-d
+    aula: 6-10
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Tens 8 000 € num fundo com um custo de 0,5% por ano. Quanto pagas num ano, aproximadamente?
+    resposta: 40
+    tolerancia: 0.01
+    unidade: €
+    resolucao: 8 000 × 0,5% = 40 €. Sai do valor do fundo, sem fatura.
+  - id: 6-10-e
+    aula: 6-10
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O índice rendeu 6,0%. O fundo A rendeu 5,9% e o fundo B 5,2%. Os dois seguem o mesmo índice. O que concluis?
+    opcoes:
+      - texto: O A ficou mais perto do índice, e o B perdeu 0,8 pontos
+        certa: true
+        porque: Vale a pena ver se acontece todos os anos e porquê.
+      - texto: O B é melhor, porque arriscou menos
+        certa: false
+        porque: Seguem o mesmo índice, com o mesmo risco.
+      - texto: A diferença é irrelevante
+        certa: false
+        porque: 0,7 pontos por ano, durante 30 anos, são muito dinheiro.
+  - id: 6-10-x
+    aula: 6-10
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que é um fundo de investimento?
+    opcoes:
+      - texto: Um depósito com juros mais altos
+        certa: false
+        porque: Não é um depósito, e pode perder valor.
+      - texto: Dinheiro de muitas pessoas aplicado em conjunto
+        certa: true
+        porque: Cada uma tem uma parte do cesto.
+      - texto: Uma empresa onde se trabalha
+        certa: false
+        porque: É um veículo de investimento.
+  - id: 6-10-y
+    aula: 6-10
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um fundo de índice...
+    opcoes:
+      - texto: tenta fazer melhor do que o mercado
+        certa: false
+        porque: Isso é a gestão ativa.
+      - texto: tenta acompanhar uma lista de títulos já definida
+        certa: true
+        porque: O objetivo é ficar o mais perto possível.
+      - texto: escolhe só empresas seguras
+        certa: false
+        porque: Tem as que estiverem no índice.

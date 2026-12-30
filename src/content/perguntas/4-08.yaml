@@ -1,0 +1,95 @@
+perguntas:
+  - id: 4-08-a
+    aula: 4-08
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: As etapas fazem 40, 25 e 30 por hora. Compras uma máquina que leva a primeira de 40 para 60. Quanto passa a sair?
+    opcoes:
+      - texto: 60 por hora
+        certa: false
+        porque: A primeira etapa não chega ao fim do processo sozinha.
+      - texto: 25 por hora, como antes
+        certa: true
+        porque: A segunda etapa continua a limitar.
+      - texto: 43 por hora, a média das três
+        certa: false
+        porque: O ritmo é o da etapa mais lenta, e não o da média.
+  - id: 4-08-b
+    aula: 4-08
+    uso: aula
+    tipo: numero
+    dificuldade: 1
+    enunciado: Num café entram 16 clientes por hora e cada um fica meia hora. Quantos estão lá dentro, em média?
+    resposta: 8
+    tolerancia: 0.01
+    unidade: clientes
+    resolucao: 16 × 0,5 = 8 clientes.
+  - id: 4-08-c
+    aula: 4-08
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma equipa acaba 5 pedidos por dia e tem 60 abertos. Quer entregar mais depressa sem trabalhar mais horas. O que ajuda?
+    opcoes:
+      - texto: Começar mais pedidos ao mesmo tempo
+        certa: false
+        porque: Aumenta os abertos, e cada um demora mais.
+      - texto: Ter menos pedidos abertos ao mesmo tempo
+        certa: true
+        porque: 60 ÷ 5 = 12 dias. Com 30 abertos, seriam 6.
+      - texto: Fazer mais reuniões de acompanhamento
+        certa: false
+        porque: Gastam capacidade sem reduzir o que está aberto.
+  - id: 4-08-d
+    aula: 4-08
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Uma oficina tem 36 carros lá dentro e entrega 4 por dia. Quanto tempo demora um carro, em média?
+    resposta: 9
+    tolerancia: 0.01
+    unidade: dias
+    resolucao: 36 ÷ 4 = 9 dias.
+  - id: 4-08-e
+    aula: 4-08
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um balcão de atendimento está ocupado 95% do tempo, com chegadas irregulares. O que esperas?
+    opcoes:
+      - texto: Pouca espera, porque ainda há 5% de folga
+        certa: false
+        porque: Com variação, 5% não chega para recuperar dos picos.
+      - texto: Esperas longas, que descem muito com um pouco mais de capacidade
+        certa: true
+        porque: Perto do limite, a curva é muito inclinada.
+      - texto: Nenhuma espera, se cada pessoa for atendida depressa
+        certa: false
+        porque: A espera vem dos picos, e não só do tempo de cada atendimento.
+  - id: 4-08-x
+    aula: 4-08
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que é o gargalo de um processo?
+    opcoes:
+      - texto: A etapa com mais pessoas
+        certa: false
+        porque: Pode ter muitas pessoas e folga.
+      - texto: A etapa com menos capacidade
+        certa: true
+        porque: É ela que limita o que sai no fim.
+      - texto: A última etapa
+        certa: false
+        porque: Pode ser qualquer uma.
+  - id: 4-08-y
+    aula: 4-08
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Numa fila entram 30 pessoas por hora e há, em média, 5 lá dentro. Quantos minutos passa lá cada uma?
+    resposta: 10
+    tolerancia: 0.01
+    unidade: minutos
+    resolucao: 5 ÷ 30 = 1/6 de hora, ou seja, 10 minutos.

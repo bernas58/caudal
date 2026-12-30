@@ -1,0 +1,95 @@
+perguntas:
+  - id: 5-12-a
+    aula: 5-12
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma empresa tem um ciclo de caixa de −15 dias. O que significa?
+    opcoes:
+      - texto: Está a perder dinheiro
+        certa: false
+        porque: O ciclo mede dias, e não lucro.
+      - texto: Recebe dos clientes antes de pagar aos fornecedores
+        certa: true
+        porque: São os fornecedores que financiam a atividade.
+      - texto: "Enganou-se: o ciclo não pode ser negativo"
+        certa: false
+        porque: Pode, em negócios que recebem na hora e pagam mais tarde.
+  - id: 5-12-b
+    aula: 5-12
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um fornecedor dá 2% de desconto por pagares 20 dias mais cedo. Tens uma linha de crédito a 9% por ano. O que fazes?
+    opcoes:
+      - texto: "Recusas: 2% é menos do que 9%"
+        certa: false
+        porque: Os 2% são por 20 dias, e os 9% são por um ano inteiro.
+      - texto: Usas o crédito e pagas cedo
+        certa: true
+        porque: 20 dias a 9% custam cerca de 0,5%, e poupas 2%.
+      - texto: É indiferente
+        certa: false
+        porque: Poupas cerca de 1,5% do valor de cada fatura.
+  - id: 5-12-c
+    aula: 5-12
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: A previsão mostra um saldo negativo daqui a seis semanas. O que é melhor fazer primeiro?
+    opcoes:
+      - texto: Esperar para ver se se confirma
+        certa: false
+        porque: Perdes o tempo que a previsão te deu.
+      - texto: Antecipar cobranças e falar já com o banco e os fornecedores
+        certa: true
+        porque: As opções são mais e melhores antes da urgência.
+      - texto: Fazer grandes descontos a crédito
+        certa: false
+        porque: Vendes mais, mas não recebes a tempo.
+  - id: 5-12-d
+    aula: 5-12
+    uso: aula
+    tipo: numero
+    dificuldade: 1
+    enunciado: Uma empresa tem 35 dias em stock, recebe a 45 e paga a 30. Qual é o ciclo de conversão de caixa?
+    resposta: 50
+    tolerancia: 0.01
+    unidade: dias
+    resolucao: 35 + 45 − 30 = 50 dias.
+  - id: 5-12-e
+    aula: 5-12
+    uso: aula
+    tipo: numero
+    dificuldade: 3
+    enunciado: Uma empresa gasta 1 500 € por dia e tem um ciclo de 60 dias. Consegue reduzi-lo para 40. Quanto dinheiro liberta, aproximadamente?
+    resposta: 30000
+    tolerancia: 1
+    unidade: €
+    resolucao: 20 dias × 1 500 € = 30 000 €.
+  - id: 5-12-x
+    aula: 5-12
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que encurta o ciclo de conversão de caixa?
+    opcoes:
+      - texto: Dar mais prazo aos clientes
+        certa: false
+        porque: Aumenta os dias a receber.
+      - texto: Vender a mercadoria mais depressa
+        certa: true
+        porque: Reduz os dias em stock.
+      - texto: Pagar aos fornecedores mais cedo
+        certa: false
+        porque: O teu dinheiro sai antes.
+  - id: 5-12-y
+    aula: 5-12
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: A mercadoria fica 20 dias, os clientes pagam a 50 e os fornecedores esperam 25. Qual é o ciclo de caixa?
+    resposta: 45
+    tolerancia: 0.01
+    unidade: dias
+    resolucao: 20 + 50 − 25 = 45 dias.

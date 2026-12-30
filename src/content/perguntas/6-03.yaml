@@ -1,0 +1,101 @@
+perguntas:
+  - id: 6-03-a
+    aula: 6-03
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Compras uma ação a 40 €. Recebes 2 € de dividendo e vendes a 38 €. Qual foi o retorno?
+    opcoes:
+      - texto: 5%
+        certa: false
+        porque: Esse é só o dividendo. O preço também contou.
+      - texto: 0%
+        certa: true
+        porque: Mais 2 € do dividendo e menos 2 € no preço.
+      - texto: −5%
+        certa: false
+        porque: Esqueceste o dividendo.
+  - id: 6-03-b
+    aula: 6-03
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: A empresa anuncia lucros 20% maiores, e a ação desce 8%. Como é possível?
+    opcoes:
+      - texto: Os investidores enganaram-se de certeza
+        certa: false
+        porque: Pode acontecer, mas há uma razão mais simples.
+      - texto: Esperava-se um crescimento ainda maior
+        certa: true
+        porque: O preço já incluía expectativas mais altas.
+      - texto: É impossível
+        certa: false
+        porque: É frequente. O preço reage à diferença face ao esperado.
+  - id: 6-03-c
+    aula: 6-03
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Tens todo o dinheiro em ações da empresa onde trabalhas. Qual é o principal problema?
+    opcoes:
+      - texto: Se ela correr mal, podes perder o emprego e as poupanças ao mesmo tempo
+        certa: true
+        porque: Os dois riscos estão ligados.
+      - texto: Nenhum, porque a conheces bem
+        certa: false
+        porque: Conhecer por dentro não elimina o risco.
+      - texto: Não podes votar nas assembleias
+        certa: false
+        porque: Como acionista, em geral podes.
+  - id: 6-03-d
+    aula: 6-03
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Compras uma ação a 25 €. Recebes 0,50 € de dividendo e vendes a 26,50 €. Qual foi o retorno, em percentagem?
+    resposta: 8
+    tolerancia: 0.01
+    unidade: "%"
+    resolucao: (0,50 + 1,50) ÷ 25 = 2 ÷ 25 = 8%.
+  - id: 6-03-e
+    aula: 6-03
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: A ação A custa 5 € e B custa 200 €. A primeira tem um lucro de 0,10 € por ação, e a segunda de 20 €. Qual está mais cara face ao lucro?
+    opcoes:
+      - texto: "A: paga-se 50 vezes o lucro"
+        certa: true
+        porque: 5 ÷ 0,10 = 50. Na B paga-se 10 vezes.
+      - texto: B, porque custa 200 €
+        certa: false
+        porque: O preço por ação depende de quantas existem.
+      - texto: São iguais
+        certa: false
+        porque: 50 e 10 são muito diferentes.
+  - id: 6-03-x
+    aula: 6-03
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que compras quando compras uma ação?
+    opcoes:
+      - texto: Um empréstimo à empresa
+        certa: false
+        porque: Isso é uma obrigação.
+      - texto: Uma parte da empresa
+        certa: true
+        porque: Com os seus lucros e os seus riscos.
+      - texto: Um direito a receber sempre dividendos
+        certa: false
+        porque: A empresa pode não os pagar.
+  - id: 6-03-y
+    aula: 6-03
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Uma ação vai pagar 1 € no próximo ano, com dividendos a crescer 2% por ano. O retorno exigido é 7%. Que preço dá o modelo?
+    resposta: 20
+    tolerancia: 0.01
+    unidade: €
+    resolucao: 1 ÷ (0,07 − 0,02) = 20 €.

@@ -1,0 +1,107 @@
+perguntas:
+  - id: 5-02-a
+    aula: 5-02
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: A empresa pagou 8 000 € por um estudo de mercado no ano passado. Hoje decide se lança o produto. O estudo conta?
+    opcoes:
+      - texto: Sim, porque faz parte do custo do produto
+        certa: false
+        porque: Já foi pago. Lançar ou não lançar não o traz de volta.
+      - texto: Não, porque é igual nos dois casos
+        certa: true
+        porque: É um custo irrecuperável.
+      - texto: Só metade
+        certa: false
+        porque: "Não há razão para metade: ou muda com a decisão, ou não."
+  - id: 5-02-b
+    aula: 5-02
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um projeto precisa de 6 000 € de fundo de maneio, que voltam ao fim de 4 anos. Qual é o custo?
+    opcoes:
+      - texto: 6 000 €
+        certa: false
+        porque: O dinheiro volta. Não é gasto.
+      - texto: Nenhum, porque volta
+        certa: false
+        porque: Volta quatro anos depois, e podia ter rendido.
+      - texto: O que esse dinheiro podia ter rendido entretanto
+        certa: true
+        porque: É por isso que entra com sinal menos no início e mais no fim.
+  - id: 5-02-c
+    aula: 5-02
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Porque se soma a depreciação ao resultado depois de imposto?
+    opcoes:
+      - texto: Porque foi descontada e não houve saída de dinheiro
+        certa: true
+        porque: Serviu para calcular o imposto. A saída aconteceu na compra.
+      - texto: Porque a máquina vale mais todos os anos
+        certa: false
+        porque: A depreciação reparte o custo. Não aumenta o valor.
+      - texto: Porque o Estado a devolve
+        certa: false
+        porque: O Estado não a paga. Só reduz o imposto a pagar.
+  - id: 5-02-d
+    aula: 5-02
+    uso: aula
+    tipo: numero
+    dificuldade: 3
+    enunciado: Por ano, um projeto vende 30 000 €, tem 15 000 € de custos em dinheiro e 10 000 € de depreciação. O imposto é 20%. Que dinheiro entra por ano?
+    resposta: 14000
+    tolerancia: 0.5
+    unidade: €
+    resolucao: "Resultado: 30 000 − 15 000 − 10 000 = 5 000 €. Imposto: 1 000 €. 4 000 + 10 000 = 14 000 €."
+  - id: 5-02-e
+    aula: 5-02
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um produto novo vai vender 100 000 €, dos quais 30 000 € a clientes que deixam de comprar o antigo. Que vendas contam para a decisão?
+    opcoes:
+      - texto: 100 000 €
+        certa: false
+        porque: Uma parte já existia com outro nome.
+      - texto: 70 000 €
+        certa: true
+        porque: Só contam as vendas a mais. Falta ainda ver a margem de cada produto.
+      - texto: 30 000 €
+        certa: false
+        porque: Essas são as que apenas mudam de produto.
+  - id: 5-02-x
+    aula: 5-02
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Qual destes valores conta para decidir um projeto?
+    opcoes:
+      - texto: O salário do diretor, que é o mesmo com ou sem projeto
+        certa: false
+        porque: Não muda com a decisão.
+      - texto: A renda que se deixa de receber por usar o armazém
+        certa: true
+        porque: É uma diferença causada pelo projeto.
+      - texto: A pesquisa paga no ano passado
+        certa: false
+        porque: Já não se recupera.
+  - id: 5-02-y
+    aula: 5-02
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um projeto tem 5 000 € de lucro e 3 000 € de depreciação por ano. Sem mais mudanças, quanto dinheiro gera?
+    opcoes:
+      - texto: 2 000 €
+        certa: false
+        porque: A depreciação soma-se, não se tira outra vez.
+      - texto: 5 000 €
+        certa: false
+        porque: O lucro já tem descontada a depreciação, que não foi uma saída.
+      - texto: 8 000 €
+        certa: true
+        porque: 5 000 + 3 000.

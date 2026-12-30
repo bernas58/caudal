@@ -1,0 +1,128 @@
+---
+id: 6-11
+modulo: 6
+ordem: 11
+titulo: O peso dos custos
+minutos: 6
+objetivos:
+  - Somar todos os custos de um investimento
+  - Calcular o efeito de um custo em muitos anos
+  - Reconhecer custos que não aparecem numa fatura
+prerequisitos:
+  - 6-10
+valoresLegais: []
+fontes:
+  - titulo: How Fees and Expenses Affect Your Investment Portfolio (em inglês)
+    entidade: Investor.gov, SEC
+    url: https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/updated
+    seccao: '"Fees and Expenses Reduce Your Investment Returns"'
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/7-2-time-value-of-money-tvm-basics
+    seccao: Secção 7.2, "Learning Outcomes" e "Single-Period Scenario"
+    consultadaEm: '2026-12-30'
+---
+
+<Cartao tipo="explicacao" titulo="Uma percentagem que também se acumula">
+
+Um custo de 1,5% por ano parece pouco. Mas sai do total todos os anos, e não só do ganho.
+
+Se o investimento rende 5%, 1,5 pontos são quase um terço do que ele produz. E o que sai deixa de render nos anos seguintes.
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Trinta anos, duas comissões">
+
+10 000 € a render 5% por ano, antes de custos.
+
+| Custo anual | Ao fim de 30 anos |
+|---|---|
+| 0% | 43 219 € |
+| 0,2% | 40 817 € |
+| 1,5% | 28 068 € |
+
+**1.** Com 1,5%, ficas com menos 15 151 € do que sem custos.
+
+**2.** É 46% do ganho que podias ter tido.
+
+**3.** O custo é certo. Os 5% são uma hipótese.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+<Interacao nome="custos" />
+
+<Pergunta id="6-11-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Os que se veem e os que não">
+
+- **Comissão de gestão**, tirada do fundo todos os dias.
+- **Comissões** de subscrição, resgate, ordem e guarda de títulos.
+- **Spread** entre compra e venda.
+- **Câmbio**, por vezes acima de 1% por operação.
+- **Impostos**, que terão o seu módulo.
+
+"Sem comissões" quer dizer que o serviço é pago de outra forma. Pergunta qual.
+
+<Pergunta id="6-11-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Quando pagar mais compensa">
+
+Um custo maior pode ter razão de ser: aconselhamento de que precisas, planeamento, alguém que te impede de vender em pânico.
+
+A pergunta é o que recebes por ele, em euros. 1% de 50 000 € são 500 € por ano, todos os anos.
+
+<Pergunta id="6-11-c" />
+
+<Aprofundar titulo="Decompor a perda">
+
+Com capital <Formula tex="C" />, retorno bruto <Formula tex="g" />, custo <Formula tex="c" /> e <Formula tex="n" /> anos, a perda total é
+
+<Formula bloco tex="C\left[(1+g)^n-(1+g-c)^n\right]" />
+
+Com <Formula tex="g = 5\%" />, <Formula tex="c = 1{,}5\%" /> e <Formula tex="n = 30" />: 15 151 €. Divide-se em duas partes:
+
+- **Comissões pagas:** <Formula tex="\sum c\,C(1+g-c)^{t} = 150 \times \frac{1{,}035^{30}-1}{0{,}035} = 7\,743" /> €.
+- **O que esse dinheiro deixou de render:** 7 408 €.
+
+Quase metade da perda nunca aparece em nenhum extrato.
+
+**Regra rápida.** A fração do valor final que se perde é, aproximadamente, <Formula tex="1-e^{-cn}" />. Com <Formula tex="cn = 0{,}45" />: 36%. Aqui, o valor exato é <Formula tex="1 - 28\,068/43\,219 = 35\%" />.
+
+**Custos que dependem do lucro.** Uma comissão de 20% sobre os ganhos é assimétrica: o gestor recebe quando sobe e não devolve quando desce. Convém ver se só cobra acima do máximo anterior.
+
+**Rotação.** Se um fundo troca toda a carteira uma vez por ano e cada volta completa custa 0,3%, são mais 0,3 pontos que não aparecem na comissão de gestão.
+
+Um custo mais baixo não garante um resultado melhor em cada caso. Mas, entre dois fundos que seguem o mesmo índice, é das poucas diferenças que se conhece antes.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Comparar o custo com o capital.** Compara-o com o que esperas ganhar.
+
+**Olhar para um só custo.** Um fundo barato numa conta cara pode sair caro.
+
+**Trocar muito para poupar pouco.** Cada mudança tem custos e pode ter impostos.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Quanto custa ficar?">
+
+<Pergunta id="6-11-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Onde está o custo?">
+
+<Pergunta id="6-11-e" />
+
+</Cartao>

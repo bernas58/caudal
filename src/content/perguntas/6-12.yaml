@@ -1,0 +1,107 @@
+perguntas:
+  - id: 6-12-a
+    aula: 6-12
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O mercado rendeu 6%. Os investidores passivos tiveram 6% antes de custos. Quanto tiveram, em média, os ativos antes de custos?
+    opcoes:
+      - texto: Mais do que 6%, porque estudam
+        certa: false
+        porque: Os ganhos de uns são as perdas de outros.
+      - texto: 6%
+        certa: true
+        porque: Se o total é 6% e uma parte teve 6%, a outra também.
+      - texto: Menos do que 6%
+        certa: false
+        porque: Só depois de descontar custos maiores.
+  - id: 6-12-b
+    aula: 6-12
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Entre 1 000 fundos, 30 bateram o índice cinco anos seguidos. O que concluis?
+    opcoes:
+      - texto: Que 30 gestores têm talento
+        certa: false
+        porque: O acaso, sozinho, daria cerca de 31.
+      - texto: Que pode ser só acaso
+        certa: true
+        porque: Com metade a ganhar em cada ano, 1 000 ÷ 32 ≈ 31.
+      - texto: Que o índice está mal calculado
+        certa: false
+        porque: O número é o que se espera do acaso.
+  - id: 6-12-c
+    aula: 6-12
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Sai no jornal que uma empresa teve um ano excelente. Compras logo a seguir. O que é provável?
+    opcoes:
+      - texto: Ganhar, porque a notícia é boa
+        certa: false
+        porque: Milhares de pessoas leram o mesmo.
+      - texto: O preço já ter subido com a notícia
+        certa: true
+        porque: O que todos sabem costuma já estar no preço.
+      - texto: Perder de certeza
+        certa: false
+        porque: Também não. Só deixaste de ter uma vantagem.
+  - id: 6-12-d
+    aula: 6-12
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Há 1 000 fundos, e cada um tem 50% de hipóteses de bater o índice em cada ano, por acaso. Quantos esperas que o batam três anos seguidos?
+    resposta: 125
+    tolerancia: 0.01
+    unidade: fundos
+    resolucao: 1 000 × 0,5³ = 1 000 ÷ 8 = 125 fundos.
+  - id: 6-12-e
+    aula: 6-12
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma pessoa mostra-te 40 previsões certas seguidas num vídeo. O que perguntas primeiro?
+    opcoes:
+      - texto: Quanto custa o curso
+        certa: false
+        porque: Ainda não sabes se há algo para aprender.
+      - texto: Quantas previsões fez no total e se as publicou antes
+        certa: true
+        porque: É fácil mostrar só as que deram certo.
+      - texto: Em que ativo investiu
+        certa: false
+        porque: O problema não é o ativo, mas a prova.
+  - id: 6-12-x
+    aula: 6-12
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que tenta fazer um fundo passivo?
+    opcoes:
+      - texto: Ganhar mais do que o mercado
+        certa: false
+        porque: Isso tenta o ativo.
+      - texto: Acompanhar um índice com o menor custo possível
+        certa: true
+        porque: Aceita o resultado do mercado, bom ou mau.
+      - texto: Evitar todas as descidas
+        certa: false
+        porque: Desce com o índice.
+  - id: 6-12-y
+    aula: 6-12
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Porque é que a gestão ativa fica atrás, em média?
+    opcoes:
+      - texto: Porque os gestores são maus
+        certa: false
+        porque: O argumento vale mesmo que sejam todos excelentes.
+      - texto: Porque tem o retorno do mercado menos custos maiores
+        certa: true
+        porque: A média antes de custos é igual para os dois grupos.
+      - texto: Porque os índices são manipulados
+        certa: false
+        porque: A conta não depende disso.

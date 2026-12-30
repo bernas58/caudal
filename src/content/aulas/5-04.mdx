@@ -1,0 +1,127 @@
+---
+id: 5-04
+modulo: 5
+ordem: 4
+titulo: Taxa interna de rentabilidade
+minutos: 7
+objetivos:
+  - Explicar o que a TIR mede
+  - Decidir com a TIR num caso simples
+  - Reconhecer quando ela engana
+prerequisitos:
+  - 5-03
+valoresLegais: []
+fontes:
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/16-3-internal-rate-of-return-irr-method
+    seccao: Secção 16.3, "Learning Outcomes" e "Internal Rate of Return (IRR) Calculation"
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/16-4-alternative-methods
+    seccao: Secção 16.4, "Learning Outcomes" e "Profitability Index (PI)"
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/16-5-choosing-between-projects
+    seccao: Secção 16.5, "Learning Outcomes" e "Choosing between Mutually Exclusive Projects"
+    consultadaEm: '2026-12-30'
+---
+
+<Cartao tipo="explicacao" titulo="A taxa que põe o VAL a zero">
+
+A <Termo id="tir">taxa interna de rentabilidade</Termo> (TIR) é a taxa em que o projeto nem ganha nem perde face à alternativa.
+
+A carrinha de comida (−10 000 €, e depois 4 000 € em três anos) tem VAL de 308 € a 8% e de −53 € a 10%. A TIR está entre as duas: cerca de 9,7%.
+
+A regra: avança se a TIR for maior do que a taxa exigida.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Porque agrada">
+
+"Rende 9,7% por ano" percebe-se melhor do que "tem um VAL de 308 €". E calcula-se sem escolher antes uma taxa.
+
+Mas a comparação com a taxa exigida continua a ser precisa. Uma TIR de 9,7% é boa se exigires 8% e má se exigires 12%.
+
+<Pergunta id="5-04-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Pequeno e bom, ou grande e razoável">
+
+Só podes escolher um. A taxa exigida é 10%, e tudo dura um ano.
+
+- **A:** custa 1 000 € e recebe 1 300 €. TIR de 30%, VAL de 182 €.
+- **B:** custa 10 000 € e recebe 11 800 €. TIR de 18%, VAL de 727 €.
+
+**1.** A TIR prefere o A. O VAL prefere o B.
+
+**2.** Os 9 000 € a mais do B rendem 10 500 €: 16,7%, acima dos 10%.
+
+**3.** Se tens o dinheiro e não há melhor para ele, o B deixa-te mais rico.
+
+Uma percentagem esconde o tamanho.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+<Interacao nome="tir" />
+
+<Pergunta id="5-04-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Quando desconfiar">
+
+- **Projetos que se excluem:** compara os VAL.
+- **Tamanhos ou prazos diferentes:** uma TIR alta durante um ano pode valer menos do que uma razoável durante dez.
+- **Fluxos que mudam de sinal mais do que uma vez:** pode haver várias TIR, ou nenhuma.
+
+<Pergunta id="5-04-c" />
+
+<Aprofundar titulo="TIR múltiplas e TIR modificada">
+
+Uma mina custa 1 000 € hoje, dá 2 300 € no ano 1 e obriga a gastar 1 320 € no ano 2 para limpar o terreno.
+
+<Formula bloco tex="-1\,000 + \frac{2\,300}{1+r} - \frac{1\,320}{(1+r)^2} = 0" />
+
+É uma equação do segundo grau em <Formula tex="1+r" />, com duas soluções: <Formula tex="r = 10\%" /> e <Formula tex="r = 20\%" />. Entre elas o VAL é positivo, e fora delas é negativo. "A TIR é maior do que a taxa exigida" deixa de fazer sentido.
+
+O número de soluções possíveis está limitado pelo número de mudanças de sinal nos fluxos.
+
+**A TIR modificada (TIRM)** evita isto. Leva os recebimentos até ao fim, a uma taxa escolhida, e compara com o valor presente dos pagamentos:
+
+<Formula bloco tex="TIRM = \left(\frac{VF_{\text{entradas}}}{VP_{\text{saídas}}}\right)^{1/n} - 1" />
+
+Na carrinha, com 8%: <Formula tex="4\,000 \times (1{,}08^2 + 1{,}08 + 1) = 12\,985{,}60" /> €. Então <Formula tex="1{,}29856^{1/3} - 1 = 9{,}1\%" />.
+
+Diz-se muitas vezes que a TIR "supõe" que o dinheiro recebido se reinveste à própria TIR. A TIR calcula-se sem essa hipótese. Mas quem a lê como o crescimento anual da riqueza até ao fim está a fazê-la, e a TIRM usa uma taxa mais realista.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Ordenar projetos pela TIR.** Pode escolher o mais pequeno.
+
+**Somar ou fazer a média das TIR.** A TIR de dois projetos juntos não é a média das duas.
+
+**Comparar uma TIR mensal com uma taxa anual.** Põe as duas na mesma base.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Uma TIR de um ano">
+
+<Pergunta id="5-04-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Qual escolhes?">
+
+<Pergunta id="5-04-e" />
+
+</Cartao>

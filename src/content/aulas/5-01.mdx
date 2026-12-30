@@ -1,0 +1,138 @@
+---
+id: 5-01
+modulo: 5
+ordem: 1
+titulo: Valor do dinheiro no tempo
+minutos: 7
+objetivos:
+  - Trazer um valor futuro para hoje
+  - Comparar montantes em datas diferentes
+  - Somar uma série de pagamentos iguais
+prerequisitos: []
+valoresLegais: []
+fontes:
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/7-2-time-value-of-money-tvm-basics
+    seccao: Secção 7.2, "Learning Outcomes" e "Single-Period Scenario"
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/7-4-applications-of-tvm-in-finance
+    seccao: Secção 7.4, "Learning Outcomes" e "Single-Period Scenario"
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/8-1-perpetuities
+    seccao: Secção 8.1, "Learning Outcomes" e "What Is a Perpetuity?"
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/8-2-annuities
+    seccao: Secção 8.2, "Learning Outcomes" e "Calculating the Present Value of an Annuity"
+    consultadaEm: '2026-12-30'
+---
+
+<Cartao tipo="explicacao" titulo="Um euro hoje e um euro daqui a um ano">
+
+Se te dessem a escolher entre 1 000 € hoje e 1 000 € daqui a um ano, escolhias hoje. Podias usá-los, ou pô-los a render, e ficas livre do risco de não os receber.
+
+Por isso, não se somam euros de datas diferentes sem os acertar primeiro.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Para a frente e para trás">
+
+Com uma taxa de 5%, 1 000 € valem 1 050 € daqui a um ano. No sentido contrário, 1 050 € daqui a um ano valem 1 000 € hoje.
+
+<Formula bloco tex="VF = VP\,(1+r)^n \qquad VP = \frac{VF}{(1+r)^n}" />
+
+Trazer para hoje chama-se descontar, e dá o <Termo id="valor-presente">valor presente</Termo>. A taxa <Formula tex="r" /> é o que podias ganhar noutra aplicação com o mesmo risco.
+
+<Pergunta id="5-01-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Receber agora ou depois">
+
+Um cliente oferece 1 000 € hoje ou 1 100 € daqui a dois anos. O teu dinheiro rende 6% por ano.
+
+**1.** Desconta: 1 100 ÷ 1,06² = 1 100 ÷ 1,1236 = 979 €.
+
+**2.** Compara em euros de hoje: 1 000 € contra 979 €. Preferes hoje.
+
+**3.** Com uma taxa de 3%, seria 1 100 ÷ 1,0609 = 1 037 €. Preferias esperar.
+
+A resposta depende da taxa. Escolhê-la bem é metade do trabalho.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Quanto pesa a espera">
+
+<Interacao nome="valor-presente" />
+
+<Pergunta id="5-01-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Uma série de pagamentos">
+
+Três pagamentos de 1 000 €, um no fim de cada ano, a 5%:
+
+- Ano 1: 1 000 ÷ 1,05 = 952,38 €
+- Ano 2: 1 000 ÷ 1,05² = 907,03 €
+- Ano 3: 1 000 ÷ 1,05³ = 863,84 €
+
+Somam 2 723,25 €, e não 3 000 €. Uma série de pagamentos iguais chama-se renda.
+
+Uma aplicação que paga 100 € por ano para sempre vale 100 ÷ 0,05 = 2 000 €. É uma <Termo id="perpetuidade">perpetuidade</Termo>.
+
+<Pergunta id="5-01-c" />
+
+<Aprofundar titulo="Rendas e perpetuidades crescentes">
+
+A renda de <Formula tex="n" /> pagamentos <Formula tex="C" /> tem uma fórmula fechada:
+
+<Formula bloco tex="VP = C\,\frac{1-(1+r)^{-n}}{r}" />
+
+De onde vem? Uma renda de <Formula tex="n" /> anos é uma perpetuidade que começa agora menos outra que começa daqui a <Formula tex="n" /> anos: <Formula tex="\frac{C}{r} - \frac{C}{r}\cdot\frac{1}{(1+r)^n}" />.
+
+Se o pagamento crescer <Formula tex="g" /> por ano para sempre, com <Formula tex="g < r" />:
+
+<Formula bloco tex="VP = \frac{C_1}{r-g}" />
+
+Com <Formula tex="C_1 = 100" />, <Formula tex="r = 5\%" /> e <Formula tex="g = 2\%" />, dá 3 333 €. Só 2% de crescimento valem mais dois terços do que a perpetuidade fixa.
+
+O denominador é uma diferença pequena. Se <Formula tex="g" /> passar de 2% para 3%, o valor sobe para 5 000 €. Esta sensibilidade vai reaparecer quando se avaliam empresas.
+
+Para uma renda crescente com fim:
+
+<Formula bloco tex="VP = \frac{C_1}{r-g}\left[1-\left(\frac{1+g}{1+r}\right)^n\right]" />
+
+As fórmulas supõem o primeiro pagamento daqui a um período. Se for hoje, multiplica por <Formula tex="(1+r)" />.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Somar euros de anos diferentes.** Primeiro, traz todos para a mesma data.
+
+**Misturar taxa anual com meses.** Uma taxa por ano pede anos. Uma taxa por mês pede meses.
+
+**Usar uma taxa com inflação em valores sem ela.** Ou os dois têm inflação, ou nenhum.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Traz para hoje">
+
+<Pergunta id="5-01-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Uma oferta em prestações">
+
+<Pergunta id="5-01-e" />
+
+</Cartao>

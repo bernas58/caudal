@@ -1,0 +1,138 @@
+---
+id: 5-05
+modulo: 5
+ordem: 5
+titulo: Prazo de recuperação e outros critérios
+minutos: 7
+objetivos:
+  - Calcular o prazo de recuperação e saber o que esconde
+  - Usar o índice de rendibilidade
+  - Escolher projetos quando o dinheiro não chega
+prerequisitos:
+  - 5-03
+valoresLegais: []
+fontes:
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/16-1-payback-period-method
+    seccao: Secção 16.1, "Learning Outcomes" e "Payback Period Calculation"
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/16-4-alternative-methods
+    seccao: Secção 16.4, "Learning Outcomes" e "Profitability Index (PI)"
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/16-5-choosing-between-projects
+    seccao: Secção 16.5, "Learning Outcomes" e "Choosing between Mutually Exclusive Projects"
+    consultadaEm: '2026-12-30'
+  - titulo: "Principles of Accounting, Volume 2: Managerial Accounting (em inglês)"
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-managerial-accounting/pages/11-2-evaluate-the-payback-and-accounting-rate-of-return-in-capital-investment-decisions
+    seccao: Secção 11.2, "Non-Time Value Methods"
+    consultadaEm: '2026-12-30'
+---
+
+<Cartao tipo="explicacao" titulo="Quando é que o dinheiro volta?">
+
+O <Termo id="prazo-de-recuperacao">prazo de recuperação</Termo> é o tempo até as entradas cobrirem o investimento.
+
+A carrinha de 10 000 €, com 4 000 € por ano, recupera em 2,5 anos.
+
+É simples, e dá uma ideia da exposição. Quem tem pouco dinheiro precisa de o ver voltar depressa.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="O que ele não vê">
+
+- **O que vem depois.** Um projeto que acaba no dia em que recupera e outro que dura vinte anos podem ter o mesmo prazo.
+- **O tempo**, na versão simples: um euro no ano 3 conta como um euro no ano 1.
+- **Quanto valor se cria.** O limite ("menos de três anos") é uma escolha sem base económica.
+
+Serve de complemento ao VAL.
+
+<Interacao nome="recuperacao" />
+
+<Pergunta id="5-05-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Três projetos e 100 000 €">
+
+- **A:** custa 60 000 €, VAL de 18 000 €. Por euro: 0,30.
+- **B:** custa 50 000 €, VAL de 14 000 €. Por euro: 0,28.
+- **C:** custa 50 000 €, VAL de 13 500 €. Por euro: 0,27.
+
+**1.** Todos criam valor. Com dinheiro para tudo, fazias os três.
+
+**2.** Só tens 100 000 €. Se começares pelo melhor por euro, escolhes o A e sobram 40 000 €, que não chegam para outro. VAL: 18 000 €.
+
+**3.** B e C custam 100 000 € e somam 27 500 €.
+
+O índice dá uma boa primeira ordem. Depois, testa combinações.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="O índice de rendibilidade">
+
+<Formula bloco tex="IR = \frac{\text{valor presente das entradas}}{\text{investimento}}" />
+
+Maior do que 1 é o mesmo que um VAL positivo. Mostra quanto valor sai de cada euro investido, e ajuda quando o dinheiro é o limite.
+
+<Pergunta id="5-05-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Durações diferentes">
+
+Uma máquina de 900 € dura 3 anos, e outra de 1 300 € dura 5. Comparar os custos totais engana, porque a primeira obriga a comprar outra mais cedo.
+
+Transforma cada custo numa renda anual equivalente e compara as rendas.
+
+<Pergunta id="5-05-c" />
+
+<Aprofundar titulo="Racionamento de capital e custo anual equivalente">
+
+**Custo anual equivalente.** Com 8%, a renda de 3 anos tem fator 2,5771 e a de 5 anos tem 3,9927:
+
+- 900 ÷ 2,5771 = 349 € por ano.
+- 1 300 ÷ 3,9927 = 326 € por ano.
+
+A segunda sai mais barata, se precisares da máquina durante muito tempo e a puderes voltar a comprar ao mesmo preço.
+
+**Prazo descontado.** Com 8%, as entradas da carrinha valem 3 703,70, 3 429,36 e 3 175,33 €. Ao fim de dois anos, faltam 2 866,94 €, e a recuperação chega aos 2,9 anos. Corrige o tempo, mas continua a ignorar o que vem depois.
+
+**Racionamento.** Escolher projetos inteiros com um orçamento <Formula tex="B" /> escreve-se assim:
+
+<Formula bloco tex="\max \sum_i x_i\,VAL_i \quad \text{com} \quad \sum_i x_i\,I_i \le B,\; x_i \in \{0,1\}" />
+
+É o problema da mochila. Se os projetos se pudessem fazer em partes, ordenar pelo VAL por euro daria a melhor solução. Com projetos inteiros, pode falhar, como no exemplo.
+
+Se uma empresa tem muitos projetos com VAL positivo e não os faz, vale a pena perguntar porquê. O limite pode ser de dinheiro, mas também de pessoas capazes de os gerir.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Recusar tudo o que demora mais de três anos.** Elimina quase toda a investigação e as infraestruturas.
+
+**Comparar máquinas com durações diferentes pelo preço.** Passa tudo para custo por ano.
+
+**Usar o índice para escolher entre alternativas que se excluem.** Aí, conta o VAL.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Em quantos anos?">
+
+<Pergunta id="5-05-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Um orçamento curto">
+
+<Pergunta id="5-05-e" />
+
+</Cartao>

@@ -1,0 +1,107 @@
+perguntas:
+  - id: 4-05-a
+    aula: 4-05
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: '"Pessoas simpáticas que gostam de qualidade." O que falta a este segmento?'
+    opcoes:
+      - texto: "Nada: descreve bem o cliente"
+        certa: false
+        porque: Quase toda a gente se reconheceria nele.
+      - texto: Não se mede nem se sabe como chegar a essas pessoas
+        certa: true
+        porque: "Também não se distingue: não há quem diga que não gosta de qualidade."
+      - texto: É pequeno demais
+        certa: false
+        porque: Pelo contrário, é vago e enorme.
+  - id: 4-05-b
+    aula: 4-05
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Qual destas frases posiciona melhor um serviço de limpeza?
+    opcoes:
+      - texto: Limpamos tudo, para todos, ao melhor preço
+        certa: false
+        porque: Não escolhe ninguém nem se distingue.
+      - texto: Para consultórios, limpeza depois das 20h com registo assinado, porque a inspeção o pede
+        certa: true
+        porque: Diz para quem, que problema resolve e porquê escolhê-lo.
+      - texto: Somos uma equipa jovem e dinâmica
+        certa: false
+        porque: Fala da empresa, e não do cliente.
+  - id: 4-05-c
+    aula: 4-05
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um site pergunta aos visitantes se gostam do site. 95% dizem que sim, com 8 000 respostas. O que concluis?
+    opcoes:
+      - texto: "Pouco: quem não gosta já saiu ou não responde"
+        certa: true
+        porque: A amostra é grande, mas não representa os que foram embora.
+      - texto: Que 95% das pessoas gostam do site, com uma margem pequena
+        certa: false
+        porque: A margem de erro não corrige uma amostra que escolhe quem fica.
+      - texto: Que é preciso perguntar a mais pessoas
+        certa: false
+        porque: Mais respostas do mesmo tipo repetem o mesmo problema.
+  - id: 4-05-d
+    aula: 4-05
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Um segmento tem 30 000 pessoas. Esperas que 4% comprem uma vez por ano, com uma margem de 7,50 € por compra. Qual é a margem anual?
+    resposta: 9000
+    tolerancia: 0.5
+    unidade: €
+    resolucao: 30 000 × 4% = 1 200 compras. 1 200 × 7,50 = 9 000 €.
+  - id: 4-05-e
+    aula: 4-05
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Numa amostra ao acaso, 52% preferem a embalagem A, com margem de erro de 5 pontos. O que podes dizer?
+    opcoes:
+      - texto: A maioria prefere a A
+        certa: false
+        porque: O valor verdadeiro pode estar entre 47% e 57%. Pode não ser a maioria.
+      - texto: A diferença está dentro da margem, e não chega para escolher
+        certa: true
+        porque: Precisas de uma amostra maior, ou de outro critério.
+      - texto: A maioria prefere a B
+        certa: false
+        porque: Também não. Os dados não mostram isso.
+  - id: 4-05-x
+    aula: 4-05
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Porque se segmenta um mercado?
+    opcoes:
+      - texto: Para vender a mais gente com a mesma mensagem
+        certa: false
+        porque: "É o contrário: a mensagem adapta-se a cada grupo."
+      - texto: Para adaptar a oferta a grupos que querem coisas parecidas
+        certa: true
+        porque: Assim gasta-se onde há mais hipóteses de servir bem.
+      - texto: Porque a lei o exige
+        certa: false
+        porque: Não existe tal obrigação.
+  - id: 4-05-y
+    aula: 4-05
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Para reduzir a margem de erro de um inquérito a metade, quantas vezes maior tem de ser a amostra?
+    opcoes:
+      - texto: 2 vezes
+        certa: false
+        porque: A margem varia com a raiz quadrada da amostra.
+      - texto: 4 vezes
+        certa: true
+        porque: A raiz quadrada de 4 é 2.
+      - texto: 10 vezes
+        certa: false
+        porque: Isso dividiria a margem por cerca de 3,2.

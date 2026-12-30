@@ -1,0 +1,101 @@
+perguntas:
+  - id: 4-06-a
+    aula: 4-06
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Uma marca vende sabonetes artesanais a 14 € cada. Que canal combina melhor com o resto?
+    opcoes:
+      - texto: Uma loja de tudo a 2 €
+        certa: false
+        porque: O preço ficaria deslocado e a marca perderia sentido.
+      - texto: Lojas de presentes e o próprio site
+        certa: true
+        porque: O cliente está à procura de algo especial e aceita o preço.
+      - texto: Máquinas de venda automática em estações
+        certa: false
+        porque: Quem compra ali procura rapidez.
+  - id: 4-06-b
+    aula: 4-06
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: A margem é de 40 € num preço de 100 €. Que acontece à margem com um desconto de 20%?
+    opcoes:
+      - texto: Desce 20%
+        certa: false
+        porque: Os 20% são do preço. Saem todos da margem.
+      - texto: Desce para metade
+        certa: true
+        porque: O desconto são 20 €. A margem passa de 40 para 20 €.
+      - texto: Fica igual, porque se vende mais
+        certa: false
+        porque: Pode vender-se mais, mas a margem de cada unidade desceu.
+  - id: 4-06-c
+    aula: 4-06
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um museu tem bilhetes a metade do preço para estudantes. Qual é a razão económica?
+    opcoes:
+      - texto: Chegar a quem não iria ao preço normal, sem baixar o preço a todos
+        certa: true
+        porque: O cartão de estudante permite distinguir os grupos.
+      - texto: Os estudantes custam menos a servir
+        certa: false
+        porque: Ocupam o mesmo espaço e o mesmo tempo.
+      - texto: Perder dinheiro de propósito
+        certa: false
+        porque: Se o preço cobre o custo de mais um visitante, não há perda.
+  - id: 4-06-d
+    aula: 4-06
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Uma peça vende-se a 50 € e tem 20 € de margem. Com um desconto de 4 €, em quanto têm de aumentar as unidades vendidas para manter a margem total? Responde em percentagem.
+    resposta: 25
+    tolerancia: 0.01
+    unidade: "%"
+    resolucao: 4 ÷ (20 − 4) = 4 ÷ 16 = 0,25, ou seja, 25%.
+  - id: 4-06-e
+    aula: 4-06
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma pastelaria cheia aos sábados e vazia às terças quer ganhar mais. O que faz mais sentido testar primeiro?
+    opcoes:
+      - texto: Um desconto ao sábado
+        certa: false
+        porque: Já está cheia. Daria dinheiro a quem ia pagar o preço normal.
+      - texto: Uma oferta só à terça
+        certa: true
+        porque: Usa capacidade parada e custa pouco às vendas de sábado.
+      - texto: Baixar todos os preços 15%
+        certa: false
+        porque: Reduz a margem também nos dias em que não falta procura.
+  - id: 4-06-x
+    aula: 4-06
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que dá o preço mínimo de uma venda extra, a curto prazo?
+    opcoes:
+      - texto: O preço da concorrência
+        certa: false
+        porque: Diz com que te comparam, e não o que perdes.
+      - texto: O custo variável
+        certa: true
+        porque: Abaixo dele, cada venda faz perder dinheiro.
+      - texto: O custo total por unidade do ano passado
+        certa: false
+        porque: Inclui custos fixos que existem com ou sem essa venda.
+  - id: 4-06-y
+    aula: 4-06
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: A margem é 30 € e fazes um desconto de 10 €. Quantas unidades a mais, em percentagem, tens de vender para ganhar o mesmo?
+    resposta: 50
+    tolerancia: 0.01
+    unidade: "%"
+    resolucao: 10 ÷ (30 − 10) = 0,5, ou seja, 50%.

@@ -1,0 +1,101 @@
+perguntas:
+  - id: 5-06-a
+    aula: 5-06
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Uma análise mostra que 10% a menos no preço leva o VAL de 20 000 € para −14 000 €, e 10% a mais na renda para 18 000 €. Onde investigas mais?
+    opcoes:
+      - texto: No preço
+        certa: true
+        porque: É a variável que muda a decisão.
+      - texto: Na renda
+        certa: false
+        porque: Mesmo que esteja errada, o projeto continua bom.
+      - texto: Nas duas por igual
+        certa: false
+        porque: O teu tempo rende mais onde o erro custa mais.
+  - id: 5-06-b
+    aula: 5-06
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um projeto tem 90% de hipóteses de ganhar 10 000 € e 10% de perder 60 000 €. Para uma empresa que só tem 40 000 €, o que dizes?
+    opcoes:
+      - texto: "Avança: o valor esperado é positivo"
+        certa: false
+        porque: É de 3 000 €, mas há uma hipótese em dez de fechar.
+      - texto: É arriscado demais tal como está, apesar da média positiva
+        certa: true
+        porque: A perda é maior do que a empresa aguenta. Convém partilhar ou reduzir o risco.
+      - texto: "Recusa sempre: nunca se deve perder"
+        certa: false
+        porque: Todos os projetos podem perder. Conta o tamanho face ao que se tem.
+  - id: 5-06-c
+    aula: 5-06
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma simulação com 100 000 voltas usa vendas "inventadas para começar". O que é verdade?
+    opcoes:
+      - texto: O resultado é fiável, porque houve muitas voltas
+        certa: false
+        porque: As voltas só reduzem o erro da simulação.
+      - texto: O resultado vale tanto como a suposição das vendas
+        certa: true
+        porque: Precisão não é o mesmo que acertar.
+      - texto: Deviam ser um milhão de voltas
+        certa: false
+        porque: Repetir mais vezes um palpite não o melhora.
+  - id: 5-06-d
+    aula: 5-06
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Um projeto tem 30% de hipóteses de um VAL de −10 000 € e 70% de um VAL de 20 000 €. Qual é o valor esperado?
+    resposta: 11000
+    tolerancia: 0.5
+    unidade: €
+    resolucao: 0,30 × (−10 000) + 0,70 × 20 000 = −3 000 + 14 000 = 11 000 €.
+  - id: 5-06-e
+    aula: 5-06
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Avançar às cegas dá 50% de hipóteses de ganhar 30 000 € e 50% de perder 20 000 €. Um teste de 2 000 € diz-te antes qual vai ser. Compensa?
+    opcoes:
+      - texto: "Não: gasta 2 000 € sem vender nada"
+        certa: false
+        porque: Falta contar a perda que evita.
+      - texto: "Sim: o valor esperado sobe de 5 000 € para 13 000 €"
+        certa: true
+        porque: "Com o teste: metade das vezes ganhas 30 000 €, na outra metade paras. 15 000 − 2 000."
+      - texto: É igual
+        certa: false
+        porque: "Sem teste: 15 000 − 10 000 = 5 000 €. Com teste, 13 000 €."
+  - id: 5-06-x
+    aula: 5-06
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que faz uma análise de sensibilidade?
+    opcoes:
+      - texto: Prevê o futuro com exatidão
+        certa: false
+        porque: Mostra o que acontece se uma previsão falhar.
+      - texto: Muda um valor de cada vez para ver quanto pesa
+        certa: true
+        porque: Assim descobre-se o que é mais importante conhecer bem.
+      - texto: Escolhe o projeto com menos risco
+        certa: false
+        porque: Só ajuda a ver onde está o risco.
+  - id: 5-06-y
+    aula: 5-06
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Há 50% de hipóteses de ganhar 12 000 € e 50% de perder 4 000 €. Qual é o valor esperado?
+    resposta: 4000
+    tolerancia: 0.5
+    unidade: €
+    resolucao: 0,5 × 12 000 − 0,5 × 4 000 = 6 000 − 2 000 = 4 000 €.

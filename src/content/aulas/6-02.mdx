@@ -1,0 +1,142 @@
+---
+id: 6-02
+modulo: 6
+ordem: 2
+titulo: Como funcionam os mercados
+minutos: 7
+objetivos:
+  - Distinguir mercado primário e secundário
+  - Ler um livro de ordens
+  - Escolher entre ordem ao mercado e ordem limitada
+prerequisitos:
+  - 6-01
+valoresLegais:
+  - compensacao-investidores-ue
+fontes:
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/1-5-markets-and-participants
+    seccao: Secção 1.5, "Learning Outcomes" e "Primary and Secondary Markets"
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/12-1-overview-of-us-financial-markets
+    seccao: Secção 12.1, "Learning Outcomes" e "Money Markets"
+    consultadaEm: '2026-12-30'
+  - titulo: Types of Orders (em inglês)
+    entidade: Investor.gov, SEC
+    url: https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/types-orders
+    seccao: Ordens ao mercado, limitadas e stop
+    consultadaEm: '2026-12-30'
+  - titulo: Investor compensation schemes (em inglês)
+    entidade: Comissão Europeia
+    url: https://finance.ec.europa.eu/capital-markets-union-and-financial-markets/financial-markets/securities-markets/investor-compensation-schemes_en
+    seccao: '"EU rules to protect investors"'
+    consultadaEm: '2026-12-30'
+---
+
+<Cartao tipo="explicacao" titulo="Um lugar para trocar">
+
+No **mercado primário**, uma empresa ou um Estado vende títulos novos e recebe o dinheiro. No **secundário**, os investidores trocam-nos entre si. A empresa já não recebe nada.
+
+O segundo dá valor ao primeiro: compra-se com mais vontade o que depois se consegue vender.
+
+Entre ti e a bolsa há um intermediário, que recebe as tuas ordens e guarda os títulos em teu nome.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Comprar e vender têm preços diferentes">
+
+Há sempre dois preços: o melhor de quem quer comprar e o melhor de quem quer vender. A diferença é o <Termo id="spread-de-mercado">spread</Termo>.
+
+Se compras a 10,02 € e vendes logo a 10,00 €, perdes 2 cêntimos por ação. É um custo, mesmo com "zero comissões".
+
+Títulos muito trocados têm spreads pequenos. Os pouco trocados podem ter spreads de vários por cento.
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="O livro de ordens">
+
+Estas são as ofertas de venda. A melhor compra está a 10,00 €.
+
+| Preço | Ações à venda |
+|---|---|
+| 10,02 € | 100 |
+| 10,05 € | 200 |
+| 10,10 € | 300 |
+
+Queres 250 ações, já.
+
+**1.** Compras 100 a 10,02 €: 1 002 €.
+
+**2.** Compras 150 a 10,05 €: 1 507,50 €.
+
+**3.** Total: 2 509,50 €. Preço médio: 10,038 €.
+
+**4.** O último preço no ecrã era 10,02 €. Não era o preço da tua ordem inteira.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Que ordem dar">
+
+- **Ao mercado:** executa já, ao preço que houver.
+- **Limitada:** só executa ao teu preço ou melhor. Pode não executar.
+- **Stop:** quando o preço chega a um nível, transforma-se numa ordem ao mercado. Numa queda súbita, pode vender muito abaixo desse nível.
+
+<Interacao nome="livro-ordens" />
+
+<Pergunta id="6-02-a" />
+
+<Pergunta id="6-02-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="E se o intermediário falhar?">
+
+Os títulos são teus, e não do intermediário. Se ele falhar e não os conseguir devolver, há um sistema de compensação em cada país da União Europeia, com um mínimo de <Valor id="compensacao-investidores-ue" /> por investidor.
+
+Isto cobre a falha do intermediário. **Não cobre** a descida do preço.
+
+<Pergunta id="6-02-c" />
+
+<Aprofundar titulo="Quem está do outro lado">
+
+O livro ordena as ofertas por preço e, no mesmo preço, por ordem de chegada. O ponto médio, <Formula tex="m = (a+b)/2" />, serve de referência.
+
+O **custo de execução** de uma compra mede-se contra ele:
+
+<Formula bloco tex="\text{custo} = \frac{\bar{p} - m}{m}" />
+
+No exemplo, <Formula tex="m = 10{,}01" /> e <Formula tex="\bar{p} = 10{,}038" />: 0,28%. Uma ordem de 600 ações teria preço médio de 10,07 € e custo de 0,60%. O custo cresce com o tamanho da ordem.
+
+Quem põe ofertas de compra e de venda ao mesmo tempo ganha o spread, e arrisca-se a negociar com alguém que sabe mais. Por isso, alarga o spread quando há notícias ou pouca informação. É mais um caso de informação assimétrica.
+
+O spread paga, então, três coisas: o custo de processar a ordem, o risco de ficar com títulos na mão e a perda esperada para quem está mais bem informado.
+
+O "preço de mercado" é o da última troca, talvez de dez ações. Multiplicá-lo por todas as ações dá a capitalização bolsista, mas ninguém conseguia vender tudo a esse preço.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Ordem ao mercado num título pouco trocado.** Podes pagar muito mais do que viste.
+
+**Ver só a comissão.** O spread e o câmbio também custam.
+
+**Tratar um stop como uma garantia.** Dá uma ordem, e não um preço.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="O preço médio">
+
+<Pergunta id="6-02-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Que ordem escolher?">
+
+<Pergunta id="6-02-e" />
+
+</Cartao>

@@ -1,0 +1,107 @@
+perguntas:
+  - id: 4-10-a
+    aula: 4-10
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Em que grupo cai a troca gratuita de um produto avariado em casa do cliente?
+    opcoes:
+      - texto: Prevenir
+        certa: false
+        porque: Prevenir acontece antes de haver defeito.
+      - texto: Falhas internas
+        certa: false
+        porque: Seria interna se tivesse sido apanhada antes de sair.
+      - texto: Falhas externas
+        certa: true
+        porque: O cliente já a sentiu. Costuma ser a mais cara.
+  - id: 4-10-b
+    aula: 4-10
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma carta tem limites de 490 g e 510 g. Os últimos pesos foram 503, 497, 505 e 494 g. O que fazes?
+    opcoes:
+      - texto: Ajustas a máquina depois de cada pesagem
+        certa: false
+        porque: Estás a perseguir a variação normal, e vais aumentá-la.
+      - texto: "Nada de especial: estão dentro dos limites e sem padrão"
+        certa: true
+        porque: Não há sinal de que o processo tenha mudado.
+      - texto: Paras a produção, porque os valores são diferentes
+        certa: false
+        porque: Vão ser sempre diferentes. Interessa se saem do esperado.
+  - id: 4-10-c
+    aula: 4-10
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma padaria muda o tempo de forno num só forno durante uma semana e compara com os outros. Em que passo está, quando compara?
+    opcoes:
+      - texto: Planear
+        certa: false
+        porque: Planear foi escolher a mudança e o que medir.
+      - texto: Verificar
+        certa: true
+        porque: Olha para os dados antes de decidir se alarga.
+      - texto: Agir
+        certa: false
+        porque: Agir será alargar a mudança ou abandoná-la.
+  - id: 4-10-d
+    aula: 4-10
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Uma empresa faz 5 000 peças por mês com 2% de defeitos. 70 são apanhados na fábrica, a 5 € cada, e 30 chegam ao cliente, a 45 € cada. Quanto custam por mês?
+    resposta: 1700
+    tolerancia: 0.5
+    unidade: €
+    resolucao: "70 × 5 = 350 €. 30 × 45 = 1 350 €. Total: 350 + 1 350 = 1 700 €."
+  - id: 4-10-e
+    aula: 4-10
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Oito pontos seguidos ficam acima da linha central, todos dentro dos limites. O que é mais sensato?
+    opcoes:
+      - texto: Investigar, porque um padrão assim é raro por acaso
+        certa: true
+        porque: A probabilidade de 8 seguidos do mesmo lado é cerca de 1 em 128.
+      - texto: Ignorar, porque nenhum saiu dos limites
+        certa: false
+        porque: Os limites não são o único sinal. Um padrão também conta.
+      - texto: Mudar os limites, para os pontos ficarem no meio
+        certa: false
+        porque: Isso esconde a mudança em vez de a explicar.
+  - id: 4-10-x
+    aula: 4-10
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Quando é que um defeito costuma custar menos?
+    opcoes:
+      - texto: Quando se evita ou se apanha logo no início
+        certa: true
+        porque: Cada etapa seguinte junta-lhe trabalho e custo.
+      - texto: Quando chega ao cliente, porque ele pode não reparar
+        certa: false
+        porque: Se reparar, custa a devolução e a confiança.
+      - texto: Custa sempre o mesmo
+        certa: false
+        porque: O custo cresce com o trabalho já feito.
+  - id: 4-10-y
+    aula: 4-10
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um ponto sai dos limites de uma carta de controlo. O que indica?
+    opcoes:
+      - texto: Que a peça está fora do que o cliente aceita
+        certa: false
+        porque: Os limites de controlo não são os do cliente.
+      - texto: Que há de certeza uma avaria
+        certa: false
+        porque: Raramente, também acontece por acaso.
+      - texto: Que vale a pena procurar uma causa especial
+        certa: true
+        porque: É pouco provável que seja só a variação normal.

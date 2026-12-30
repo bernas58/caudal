@@ -1,0 +1,107 @@
+perguntas:
+  - id: 4-01-a
+    aula: 4-01
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Uma gerente compara as vendas do mês com o previsto e pede uma explicação para a diferença. Que função está a exercer?
+    opcoes:
+      - texto: Planear
+        certa: false
+        porque: Planear foi definir a previsão. Agora ela está a verificá-la.
+      - texto: Controlar
+        certa: true
+        porque: Compara o resultado com o plano, para corrigir o que for preciso.
+      - texto: Organizar
+        certa: false
+        porque: Organizar seria distribuir tarefas e responsabilidades.
+  - id: 4-01-b
+    aula: 4-01
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Qual destas formas de delegar tem mais hipóteses de resultar?
+    opcoes:
+      - texto: '"Trata disso como achares melhor"'
+        certa: false
+        porque: Faltam o resultado esperado e os limites. A pessoa vai adivinhar.
+      - texto: '"Faz assim, e mostra-me cada passo"'
+        certa: false
+        porque: Isso é dar instruções. A decisão continua contigo.
+      - texto: '"Quero as devoluções abaixo de 2% até março, com 500 € no máximo. Falamos às sextas"'
+        certa: true
+        porque: Tem resultado, limites e momento de controlo.
+  - id: 4-01-c
+    aula: 4-01
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um diretor recebe um prémio só pelo lucro deste ano. Qual é o risco para os sócios?
+    opcoes:
+      - texto: Que corte na manutenção e na formação
+        certa: true
+        porque: O custo desce hoje e o problema aparece depois, quando o prémio já foi pago.
+      - texto: Que o lucro deste ano seja demasiado alto
+        certa: false
+        porque: Um lucro alto não é um problema em si. Interessa como se chegou a ele.
+      - texto: Nenhum, porque os interesses ficam iguais
+        certa: false
+        porque: Ficam iguais só neste ano. Os sócios também querem os anos seguintes.
+  - id: 4-01-d
+    aula: 4-01
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Uma equipa de 4 pessoas ganha 15 € por hora cada. Numa reunião de 1 hora evita-se um erro que custaria 85 €. Qual é o ganho líquido da reunião?
+    resposta: 25
+    tolerancia: 0.01
+    unidade: €
+    resolucao: "Custo: 4 × 15 = 60 €. Ganho: 85 − 60 = 25 €."
+  - id: 4-01-e
+    aula: 4-01
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma empresa imprime 10 000 catálogos gastando metade do habitual. Ninguém os lê. Como a descreves?
+    opcoes:
+      - texto: Eficaz, mas pouco eficiente
+        certa: false
+        porque: É o contrário. Gastou pouco e não atingiu o objetivo.
+      - texto: Eficiente, mas pouco eficaz
+        certa: true
+        porque: Usou bem os recursos numa coisa que não serve.
+      - texto: Eficaz e eficiente
+        certa: false
+        porque: "Falta a eficácia: os catálogos não produziram resultado."
+  - id: 4-01-x
+    aula: 4-01
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Que pergunta mede a eficácia?
+    opcoes:
+      - texto: Gastámos menos do que no ano passado?
+        certa: false
+        porque: Isso mede a eficiência.
+      - texto: Atingimos o objetivo que interessava?
+        certa: true
+        porque: Eficácia é chegar ao resultado certo.
+      - texto: Toda a gente esteve ocupada?
+        certa: false
+        porque: Estar ocupado não garante nenhuma das duas.
+  - id: 4-01-y
+    aula: 4-01
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O que é o problema de agência?
+    opcoes:
+      - texto: Quem decide pode ter interesses diferentes de quem é dono
+        certa: true
+        porque: Os sócios contratam gestores que nem sempre querem o mesmo.
+      - texto: Uma empresa trabalhar com agências externas
+        certa: false
+        porque: O nome engana. Trata-se da relação entre quem encarrega e quem executa.
+      - texto: Haver gestores a mais
+        certa: false
+        porque: Pode ser um custo, mas o conceito é sobre interesses que não coincidem.

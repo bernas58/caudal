@@ -1,0 +1,130 @@
+---
+id: 6-04
+modulo: 6
+ordem: 4
+titulo: Obrigações
+minutos: 7
+objetivos:
+  - Reconhecer as peças de uma obrigação
+  - Explicar porque o preço desce quando os juros sobem
+  - Distinguir cupão de taxa até à maturidade
+prerequisitos:
+  - 6-02
+valoresLegais: []
+fontes:
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/10-1-characteristics-of-bonds
+    seccao: Secção 10.1, "Learning Outcomes" e "Bonds as Investments"
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/10-2-bond-valuation
+    seccao: Secção 10.2, "Learning Outcomes" e "Pricing a Bond in Steps"
+    consultadaEm: '2026-12-30'
+  - titulo: Bonds, FAQs (em inglês)
+    entidade: Investor.gov, SEC
+    url: https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products/bonds
+    seccao: '"What are bonds?" e riscos'
+    consultadaEm: '2026-12-30'
+---
+
+<Cartao tipo="explicacao" titulo="Emprestar com regras">
+
+Uma <Termo id="obrigacao">obrigação</Termo> é um empréstimo dividido em partes. Tem três dados:
+
+- **Valor nominal:** o que se devolve no fim, por exemplo 1 000 €.
+- **<Termo id="cupao">Cupão</Termo>:** o juro anual, por exemplo 4%, ou seja, 40 €.
+- **<Termo id="maturidade">Maturidade</Termo>:** a data em que se devolve o nominal.
+
+Sabes à partida o que te devem. O risco é não to pagarem, ou precisares de vender antes.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="O baloiço">
+
+Compraste uma obrigação que paga 40 € por ano. No dia seguinte, emitem-se novas que pagam 50 €. Quem te compra a tua por 1 000 €? Ninguém. Tens de baixar o preço.
+
+Quando as taxas sobem, as obrigações que já existem descem. Quando as taxas descem, elas sobem.
+
+<Pergunta id="6-04-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Quanto vale hoje?">
+
+Nominal de 1 000 €, cupão de 4%, 5 anos. O mercado pede agora 5%.
+
+**1.** Cinco cupões de 40 € a 5%: 40 × 4,3295 = 173,18 €.
+
+**2.** Os 1 000 € no fim: 1 000 ÷ 1,05⁵ = 783,53 €.
+
+**3.** Preço: **956,71 €**.
+
+**4.** Quem compra a este preço recebe 40 € por ano e ganha mais 43,29 € no fim. Ao todo, 5% por ano.
+
+Se o mercado pedisse 3%, valeria 1 045,80 €.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+<Interacao nome="obrigacao" />
+
+<Pergunta id="6-04-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Que taxa olhar?">
+
+- **Cupão:** 40 ÷ 1 000 = 4%. Fixo desde o início.
+- **Rendimento corrente:** 40 ÷ 956,71 = 4,18%. Ignora o ganho no fim.
+- **<Termo id="taxa-ate-a-maturidade">Taxa até à maturidade</Termo>:** 5%. Conta com tudo.
+
+Um cupão alto não quer dizer bom negócio. Pode ter-se pago um preço alto, e perde-se a diferença no fim.
+
+<Pergunta id="6-04-c" />
+
+<Aprofundar titulo="A taxa até à maturidade">
+
+É a taxa <Formula tex="y" /> que iguala o preço ao valor presente de tudo o que se vai receber:
+
+<Formula bloco tex="P = \sum_{t=1}^{n}\frac{C}{(1+y)^t}+\frac{N}{(1+y)^n}" />
+
+É a TIR da obrigação. Não se resolve com uma conta direta para <Formula tex="n" /> grande. Procura-se por aproximações: supõe-se 5%, calcula-se o preço, corrige-se.
+
+Uma primeira estimativa:
+
+<Formula bloco tex="y \approx \frac{C + (N-P)/n}{(N+P)/2} = \frac{40+8{,}66}{978{,}36} = 4{,}97\%" />
+
+**O que ela não garante.** Só recebes exatamente <Formula tex="y" /> se ficares até ao fim, se tudo for pago e se reinvestires os cupões à mesma taxa. Com reinvestimento a 0%, os 956,71 € passariam a 1 200 € em 5 anos: 4,6% por ano, e não 5%.
+
+**A curva de rendimentos** mostra <Formula tex="y" /> para cada prazo. Normalmente sobe, porque emprestar por mais tempo pede um prémio. Quando se inverte, é sinal de que se esperam taxas mais baixas.
+
+Uma obrigação sem cupões, vendida com desconto, não tem o problema do reinvestimento: compra-se a 783,53 € e recebe-se 1 000 €.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**"É de rendimento fixo, logo não perde."** O preço mexe todos os dias. Quem vende antes do fim pode perder.
+
+**Escolher pelo cupão.** Olha para a taxa até à maturidade e para quem deve.
+
+**Tratar uma taxa muito alta como sorte.** Costuma ser o preço do risco de não pagarem.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Traz para hoje">
+
+<Pergunta id="6-04-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="As taxas subiram">
+
+<Pergunta id="6-04-e" />
+
+</Cartao>

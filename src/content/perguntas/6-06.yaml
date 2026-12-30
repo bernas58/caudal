@@ -1,0 +1,101 @@
+perguntas:
+  - id: 6-06-a
+    aula: 6-06
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Um investimento desce 20%. Quanto tem de subir para voltar ao início?
+    opcoes:
+      - texto: 20%
+        certa: false
+        porque: 20% de 80 € são só 16 €.
+      - texto: 25%
+        certa: true
+        porque: De 80 € para 100 € são mais 20 €, um quarto de 80.
+      - texto: 40%
+        certa: false
+        porque: É mais do que o necessário.
+  - id: 6-06-b
+    aula: 6-06
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O fundo A rende +5% e +5%. O B rende +30% e −20%. A média simples é 5% nos dois. Qual acaba melhor?
+    opcoes:
+      - texto: A
+        certa: true
+        porque: 1,05² = 1,1025. O B dá 1,30 × 0,80 = 1,04.
+      - texto: B, porque teve um ano de 30%
+        certa: false
+        porque: A queda aplicou-se a um valor já maior.
+      - texto: Ficam iguais
+        certa: false
+        porque: A média simples é igual, mas o resultado não.
+  - id: 6-06-c
+    aula: 6-06
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Queres saber se um gestor de fundos é bom. O que usas?
+    opcoes:
+      - texto: O teu ganho em euros
+        certa: false
+        porque: Depende de quando puseste o dinheiro.
+      - texto: O retorno ponderado pelo tempo, depois de custos
+        certa: true
+        porque: Retira o efeito das tuas entradas e saídas.
+      - texto: O melhor ano dele
+        certa: false
+        porque: Escolher um ano mostra o que se quiser.
+  - id: 6-06-d
+    aula: 6-06
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Um fundo sobe 20% e depois desce 10%. Qual é o retorno total dos dois anos?
+    resposta: 8
+    tolerancia: 0.01
+    unidade: "%"
+    resolucao: 1,20 × 0,90 = 1,08, ou seja, 8%.
+  - id: 6-06-e
+    aula: 6-06
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um depósito rendeu 3%, e os preços subiram 5%. O que te aconteceu?
+    opcoes:
+      - texto: Ganhaste 3%
+        certa: false
+        porque: Em euros, sim. No que consegues comprar, não.
+      - texto: Perdeste cerca de 1,9% de poder de compra
+        certa: true
+        porque: 1,03 ÷ 1,05 − 1.
+      - texto: Ganhaste 8%
+        certa: false
+        porque: Somaste a inflação em vez de a descontar.
+  - id: 6-06-x
+    aula: 6-06
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: 100 € sobem 10% e depois descem 10%. Com quanto ficas?
+    opcoes:
+      - texto: 100 €
+        certa: false
+        porque: A descida aplica-se a 110 €, e não a 100 €.
+      - texto: 99 €
+        certa: true
+        porque: 110 × 0,90.
+      - texto: 101 €
+        certa: false
+        porque: A ordem não importa, e dá sempre 99 €.
+  - id: 6-06-y
+    aula: 6-06
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 1
+    enunciado: Um investimento sobe 10% em cada um de dois anos. Quanto subiu ao todo?
+    resposta: 21
+    tolerancia: 0.01
+    unidade: "%"
+    resolucao: 1,10 × 1,10 = 1,21, ou seja, 21%.

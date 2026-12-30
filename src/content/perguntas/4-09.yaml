@@ -1,0 +1,101 @@
+perguntas:
+  - id: 4-09-a
+    aula: 4-09
+    uso: aula
+    tipo: numero
+    dificuldade: 1
+    enunciado: Vendes 15 unidades por dia, a entrega demora 5 dias e queres 20 de segurança. Com quantas unidades deves encomendar?
+    resposta: 95
+    tolerancia: 0.01
+    unidade: unidades
+    resolucao: 15 × 5 + 20 = 95 unidades.
+  - id: 4-09-b
+    aula: 4-09
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O fornecedor passa de 10 para 4 dias de prazo. O que acontece ao dinheiro parado em stock?
+    opcoes:
+      - texto: Pode descer, porque é preciso cobrir menos dias
+        certa: true
+        porque: O ponto de encomenda desce, e a segurança também.
+      - texto: Sobe, porque se encomenda mais vezes
+        certa: false
+        porque: Encomendar mais vezes reduz a quantidade guardada em cada momento.
+      - texto: Não muda, porque se vende o mesmo
+        certa: false
+        porque: As vendas são iguais, mas a espera a cobrir é menor.
+  - id: 4-09-c
+    aula: 4-09
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: As vendas ao público subiram 3%, e a fábrica recebeu encomendas 25% maiores. Qual é a explicação mais provável?
+    opcoes:
+      - texto: Os clientes vão comprar 25% mais no próximo mês
+        certa: false
+        porque: A fábrica vê encomendas, e não compras de clientes.
+      - texto: Cada elo pediu um pouco mais do que precisava, por segurança
+        certa: true
+        porque: "É o efeito chicote: a variação cresce ao longo da cadeia."
+      - texto: A fábrica enganou-se a contar
+        certa: false
+        porque: É possível, mas a ampliação acontece mesmo com contas certas.
+  - id: 4-09-d
+    aula: 4-09
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Uma farmácia vende 12 caixas por dia. A entrega demora 7 dias e guarda 26 caixas de segurança. Qual é o ponto de encomenda?
+    resposta: 110
+    tolerancia: 0.01
+    unidade: unidades
+    resolucao: "12 × 7 = 84. Com a segurança: 84 + 26 = 110 caixas."
+  - id: 4-09-e
+    aula: 4-09
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um gestor quer eliminar todo o stock de um componente barato, que se atrasa muito e para a fábrica quando falta. O que lhe dizes?
+    opcoes:
+      - texto: "Faz sentido: menos stock é sempre melhor"
+        certa: false
+        porque: Poupa pouco e arrisca parar tudo.
+      - texto: "Aqui o stock é barato e a falta é cara: convém mantê-lo"
+        certa: true
+        porque: O custo de não ter pesa muito mais do que o de guardar.
+      - texto: Deve duplicar o stock de todos os componentes
+        certa: false
+        porque: Só este tem as razões descritas. Os outros veem-se um a um.
+  - id: 4-09-x
+    aula: 4-09
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Para que serve o stock de segurança?
+    opcoes:
+      - texto: Para vender durante os saldos
+        certa: false
+        porque: Isso planeia-se à parte, com uma previsão.
+      - texto: Para cobrir atrasos e procura maior do que a esperada
+        certa: true
+        porque: Protege do que não se consegue prever ao certo.
+      - texto: Para baixar o preço de compra
+        certa: false
+        porque: O preço depende da quantidade encomendada.
+  - id: 4-09-y
+    aula: 4-09
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O que é o efeito chicote?
+    opcoes:
+      - texto: A variação das encomendas cresce à medida que se sobe na cadeia
+        certa: true
+        porque: Uma pequena mudança nas vendas vira uma grande na fábrica.
+      - texto: Os preços sobem todos os anos na cadeia
+        certa: false
+        porque: Isso seria inflação. O conceito é sobre quantidades.
+      - texto: Os fornecedores castigam quem paga tarde
+        certa: false
+        porque: O nome não se refere a castigos.

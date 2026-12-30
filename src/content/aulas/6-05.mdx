@@ -1,0 +1,127 @@
+---
+id: 6-05
+modulo: 6
+ordem: 5
+titulo: Risco de uma obrigação
+minutos: 7
+objetivos:
+  - Usar a duração para estimar uma queda
+  - Distinguir risco de taxa de risco de crédito
+  - Ler uma notação sem confiar só nela
+prerequisitos:
+  - 6-04
+valoresLegais: []
+fontes:
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/10-4-risks-of-interest-rates-and-default
+    seccao: Secção 10.4, "Learning Outcomes" e "Bond Risks"
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/10-3-using-the-yield-curve
+    seccao: Secção 10.3, "Learning Outcomes" e "Term Structure of Interest Rates"
+    consultadaEm: '2026-12-30'
+  - titulo: Bonds, FAQs (em inglês)
+    entidade: Investor.gov, SEC
+    url: https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products/bonds
+    seccao: '"What are bonds?" e riscos'
+    consultadaEm: '2026-12-30'
+---
+
+<Cartao tipo="explicacao" titulo="Dois riscos diferentes">
+
+- **Risco de taxa:** os juros sobem e o preço desce. Existe mesmo que o devedor seja perfeito.
+- **<Termo id="risco-de-credito">Risco de crédito</Termo>:** o devedor atrasa-se ou não paga.
+
+Um título do Estado a 30 anos pode ter pouco do segundo e muito do primeiro.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="A duração">
+
+Quanto mais tarde recebes o dinheiro, mais o valor de hoje depende da taxa. A <Termo id="duracao">duração</Termo> resume isso num número, em anos.
+
+<Formula bloco tex="\text{variação do preço} \approx -\,\text{duração modificada} \times \text{variação da taxa}" />
+
+Com duração modificada de 7 e uma subida de 1 ponto, o preço cai cerca de 7%.
+
+<Pergunta id="6-05-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo={`O fundo "seguro" que caiu`}>
+
+Um fundo de obrigações de Estados sólidos tem duração de 8 anos e rende 1% por ano. Num ano, as taxas sobem 2 pontos.
+
+**1.** Efeito no preço: −8 × 2% = −16%.
+
+**2.** Mais o rendimento: +1%. Total: cerca de −15%.
+
+**3.** Ninguém deixou de pagar. O risco era de taxa.
+
+**4.** A partir daí, o fundo passa a render cerca de 3% por ano. Quem fica recupera aos poucos. Quem tinha de vender já perdeu.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+<Interacao nome="duracao" />
+
+<Pergunta id="6-05-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="O risco de não pagarem">
+
+As agências dão notas a quem deve, das melhores (AAA) às piores. Abaixo de BBB−, chama-se dívida de alto rendimento.
+
+A diferença de taxa face a um emissor muito sólido é o preço desse risco. Se um rende 3% e outro 9%, os 6 pontos não são oferta.
+
+As notas ajudam, mas chegam por vezes tarde. Não dependas de um só devedor.
+
+<Pergunta id="6-05-c" />
+
+<Aprofundar titulo="Duração e convexidade">
+
+A **duração de Macaulay** é a média dos prazos, pesada pelo valor presente de cada pagamento:
+
+<Formula bloco tex="D = \frac{1}{P}\sum_t t\,\frac{FC_t}{(1+y)^t} \qquad D_{mod} = \frac{D}{1+y}" />
+
+Obrigação de 3 anos, cupão de 4%, a 4%: os pagamentos valem 38,46, 36,98 e 924,56 €. Então <Formula tex="D = 2{,}886" /> anos e <Formula tex="D_{mod} = 2{,}775" />.
+
+Se a taxa subir para 5%, a duração prevê −2,775%. O preço certo é 972,77 €: −2,723%. A diferença é a **convexidade**, porque a curva do preço não é uma reta:
+
+<Formula bloco tex="\frac{\Delta P}{P} \approx -D_{mod}\,\Delta y + \tfrac12\,C\,(\Delta y)^2" />
+
+Com <Formula tex="C = 10{,}53" />, o segundo termo é +0,053%, e a soma dá −2,722%.
+
+A convexidade favorece quem tem a obrigação: os preços sobem mais do que descem para a mesma mudança. Cresce com o prazo. Obrigações que o emissor pode reembolsar mais cedo perdem esta vantagem.
+
+**Perda esperada de crédito:** probabilidade de incumprimento vezes perda se acontecer. Com 3% por ano e 60% de perda, são 1,8 pontos. Se o prémio pago for de 2,5 pontos, os 0,7 restantes pagam a incerteza e a falta de liquidez.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Achar que "do Estado" quer dizer sem risco.** O preço mexe, e há Estados que não pagaram.
+
+**Comprar um prazo de 20 anos com dinheiro para daqui a 2.** O prazo do investimento deve combinar com o teu.
+
+**Perseguir a taxa mais alta.** Pergunta sempre porque é que pagam tanto.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Estima a queda">
+
+<Pergunta id="6-05-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Que risco é este?">
+
+<Pergunta id="6-05-e" />
+
+</Cartao>

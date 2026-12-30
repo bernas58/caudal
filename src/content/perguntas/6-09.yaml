@@ -1,0 +1,107 @@
+perguntas:
+  - id: 6-09-a
+    aula: 6-09
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Alguém tem 50% em ações, e estas caem 40%. O resto não mexe. Quanto perde a carteira?
+    opcoes:
+      - texto: 40%
+        certa: false
+        porque: Só metade estava em ações.
+      - texto: 20%
+        certa: true
+        porque: 0,5 × 40%.
+      - texto: 10%
+        certa: false
+        porque: Dividiste duas vezes.
+  - id: 6-09-b
+    aula: 6-09
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma carteira de 50/50 passou a 60/40, porque as ações subiram. O que é reequilibrar?
+    opcoes:
+      - texto: Comprar mais ações, porque estão a subir
+        certa: false
+        porque: Afasta-te ainda mais do que escolheste.
+      - texto: Passar 10 pontos de ações para o resto
+        certa: true
+        porque: Volta ao risco que tinhas decidido.
+      - texto: Vender tudo e esperar
+        certa: false
+        porque: Isso é sair do plano, e não voltar a ele.
+  - id: 6-09-c
+    aula: 6-09
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Quando convém escrever o que farias numa queda de 30%?
+    opcoes:
+      - texto: Durante a queda, com informação atual
+        certa: false
+        porque: É quando se decide pior.
+      - texto: Antes, num dia calmo
+        certa: true
+        porque: A regra ajuda-te a resistir ao medo.
+      - texto: Nunca, porque não se pode prever
+        certa: false
+        porque: Não se prevê a data, mas prepara-se a resposta.
+  - id: 6-09-d
+    aula: 6-09
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Só aguentas perder 15% da carteira. Supões que as ações podem cair 50% e o resto não mexe. Qual é a percentagem máxima em ações?
+    resposta: 30
+    tolerancia: 0.01
+    unidade: "%"
+    resolucao: 15 ÷ 50 = 0,30, ou seja, 30%.
+  - id: 6-09-e
+    aula: 6-09
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Tens 6 000 € em ações e 4 000 € em obrigações, e o plano é 50/50. Vais juntar 2 000 €. O que fazes para reequilibrar sem vender?
+    opcoes:
+      - texto: Pões os 2 000 € em obrigações
+        certa: true
+        porque: Ficas com 6 000 € em cada uma.
+      - texto: Pões 1 000 € em cada
+        certa: false
+        porque: Ficavas com 7 000 e 5 000 €.
+      - texto: Pões os 2 000 € em ações
+        certa: false
+        porque: "Afastava-te do plano: 8 000 e 4 000 €."
+  - id: 6-09-x
+    aula: 6-09
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que é a alocação de uma carteira?
+    opcoes:
+      - texto: A escolha da corretora
+        certa: false
+        porque: É outra decisão.
+      - texto: A repartição entre tipos de ativos
+        certa: true
+        porque: Por exemplo, quanto em ações e quanto em obrigações.
+      - texto: O dia em que se compra
+        certa: false
+        porque: A data não define a repartição.
+  - id: 6-09-y
+    aula: 6-09
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Para que serve reequilibrar?
+    opcoes:
+      - texto: Para garantir mais retorno
+        certa: false
+        porque: Pode dar mais ou menos.
+      - texto: Para voltar ao nível de risco escolhido
+        certa: true
+        porque: As subidas e descidas mudam as percentagens sozinhas.
+      - texto: Para evitar todas as perdas
+        certa: false
+        porque: Continua a haver risco.

@@ -1,0 +1,136 @@
+---
+id: 6-13
+modulo: 6
+ordem: 13
+titulo: Criptoativos
+minutos: 7
+objetivos:
+  - Explicar o que é uma rede de blocos
+  - Reconhecer os riscos próprios dos criptoativos
+  - Saber que proteção existe e não existe
+prerequisitos:
+  - 6-12
+valoresLegais: []
+fontes:
+  - titulo: "Bitcoin: A Peer-to-Peer Electronic Cash System (em inglês)"
+    entidade: Satoshi Nakamoto
+    url: https://bitcoin.org/bitcoin.pdf
+    seccao: Secções 4, "Proof-of-Work", e 11, "Calculations"
+    consultadaEm: '2026-12-30'
+  - titulo: O que é a Bitcoin?
+    entidade: Banco Central Europeu
+    url: https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/what-is-bitcoin.pt.html
+    seccao: Página inteira
+    consultadaEm: '2026-12-30'
+  - titulo: EU Supervisory Authorities warn consumers of risks and limited protection for certain crypto-assets and providers (em inglês)
+    entidade: Autoridade Bancária Europeia
+    url: https://www.eba.europa.eu/publications-and-media/press-releases/eu-supervisory-authorities-warn-consumers-risks-and-limited-protection-certain-crypto-assets-and
+    seccao: Comunicado de 6 de outubro de 2025
+    consultadaEm: '2026-12-30'
+  - titulo: Markets in Crypto-Assets Regulation (MiCA) (em inglês)
+    entidade: ESMA
+    url: https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica
+    seccao: '"Interim MiCA Register"'
+    consultadaEm: '2026-12-30'
+---
+
+<Cartao tipo="explicacao" titulo="Um registo sem dono">
+
+Um banco guarda uma lista de quem tem quanto. Uma rede como a Bitcoin guarda a mesma lista em muitos computadores, sem ninguém no centro.
+
+As transações juntam-se em blocos, ligados uns aos outros. Mudar um antigo obrigava a refazer todos os seguintes. Chama-se <Termo id="blockchain">cadeia de blocos</Termo>.
+
+Um **criptoativo** é algo registado numa rede destas. Há milhares, muito diferentes entre si.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="De onde vem o valor?">
+
+Uma ação tem lucros por trás. Uma obrigação tem pagamentos prometidos. Um criptoativo como a bitcoin não paga nada: vale o que a próxima pessoa der por ele.
+
+Isso não prova que vá valer zero. Quer dizer que não há fluxos de caixa para calcular um valor, como fizeste com as ações.
+
+Outros, as **criptomoedas estáveis**, tentam valer sempre um euro ou um dólar. Dependem das reservas e das regras de quem as emite.
+
+<Interacao nome="cripto" />
+
+<Pergunta id="6-13-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Uma queda de 75%">
+
+O Nuno põe 4 000 € num criptoativo. Sobe para 7 000 €, e depois cai 75% face ao máximo.
+
+**1.** Fica com 7 000 × 0,25 = 1 750 €.
+
+**2.** Para voltar aos 4 000 €, tem de subir 129%.
+
+**3.** Se o Nuno tem 40 000 € no total, perdeu 5,6% do que tinha. Se só tinha os 4 000 €, perdeu mais de metade.
+
+A mesma queda é um aborrecimento ou um desastre. Depende do peso que lhe deu.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Quem guarda a chave">
+
+A posse prova-se com uma **chave privada**, um código secreto. Quem a tem, manda.
+
+- **Guardas tu:** se a perderes, ninguém a recupera.
+- **Guarda uma plataforma:** se ela falir ou for atacada, podes não reaver nada.
+
+As transações não se anulam. Nunca dês a chave nem a frase de recuperação a ninguém. Nenhum apoio técnico verdadeiro a pede.
+
+<Pergunta id="6-13-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Que proteção há">
+
+Na União Europeia, o regulamento MiCA obriga prestadores de serviços a ter autorização e a informar. As autoridades europeias avisam que a proteção pode ser limitada e depende do tipo de criptoativo.
+
+Não há fundo de garantia como nos depósitos. A ESMA publica um registo de prestadores autorizados e de entidades que não cumprem.
+
+<Pergunta id="6-13-c" />
+
+<Aprofundar titulo="Consenso, custódia e avaliação">
+
+**Consenso.** Sem centro, é preciso acordar que lista vale. Na **prova de trabalho**, usada pela Bitcoin, os computadores gastam energia a procurar um número que torne o bloco válido. Vale a cadeia com mais trabalho acumulado. Na **prova de participação**, quem valida deposita criptoativos, que pode perder se fizer batota.
+
+Se um atacante tem uma fração <Formula tex="q" /> do poder e os honestos <Formula tex="p = 1-q" />, com <Formula tex="q < p" />, a probabilidade de recuperar um atraso de <Formula tex="z" /> blocos é
+
+<Formula bloco tex="\left(\frac{q}{p}\right)^z" />
+
+Com <Formula tex="q = 10\%" /> e <Formula tex="z = 6" />: <Formula tex="(1/9)^6 \approx 0{,}000002" />. É por isto que se esperam várias confirmações. Se <Formula tex="q" /> passar de metade, a probabilidade é 1. (O artigo original faz um cálculo mais completo, que junta o avanço do atacante durante a espera.)
+
+**Avaliação.** Há quem a compare com um meio de troca, usando <Formula tex="M V = P Q" />: o valor total seria o volume de pagamentos a dividir pela velocidade. O problema é a velocidade: quem espera que suba não gasta. Outros comparam com o ouro. Nenhum método dá um preço com que se possa contar.
+
+**Oferta limitada não chega.** Uma quantidade fixa só sustenta o preço se houver procura. Qualquer pessoa pode criar um criptoativo com oferta limitada.
+
+**Correlação.** Foi apresentada como proteção contra crises. A ligação às ações tem variado muito, e subiu em alguns períodos de queda.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Investir por medo de ficar de fora.** É quando mais gente entra tarde.
+
+**Acreditar em rendimentos fixos altos.** Alguém tem de os pagar. Pergunta quem e com quê.
+
+**Confundir a tecnologia com o preço.** Uma ideia útil pode ter um preço absurdo.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Depois da queda">
+
+<Pergunta id="6-13-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Uma mensagem estranha">
+
+<Pergunta id="6-13-e" />
+
+</Cartao>

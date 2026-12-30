@@ -1,0 +1,101 @@
+perguntas:
+  - id: 5-05-a
+    aula: 5-05
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Dois projetos custam 10 000 € e recuperam em 2 anos. O A acaba aí. O B continua a dar 5 000 € por ano durante mais 5 anos. O que diz o prazo de recuperação?
+    opcoes:
+      - texto: Que são iguais, o que mostra o limite do critério
+        certa: true
+        porque: Ignora tudo o que vem depois de recuperar.
+      - texto: Que o B é melhor
+        certa: false
+        porque: Tu vês isso, mas o critério não.
+      - texto: Que o A é melhor, porque acaba primeiro
+        certa: false
+        porque: O prazo é o mesmo nos dois.
+  - id: 5-05-b
+    aula: 5-05
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um projeto custa 40 000 €, e as entradas valem hoje 46 000 €. Qual é o índice de rendibilidade?
+    opcoes:
+      - texto: 0,15
+        certa: false
+        porque: "Esse é o VAL por euro: 6 000 ÷ 40 000. O índice soma-lhe 1."
+      - texto: 1,15
+        certa: true
+        porque: 46 000 ÷ 40 000. Está acima de 1, e o VAL é 6 000 €.
+      - texto: 6 000
+        certa: false
+        porque: Isso é o VAL, em euros.
+  - id: 5-05-c
+    aula: 5-05
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Precisas de uma impressora durante muitos anos. A custa 90 € por ano equivalente e B 80 €. A é mais barata na loja. Qual escolhes?
+    opcoes:
+      - texto: A, porque se paga menos hoje
+        certa: false
+        porque: Dura menos, e vais ter de voltar a comprar.
+      - texto: B, porque custa menos por cada ano de uso
+        certa: true
+        porque: O custo anual equivalente já junta preço, duração e tempo.
+      - texto: É preciso saber a cor
+        certa: false
+        porque: Não muda o custo.
+  - id: 5-05-d
+    aula: 5-05
+    uso: aula
+    tipo: numero
+    dificuldade: 1
+    enunciado: Um painel solar custa 6 000 € e poupa 1 500 € por ano. Qual é o prazo de recuperação simples?
+    resposta: 4
+    tolerancia: 0.01
+    unidade: anos
+    resolucao: 6 000 ÷ 1 500 = 4 anos.
+  - id: 5-05-e
+    aula: 5-05
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Tens 80 000 €. P custa 50 000 € e tem VAL de 15 000 €. Q custa 40 000 € e tem 11 000 €. R custa 40 000 € e tem 10 000 €. O que escolhes?
+    opcoes:
+      - texto: Só o P, porque tem o maior VAL
+        certa: false
+        porque: Sobram 30 000 € sem uso, e ficas com 15 000 €.
+      - texto: P e Q
+        certa: false
+        porque: Custam 90 000 €, mais do que tens.
+      - texto: Q e R
+        certa: true
+        porque: Custam 80 000 € e somam 21 000 € de VAL.
+  - id: 5-05-x
+    aula: 5-05
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que mostra o prazo de recuperação?
+    opcoes:
+      - texto: Quanto valor o projeto cria
+        certa: false
+        porque: Para isso serve o VAL.
+      - texto: Quanto tempo demora a reaver o investimento
+        certa: true
+        porque: Não diz nada sobre o que vem depois.
+      - texto: Quanto tempo dura o projeto
+        certa: false
+        porque: Um projeto pode durar muito mais do que o seu prazo de recuperação.
+  - id: 5-05-y
+    aula: 5-05
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 1
+    enunciado: Investes 5 000 € e recebes 2 000 € por ano, ao longo do ano. Em quantos anos recuperas?
+    resposta: 2.5
+    tolerancia: 0.01
+    unidade: anos
+    resolucao: 5 000 ÷ 2 000 = 2,5 anos.

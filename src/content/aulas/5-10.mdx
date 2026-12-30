@@ -1,0 +1,135 @@
+---
+id: 5-10
+modulo: 5
+ordem: 10
+titulo: Estrutura de capital
+minutos: 7
+objetivos:
+  - Ver como a dívida amplia ganhos e perdas
+  - Explicar porque há um limite para a dívida
+  - Conhecer a ideia de Modigliani e Miller
+prerequisitos:
+  - 5-09
+valoresLegais: []
+fontes:
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/17-4-capital-structure-choices
+    seccao: Secção 17.4, "The Unlevered Firm" e "The Levered Firm"
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/17-5-optimal-capital-structure
+    seccao: Secção 17.5, "Debt and Financial Distress" e "Trade-Off Theory"
+    consultadaEm: '2026-12-30'
+  - titulo: Prémio de Ciências Económicas de 1985, comunicado (em inglês)
+    entidade: The Nobel Prize
+    url: https://www.nobelprize.org/prizes/economic-sciences/1985/press-release/
+    seccao: Teoremas de Modigliani e Miller
+    consultadaEm: '2026-12-30'
+---
+
+<Cartao tipo="explicacao" titulo="Quanto pedir emprestado?">
+
+A <Termo id="estrutura-de-capital">estrutura de capital</Termo> é a repartição entre dívida e capital próprio.
+
+A dívida tem a favor o custo menor e a poupança de imposto. Tem contra o facto de se pagar sempre, mesmo num ano mau.
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="A mesma empresa, com e sem dívida">
+
+O negócio vale 1 000 000 €. Num ano normal ganha 100 000 €, e num mau 20 000 €. Sem impostos, por agora. Na segunda versão, metade é dívida a 5%.
+
+| | Sem dívida | Com dívida |
+|---|---|---|
+| Dinheiro dos sócios | 1 000 000 € | 500 000 € |
+| Juros | 0 € | 25 000 € |
+| **Ano normal** | 10% | **15%** |
+| **Ano mau** | 2% | **−1%** |
+
+**1.** No ano normal, sobram 75 000 € para 500 000 €: 15%.
+
+**2.** No ano mau, os juros levam mais do que se ganhou.
+
+A dívida ampliou os dois lados. O negócio é exatamente o mesmo.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Mexe na alavanca">
+
+<Interacao nome="estrutura" />
+
+<Pergunta id="5-10-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="O tamanho da piza">
+
+Cortar uma piza em mais fatias não a faz crescer. É a ideia de Modigliani e Miller: num mundo sem impostos, sem custos de falência e com informação igual para todos, a dívida não muda o valor da empresa.
+
+O mundo real tem essas coisas. A ideia é útil por dizer **onde procurar**: se a dívida cria valor, é por causa dos impostos, dos custos ou da informação.
+
+<Pergunta id="5-10-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="O limite">
+
+Com muita dívida, os problemas chegam antes da falência: os clientes desconfiam, os fornecedores pedem pagamento adiantado, os melhores empregados saem, e recusam-se bons projetos por falta de dinheiro.
+
+Um negócio estável, como uma rede elétrica, aguenta mais dívida do que uma empresa de moda.
+
+<Pergunta id="5-10-c" />
+
+<Aprofundar titulo="Modigliani-Miller com impostos">
+
+**Sem impostos.** O valor não depende da dívida, e o retorno exigido pelos sócios sobe em linha reta:
+
+<Formula bloco tex="k_e = k_a + (k_a - k_d)\frac{D}{E}" />
+
+No exemplo, <Formula tex="k_a = 10\%" />, <Formula tex="k_d = 5\%" /> e <Formula tex="D/E = 1" />: <Formula tex="k_e = 15\%" />. É o que os sócios recebem num ano normal. O ganho a mais paga o risco a mais. Não é um presente.
+
+A prova usa arbitragem: um investidor pode criar a dívida por si, pedindo emprestado para comprar a versão sem dívida. Se a versão endividada valesse mais, faria essa troca até os preços se igualarem.
+
+**Com impostos.** Os juros reduzem o imposto. Com dívida permanente <Formula tex="D" />:
+
+<Formula bloco tex="V_L = V_U + t\,D" />
+
+Com <Formula tex="D = 500\,000" /> € e <Formula tex="t = 20\%" />, a empresa vale mais 100 000 €. Levado à letra, conviria ter 100% de dívida, e ninguém o faz.
+
+**Com dificuldades financeiras.** Junta-se o que falta:
+
+<Formula bloco tex="V_L = V_U + t\,D - \text{VP(custos de dificuldades financeiras)}" />
+
+Chama-se teoria do equilíbrio: aumenta-se a dívida até o ganho fiscal do euro seguinte igualar o risco que ele traz. Os custos esperados são difíceis de medir, e o ponto certo é uma zona e não um número.
+
+**Outra visão.** Muitas empresas usam primeiro lucros, depois dívida e só no fim ações novas. Emitir ações pode ser lido como sinal de que os gestores as acham caras.
+
+Franco Modigliani recebeu, em 1985, o prémio de economia em memória de Alfred Nobel, em parte por este trabalho.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Festejar um retorno alto sem olhar para a dívida.** Pode ser só alavanca.
+
+**Copiar a dívida de outro setor.** O que uma concessionária de autoestradas aguenta afunda um restaurante.
+
+**Contar com refinanciar.** Quando mais se precisa, o crédito pode não estar lá.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="O retorno dos sócios">
+
+<Pergunta id="5-10-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Quanta dívida?">
+
+<Pergunta id="5-10-e" />
+
+</Cartao>

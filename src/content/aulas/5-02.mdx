@@ -1,0 +1,141 @@
+---
+id: 5-02
+modulo: 5
+ordem: 2
+titulo: Fluxos de caixa de um projeto
+minutos: 7
+objetivos:
+  - Escolher os valores que contam numa decisão
+  - Passar do resultado contabilístico ao dinheiro
+  - Incluir fundo de maneio e valor residual
+prerequisitos:
+  - 5-01
+valoresLegais: []
+fontes:
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/18-5-forecasting-cash-flow-and-assessing-the-value-of-growth
+    seccao: Secção 18.5, "Learning Outcomes" e "Create a Cash Flow Forecast"
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/9-1-timing-of-cash-flows
+    seccao: 'Secção 9.1, "Learning Outcomes" e "Multiple Payments or Receipts of Unequal Value: The Mixed Stream"'
+    consultadaEm: '2026-12-30'
+  - titulo: "Principles of Accounting, Volume 2: Managerial Accounting (em inglês)"
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-managerial-accounting/pages/11-1-describe-capital-investment-decisions-and-how-they-are-applied
+    seccao: Secção 11.1, "Fundamentals of Capital Investment Decisions" e "Footnotes"
+    consultadaEm: '2026-12-30'
+  - titulo: "Principles of Accounting, Volume 2: Managerial Accounting (em inglês)"
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-managerial-accounting/pages/11-4-use-discounted-cash-flow-models-to-make-capital-investment-decisions
+    seccao: Secção 11.4, "Fundamentals of the Discounted Cash Flow Model" e "Time Value-Based Methods"
+    consultadaEm: '2026-12-30'
+---
+
+<Cartao tipo="explicacao" titulo="Só o que muda">
+
+Para decidir um projeto, compara dois mundos: a empresa **com** ele e a empresa **sem** ele. Contam as diferenças, em dinheiro. Chamam-se <Termo id="fluxo-incremental">fluxos incrementais</Termo>.
+
+- O estudo de mercado já pago não conta. Foi-se, com ou sem projeto.
+- A renda do armazém que ias alugar a outra pessoa conta. Deixas de a receber.
+- As vendas que o produto novo rouba ao antigo contam, com sinal menos.
+
+<Interacao nome="fluxos-projeto" />
+
+<Pergunta id="5-02-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Do lucro ao dinheiro">
+
+A depreciação baixa o lucro, mas não sai dinheiro nesse ano: a máquina já foi paga. Mas também baixa o imposto, e isso é dinheiro.
+
+Por isso, faz-se a conta em três passos: tira a depreciação para calcular o imposto, tira o imposto e volta a somar a depreciação.
+
+Os juros ficam de fora. O custo do financiamento entra na taxa de desconto.
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Uma máquina de gelados">
+
+Custa 50 000 € e dura 5 anos. Vendas: 40 000 € por ano. Custos em dinheiro: 20 000 €. Imposto, neste exemplo: 20%.
+
+**1.** Depreciação: 50 000 ÷ 5 = 10 000 €.
+
+**2.** Resultado antes de imposto: 40 000 − 20 000 − 10 000 = 10 000 €.
+
+**3.** Imposto: 2 000 €. Sobram 8 000 €.
+
+**4.** Soma a depreciação: 8 000 + 10 000 = **18 000 € por ano**.
+
+O lucro é 8 000 €, mas entram 18 000 €.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="O dinheiro preso no dia a dia">
+
+O projeto precisa de ingredientes em stock e de clientes que pagam depois. São 5 000 € de <Termo id="fundo-de-maneio">fundo de maneio</Termo> que saem no início.
+
+No fim, vendem-se os stocks e cobram-se as faturas. Os 5 000 € voltam. O custo está no tempo em que ficaram presos.
+
+<Pergunta id="5-02-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="O ano zero e o último ano">
+
+Continuando com a máquina de gelados:
+
+- **Ano 0:** −50 000 − 5 000 = −55 000 €.
+- **Anos 1 a 4:** 18 000 € cada.
+- **Ano 5:** 18 000 € mais 5 000 € de fundo de maneio, mais o que render a venda da máquina.
+
+<Pergunta id="5-02-c" />
+
+<Aprofundar titulo="Fundo de maneio e valor residual">
+
+**Venda da máquina.** No fim, vende-se por 4 000 €. O valor nas contas é zero, por isso há um ganho de 4 000 € que paga imposto: 800 €. Entram 3 200 €.
+
+Em geral, com preço de venda <Formula tex="S" />, valor contabilístico <Formula tex="B" /> e imposto <Formula tex="t" />:
+
+<Formula bloco tex="\text{entrada líquida} = S - t\,(S-B)" />
+
+Se vendesses abaixo do valor contabilístico, a perda reduzia o imposto, e a entrada seria maior do que o preço.
+
+O ano 5 soma então 18 000 + 5 000 + 3 200 = 26 200 €.
+
+**Fundo de maneio que cresce.** Conta a variação de cada ano, e não o nível. Se for 10% das vendas do ano seguinte e as vendas crescerem de 40 000 para 50 000 €, saem mais 1 000 €. Um projeto em crescimento pode ter lucro e pedir dinheiro todos os anos.
+
+A fórmula completa de cada ano é
+
+<Formula bloco tex="FC = (V - C)(1-t) + t\,D - \Delta FM - I" />
+
+O termo <Formula tex="tD" /> mostra o que a depreciação vale: 10 000 € a 20% poupam 2 000 € de imposto por ano. Amortizar mais depressa não muda o total, mas antecipa a poupança. As regras fiscais reais têm limites, tratados mais à frente no curso.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Contar o que já se gastou.** "Já investimos 30 000 € no protótipo" não é uma razão para continuar.
+
+**Descontar os juros duas vezes.** Uma nos fluxos e outra na taxa.
+
+**Esquecer o que o projeto faz ao resto da empresa.** Pode roubar vendas, ou usar uma máquina que fazia falta.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Quanto entra por ano?">
+
+<Pergunta id="5-02-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Conta ou não conta?">
+
+<Pergunta id="5-02-e" />
+
+</Cartao>

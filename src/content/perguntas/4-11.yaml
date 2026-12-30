@@ -1,0 +1,107 @@
+perguntas:
+  - id: 4-11-a
+    aula: 4-11
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma empresa corrige salários em atraso. As queixas acabam, mas ninguém parece mais entusiasmado. Porquê?
+    opcoes:
+      - texto: As pessoas são ingratas
+        certa: false
+        porque: Receber o que é devido não é um bónus.
+      - texto: Tirar uma causa de insatisfação não cria, por si, motivação
+        certa: true
+        porque: "Falta o resto: autonomia, aprendizagem, reconhecimento."
+      - texto: Os salários não têm importância
+        certa: false
+        porque: "Tinham: as queixas acabaram quando foram pagos."
+  - id: 4-11-b
+    aula: 4-11
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Qual destes comentários é mais útil?
+    opcoes:
+      - texto: '"O teu relatório está fraco"'
+        certa: false
+        porque: Não diz em quê, nem o que mudar.
+      - texto: '"És muito desorganizado"'
+        certa: false
+        porque: Fala da pessoa, e não de algo que ela possa corrigir amanhã.
+      - texto: '"Faltavam as fontes na página 3, e o cliente não pôde confirmar. Junta-as até quinta"'
+        certa: true
+        porque: Tem facto, efeito e um passo seguinte.
+  - id: 4-11-c
+    aula: 4-11
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Na terceira semana, uma equipa nova discute sobre quem decide. O que é mais razoável?
+    opcoes:
+      - texto: Dissolvê-la, porque não se dão bem
+        certa: false
+        porque: É cedo. Esta fase é frequente.
+      - texto: Combinar quem decide o quê e como se resolvem desacordos
+        certa: true
+        porque: Transforma o conflito em regras com que se pode trabalhar.
+      - texto: Proibir as discussões
+        certa: false
+        porque: O desacordo continua, sem ninguém o ver.
+  - id: 4-11-d
+    aula: 4-11
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Numa equipa de 8 pessoas, quantos pares diferentes têm de se entender?
+    resposta: 28
+    tolerancia: 0.01
+    unidade: pares
+    resolucao: 8 × 7 ÷ 2 = 28 pares.
+  - id: 4-11-e
+    aula: 4-11
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: 'Uma vendedora diz: "Se bater o objetivo, o chefe sobe-o e o prémio nunca chega." Que pergunta falha?'
+    opcoes:
+      - texto: Se me esforçar, consigo?
+        certa: false
+        porque: Ela admite que o consegue bater.
+      - texto: Se conseguir, isso tem consequências?
+        certa: true
+        porque: A ligação entre resultado e recompensa partiu-se.
+      - texto: Essas consequências interessam-me?
+        certa: false
+        porque: O prémio interessa-lhe. O problema é não chegar.
+  - id: 4-11-x
+    aula: 4-11
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O que diz a evidência sobre a pirâmide de Maslow?
+    opcoes:
+      - texto: É muito popular, mas não se confirma que as pessoas subam degrau a degrau
+        certa: true
+        porque: Pode ajudar a pensar em necessidades, mas não como uma ordem fixa.
+      - texto: Está provada em todos os países
+        certa: false
+        porque: A investigação não apoia a hierarquia tal como foi descrita.
+      - texto: Só se aplica a gestores
+        certa: false
+        porque: A teoria não é sobre gestores.
+  - id: 4-11-y
+    aula: 4-11
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Que tipo de objetivo costuma melhorar mais o desempenho?
+    opcoes:
+      - texto: '"Faz o teu melhor"'
+        certa: false
+        porque: É vago, e cada um decide o que chega.
+      - texto: Um objetivo específico, difícil e aceite pela pessoa
+        certa: true
+        porque: Com retorno pelo caminho, é o que tem mais apoio nos estudos.
+      - texto: Um objetivo impossível, para dar ambição
+        certa: false
+        porque: Quando se percebe que não dá, o esforço cai.

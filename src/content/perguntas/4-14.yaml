@@ -1,0 +1,107 @@
+perguntas:
+  - id: 4-14-a
+    aula: 4-14
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: '"Vendemos a clínicas veterinárias um programa de marcações, por 40 € por mês, através de visitas." Que pergunta falta responder?'
+    opcoes:
+      - texto: Para quem?
+        certa: false
+        porque: "Está dito: clínicas veterinárias."
+      - texto: De onde vem o dinheiro?
+        certa: false
+        porque: "Está dito: 40 € por mês."
+      - texto: Quanto custa conquistar e servir cada clínica?
+        certa: true
+        porque: Sem isso, não sabes se os 40 € chegam.
+  - id: 4-14-b
+    aula: 4-14
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Cada venda dá um prejuízo de 0,50 €. O fundador diz que o volume resolve. Quando é que tem razão?
+    opcoes:
+      - texto: Se o custo de cada unidade descer com a quantidade
+        certa: true
+        porque: Por exemplo, com entregas mais cheias. Tem de o mostrar.
+      - texto: Sempre, porque os custos fixos se diluem
+        certa: false
+        porque: Os custos fixos vêm depois. Cada unidade já perde dinheiro.
+      - texto: Se conseguir mais investidores
+        certa: false
+        porque: Mais dinheiro só adia o problema.
+  - id: 4-14-c
+    aula: 4-14
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: A maior dúvida é se alguém paga 25 € por mês. Qual é o melhor primeiro teste?
+    opcoes:
+      - texto: 'Um inquérito: "pagaria 25 €?"'
+        certa: false
+        porque: Dizer que sim não custa nada.
+      - texto: Aceitar pagamentos de vinte pessoas por uma versão feita à mão
+        certa: true
+        porque: Mostra o que as pessoas fazem com o dinheiro delas.
+      - texto: Construir a aplicação completa
+        certa: false
+        porque: Gasta meses antes de testar a dúvida principal.
+  - id: 4-14-d
+    aula: 4-14
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Um produto vende-se a 12 €, com 7 € de custos variáveis. Os custos fixos são 4 000 € por mês. Quantas unidades são precisas para não perder dinheiro?
+    resposta: 800
+    tolerancia: 0.01
+    unidade: unidades
+    resolucao: "Margem: 12 − 7 = 5 €. 4 000 ÷ 5 = 800 unidades."
+  - id: 4-14-e
+    aula: 4-14
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Combinaste desistir se menos de 10 em 100 visitantes deixassem o contacto. Deixaram 4. O que fazes?
+    opcoes:
+      - texto: Continuas na mesma, porque 4 pessoas gostaram
+        certa: false
+        porque: Mudaste a regra depois de ver o resultado.
+      - texto: Gastas mais em publicidade, para ter mais visitas
+        certa: false
+        porque: Mais visitas com a mesma taxa não respondem à dúvida.
+      - texto: Paras esta versão e procuras perceber porquê
+        certa: true
+        porque: Foi para isso que definiste o limite antes.
+  - id: 4-14-x
+    aula: 4-14
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que é a economia de uma unidade?
+    opcoes:
+      - texto: O lucro total da empresa a dividir pelos sócios
+        certa: false
+        porque: Isso seria a parte de cada sócio.
+      - texto: O que sobra de cada venda depois dos seus próprios custos
+        certa: true
+        porque: Se for negativa, crescer aumenta a perda.
+      - texto: O preço mais baixo do mercado
+        certa: false
+        porque: O preço é só uma das partes da conta.
+  - id: 4-14-y
+    aula: 4-14
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Que aposta se deve testar primeiro?
+    opcoes:
+      - texto: A mais fácil
+        certa: false
+        porque: Dá uma sensação de progresso, mas pode não decidir nada.
+      - texto: A que mais estragos faria se fosse falsa
+        certa: true
+        porque: Se ela falhar, o resto deixa de interessar.
+      - texto: A que mais agrada aos sócios
+        certa: false
+        porque: O gosto não reduz a incerteza.

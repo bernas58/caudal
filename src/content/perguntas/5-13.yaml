@@ -1,0 +1,101 @@
+perguntas:
+  - id: 5-13-a
+    aula: 5-13
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Uma empresa vale 900 000 €, com 400 000 € de dívida e 100 000 € em caixa. Quanto valem as ações?
+    opcoes:
+      - texto: 900 000 €
+        certa: false
+        porque: Falta descontar o que se deve aos bancos.
+      - texto: 500 000 €
+        certa: false
+        porque: Esqueceste o dinheiro em caixa, que abate à dívida.
+      - texto: 600 000 €
+        certa: true
+        porque: 900 000 − 400 000 + 100 000.
+  - id: 5-13-b
+    aula: 5-13
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Que par está bem formado?
+    opcoes:
+      - texto: Valor das ações ÷ EBITDA
+        certa: false
+        porque: O EBITDA também paga aos bancos. O par certo é o valor da empresa.
+      - texto: Valor da empresa ÷ EBITDA
+        certa: true
+        porque: Os dois referem-se a todos os financiadores.
+      - texto: Valor da empresa ÷ lucro líquido
+        certa: false
+        porque: O lucro líquido já é só dos sócios.
+  - id: 5-13-c
+    aula: 5-13
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma empresa vendeu um terreno e teve o dobro do lucro habitual. O PER parece muito baixo. O que concluis?
+    opcoes:
+      - texto: Está barata
+        certa: false
+        porque: O lucro deste ano não se vai repetir.
+      - texto: É preciso tirar o ganho do terreno antes de comparar
+        certa: true
+        porque: O múltiplo deve usar um lucro normal.
+      - texto: Está cara
+        certa: false
+        porque: Com estes dados, também não se sabe.
+  - id: 5-13-d
+    aula: 5-13
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Empresas parecidas valem 8 vezes o EBITDA. A tua tem um EBITDA de 600 000 €, 1 500 000 € de dívida e 100 000 € em caixa. Quanto valem as ações?
+    resposta: 3400000
+    tolerancia: 1
+    unidade: €
+    resolucao: "8 × 600 000 = 4 800 000 €. Menos 1 400 000 € de dívida líquida: 3 400 000 €."
+  - id: 5-13-e
+    aula: 5-13
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Cinco empresas comparáveis têm múltiplos de 6, 7, 7, 8 e 40. Que valor usas?
+    opcoes:
+      - texto: 13,6, a média
+        certa: false
+        porque: O 40 puxa a média para um valor que nenhuma empresa típica tem.
+      - texto: 7, a mediana
+        certa: true
+        porque: Resiste ao caso extremo. Convém perceber de onde vem o 40.
+      - texto: 40, o mais alto
+        certa: false
+        porque: É o mais diferente de todos.
+  - id: 5-13-x
+    aula: 5-13
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que é avaliar por múltiplos?
+    opcoes:
+      - texto: Multiplicar o preço por dois
+        certa: false
+        porque: O nome vem de "tantas vezes o lucro".
+      - texto: Estimar um valor a partir do que se paga por empresas parecidas
+        certa: true
+        porque: Usa uma medida comum, como o lucro.
+      - texto: Somar os ativos da empresa
+        certa: false
+        porque: Isso é uma avaliação pelo património.
+  - id: 5-13-y
+    aula: 5-13
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Uma ação custa 36 €, e o lucro por ação é 3 €. Qual é o PER?
+    resposta: 12
+    tolerancia: 0.01
+    unidade: vezes
+    resolucao: 36 ÷ 3 = 12.

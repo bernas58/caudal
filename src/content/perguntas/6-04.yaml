@@ -1,0 +1,101 @@
+perguntas:
+  - id: 6-04-a
+    aula: 6-04
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: As taxas de mercado descem de 4% para 3%. O que acontece ao preço de uma obrigação antiga de cupão fixo?
+    opcoes:
+      - texto: Sobe
+        certa: true
+        porque: Paga mais do que as novas, e há quem dê mais por ela.
+      - texto: Desce
+        certa: false
+        porque: Isso acontece quando as taxas sobem.
+      - texto: Não muda, porque o cupão é fixo
+        certa: false
+        porque: É por ele ser fixo que o preço se ajusta.
+  - id: 6-04-b
+    aula: 6-04
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma obrigação tem cupão de 5% e a taxa até à maturidade é 5%. A que preço está?
+    opcoes:
+      - texto: Abaixo do nominal
+        certa: false
+        porque: Isso acontece quando a taxa é maior do que o cupão.
+      - texto: Ao valor nominal
+        certa: true
+        porque: O cupão paga exatamente o que o mercado pede.
+      - texto: Acima do nominal
+        certa: false
+        porque: Isso acontece quando a taxa é menor do que o cupão.
+  - id: 6-04-c
+    aula: 6-04
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma obrigação de cupão 6% custa 1 100 € e devolve 1 000 € daqui a dois anos. O que recebes por ano?
+    opcoes:
+      - texto: 6%
+        certa: false
+        porque: Os 60 € são sobre 1 000 €, e pagaste 1 100 €.
+      - texto: Cerca de 5,5%, que é 60 ÷ 1 100
+        certa: false
+        porque: Falta contar os 100 € que perdes no fim.
+      - texto: Menos de 1%
+        certa: true
+        porque: Recebes 120 € de cupões e perdes 100 € no preço, em dois anos.
+  - id: 6-04-d
+    aula: 6-04
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Uma obrigação a um ano paga 1 030 € no fim, com tudo incluído. O mercado pede 3%. Qual é o preço?
+    resposta: 1000
+    tolerancia: 0.5
+    unidade: €
+    resolucao: 1 030 ÷ 1,03 = 1 000 €.
+  - id: 6-04-e
+    aula: 6-04
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Tens uma obrigação a 3 anos, de um emissor sólido. As taxas sobem e o preço cai 4%. Tencionas ficar até ao fim. O que muda para ti?
+    opcoes:
+      - texto: Perdes 4% de certeza
+        certa: false
+        porque: Se te pagarem tudo, recebes o combinado.
+      - texto: Recebes o previsto, mas deixaste de aproveitar as taxas novas
+        certa: true
+        porque: A perda é de oportunidade, a não ser que tenhas de vender.
+      - texto: O emissor paga cupões mais altos
+        certa: false
+        porque: O cupão está fixado no contrato.
+  - id: 6-04-x
+    aula: 6-04
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que é uma obrigação?
+    opcoes:
+      - texto: Uma parte de uma empresa
+        certa: false
+        porque: Isso é uma ação.
+      - texto: Um empréstimo que fazes a uma empresa ou a um Estado
+        certa: true
+        porque: Devolvem-te o nominal e pagam juros.
+      - texto: Um depósito garantido
+        certa: false
+        porque: Não tem a garantia dos depósitos, e o preço varia.
+  - id: 6-04-y
+    aula: 6-04
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Uma obrigação sem cupões paga 525 € daqui a um ano. A taxa de mercado é 5%. Quanto vale hoje?
+    resposta: 500
+    tolerancia: 0.1
+    unidade: €
+    resolucao: 525 ÷ 1,05 = 500 €.

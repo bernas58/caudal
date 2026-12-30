@@ -1,0 +1,134 @@
+---
+id: 6-14
+modulo: 6
+ordem: 14
+titulo: Imobiliário e matérias-primas
+minutos: 7
+objetivos:
+  - Calcular o rendimento real de uma casa arrendada
+  - Comparar imóvel direto e fundos imobiliários
+  - Perceber porque um ETF de matérias-primas se afasta do preço
+prerequisitos:
+  - 6-08
+valoresLegais: []
+fontes:
+  - titulo: Real Estate Investment Trusts (REITs) (em inglês)
+    entidade: Investor.gov, SEC
+    url: https://www.investor.gov/introduction-investing/investing-basics/investment-products/real-estate-investment-trusts-reits
+    seccao: '"What are REITs?"'
+    consultadaEm: '2026-12-30'
+  - titulo: Futures Glossary (em inglês)
+    entidade: CFTC
+    url: https://www.cftc.gov/LearnAndProtect/EducationCenter/CFTCGlossary/glossary_co.html
+    seccao: '"Contango"'
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/20-2-commodity-price-risk
+    seccao: Secção 20.2, "Learning Outcomes" e "Long-Term Contracts"
+    consultadaEm: '2026-12-30'
+---
+
+<Cartao tipo="explicacao" titulo="Uma casa é um negócio">
+
+Quem arrenda recebe rendas. Também paga condomínio, seguro, reparações e impostos, e fica meses sem inquilino.
+
+O **rendimento bruto** é a renda anual a dividir pelo preço. O **líquido** tira os gastos. A diferença costuma ser grande.
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Um T1 para arrendar">
+
+Preço, com custos de compra: 200 000 €. Renda: 750 € por mês.
+
+**1.** Renda anual: 9 000 €. Bruto: 4,5%.
+
+**2.** Um mês vazio por ano: −750 €.
+
+**3.** Condomínio, seguro, reparações e outros gastos, neste exemplo: −2 600 €.
+
+**4.** Sobram 5 650 €. Líquido, antes de impostos sobre a renda: **2,8%**.
+
+**5.** Se um depósito rendesse 2,5%, ganhavas mais 0,3 pontos por ano, com muito mais trabalho e risco. O resto da aposta é a casa valorizar.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+<Interacao nome="imovel" />
+
+<Pergunta id="6-14-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="O que é diferente">
+
+- **Pouca liquidez.** Vender demora meses.
+- **Concentração.** Uma casa, uma rua, um inquilino.
+- **Dívida.** Com 20% de entrada, uma descida de 10% no preço leva metade do que puseste.
+- **Trabalho.** Alguém tem de tratar da caldeira.
+
+Os <Termo id="fundo-imobiliario">fundos e sociedades imobiliárias</Termo> juntam muitos prédios. Trocam-se com mais facilidade, e em troca oscilam como as ações.
+
+<Pergunta id="6-14-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Matérias-primas">
+
+Ouro, petróleo ou trigo não pagam nada enquanto os guardas. Ganhas só se o preço subir, e guardar custa.
+
+Podem ajudar quando a inflação surpreende, mas passam muitos anos sem render.
+
+A maioria dos fundos não tem barris: usa <Termo id="futuros">contratos de futuros</Termo>, que combinam hoje o preço de uma entrega futura.
+
+<Pergunta id="6-14-c" />
+
+<Aprofundar titulo="A curva de futuros">
+
+O preço de um futuro a <Formula tex="T" /> anos relaciona-se com o preço de hoje <Formula tex="S" />:
+
+<Formula bloco tex="F = S\,e^{(r+u-y)T}" />
+
+<Formula tex="r" /> é a taxa de juro, <Formula tex="u" /> o custo de guardar e <Formula tex="y" /> o benefício de ter o produto na mão.
+
+- **Contango:** os prazos mais longos são mais caros.
+- **Backwardation:** são mais baratos. Acontece quando há falta agora.
+
+Um fundo tem de vender o contrato que está a acabar e comprar o seguinte. Em contango, vende barato e compra caro.
+
+Exemplo: o preço à vista fica sempre em 80. O contrato a um mês custa 81 e, quando chega o fim, vale 80. Perde-se 1,2% por mês. Ao fim de um ano:
+
+<Formula bloco tex="\left(\frac{80}{81}\right)^{12} = 0{,}86" />
+
+O petróleo não mexeu, e o fundo perdeu 14%.
+
+O retorno de um futuro tem três partes: a variação do preço à vista, o efeito de rolar e o juro da garantia depositada.
+
+**Imobiliário com dívida.** Se o imóvel rende <Formula tex="r_a" /> e a dívida custa <Formula tex="r_d" />, com peso <Formula tex="L" /> da dívida: <Formula tex="r_e = \frac{r_a - L\,r_d}{1-L}" />. Com <Formula tex="r_a = 2{,}8\%" />, <Formula tex="r_d = 3{,}5\%" /> e <Formula tex="L = 80\%" />: <Formula tex="r_e = 0\%" />. A dívida mais cara do que o rendimento não ajuda, a menos que o preço suba.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**"As casas sobem sempre."** Já desceram durante anos, em vários países.
+
+**Calcular com a renda bruta.** Falta tudo o que se paga.
+
+**Contar a casa onde vives como investimento igual aos outros.** Não paga renda, e se a venderes precisas de outra.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="O rendimento líquido">
+
+<Pergunta id="6-14-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Porque perdeu?">
+
+<Pergunta id="6-14-e" />
+
+</Cartao>

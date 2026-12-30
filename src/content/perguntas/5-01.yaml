@@ -1,0 +1,101 @@
+perguntas:
+  - id: 5-01-a
+    aula: 5-01
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: A taxa de desconto sobe. O que acontece ao valor presente de 1 000 € daqui a 5 anos?
+    opcoes:
+      - texto: Sobe
+        certa: false
+        porque: Se o dinheiro rende mais, precisas de menos hoje para lá chegar.
+      - texto: Desce
+        certa: true
+        porque: Divide-se por um número maior.
+      - texto: Fica igual, porque continuam a ser 1 000 €
+        certa: false
+        porque: Os 1 000 € futuros são os mesmos. O equivalente de hoje muda.
+  - id: 5-01-b
+    aula: 5-01
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Com 7% por ano, quanto vale hoje cada euro que só recebes daqui a 10 anos?
+    opcoes:
+      - texto: Cerca de 0,93 €
+        certa: false
+        porque: Isso é a espera de um só ano.
+      - texto: Cerca de 0,30 €
+        certa: false
+        porque: Descontaste 70%, somando as taxas. O desconto é composto.
+      - texto: Cerca de 0,51 €
+        certa: true
+        porque: 1 ÷ 1,07¹⁰ = 0,508.
+  - id: 5-01-c
+    aula: 5-01
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma perpetuidade paga 60 € por ano. A taxa passa de 4% para 6%. O que acontece ao valor?
+    opcoes:
+      - texto: Sobe de 1 000 € para 1 500 €
+        certa: false
+        porque: "Ao contrário: a taxa está no denominador."
+      - texto: Desce de 1 500 € para 1 000 €
+        certa: true
+        porque: 60 ÷ 0,04 = 1 500 e 60 ÷ 0,06 = 1 000.
+      - texto: Não muda, porque os 60 € são fixos
+        certa: false
+        porque: Por serem fixos é que o valor varia com a taxa.
+  - id: 5-01-d
+    aula: 5-01
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Quanto valem hoje 1 331 € que vais receber daqui a 3 anos, com uma taxa de 10%?
+    resposta: 1000
+    tolerancia: 0.5
+    unidade: €
+    resolucao: 1 331 ÷ 1,1³ = 1 331 ÷ 1,331 = 1 000 €.
+  - id: 5-01-e
+    aula: 5-01
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma máquina custa 2 800 € a pronto ou três prestações de 1 000 €, no fim de cada ano. O teu dinheiro rende 5%. O que é mais barato?
+    opcoes:
+      - texto: A pronto, porque 2 800 € é menos do que 3 000 €
+        certa: false
+        porque: Somaste euros de anos diferentes.
+      - texto: As prestações, que valem 2 723 € hoje
+        certa: true
+        porque: A renda descontada a 5% fica abaixo dos 2 800 €.
+      - texto: São iguais
+        certa: false
+        porque: A diferença é de cerca de 77 €, a favor das prestações.
+  - id: 5-01-x
+    aula: 5-01
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 1
+    enunciado: Com uma taxa de 4%, quanto valem hoje 520 € que vais receber daqui a um ano?
+    resposta: 500
+    tolerancia: 0.01
+    unidade: €
+    resolucao: 520 ÷ 1,04 = 500 €.
+  - id: 5-01-y
+    aula: 5-01
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Porque se descontam valores futuros?
+    opcoes:
+      - texto: Porque há sempre inflação
+        certa: false
+        porque: A inflação é uma das razões, mas o desconto existe mesmo sem ela.
+      - texto: Porque o dinheiro de hoje pode render até lá
+        certa: true
+        porque: É o custo de oportunidade de esperar.
+      - texto: Porque a lei obriga
+        certa: false
+        porque: É uma conta económica, e não uma obrigação.

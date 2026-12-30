@@ -1,0 +1,130 @@
+---
+id: 6-06
+modulo: 6
+ordem: 6
+titulo: Medir retorno
+minutos: 7
+objetivos:
+  - Juntar retornos de vários anos
+  - Usar a média certa
+  - Separar o resultado do investimento do teu
+prerequisitos:
+  - 6-03
+valoresLegais: []
+fontes:
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/15-1-risk-and-return-to-an-individual-asset
+    seccao: Secção 15.1, "Learning Outcomes" e "Measuring Historical Returns"
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/13-1-measures-of-center
+    seccao: Secção 13.1, "Arithmetic Mean" e "Median"
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/7-4-applications-of-tvm-in-finance
+    seccao: Secção 7.4, "Learning Outcomes" e "Single-Period Scenario"
+    consultadaEm: '2026-12-30'
+---
+
+<Cartao tipo="explicacao" titulo="Os retornos multiplicam-se">
+
+Sobes 50% num ano e desces 50% no outro. A média é zero, mas 100 € passam a 150 € e depois a 75 €. Perdeste 25%.
+
+Cada ano aplica-se ao que ficou do anterior:
+
+<Formula bloco tex="(1+r_1)(1+r_2)\cdots(1+r_n)-1" />
+
+<Pergunta id="6-06-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="A média que interessa">
+
+A **média simples** de +50% e −50% é 0%. A **<Termo id="media-geometrica">média geométrica</Termo>** é a taxa constante que dava o mesmo resultado: −13,4% por ano.
+
+Para saber como o dinheiro cresceu, usa a segunda. Nunca é maior do que a primeira, e a distância cresce com as oscilações.
+
+Desconfia de anúncios com "retorno médio" sem dizer qual é.
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="O fundo ganhou, e tu perdeste">
+
+Um fundo sobe 20% no primeiro ano e desce 10% no segundo.
+
+**1.** O fundo: 1,20 × 0,90 = 1,08. Ganhou 8% em dois anos.
+
+**2.** Tu tinhas 1 000 €. No fim do ano 1, são 1 200 €. Entusiasmado, juntas 10 000 €.
+
+**3.** Os 11 200 € descem 10%: ficam 10 080 €.
+
+**4.** Puseste 11 000 € e tens 10 080 €. Perdeste 920 €.
+
+O fundo teve um bom resultado. O teu dinheiro entrou, quase todo, antes da queda.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+<Interacao nome="retorno-medio" />
+
+<Pergunta id="6-06-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Sem e com inflação">
+
+Se ganhaste 6% e os preços subiram 4%, o ganho real é 1,06 ÷ 1,04 − 1 = 1,9%.
+
+Compara sempre retornos da mesma espécie: todos por ano, todos depois de custos, todos na mesma moeda, com dividendos incluídos.
+
+<Pergunta id="6-06-c" />
+
+<Aprofundar titulo="Retorno logarítmico, TWR e MWR">
+
+**Logarítmico.** <Formula tex="\ell = \ln(1+r)" />. A vantagem é somar-se no tempo: +50% e −50% dão <Formula tex="0{,}405 - 0{,}693 = -0{,}288" />, e <Formula tex="e^{-0{,}288} = 0{,}75" />. Em geral, para oscilações moderadas:
+
+<Formula bloco tex="\text{média geométrica} \approx \text{média aritmética} - \tfrac12\sigma^2" />
+
+Com média de 8% e desvio de 20%: cerca de 6%. A oscilação custa dois pontos por ano ao crescimento.
+
+**Ponderado pelo tempo (TWR).** Corta o período em cada entrada ou saída e multiplica os pedaços. Ignora quanto dinheiro havia em cada um. Mede o gestor: no exemplo, <Formula tex="1{,}08^{1/2}-1 = 3{,}9\%" /> por ano.
+
+**Ponderado pelo dinheiro (MWR).** É a TIR dos teus movimentos:
+
+<Formula bloco tex="1\,000(1+r)^2 + 10\,000(1+r) = 10\,080 \Rightarrow r = -7{,}7\%" />
+
+Mede a tua experiência, com o momento em que entraste.
+
+A diferença entre os dois mostra o efeito das datas. Se o MWR for quase sempre pior, é provável que estejas a comprar depois das subidas.
+
+Para comparar dois fundos, usa o TWR. Para saber como te correu, usa o MWR.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Somar percentagens de anos diferentes.** +10% e +10% são 21%, e não 20%.
+
+**Anualizar um mês bom.** 3% num mês não quer dizer 43% num ano.
+
+**Esquecer os fundos que fecharam.** As listas de resultados só mostram os que sobreviveram.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Dois anos seguidos">
+
+<Pergunta id="6-06-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Qual foi melhor?">
+
+<Pergunta id="6-06-e" />
+
+</Cartao>

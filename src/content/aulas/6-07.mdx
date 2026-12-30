@@ -1,0 +1,134 @@
+---
+id: 6-07
+modulo: 6
+ordem: 7
+titulo: Medir risco
+minutos: 7
+objetivos:
+  - Interpretar um desvio-padrão
+  - Usar a maior queda como medida complementar
+  - Saber porque os modelos falham nos extremos
+prerequisitos:
+  - 6-06
+valoresLegais: []
+fontes:
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/13-2-measures-of-spread
+    seccao: Secção 13.2, "Standard Deviation" e "Variance"
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/13-4-statistical-distributions
+    seccao: Secção 13.4, "Frequency Distributions" e "Normal Distribution"
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/15-1-risk-and-return-to-an-individual-asset
+    seccao: Secção 15.1, "Learning Outcomes" e "Measuring Historical Returns"
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/15-4-applications-in-performance-measurement
+    seccao: Secção 15.4, "Learning Outcomes" e "Sharpe Ratio"
+    consultadaEm: '2026-12-30'
+---
+
+<Cartao tipo="explicacao" titulo="Quanto oscila">
+
+A <Termo id="volatilidade">volatilidade</Termo> mede quanto os retornos se afastam da média. Calcula-se com o desvio-padrão, em geral por ano.
+
+Se um fundo tem média de 6% e volatilidade de 15%, espera-se que cerca de dois em cada três anos fiquem entre −9% e +21%. Um em cada três fica fora.
+
+É uma regra aproximada. Não dá o pior caso.
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Cinco anos de um fundo">
+
+Retornos: 10%, −5%, 20%, −1% e 6%.
+
+**1.** Média: 30 ÷ 5 = 6%.
+
+**2.** Distâncias à média: 4, −11, 14, −7 e 0.
+
+**3.** Ao quadrado e somadas: 16 + 121 + 196 + 49 + 0 = 382.
+
+**4.** A dividir por 4 (o número de anos menos um): 95,5. A raiz é **9,8%**.
+
+Cinco anos são muito poucos. A verdadeira volatilidade pode ser bastante diferente.
+
+<Pergunta id="6-07-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="A maior queda">
+
+A volatilidade conta subidas e descidas da mesma forma. Quem investe costuma recear só as segundas.
+
+A <Termo id="queda-maxima">queda máxima</Termo> diz quanto se perdeu entre o ponto mais alto e o mais baixo a seguir. E as perdas são difíceis de recuperar:
+
+| Queda | Subida para recuperar |
+|---|---|
+| 10% | 11% |
+| 30% | 43% |
+| 50% | 100% |
+| 80% | 400% |
+
+<Interacao nome="risco" />
+
+<Pergunta id="6-07-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Risco pago">
+
+Dois fundos renderam 8%. Um oscilou 10% e outro 25%. O primeiro deu mais por cada unidade de risco.
+
+O **rácio de Sharpe** faz essa conta: retorno acima da taxa sem risco, a dividir pela volatilidade. Com taxa sem risco de 2%: 0,6 contra 0,24.
+
+Um rácio altíssimo pede desconfiança. Pode haver um risco que ainda não apareceu.
+
+<Pergunta id="6-07-c" />
+
+<Aprofundar titulo="Caudas pesadas">
+
+Muitos modelos usam a distribuição normal. Nela, um dia pior do que 5 desvios-padrão acontece uma vez em cerca de 3,5 milhões de dias: perto de 14 000 anos de bolsa.
+
+Nos mercados reais, dias assim aparecem várias vezes num século. A distribuição tem **caudas pesadas**: os extremos são muito mais frequentes do que o modelo diz.
+
+Além disso, a volatilidade **vem em grupos**. Dias agitados seguem-se a dias agitados, e um período calmo não prova que o risco seja baixo.
+
+**VaR.** O valor em risco a 95% é a perda que só se ultrapassa em 5% dos períodos. Na normal, <Formula tex="VaR = 1{,}645\,\sigma - \mu" />. Tem duas falhas: não diz quanto se perde **além** dele, e pode castigar a diversificação.
+
+**Perda esperada na cauda** (ES): a média das perdas nos piores 5%. Na normal, <Formula tex="ES = 2{,}063\,\sigma - \mu" />. Responde melhor à pergunta "e se correr mesmo mal?".
+
+**Escalar no tempo.** <Formula tex="\sigma_{\text{anual}} = \sigma_{\text{diária}}\sqrt{252}" /> supõe dias independentes. Uma volatilidade diária de 1% dá 15,9% por ano.
+
+Há risco que nenhuma destas medidas vê: um ativo que raramente se troca parece calmo só porque ninguém lhe atualiza o preço.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Achar que pouco oscilar é ser seguro.** Um esquema fraudulento pode subir em linha reta até ao dia em que acaba.
+
+**Medir o risco com três anos bons.** Falta a crise.
+
+**Ler a volatilidade como a perda máxima.** Pode-se perder várias vezes esse valor.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Quanto tem de subir?">
+
+<Pergunta id="6-07-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Comparar dois fundos">
+
+<Pergunta id="6-07-e" />
+
+</Cartao>

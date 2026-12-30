@@ -1,0 +1,132 @@
+---
+id: 5-14
+modulo: 5
+ordem: 14
+titulo: Avaliar por fluxos descontados
+minutos: 7
+objetivos:
+  - Avaliar uma empresa a partir do dinheiro que gera
+  - Calcular um valor terminal
+  - Mostrar quanto o resultado depende das hipóteses
+prerequisitos:
+  - 5-13
+valoresLegais: []
+fontes:
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/11-3-discounted-cash-flow-dcf-model
+    seccao: Secção 11.3, "Learning Outcomes" e "Understanding How the DCF Model Differs from DDMs"
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/18-4-generating-the-complete-forecast
+    seccao: Secção 18.4, "Learning Outcomes" e "Forecast the Income Statement"
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/18-5-forecasting-cash-flow-and-assessing-the-value-of-growth
+    seccao: Secção 18.5, "Learning Outcomes" e "Create a Cash Flow Forecast"
+    consultadaEm: '2026-12-30'
+  - titulo: "Discounted Cashflow Models: What They Are and How to Choose the Right One (em inglês)"
+    entidade: Aswath Damodaran, New York University
+    url: https://pages.stern.nyu.edu/~adamodar/New_Home_Page/lectures/basics.html
+    seccao: '"The Fundamental Choices for DCF Valuation"'
+    consultadaEm: '2026-12-30'
+---
+
+<Cartao tipo="explicacao" titulo="O mesmo VAL, para uma empresa inteira">
+
+Uma empresa vale o dinheiro que vai dar a quem a financia, trazido para hoje.
+
+O <Termo id="fluxo-de-caixa-livre">fluxo de caixa livre</Termo> é o que sobra da atividade depois de impostos e do investimento necessário para continuar. Fica disponível para bancos e sócios.
+
+Ao contrário dos múltiplos, aqui tens de escrever as hipóteses. É mais trabalho, e vê-se melhor onde podes estar errado.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Quatro passos">
+
+1. Prever os fluxos livres durante 5 a 10 anos.
+2. Estimar o que vale tudo o que vem depois: o <Termo id="valor-terminal">valor terminal</Termo>.
+3. Descontar tudo ao CMPC. Dá o valor da empresa.
+4. Tirar a dívida líquida. Dá o valor das ações.
+
+<Pergunta id="5-14-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Uma empresa de embalagens">
+
+Fluxos livres previstos: 100, 110 e 120 mil euros. CMPC: 9%. Depois disso, cresce 2% por ano.
+
+**1.** Fluxos hoje: 91,7 + 92,6 + 92,7 = 277 mil.
+
+**2.** Valor terminal, no ano 3: 120 × 1,02 ÷ (0,09 − 0,02) = 1 749 mil.
+
+**3.** Hoje: 1 749 ÷ 1,09³ = 1 350 mil.
+
+**4.** Empresa: 277 + 1 350 = **1 627 mil euros**. Com 400 mil de dívida líquida, as ações valem 1 227 mil.
+
+O valor terminal é 83% do total. Quase tudo depende do que se passa depois dos anos que previste.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Mexe nas hipóteses">
+
+<Interacao nome="descontados" />
+
+<Pergunta id="5-14-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Um intervalo, e não um número">
+
+Se o crescimento for 3% em vez de 2%, a empresa passa a valer 1 868 mil: mais 15% com um ponto de diferença.
+
+Por isso, apresenta uma tabela com vários valores e diz em que acreditas. Uma avaliação sem hipóteses à vista não serve para decidir.
+
+<Pergunta id="5-14-c" />
+
+<Aprofundar titulo="O valor terminal com cuidado">
+
+<Formula bloco tex="VT_n = \frac{FCL_{n+1}}{CMPC - g}" />
+
+**Limite para <Formula tex="g" />.** Nenhuma empresa cresce para sempre mais do que a economia, senão acabava maior do que ela. Uma taxa nominal igual ou inferior à do crescimento da economia a longo prazo é o teto habitual.
+
+**Crescer custa.** O fluxo livre depende do investimento. Se o resultado operacional depois de imposto é <Formula tex="R" /> e o capital novo rende <Formula tex="ROIC" />:
+
+<Formula bloco tex="FCL = R\left(1-\frac{g}{ROIC}\right)" />
+
+Se <Formula tex="ROIC = CMPC" />, o valor terminal é <Formula tex="R/CMPC" />, seja qual for <Formula tex="g" />. Subir <Formula tex="g" /> sem subir o investimento é a forma mais comum de inflacionar uma avaliação.
+
+**Verificar com um múltiplo.** Se o valor terminal corresponder a 18 vezes o EBITDA num setor que vale 8, há algo para explicar.
+
+**Meio do ano.** O dinheiro entra ao longo do ano, e não a 31 de dezembro. Descontar <Formula tex="t-0{,}5" /> em vez de <Formula tex="t" /> multiplica o valor por <Formula tex="(1+CMPC)^{0{,}5}" />: mais 4,4%, com um CMPC de 9%.
+
+**Coerência.** Fluxos para todos os financiadores pedem o CMPC. Fluxos só para os sócios, depois de juros e de dívida nova, pedem <Formula tex="k_e" />, e dão diretamente o valor das ações. As duas vias só coincidem se as hipóteses sobre a dívida forem as mesmas.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Crescimento eterno de 6%.** Em algumas décadas, a empresa seria maior do que o país.
+
+**Partir do preço desejado e ajustar as hipóteses.** É uma justificação, e não uma avaliação.
+
+**Escrever 1 627 214 €.** Essa precisão não existe. "Entre 1,4 e 1,9 milhões" é mais honesto.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="O valor terminal">
+
+<Pergunta id="5-14-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Qual muda mais?">
+
+<Pergunta id="5-14-e" />
+
+</Cartao>

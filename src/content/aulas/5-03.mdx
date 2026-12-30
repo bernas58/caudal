@@ -1,0 +1,121 @@
+---
+id: 5-03
+modulo: 5
+ordem: 3
+titulo: Valor atual líquido
+minutos: 6
+objetivos:
+  - Calcular o valor atual líquido de um projeto
+  - Interpretar o resultado em euros de hoje
+  - Ver como a taxa muda a decisão
+prerequisitos:
+  - 5-02
+valoresLegais: []
+fontes:
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/16-2-net-present-value-npv-method
+    seccao: Secção 16.2, "Learning Outcomes" e "Net Present Value (NPV) Calculation"
+    consultadaEm: '2026-12-30'
+  - titulo: "Principles of Accounting, Volume 2: Managerial Accounting (em inglês)"
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-managerial-accounting/pages/11-4-use-discounted-cash-flow-models-to-make-capital-investment-decisions
+    seccao: Secção 11.4, "Fundamentals of the Discounted Cash Flow Model" e "Time Value-Based Methods"
+    consultadaEm: '2026-12-30'
+---
+
+<Cartao tipo="explicacao" titulo="Quanto se fica mais rico">
+
+O <Termo id="val">valor atual líquido</Termo> (VAL) soma todos os fluxos de um projeto, trazidos para hoje, com o investimento a menos.
+
+<Formula bloco tex="VAL = \sum_{t=0}^{n} \frac{FC_t}{(1+r)^t}" />
+
+- Maior do que zero: rende mais do que a alternativa com o mesmo risco.
+- Zero: rende o mesmo.
+- Menor do que zero: rende menos, mesmo que dê lucro.
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Uma carrinha de comida">
+
+Custa 10 000 € e dá 4 000 € por ano durante 3 anos. Outra aplicação com o mesmo risco rende 8%.
+
+**1.** Ano 1: 4 000 ÷ 1,08 = 3 703,70 €.
+
+**2.** Ano 2: 4 000 ÷ 1,08² = 3 429,36 €.
+
+**3.** Ano 3: 4 000 ÷ 1,08³ = 3 175,33 €.
+
+**4.** Soma: 10 308,39 €. Menos 10 000 €: **VAL = 308,39 €**.
+
+Recebes 12 000 € e pagas 10 000 €, mas o ganho em euros de hoje é de 308 €, e não de 2 000 €.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="O que significa o número">
+
+Fazer o projeto equivale a receberes 308 € hoje, além dos 8% que já podias ter.
+
+Um VAL positivo pequeno pode desaparecer com um erro de previsão. E um VAL muito alto pede uma pergunta: que vantagem temos, para os outros não fazerem o mesmo?
+
+<Pergunta id="5-03-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="A taxa decide">
+
+Muda a taxa e vê onde a linha cruza o zero.
+
+<Interacao nome="val" />
+
+<Pergunta id="5-03-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="De onde vem a taxa">
+
+A taxa de desconto é o que os financiadores exigem por um projeto **com este risco**. Um projeto arriscado numa empresa segura deve usar uma taxa alta.
+
+Não é a taxa do empréstimo. Um banco pode emprestar a 4% a uma empresa sólida, para um projeto que devia ser avaliado a 12%.
+
+<Pergunta id="5-03-c" />
+
+<Aprofundar titulo="Taxas que variam no tempo">
+
+Nada obriga a taxa a ser igual em todos os anos. Com taxas <Formula tex="r_1, r_2, \dots" /> de cada ano:
+
+<Formula bloco tex="VP = \frac{FC_n}{(1+r_1)(1+r_2)\cdots(1+r_n)}" />
+
+Um valor de 1 000 € daqui a dois anos, com 3% no primeiro e 5% no segundo, vale <Formula tex="1\,000 / (1{,}03 \times 1{,}05) = 924{,}64" /> €.
+
+**O VAL soma-se.** O VAL de dois projetos independentes é a soma dos dois. Com a taxa interna de rentabilidade isto não acontece, e é uma das razões para preferir o VAL.
+
+**Esperar também tem valor.** Se puderes adiar a decisão um ano e ficar a saber mais, um VAL de 308 € hoje pode ser pior do que esperar. A regra "faz tudo o que tem VAL positivo" supõe que é agora ou nunca.
+
+**Inflação.** Fluxos com inflação pedem uma taxa nominal. Fluxos a preços de hoje pedem uma taxa real, com <Formula tex="1+r_{nom} = (1+r_{real})(1+\pi)" />. As duas contas dão o mesmo VAL.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Descontar o investimento de hoje.** O que se paga agora já está em euros de agora.
+
+**Usar a mesma taxa para tudo.** Aprova projetos arriscados e recusa os seguros.
+
+**Mexer na taxa até dar positivo.** O número deixa de informar.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Calcula o VAL">
+
+<Pergunta id="5-03-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Decide">
+
+<Pergunta id="5-03-e" />
+
+</Cartao>

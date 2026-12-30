@@ -1,0 +1,101 @@
+perguntas:
+  - id: 6-07-a
+    aula: 6-07
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um fundo tem média de 5% e volatilidade de 12%. Num ano perde 10%. O que concluis?
+    opcoes:
+      - texto: "Avariou-se: não devia perder tanto"
+        certa: false
+        porque: −10% fica a 1,25 desvios da média. Acontece.
+      - texto: É um mau ano, dentro do que se podia esperar
+        certa: true
+        porque: Um em cada três anos fica fora do intervalo de −7% a +17%.
+      - texto: Que nunca perderá mais do que 12%
+        certa: false
+        porque: A volatilidade não é um limite.
+  - id: 6-07-b
+    aula: 6-07
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Dois investimentos têm a mesma volatilidade. Um já caiu 55% do pico, e o outro nunca mais de 20%. O que te diz a segunda informação?
+    opcoes:
+      - texto: Que passar pelo primeiro pode ter sido muito mais difícil
+        certa: true
+        porque: A volatilidade não mostrava a duração nem a profundidade da queda.
+      - texto: Nada, porque a volatilidade é igual
+        certa: false
+        porque: São medidas diferentes do risco.
+      - texto: Que o segundo nunca vai cair mais de 20%
+        certa: false
+        porque: É o que aconteceu até agora, e não um limite.
+  - id: 6-07-c
+    aula: 6-07
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um fundo sobe 1% todos os meses, sem falhar, há seis anos. Qual é a reação mais prudente?
+    opcoes:
+      - texto: Investir mais, porque não tem risco
+        certa: false
+        porque: A ausência de oscilação pode ser sinal de que os números não são reais.
+      - texto: Perguntar como é possível e quem confirma os valores
+        certa: true
+        porque: Resultados regulares demais são um sinal de alerta conhecido.
+      - texto: Pedir emprestado para investir
+        certa: false
+        porque: Junta a dívida a um risco que não percebes.
+  - id: 6-07-d
+    aula: 6-07
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Um investimento cai 20%. Que percentagem tem de subir para voltar ao valor inicial?
+    resposta: 25
+    tolerancia: 0.1
+    unidade: "%"
+    resolucao: 1 ÷ 0,80 − 1 = 0,25, ou seja, 25%.
+  - id: 6-07-e
+    aula: 6-07
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: A taxa sem risco é 2%. O fundo A rendeu 7% com volatilidade de 10%, e o B rendeu 10% com volatilidade de 20%. Qual pagou melhor o risco?
+    opcoes:
+      - texto: A, com rácio de Sharpe de 0,5
+        certa: true
+        porque: (7 − 2) ÷ 10 = 0,5. No B, (10 − 2) ÷ 20 = 0,4.
+      - texto: B, porque rendeu mais
+        certa: false
+        porque: Rendeu mais, mas com o dobro da oscilação.
+      - texto: São iguais
+        certa: false
+        porque: 0,5 e 0,4 são parecidos, mas não iguais. E o passado pode não se repetir.
+  - id: 6-07-x
+    aula: 6-07
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que mede a volatilidade?
+    opcoes:
+      - texto: Quanto se pode perder no máximo
+        certa: false
+        porque: Não há um máximo nessa medida.
+      - texto: Quanto os retornos oscilam à volta da média
+        certa: true
+        porque: Conta subidas e descidas.
+      - texto: Quanto se vai ganhar
+        certa: false
+        porque: É uma medida de dispersão, e não de ganho.
+  - id: 6-07-y
+    aula: 6-07
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 1
+    enunciado: Um investimento cai 50%. Que percentagem tem de subir para recuperar?
+    resposta: 100
+    tolerancia: 0.1
+    unidade: "%"
+    resolucao: "De 50 € para 100 € é o dobro: 100%."

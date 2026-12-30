@@ -1,0 +1,101 @@
+perguntas:
+  - id: 5-03-a
+    aula: 5-03
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Um projeto tem VAL de zero. O que quer dizer?
+    opcoes:
+      - texto: Não dá lucro nenhum
+        certa: false
+        porque: Pode dar lucro. Só não dá mais do que a alternativa.
+      - texto: Rende exatamente o que se exige para aquele risco
+        certa: true
+        porque: Tanto faz escolhê-lo como à alternativa.
+      - texto: Perde-se o investimento todo
+        certa: false
+        porque: Isso daria um VAL muito negativo.
+  - id: 5-03-b
+    aula: 5-03
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: A carrinha de comida tem VAL de 308 € a 8%. Com 10%, os fluxos valem 9 947 € hoje. O que decides com 10%?
+    opcoes:
+      - texto: Avançar, porque recebe 12 000 € por 10 000 €
+        certa: false
+        porque: Não contaste com o tempo nem com a alternativa.
+      - texto: Não avançar, porque o VAL é cerca de −53 €
+        certa: true
+        porque: 9 947 − 10 000. A alternativa a 10% rende mais.
+      - texto: Avançar, porque a 8% dava positivo
+        certa: false
+        porque: Usa-se a taxa que corresponde ao risco, e não a que convém.
+  - id: 5-03-c
+    aula: 5-03
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma empresa pede emprestado a 4% para um projeto muito arriscado. Que taxa deve usar no VAL?
+    opcoes:
+      - texto: 4%, porque é o que lhe custa o dinheiro
+        certa: false
+        porque: O banco confia na empresa inteira, e não neste projeto.
+      - texto: Uma taxa maior, igual à de investimentos com risco parecido
+        certa: true
+        porque: É o que os financiadores podiam ganhar noutro lado.
+      - texto: Zero, se tiver o dinheiro em caixa
+        certa: false
+        porque: O dinheiro próprio também podia render noutro sítio.
+  - id: 5-03-d
+    aula: 5-03
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Um projeto custa 1 000 € hoje e paga 1 320 € daqui a um ano. A taxa é 10%. Qual é o VAL?
+    resposta: 200
+    tolerancia: 0.5
+    unidade: €
+    resolucao: 1 320 ÷ 1,1 = 1 200 €. 1 200 − 1 000 = 200 €.
+  - id: 5-03-e
+    aula: 5-03
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Só podes fazer um projeto. A tem VAL de 5 000 € e B de 8 000 €, com o mesmo risco e a mesma duração. Qual preferes?
+    opcoes:
+      - texto: A, se custar menos
+        certa: false
+        porque: O VAL já descontou o que cada um custa. Com dinheiro que chegue, o B cria mais valor.
+      - texto: B, porque te deixa mais rico em euros de hoje
+        certa: true
+        porque: É isso que o VAL mede.
+      - texto: O que tiver fluxos maiores no último ano
+        certa: false
+        porque: Os fluxos já foram trazidos para hoje.
+  - id: 5-03-x
+    aula: 5-03
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que é preciso para um projeto criar valor?
+    opcoes:
+      - texto: Que receba mais euros do que gasta
+        certa: false
+        porque: Falta contar com o tempo e com a alternativa.
+      - texto: Que os fluxos descontados sejam maiores do que o investimento
+        certa: true
+        porque: É ter um VAL maior do que zero.
+      - texto: Que dure muitos anos
+        certa: false
+        porque: A duração não garante nada.
+  - id: 5-03-y
+    aula: 5-03
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Investes 500 € hoje e recebes 630 € daqui a um ano. A taxa é 5%. Qual é o VAL?
+    resposta: 100
+    tolerancia: 0.5
+    unidade: €
+    resolucao: 630 ÷ 1,05 = 600 €. 600 − 500 = 100 €.

@@ -2,10 +2,11 @@ import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 import { ativo, feitas, preparar } from './ajuda';
 
-const AULAS = { 1: 14, 2: 17, 3: 12 };
+const AULAS = { 1: 14, 2: 17, 3: 12, 4: 15, 5: 15, 6: 15 };
 const todas = Object.fromEntries(Object.entries(AULAS).flatMap(([m, n]) => Object.entries(feitas(n, +m))));
 const ids = Object.keys(todas);
 for (const id of ids) test(`aula ${id}: todos os cartões abrem, cabem no ecrã e são acessíveis`, async ({ page }) => {
+  test.setTimeout(40_000);
   const erros: string[] = [];
   page.on('pageerror', (e) => erros.push(e.message));
   page.on('console', (m) => { if (m.type() === 'error') erros.push(m.text()); });

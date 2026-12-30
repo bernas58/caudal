@@ -1,0 +1,101 @@
+perguntas:
+  - id: 5-07-a
+    aula: 5-07
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Qual destes é um risco sistemático?
+    opcoes:
+      - texto: Uma greve numa só companhia aérea
+        certa: false
+        porque: É próprio dessa empresa.
+      - texto: Uma subida geral das taxas de juro
+        certa: true
+        porque: Atinge quase todas as empresas ao mesmo tempo.
+      - texto: Uma patente recusada a um laboratório
+        certa: false
+        porque: Só afeta o laboratório e pouco mais.
+  - id: 5-07-b
+    aula: 5-07
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: A taxa sem risco sobe de 3% para 4%, e nada mais muda. O que acontece ao retorno exigido de uma empresa com beta de 0,8 e prémio de mercado de 5%?
+    opcoes:
+      - texto: Passa de 7% para 8%
+        certa: true
+        porque: O prémio da empresa (4%) é o mesmo. Só mudou a base.
+      - texto: Continua em 7%
+        certa: false
+        porque: A taxa sem risco faz parte da soma.
+      - texto: Passa a 7,8%
+        certa: false
+        porque: O beta multiplica o prémio, e não a taxa sem risco.
+  - id: 5-07-c
+    aula: 5-07
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: A taxa sem risco é 2%, o prémio de mercado é 5% e o beta é 1,5. Qual é o retorno exigido?
+    resposta: 9.5
+    tolerancia: 0.01
+    unidade: "%"
+    resolucao: 2 + 1,5 × 5 = 2 + 7,5 = 9,5%.
+  - id: 5-07-d
+    aula: 5-07
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma ação oscila muito, mas quase sempre por razões próprias. Que beta esperas?
+    opcoes:
+      - texto: Alto, porque oscila muito
+        certa: false
+        porque: O beta não conta o que é próprio da empresa.
+      - texto: Baixo, porque mexe pouco com o mercado
+        certa: true
+        porque: A volatilidade é alta, e a ligação ao mercado é fraca.
+      - texto: Negativo, de certeza
+        certa: false
+        porque: Só seria negativo se mexesse ao contrário do mercado.
+  - id: 5-07-e
+    aula: 5-07
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma empresa de supermercados (beta 0,6) quer abrir um negócio de iates de luxo. Que beta deve usar para avaliar o projeto?
+    opcoes:
+      - texto: 0,6, porque é o da empresa
+        certa: false
+        porque: O projeto tem um risco diferente do dos supermercados.
+      - texto: O de empresas que vendem bens de luxo
+        certa: true
+        porque: O risco é o do projeto, e não o de quem o paga.
+      - texto: Zero, porque é um projeto novo
+        certa: false
+        porque: Ser novo não elimina a ligação à economia.
+  - id: 5-07-x
+    aula: 5-07
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Porque se exige mais retorno a um investimento arriscado?
+    opcoes:
+      - texto: Porque o risco garante um ganho maior
+        certa: false
+        porque: Não garante nada. Se garantisse, não era risco.
+      - texto: Para compensar a hipótese de correr mal
+        certa: true
+        porque: É um prémio que se espera em média.
+      - texto: Porque a lei fixa um mínimo
+        certa: false
+        porque: Não existe essa regra.
+  - id: 5-07-y
+    aula: 5-07
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Taxa sem risco de 3%, beta de 1 e prémio de mercado de 5%. Qual é o retorno exigido?
+    resposta: 8
+    tolerancia: 0.01
+    unidade: "%"
+    resolucao: 3 + 1 × 5 = 8%.

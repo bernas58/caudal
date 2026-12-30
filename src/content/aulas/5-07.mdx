@@ -1,0 +1,133 @@
+---
+id: 5-07
+modulo: 5
+ordem: 7
+titulo: Risco e retorno exigido
+minutos: 7
+objetivos:
+  - Separar o risco que se dilui do que fica
+  - Calcular um retorno exigido com o CAPM
+  - Interpretar um beta e os seus limites
+prerequisitos:
+  - 5-06
+valoresLegais: []
+fontes:
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/15-2-risk-and-return-to-multiple-assets
+    seccao: Secção 15.2, "Learning Outcomes" e "Diversification"
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/15-3-the-capital-asset-pricing-model-capm
+    seccao: Secção 15.3, "Learning Outcomes" e "Risk-Free Rate"
+    consultadaEm: '2026-12-30'
+  - titulo: Prémio de Ciências Económicas de 1990, comunicado (em inglês)
+    entidade: The Nobel Prize
+    url: https://www.nobelprize.org/prizes/economic-sciences/1990/press-release/
+    seccao: Contributos de Markowitz, Sharpe e Miller
+    consultadaEm: '2026-12-30'
+---
+
+<Cartao tipo="explicacao" titulo="Porque se exige mais">
+
+Entre receber 3% de certeza e 3% com risco de perder, quase toda a gente escolhe a certeza. Para aceitar risco, pede-se mais.
+
+<Formula bloco tex="\text{retorno exigido} = \text{taxa sem risco} + \text{prémio de risco}" />
+
+Exigir não é receber. O prémio é o que se espera em média, e pode não chegar.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Dois tipos de risco">
+
+**Risco próprio:** um incêndio numa fábrica, um diretor que sai. Quem tem partes de muitas empresas quase não dá por ele, porque uns azares compensam-se com outros.
+
+**<Termo id="risco-sistematico">Risco sistemático</Termo>:** uma recessão, uma subida de juros. Atinge quase todas ao mesmo tempo, e não desaparece por ter muitas.
+
+O mercado tende a pagar só pelo segundo. O primeiro podia evitar-se.
+
+<Pergunta id="5-07-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="O beta">
+
+O <Termo id="beta">beta</Termo> mede quanto uma empresa costuma mexer quando o mercado mexe.
+
+- **1:** acompanha o mercado.
+- **1,5:** sobe e desce mais do que ele, cerca de uma vez e meia.
+- **0,5:** mexe metade.
+
+Uma construtora costuma ter um beta maior do que uma empresa de água. As pessoas adiam obras numa crise, mas não o banho.
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="O retorno exigido">
+
+O modelo CAPM junta as peças:
+
+<Formula bloco tex="r = r_f + \beta\,(r_m - r_f)" />
+
+A taxa sem risco é 3%, e o mercado costuma pagar mais 5 pontos. Uma empresa tem beta de 1,2.
+
+**1.** Prémio desta empresa: 1,2 × 5% = 6%.
+
+**2.** Retorno exigido: 3% + 6% = **9%**.
+
+**3.** Um projeto parecido com a empresa tem de render mais de 9% para criar valor.
+
+Os 3% e os 5% são exemplos. Os valores reais mudam com o tempo, e as estimativas do prémio variam bastante.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+<Interacao nome="capm" />
+
+<Pergunta id="5-07-b" />
+
+<Aprofundar titulo="De onde vem o beta">
+
+O beta é a covariância entre os retornos da ação e do mercado, a dividir pela variância do mercado:
+
+<Formula bloco tex="\beta_i = \frac{\text{Cov}(r_i, r_m)}{\text{Var}(r_m)} = \rho_{im}\frac{\sigma_i}{\sigma_m}" />
+
+Com covariância de 0,024 e variância de 0,020, <Formula tex="\beta = 1{,}2" />. É o declive da reta que melhor se ajusta aos retornos da ação em função dos do mercado.
+
+Uma ação pode ter muita volatilidade e um beta baixo, se mexer por razões suas. Por exemplo, <Formula tex="\sigma_i = 40\%" />, <Formula tex="\sigma_m = 16\%" /> e <Formula tex="\rho = 0{,}2" /> dão <Formula tex="\beta = 0{,}5" />.
+
+**Hipóteses do CAPM.** Todos os investidores diversificam, têm a mesma informação, podem emprestar e pedir emprestado à taxa sem risco, e só olham para média e variância. Nenhuma é verdadeira à letra.
+
+**A evidência** é mista. Encontraram-se diferenças de retorno que o beta não explica, ligadas ao tamanho e ao preço das empresas, e por isso surgiram modelos com mais fatores.
+
+**Na prática**, o beta depende do período, da frequência dos dados e do índice usado. Dois sites podem dar 0,9 e 1,3 para a mesma empresa. Usa um intervalo, e olha para várias empresas do setor.
+
+William Sharpe recebeu, em 1990, parte do prémio de economia em memória de Alfred Nobel, pelo contributo para este modelo.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Achar que o beta mede todo o risco.** Mede só a parte que vem com o mercado.
+
+**Usar o beta da empresa num projeto de outro ramo.** Uma cervejeira que abre um hotel deve olhar para hotéis.
+
+**Tomar o prémio por uma promessa.** Houve períodos longos em que as ações renderam menos do que a taxa sem risco.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Calcula o retorno exigido">
+
+<Pergunta id="5-07-c" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Que risco conta?">
+
+<Pergunta id="5-07-d" />
+<Pergunta id="5-07-e" />
+
+</Cartao>

@@ -1,0 +1,101 @@
+perguntas:
+  - id: 5-14-a
+    aula: 5-14
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Porque se tira a dívida líquida no fim?
+    opcoes:
+      - texto: Porque os juros não foram pagos
+        certa: false
+        porque: Os juros estão no CMPC. O que falta é repartir o valor.
+      - texto: Porque o valor da empresa pertence também aos bancos
+        certa: true
+        porque: O que sobra depois deles é dos sócios.
+      - texto: Porque a dívida reduz os fluxos livres
+        certa: false
+        porque: O fluxo livre é calculado antes de pagar aos financiadores.
+  - id: 5-14-b
+    aula: 5-14
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma avaliação supõe 7% de crescimento para sempre, com CMPC de 8%. O que dizes?
+    opcoes:
+      - texto: É otimista, mas possível
+        certa: false
+        porque: Para sempre, uma empresa assim ultrapassava a economia inteira.
+      - texto: Não é credível, e o valor fica enorme por dividir por 1%
+        certa: true
+        porque: A diferença pequena no denominador faz explodir o resultado.
+      - texto: É prudente, porque 7% é menos do que 8%
+        certa: false
+        porque: A fórmula funciona, mas a hipótese não faz sentido.
+  - id: 5-14-c
+    aula: 5-14
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Numa avaliação, o valor terminal é 85% do total. O que fazes?
+    opcoes:
+      - texto: Deitas fora a avaliação
+        certa: false
+        porque: É frequente, sobretudo com poucos anos de previsão.
+      - texto: Testas várias hipóteses de crescimento e de taxa e mostras o intervalo
+        certa: true
+        porque: É aí que está quase todo o valor e quase toda a dúvida.
+      - texto: Aumentas os fluxos dos primeiros anos até equilibrar
+        certa: false
+        porque: Isso é mudar dados para o gráfico ficar bonito.
+  - id: 5-14-d
+    aula: 5-14
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: No ano seguinte ao fim da previsão, o fluxo livre é de 90 mil euros. O CMPC é 8% e o crescimento é 2%. Qual é o valor terminal, em milhares de euros?
+    resposta: 1500
+    tolerancia: 0.5
+    unidade: mil €
+    resolucao: 90 ÷ (0,08 − 0,02) = 1 500 mil euros.
+  - id: 5-14-e
+    aula: 5-14
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Que mudança costuma pesar mais nesta avaliação?
+    opcoes:
+      - texto: Mais 5% no fluxo do ano 1
+        certa: false
+        porque: Muda só um dos fluxos, e não os que vêm depois.
+      - texto: Um ponto a menos no CMPC
+        certa: true
+        porque: Altera o desconto de todos os anos e o denominador do valor terminal.
+      - texto: Arredondar os euros
+        certa: false
+        porque: Não muda nada de importante.
+  - id: 5-14-x
+    aula: 5-14
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que é o valor terminal?
+    opcoes:
+      - texto: O preço de fechar a empresa
+        certa: false
+        porque: Não é uma liquidação.
+      - texto: O valor de tudo o que vem depois dos anos previstos
+        certa: true
+        porque: Costuma ser a maior parte do total.
+      - texto: O último fluxo de caixa
+        certa: false
+        porque: O último fluxo é só um ano. O valor terminal junta os seguintes.
+  - id: 5-14-y
+    aula: 5-14
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Uma empresa gera 50 € no próximo ano, sem dívida, e cresce 3% por ano para sempre. A taxa é 8%. Quanto vale?
+    resposta: 1000
+    tolerancia: 0.5
+    unidade: €
+    resolucao: 50 ÷ (0,08 − 0,03) = 1 000 €.

@@ -1,0 +1,129 @@
+---
+id: 4-10
+modulo: 4
+ordem: 10
+titulo: Qualidade e melhoria contínua
+minutos: 6
+objetivos:
+  - Contar o custo total de um defeito
+  - Separar variação normal de um problema
+  - Usar um ciclo curto de melhoria
+prerequisitos:
+  - 4-08
+valoresLegais: []
+fontes:
+  - titulo: Introduction to Business (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/introduction-business/pages/10-6-looking-for-a-better-way-improving-production-and-operations
+    seccao: Secção 10.6, "Putting Quality First" e "Lean Manufacturing Trims the Fat"
+    consultadaEm: '2026-12-30'
+  - titulo: Engineering Statistics Handbook (em inglês)
+    entidade: NIST
+    url: https://www.itl.nist.gov/div898/handbook/pmc/section3/pmc31.htm
+    seccao: Secção 6.3.1, "What are Control Charts?"
+    consultadaEm: '2026-12-30'
+---
+
+<Cartao tipo="explicacao" titulo="O que o cliente esperava">
+
+Qualidade é cumprir o que se prometeu, de cada vez. Um hotel simples e limpo pode ter mais qualidade do que um hotel de luxo com falhas.
+
+Um defeito custa mais quanto mais tarde se descobre: na bancada, corrige-se; em casa do cliente, paga-se a devolução, o transporte e a reputação.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Quatro custos">
+
+- **Prevenir:** formação, desenho, manutenção.
+- **Verificar:** inspeções e testes.
+- **Falhas internas:** peças refeitas ou deitadas fora.
+- **Falhas externas:** devoluções, garantias, clientes perdidos.
+
+Muitas empresas só veem as duas do meio. A primeira parece um gasto, e a última não aparece numa conta com esse nome.
+
+<Pergunta id="4-10-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Vale a pena prevenir?">
+
+Uma fábrica faz 10 000 peças por mês, com 3% de defeitos. Metade apanha-se na fábrica (8 € cada) e metade chega ao cliente (60 € cada).
+
+**1.** Defeitos: 300. Apanhados: 150 × 8 = 1 200 €. No cliente: 150 × 60 = 9 000 €.
+
+**2.** Total: 10 200 € por mês.
+
+**3.** Uma formação de 3 000 € por mês baixa os defeitos para 1%. O custo passa para 3 400 €.
+
+**4.** Poupa 6 800 € e gasta 3 000 €. Ganha 3 800 € por mês.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Nem toda a variação é um problema">
+
+Nenhuma máquina faz duas peças iguais. Há a **variação normal**, com muitas causas pequenas, e há a **causa especial**: uma ferramenta gasta, um lote mau.
+
+A <Termo id="carta-de-controlo">carta de controlo</Termo> ajuda a separá-las. Tem uma linha central e dois limites, onde quase todos os pontos devem cair se nada mudou.
+
+<Interacao nome="controlo" />
+
+<Pergunta id="4-10-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Um ciclo curto">
+
+1. **Planear:** que problema, que causa provável, que mudança.
+2. **Fazer:** experimentar em pequeno.
+3. **Verificar:** os dados mudaram?
+4. **Agir:** alargar a mudança, ou desistir dela.
+
+Pergunta "porquê?" várias vezes. A máquina parou porque o fusível queimou. Queimou porque faltava óleo. Faltava porque ninguém é responsável por o verificar. Trocar o fusível não resolve.
+
+<Pergunta id="4-10-c" />
+
+<Aprofundar titulo="Controlo estatístico do processo">
+
+Para a média de amostras de tamanho <Formula tex="n" />, os limites habituais ficam a três erros-padrão da linha central:
+
+<Formula bloco tex="\mu \pm 3\,\frac{\sigma}{\sqrt{n}}" />
+
+Com <Formula tex="\mu = 50" /> mm, <Formula tex="\sigma = 0{,}6" /> mm e <Formula tex="n = 9" />: <Formula tex="50 \pm 0{,}6" />, ou seja, de 49,4 a 50,6 mm.
+
+Se a variação for normal e nada tiver mudado, cada ponto tem 0,27% de hipóteses de sair dos limites. Em média, há um falso alarme em cada 370 amostras.
+
+É uma escolha. Com dois erros-padrão, detetavas mais depressa e tinhas um falso alarme em cada 22.
+
+Os **limites de controlo** não são os **limites de especificação**. Os primeiros dizem o que o processo faz. Os segundos, o que o cliente aceita. Um processo pode estar perfeitamente controlado e produzir peças que não servem.
+
+Compara-os com o índice de capacidade:
+
+<Formula bloco tex="C_p = \frac{LSE - LIE}{6\sigma}" />
+
+Se o cliente aceita de 47 a 53 mm, <Formula tex="C_p = 6 / 3{,}6 \approx 1{,}67" />. Este índice supõe o processo centrado: se a média se desviar, a situação é pior do que ele indica.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Procurar um culpado antes da causa.** As pessoas passam a esconder os erros.
+
+**Mexer na máquina a cada oscilação.** Reagir à variação normal aumenta-a.
+
+**Inspecionar tudo no fim.** A inspeção encontra defeitos, mas não os evita, e deixa passar alguns.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="O custo dos defeitos">
+
+<Pergunta id="4-10-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Agir ou esperar">
+
+<Pergunta id="4-10-e" />
+
+</Cartao>

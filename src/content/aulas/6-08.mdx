@@ -1,0 +1,135 @@
+---
+id: 6-08
+modulo: 6
+ordem: 8
+titulo: Diversificar
+minutos: 7
+objetivos:
+  - Explicar porque juntar ativos reduz o risco
+  - Usar a correlação
+  - Reconhecer uma falsa diversificação
+prerequisitos:
+  - 6-07
+valoresLegais: []
+fontes:
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/14-1-correlation-analysis
+    seccao: Secção 14.1, "Learning Outcomes" e "Calculate a Correlation Coefficient"
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/15-2-risk-and-return-to-multiple-assets
+    seccao: Secção 15.2, "Learning Outcomes" e "Diversification"
+    consultadaEm: '2026-12-30'
+  - titulo: Asset Allocation and Diversification (em inglês)
+    entidade: Investor.gov, SEC
+    url: https://www.investor.gov/introduction-investing/getting-started/asset-allocation
+    seccao: '"What is diversification?"'
+    consultadaEm: '2026-12-30'
+---
+
+<Cartao tipo="explicacao" titulo="Os ovos e os cestos">
+
+Uma loja de guarda-chuvas ganha quando chove, e uma de gelados quando faz sol. Quem tem metade de cada dorme melhor do que os donos de uma só.
+
+A <Termo id="diversificacao">diversificação</Termo> junta coisas que não correm mal todas pela mesma razão. O retorno esperado é a média das duas. O risco costuma ser menor do que a média.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="A correlação">
+
+A <Termo id="correlacao">correlação</Termo> vai de −1 a 1.
+
+- **1:** mexem juntas. Juntar não reduz o risco.
+- **0:** não têm ligação. Reduz bastante.
+- **−1:** mexem ao contrário. Podem anular-se.
+
+Na prática, a maioria das ações tem correlações positivas. A diversificação reduz o risco, e não o elimina.
+
+<Pergunta id="6-08-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Metade em cada uma">
+
+Dois ativos, ambos com volatilidade de 20%. Pões metade em cada um.
+
+| Correlação | Volatilidade do conjunto |
+|---|---|
+| 1 | 20,0% |
+| 0,5 | 17,3% |
+| 0 | 14,1% |
+| −1 | 0% |
+
+**1.** O retorno esperado é igual em todas as linhas.
+
+**2.** Só mudou a forma como se combinam.
+
+**3.** Com correlação de 0,5, cortaste mais de um décimo do risco sem abdicar de retorno esperado.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Quantos é que chegam?">
+
+<Interacao nome="diversificar" />
+
+<Pergunta id="6-08-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Parece, mas não é">
+
+- Cinco fundos com as mesmas empresas dentro.
+- Vinte ações, todas de bancos do mesmo país.
+- Ações da empresa onde trabalhas, a casa na mesma cidade e o emprego lá.
+
+Pergunta: **que acontecimento fazia cair tudo isto ao mesmo tempo?**
+
+<Pergunta id="6-08-c" />
+
+<Aprofundar titulo="A matriz de covariâncias">
+
+Para pesos <Formula tex="w" /> e matriz de covariâncias <Formula tex="\Sigma" />:
+
+<Formula bloco tex="\sigma_p^2 = w^\top \Sigma\,w = \sum_i\sum_j w_i w_j\,\rho_{ij}\,\sigma_i\sigma_j" />
+
+Com dois ativos: <Formula tex="\sigma_p^2 = w_1^2\sigma_1^2 + w_2^2\sigma_2^2 + 2w_1w_2\rho\sigma_1\sigma_2" />.
+
+Com <Formula tex="n" /> ativos iguais em peso e volatilidade, e correlação média <Formula tex="\rho" />:
+
+<Formula bloco tex="\sigma_p^2 = \frac{\sigma^2}{n} + \left(1-\frac1n\right)\rho\,\sigma^2" />
+
+O primeiro termo é o risco próprio e desaparece quando <Formula tex="n" /> cresce. O segundo tende para <Formula tex="\rho\sigma^2" />: é o risco sistemático. Com <Formula tex="\sigma = 20\%" /> e <Formula tex="\rho = 0{,}3" />, nunca se desce abaixo de <Formula tex="20\% \times \sqrt{0{,}3} = 11\%" />.
+
+Com 10 ativos já se está em 12,2%, e com 30 em 11,4%. Os primeiros contam muito e os seguintes cada vez menos. Mas esta conta fala da oscilação média: com poucas ações, ainda te arriscas a não ter as raras que mais sobem.
+
+**As correlações mudam.** Numa crise, muitas aproximam-se de 1, precisamente quando fazia falta que não. Uma matriz calculada em anos calmos subestima o risco.
+
+E para <Formula tex="n" /> ativos há <Formula tex="n(n-1)/2" /> correlações por estimar: 4 950 para 100 ativos. Com poucos dados, boa parte do que se mede é ruído.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Contar nomes em vez de riscos.** Trinta empresas do mesmo setor são quase uma.
+
+**Vender tudo o que está a correr mal.** Numa carteira diversificada, há sempre alguma coisa que desilude.
+
+**Pensar que diversificar evita perdas.** Numa crise geral, desce quase tudo.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="O retorno do conjunto">
+
+<Pergunta id="6-08-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Isto está diversificado?">
+
+<Pergunta id="6-08-e" />
+
+</Cartao>

@@ -1,0 +1,131 @@
+---
+id: 4-09
+modulo: 4
+ordem: 9
+titulo: Stocks e cadeia de abastecimento
+minutos: 7
+objetivos:
+  - Pesar o custo de ter stock contra o de não ter
+  - Calcular quando voltar a encomendar
+  - Perceber como a variação se amplia ao longo da cadeia
+prerequisitos:
+  - 4-08
+valoresLegais: []
+fontes:
+  - titulo: Introduction to Business (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/introduction-business/pages/10-4-pulling-it-together-resource-planning
+    seccao: 'Secção 10.4, "Make or Buy?" e "Inventory Management: Not Just Parts"'
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/19-5-inventory-management
+    seccao: Secção 19.5, "Inventory Cost" e "Benefit of Holding Inventory"
+    consultadaEm: '2026-12-30'
+  - titulo: 15.760A Operations Management (em inglês)
+    entidade: MIT OpenCourseWare
+    url: https://ocw.mit.edu/courses/15-760a-operations-management-spring-2002/pages/lecture-notes/
+    seccao: Aula 4, "Inventory Management"
+    consultadaEm: '2026-12-30'
+---
+
+<Cartao tipo="explicacao" titulo="Stock é dinheiro parado">
+
+Um produto na prateleira já foi pago e ainda não foi vendido. Ocupa espaço, estraga-se, passa de moda.
+
+Mas não o ter também custa: perde-se a venda, e às vezes o cliente.
+
+Gerir stocks é escolher quanto de cada um destes custos aceitas.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Quanto e quando">
+
+São duas perguntas diferentes:
+
+- **Quanto encomendar de cada vez?** Encomendas grandes poupam portes e trabalho. Encomendas pequenas poupam armazém.
+- **Quando encomendar?** Quando o que resta chega para esperar pela entrega, mais uma margem para imprevistos.
+
+<Formula bloco tex="\text{ponto de encomenda} = \text{procura diária} \times \text{dias de espera} + \text{stock de segurança}" />
+
+<Pergunta id="4-09-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="A loja de café">
+
+Vende 20 pacotes por dia. O fornecedor demora 6 dias.
+
+**1.** Durante a espera, vende 20 × 6 = 120 pacotes.
+
+**2.** Há semanas melhores, e o camião atrasa-se. Guarda mais 40, o <Termo id="stock-de-seguranca">stock de segurança</Termo>.
+
+**3.** Encomenda quando restarem 160.
+
+**4.** Se o fornecedor passasse a entregar em 2 dias, bastavam 40 + 20 = 60. Prazos curtos libertam dinheiro.
+
+Os 20 do ponto 4 são uma escolha: com menos dias de espera, há menos tempo para algo correr mal.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+<Interacao nome="stocks" />
+
+<Pergunta id="4-09-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="A onda na cadeia">
+
+Os clientes compram mais 5% numa semana. A loja, para não falhar, encomenda mais 10%. O armazém vê 10% e pede mais 20%. A fábrica contrata um turno para uma procura que mal mudou.
+
+Chama-se <Termo id="efeito-chicote">efeito chicote</Termo>. Reduz-se partilhando as vendas reais com todos, encurtando prazos e evitando promoções que concentram as compras.
+
+<Pergunta id="4-09-c" />
+
+<Aprofundar titulo="Lote económico e stock de segurança">
+
+Com procura anual <Formula tex="D" />, custo por encomenda <Formula tex="K" /> e custo de guardar uma unidade um ano <Formula tex="h" />, o custo de encomendar <Formula tex="Q" /> de cada vez é
+
+<Formula bloco tex="C(Q) = \frac{D}{Q}K + \frac{Q}{2}h" />
+
+O primeiro termo desce com <Formula tex="Q" /> e o segundo sobe. O mínimo está onde se igualam:
+
+<Formula bloco tex="Q^* = \sqrt{\frac{2DK}{h}}" />
+
+Com <Formula tex="D = 3\,600" />, <Formula tex="K = 50" /> € e <Formula tex="h = 4" /> €: <Formula tex="Q^* = \sqrt{90\,000} = 300" />. São 12 encomendas por ano, com 600 € de encomendas e 600 € de armazenagem.
+
+A curva é plana perto do mínimo. Encomendar 400 em vez de 300 custa 1 250 €, só mais 4%. Não vale a pena procurar a precisão.
+
+Para o stock de segurança, se a procura diária tem desvio-padrão <Formula tex="\sigma" /> e os dias são independentes:
+
+<Formula bloco tex="SS = z\,\sigma\sqrt{L}" />
+
+Com <Formula tex="\sigma = 6" />, <Formula tex="L = 4" /> dias e <Formula tex="z = 1{,}65" /> (95% das esperas sem rutura, com distribuição normal): <Formula tex="1{,}65 \times 6 \times 2 \approx 20" />. Passar para 99% pede <Formula tex="z = 2{,}33" />, ou seja, 28. A última segurança é a mais cara.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Tratar todos os produtos da mesma forma.** Costuma haver poucos que valem quase todo o dinheiro. É a esses que deves dar atenção.
+
+**Esquecer o custo do dinheiro.** O stock no balanço parece riqueza, mas pode estar a ser pago com um empréstimo.
+
+**Cortar o stock sem cortar os prazos.** O risco passa para o cliente.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Quando encomendar?">
+
+<Pergunta id="4-09-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Zero stock?">
+
+<Pergunta id="4-09-e" />
+
+</Cartao>

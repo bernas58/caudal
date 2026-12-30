@@ -2,7 +2,7 @@
 
 Cada linha é uma aula de 5 a 8 minutos. A coluna "Aprofundar" é a matéria avançada opcional dessa aula. Cada módulo acaba num caso prático final (o "boss").
 
-Os módulos 1, 2 e 3 estão escritos. Os títulos dos outros podem ser afinados quando chegar a sua vez, com o teu acordo.
+Os módulos 1 a 6 estão escritos. Os títulos dos outros podem ser afinados quando chegar a sua vez, com o teu acordo.
 
 ## Módulo 1. Base
 

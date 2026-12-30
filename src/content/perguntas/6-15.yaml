@@ -1,0 +1,107 @@
+perguntas:
+  - id: 6-15-a
+    aula: 6-15
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Qual destas frases é o sinal de alerta mais forte?
+    opcoes:
+      - texto: '"O valor pode descer, e pode perder parte do que investe"'
+        certa: false
+        porque: É um aviso normal e honesto.
+      - texto: '"Rende 3% por mês, garantido, e as vagas fecham hoje"'
+        certa: true
+        porque: Ganho alto, sem risco e com pressa.
+      - texto: '"Leia o documento antes de decidir"'
+        certa: false
+        porque: É um bom conselho.
+  - id: 6-15-b
+    aula: 6-15
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma empresa manda-te o link do "registo oficial" onde aparece autorizada. O que fazes?
+    opcoes:
+      - texto: Confio, porque está no registo
+        certa: false
+        porque: A página pode ser uma cópia feita por ela.
+      - texto: Procuro eu o site do supervisor e confirmo lá o nome e o contacto
+        certa: true
+        porque: Também há quem use o nome de empresas verdadeiras.
+      - texto: Peço-lhes um certificado
+        certa: false
+        porque: Seria tão fácil de falsificar como o link.
+  - id: 6-15-c
+    aula: 6-15
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Investiste 2 000 € e o ecrã mostra 9 000 €. Para levantar, pedem 900 € de "imposto". O que é isto?
+    opcoes:
+      - texto: Uma taxa normal
+        certa: false
+        porque: Os impostos não se pagam à plataforma para libertar dinheiro.
+      - texto: "Mais uma parte da burla: os 9 000 € são só um número no ecrã"
+        certa: true
+        porque: Não envies mais nada e contacta o banco.
+      - texto: "Um bom negócio: 900 € por 9 000 €"
+        certa: false
+        porque: Vais perder também os 900 €.
+  - id: 6-15-d
+    aula: 6-15
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Um esquema paga 2 000 € por mês com o dinheiro que já tem, 24 000 €, e não entra mais ninguém. Quantos meses dura?
+    resposta: 12
+    tolerancia: 0.01
+    unidade: meses
+    resolucao: 24 000 ÷ 2 000 = 12 meses.
+  - id: 6-15-e
+    aula: 6-15
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um amigo recebe 5% por mês há meio ano e convida-te. O que é mais acertado?
+    opcoes:
+      - texto: Entrar, porque o amigo já recebeu
+        certa: false
+        porque: Num Ponzi, os primeiros são pagos com o dinheiro dos seguintes.
+      - texto: Entrar com pouco, para testar
+        certa: false
+        porque: O teste vai correr bem até deixar de correr.
+      - texto: Não entrar e mostrar-lhe os sinais de alerta
+        certa: true
+        porque: Ele pode estar a ser enganado de boa-fé.
+  - id: 6-15-x
+    aula: 6-15
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: De onde vem o dinheiro que um esquema de Ponzi paga?
+    opcoes:
+      - texto: De bons investimentos
+        certa: false
+        porque: Em geral, não há investimentos.
+      - texto: Dos novos participantes
+        certa: true
+        porque: Por isso acaba quando deixam de entrar.
+      - texto: De um banco central
+        certa: false
+        porque: Não tem nada a ver.
+  - id: 6-15-y
+    aula: 6-15
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Alguém promete recuperar o dinheiro que perdeste numa burla, por 300 €. O que é mais provável?
+    opcoes:
+      - texto: Um serviço oficial
+        certa: false
+        porque: As autoridades não cobram para investigar.
+      - texto: Uma segunda burla
+        certa: true
+        porque: As listas de vítimas são vendidas e reutilizadas.
+      - texto: Uma oferta com garantia
+        certa: false
+        porque: A garantia vale o mesmo que a da primeira burla.

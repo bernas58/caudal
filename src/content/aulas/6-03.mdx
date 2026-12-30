@@ -1,0 +1,135 @@
+---
+id: 6-03
+modulo: 6
+ordem: 3
+titulo: Ações
+minutos: 7
+objetivos:
+  - Explicar o que se compra com uma ação
+  - Separar as fontes do retorno
+  - Avaliar uma ação pelos dividendos, com cautela
+prerequisitos:
+  - 6-02
+valoresLegais: []
+fontes:
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/1-7-financial-instruments
+    seccao: Secção 1.7, "Learning Outcomes" e "Money Markets and Instruments"
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/11-1-multiple-approaches-to-stock-valuation
+    seccao: Secção 11.1, "Learning Outcomes" e "The Price-to Earnings (P/E) Ratio"
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/11-2-dividend-discount-models-ddms
+    seccao: Secção 11.2, "Learning Outcomes" e "The Gordon Growth Model"
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/12-4-historical-picture-of-returns-to-stocks
+    seccao: Secção 12.4, "Learning Outcomes" e "Using Graphs and Charts to Plot Equity Market Behavior Stock Size Considerations"
+    consultadaEm: '2026-12-30'
+---
+
+<Cartao tipo="explicacao" titulo="Uma parte de uma empresa">
+
+Uma <Termo id="acao">ação</Termo> é uma fatia da propriedade. Dá direito a uma parte dos lucros distribuídos e, em geral, a votar.
+
+És o último a receber: antes estão trabalhadores, fornecedores, Estado e bancos. Se a empresa falir, podes perder tudo o que puseste. Não perdes mais do que isso.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="De onde vem o ganho">
+
+<Formula bloco tex="\text{retorno} = \frac{\text{dividendo}}{\text{preço inicial}} + \text{variação do preço}" />
+
+Compras a 50 €, recebes 1,50 € e vendes a 53 €. O retorno é 3% + 6% = 9%.
+
+A longo prazo, o preço acompanha os lucros. A curto prazo, acompanha o que as pessoas pensam que eles vão ser.
+
+<Pergunta id="6-03-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Boa empresa, mau investimento">
+
+Duas empresas ganham 2 € por ação.
+
+**1.** A Sólida custa 24 €. Paga-se 12 vezes o lucro.
+
+**2.** A Famosa custa 80 €. Paga-se 40 vezes, porque se espera que cresça muito.
+
+**3.** Cinco anos depois, a Sólida ganha 2,20 €, e paga-se o mesmo 12: vale 26,40 €. Subiu 10%.
+
+**4.** A Famosa duplicou o lucro, para 4 €. Mas já não se espera tanto, e paga-se 16 vezes: vale 64 €. Desceu 20%.
+
+A Famosa foi a melhor empresa e o pior investimento. O preço já incluía um futuro ainda melhor.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="O que o preço supõe">
+
+Se uma ação paga 2 € no próximo ano, com dividendos a crescer 3% e um retorno exigido de 8%, o modelo dá 2 ÷ (0,08 − 0,03) = 40 €.
+
+Serve sobretudo ao contrário: se custa 100 €, que crescimento é preciso para o justificar?
+
+<Interacao nome="acao" />
+
+<Pergunta id="6-03-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Uma ação sozinha">
+
+Uma só empresa pode desaparecer. Muitas das ações individuais rendem pouco ou perdem, e poucas ganham muito. Ninguém sabe antes quais são.
+
+É um dos motivos para as próximas aulas falarem de juntar muitas.
+
+<Pergunta id="6-03-c" />
+
+<Aprofundar titulo="Dividendos descontados em duas fases">
+
+O preço é o valor presente de todos os dividendos. Com crescimento constante <Formula tex="g < k" />:
+
+<Formula bloco tex="P_0 = \frac{D_1}{k-g}" />
+
+Uma empresa jovem cresce mais no início. Dividendo atual de 2 €, mais 10% por ano durante dois anos, depois 3%, com <Formula tex="k = 8\%" />:
+
+- <Formula tex="D_1 = 2{,}20" />, <Formula tex="D_2 = 2{,}42" />, <Formula tex="D_3 = 2{,}4926" />.
+- <Formula tex="P_2 = 2{,}4926/0{,}05 = 49{,}85" /> €.
+- <Formula tex="P_0 = \frac{2{,}20}{1{,}08}+\frac{2{,}42+49{,}85}{1{,}08^2} = 46{,}85" /> €.
+
+Se só crescesse 3% desde já, seriam <Formula tex="2{,}06/0{,}05 = 41{,}20" /> €. Dois anos bons valem 5,65 €.
+
+**Crescimento implícito.** Resolvendo para <Formula tex="g" /> com o dividendo do próximo ano: <Formula tex="g = k - D_1/P" />. A 100 €, com <Formula tex="D_1 = 2" /> e <Formula tex="k = 8\%" />, o mercado estaria a supor 6% para sempre.
+
+O modelo não serve bem a quem não paga dividendos. Nesse caso, usam-se os fluxos de caixa livres. E um ponto a mais em <Formula tex="k" /> muda o preço de 40 € para 33,33 €: o resultado é uma ordem de grandeza.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**"Custa 3 €, está barata."** O preço de uma ação não diz nada sem o número de ações e o lucro.
+
+**"Já caiu 80%, não cai mais."** Uma ação que caiu 80% ainda pode perder tudo o que resta.
+
+**Comprar o nome.** Gostar do produto não diz se o preço é razoável.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Qual foi o retorno?">
+
+<Pergunta id="6-03-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="O que está no preço?">
+
+<Pergunta id="6-03-e" />
+
+</Cartao>

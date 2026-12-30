@@ -1,0 +1,107 @@
+perguntas:
+  - id: 4-04-a
+    aula: 4-04
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Qual destes é um indicador de resultado para uma escola de condução?
+    opcoes:
+      - texto: Número de aulas dadas
+        certa: false
+        porque: "É uma atividade: diz o que se fez."
+      - texto: Percentagem de alunos que passam no exame
+        certa: true
+        porque: É o que os alunos querem conseguir.
+      - texto: Número de carros da escola
+        certa: false
+        porque: É um recurso. Não diz o que se consegue com ele.
+  - id: 4-04-b
+    aula: 4-04
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um hospital é avaliado só pelo tempo de internamento. Qual é a forma mais fácil de melhorar o número sem ajudar os doentes?
+    opcoes:
+      - texto: Contratar mais enfermeiros
+        certa: false
+        porque: Isso pode ajudar os doentes, e custa dinheiro.
+      - texto: Dar alta cedo demais
+        certa: true
+        porque: O tempo desce, e parte dos doentes volta. Convém medir também os reinternamentos.
+      - texto: Receber menos doentes
+        certa: false
+        porque: Reduz o número de doentes, mas não o tempo médio de cada um.
+  - id: 4-04-c
+    aula: 4-04
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um vendedor foi o melhor de janeiro e ficou a meio da tabela em fevereiro. O que é mais prudente concluir?
+    opcoes:
+      - texto: Parte do resultado de janeiro pode ter sido sorte
+        certa: true
+        porque: Os valores extremos tendem a aproximar-se da média. Um mês é pouco.
+      - texto: Relaxou por ter ganho
+        certa: false
+        porque: É possível, mas não o sabes com dois números.
+      - texto: O prémio de janeiro desmotivou-o
+        certa: false
+        porque: É outra história possível sem prova.
+  - id: 4-04-d
+    aula: 4-04
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Uma equipa de apoio custa 6 000 € por semana, atende 1 500 chamadas e resolve 500 problemas. Qual é o custo por problema resolvido?
+    resposta: 12
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 6 000 ÷ 500 = 12 €. Por chamada seriam 4 €, mas as chamadas não são o que interessa.
+  - id: 4-04-e
+    aula: 4-04
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Queres premiar uma equipa de entregas. Qual destas combinações é mais difícil de manipular?
+    opcoes:
+      - texto: Só o número de entregas
+        certa: false
+        porque: Convida a entregar depressa e mal.
+      - texto: O número de entregas e os quilómetros feitos
+        certa: false
+        porque: Os dois sobem com pressa ou com voltas a mais. Nenhum mede erros.
+      - texto: O número de entregas e a percentagem sem reclamação
+        certa: true
+        porque: O segundo apanha quem corre à custa do cliente.
+  - id: 4-04-x
+    aula: 4-04
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Qual destes objetivos se consegue verificar?
+    opcoes:
+      - texto: Ter clientes mais felizes
+        certa: false
+        porque: Falta dizer como se mede, quanto e quando.
+      - texto: Passar as devoluções de 6% para 3% até setembro
+        certa: true
+        porque: Tem medida, valor e prazo.
+      - texto: Fazer o nosso melhor
+        certa: false
+        porque: Ninguém consegue dizer se falhou.
+  - id: 4-04-y
+    aula: 4-04
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O que diz a lei de Goodhart?
+    opcoes:
+      - texto: Que não se deve medir nada
+        certa: false
+        porque: Medir ajuda. O cuidado está em transformar a medida em alvo.
+      - texto: Que os objetivos devem ser fáceis
+        certa: false
+        porque: Não fala de dificuldade.
+      - texto: Que uma medida usada como alvo deixa de medir bem
+        certa: true
+        porque: As pessoas adaptam-se ao número.

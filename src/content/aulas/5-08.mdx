@@ -1,0 +1,133 @@
+---
+id: 5-08
+modulo: 5
+ordem: 8
+titulo: Custo da dívida e do capital próprio
+minutos: 7
+objetivos:
+  - Calcular o custo da dívida depois de imposto
+  - Estimar o custo do capital próprio de duas formas
+  - Perceber porque a dívida encarece o capital próprio
+prerequisitos:
+  - 5-07
+valoresLegais: []
+fontes:
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/17-2-the-costs-of-debt-and-equity-capital
+    seccao: Secção 17.2, "Cost of Debt Capital" e "Cost of Equity Capital"
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/17-4-capital-structure-choices
+    seccao: Secção 17.4, "The Unlevered Firm" e "The Levered Firm"
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/11-2-dividend-discount-models-ddms
+    seccao: Secção 11.2, "Learning Outcomes" e "The Gordon Growth Model"
+    consultadaEm: '2026-12-30'
+---
+
+<Cartao tipo="explicacao" titulo="O dinheiro dos sócios também custa">
+
+Um empréstimo cobra juros. Os sócios não mandam fatura, e por isso o seu dinheiro parece grátis.
+
+Não é. Puseram-no ali em vez de noutro lado, e esperam ganhar com isso. Se a empresa render menos do que essa alternativa, está a perder valor, mesmo com lucro.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="O custo da dívida">
+
+É a taxa a que a empresa se conseguia financiar **hoje**, e não a de um contrato antigo.
+
+Os juros baixam o resultado, e com ele o imposto. Por isso, o custo final é menor:
+
+<Formula bloco tex="k_d\,(1-t)" />
+
+Com juros de 6% e imposto de 20%, o custo é 6% × 0,8 = 4,8%. Só acontece se houver lucro para tributar. As regras reais limitam os juros aceites.
+
+<Pergunta id="5-08-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="O custo do capital próprio">
+
+**Pelo risco (CAPM).** Taxa sem risco 3%, prémio 5%, beta 1,1: 3% + 5,5% = 8,5%.
+
+**Pelos dividendos.** Uma ação custa 40 €, vai pagar 2 € no próximo ano, e os dividendos crescem 3% por ano:
+
+<Formula bloco tex="k_e = \frac{D_1}{P} + g = \frac{2}{40} + 3\% = 8\%" />
+
+**Comparar.** As duas dão 8% e 8,5%. Perto, mas não iguais. Trabalha com um intervalo.
+
+A segunda só serve para empresas com dividendos estáveis.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Quem recebe primeiro">
+
+Se a empresa correr mal, o banco recebe antes dos sócios. Por isso, os sócios exigem mais do que o banco.
+
+E quanto mais dívida houver, mais arriscada fica a parte deles. Não basta olhar para os 4,8% e concluir que convém endividar-se ao máximo.
+
+<Interacao nome="beta-divida" />
+
+<Pergunta id="5-08-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Outras camadas">
+
+Entre dívida e capital há formas mistas:
+
+- **Ações preferenciais:** costumam receber um dividendo fixo antes das outras, e em geral não votam.
+- **Obrigações convertíveis:** são dívida, e o credor pode trocá-la por ações. Pagam menos juros, porque essa escolha tem valor.
+
+<Pergunta id="5-08-c" />
+
+<Aprofundar titulo="Beta com e sem dívida">
+
+O beta que se observa numa ação junta o risco do negócio e o risco da dívida. Para usar o beta de outra empresa, tira-se a dívida dela e põe-se a tua.
+
+Uma aproximação comum, com dívida de baixo risco e nível fixo:
+
+<Formula bloco tex="\beta_{\text{ativo}} = \frac{\beta_{\text{ação}}}{1+(1-t)\frac{D}{E}} \qquad \beta_{\text{ação}} = \beta_{\text{ativo}}\left[1+(1-t)\frac{D}{E}\right]" />
+
+Exemplo: uma empresa comparável tem beta de 1,3, <Formula tex="D/E = 0{,}5" /> e imposto de 20%.
+
+- Sem dívida: <Formula tex="1{,}3 / 1{,}4 = 0{,}929" />.
+- A tua empresa tem <Formula tex="D/E = 1" />: <Formula tex="0{,}929 \times 1{,}8 = 1{,}67" />.
+- Com 3% e 5%: retorno exigido de <Formula tex="3\% + 1{,}67 \times 5\% = 11{,}4\%" />.
+
+Usar diretamente 1,3 daria 9,5%, e subestimava o custo em quase dois pontos.
+
+A fórmula supõe que a dívida não tem risco de mercado (beta zero). Quando a dívida é muita, isso deixa de ser verdade, e o cálculo exagera o beta da ação.
+
+Repara no que não muda: o risco do negócio, 0,929. A dívida só reparte esse risco de outra forma.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Usar a taxa de um empréstimo de há dez anos.** Interessa quanto custaria hoje.
+
+**Contar o benefício fiscal numa empresa com prejuízo.** Sem imposto a pagar, não há poupança imediata.
+
+**Tratar o capital próprio como grátis.** Leva a aceitar projetos que destroem valor.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Depois de imposto">
+
+<Pergunta id="5-08-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Qual é mais caro?">
+
+<Pergunta id="5-08-e" />
+
+</Cartao>

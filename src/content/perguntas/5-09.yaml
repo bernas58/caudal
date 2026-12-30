@@ -1,0 +1,101 @@
+perguntas:
+  - id: 5-09-a
+    aula: 5-09
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Nas contas, o capital próprio é de 200 000 €. Na bolsa, as ações valem 900 000 €. A dívida é de 300 000 €. Que peso tem o capital próprio?
+    opcoes:
+      - texto: 40%
+        certa: false
+        porque: Usaste os 200 000 € do balanço.
+      - texto: 75%
+        certa: true
+        porque: 900 ÷ (900 + 300). O que conta é o valor atual.
+      - texto: 300%
+        certa: false
+        porque: Dividiste o capital pela dívida. O peso é sobre o total.
+  - id: 5-09-b
+    aula: 5-09
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma empresa troca capital por dívida, e o CMPC desce um pouco. Se continuar sem parar, o que esperas?
+    opcoes:
+      - texto: Desce sempre, até ao custo da dívida
+        certa: false
+        porque: A partir de certo ponto, credores e sócios pedem muito mais.
+      - texto: A certa altura volta a subir
+        certa: true
+        porque: O risco de não conseguir pagar encarece tudo.
+      - texto: Fica igual para sempre
+        certa: false
+        porque: Seria assim num mundo sem impostos nem falências.
+  - id: 5-09-c
+    aula: 5-09
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma empresa de água com CMPC de 5% avalia um projeto de criptoativos com a mesma taxa. O que pode acontecer?
+    opcoes:
+      - texto: Aceitar um projeto que devia recusar
+        certa: true
+        porque: A taxa é baixa demais para aquele risco.
+      - texto: Recusar um projeto que devia aceitar
+        certa: false
+        porque: Isso acontece com uma taxa alta demais.
+      - texto: Nada, porque a taxa é da empresa
+        certa: false
+        porque: A taxa deve ser a do risco do projeto.
+  - id: 5-09-d
+    aula: 5-09
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: O capital próprio pesa 70% e custa 10,8%. A dívida pesa 30% e custa 2,8% depois de imposto. Qual é o CMPC?
+    resposta: 8.4
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: 0,7 × 10,8 + 0,3 × 2,8 = 7,56 + 0,84 = 8,4%.
+  - id: 5-09-e
+    aula: 5-09
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um analista calcula os fluxos já depois de juros e desconta-os ao CMPC. O que está errado?
+    opcoes:
+      - texto: Nada
+        certa: false
+        porque: O CMPC já inclui o custo da dívida.
+      - texto: O custo da dívida está contado duas vezes
+        certa: true
+        porque: Ou se tiram os juros e se usa o custo do capital próprio, ou se usa o CMPC sem os tirar.
+      - texto: Devia usar a taxa sem risco
+        certa: false
+        porque: Isso ignorava o risco do negócio.
+  - id: 5-09-x
+    aula: 5-09
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que é o custo médio ponderado do capital?
+    opcoes:
+      - texto: A taxa de juro média dos empréstimos
+        certa: false
+        porque: Falta a parte dos sócios.
+      - texto: A média do custo da dívida e do capital próprio, com o peso de cada um
+        certa: true
+        porque: É o que rende, no mínimo, um projeto com o risco da empresa.
+      - texto: O custo de abrir uma empresa
+        certa: false
+        porque: O nome engana. É uma taxa anual.
+  - id: 5-09-y
+    aula: 5-09
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Metade do valor da empresa é capital próprio, a 10%, e metade é dívida, a 4% depois de imposto. Qual é o CMPC?
+    resposta: 7
+    tolerancia: 0.01
+    unidade: "%"
+    resolucao: 0,5 × 10 + 0,5 × 4 = 7%.

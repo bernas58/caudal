@@ -1,0 +1,95 @@
+perguntas:
+  - id: 4-07-a
+    aula: 4-07
+    uso: aula
+    tipo: numero
+    dificuldade: 1
+    enunciado: Todos os meses saem 4% dos clientes. Em média, quantos meses fica um cliente?
+    resposta: 25
+    tolerancia: 0.01
+    unidade: meses
+    resolucao: 1 ÷ 0,04 = 25 meses.
+  - id: 4-07-b
+    aula: 4-07
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: A saída mensal passa de 5% para 4%. O que acontece ao valor de cada cliente?
+    opcoes:
+      - texto: Sobe 1%
+        certa: false
+        porque: A saída desceu um ponto, mas o valor varia com o inverso dela.
+      - texto: Sobe 25%
+        certa: true
+        porque: 1 ÷ 0,04 é 25% maior do que 1 ÷ 0,05.
+      - texto: Desce, porque há menos clientes novos
+        certa: false
+        porque: O número de clientes novos não entra nesta conta.
+  - id: 4-07-c
+    aula: 4-07
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma campanha com 50% de desconto trouxe muitos clientes, e 70% saíram logo no segundo mês. O que deves fazer às contas?
+    opcoes:
+      - texto: Calcular o valor deste grupo à parte
+        certa: true
+        porque: Comporta-se de forma diferente dos outros. A média esconderia isso.
+      - texto: Juntá-los à média geral
+        certa: false
+        porque: A média pareceria pior para todos e não diria porquê.
+      - texto: Ignorá-los, porque já saíram
+        certa: false
+        porque: Custaram dinheiro, e a próxima campanha pode ser igual.
+  - id: 4-07-d
+    aula: 4-07
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Num trimestre gastaste 5 000 € em anúncios e 7 000 € com a equipa de vendas. Entraram 150 clientes novos. Quanto custou conquistar cada um?
+    resposta: 80
+    tolerancia: 0.01
+    unidade: €
+    resolucao: (5 000 + 7 000) ÷ 150 = 80 €. Sem os salários parecia 33 €.
+  - id: 4-07-e
+    aula: 4-07
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: A margem é 10 € por mês, a saída é 10% por mês e conquistar um cliente custa 120 €. O que se passa?
+    opcoes:
+      - texto: "Está bem: o cliente paga 10 € todos os meses"
+        certa: false
+        porque: Falta ver durante quanto tempo.
+      - texto: "Está bem: recupera ao fim de 12 meses"
+        certa: false
+        porque: Em média, o cliente só fica 10 meses.
+      - texto: Perde-se dinheiro com cada cliente
+        certa: true
+        porque: O valor é 10 ÷ 0,10 = 100 €, menos do que os 120 € que custou.
+  - id: 4-07-x
+    aula: 4-07
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que é o custo de aquisição de um cliente?
+    opcoes:
+      - texto: O que o cliente paga na primeira compra
+        certa: false
+        porque: Isso é receita.
+      - texto: O que se gastou para o conquistar
+        certa: true
+        porque: Vendas e marketing, a dividir pelos clientes novos.
+      - texto: O custo de produzir o que ele compra
+        certa: false
+        porque: Esse custo entra na margem.
+  - id: 4-07-y
+    aula: 4-07
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Um cliente deixa 15 € de margem por mês e 5% dos clientes saem todos os meses. Qual é o valor de um cliente, sem descontar o tempo?
+    resposta: 300
+    tolerancia: 0.01
+    unidade: €
+    resolucao: 15 ÷ 0,05 = 300 €.

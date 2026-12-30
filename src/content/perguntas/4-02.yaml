@@ -1,0 +1,107 @@
+perguntas:
+  - id: 4-02-a
+    aula: 4-02
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um cliente pagaria até 50 € por um serviço que custa 30 € a prestar. O preço é 42 €. Como se reparte o valor criado?
+    opcoes:
+      - texto: A empresa fica com 20 € e o cliente com 8 €
+        certa: false
+        porque: Isso soma 28 €, mais do que os 20 € criados.
+      - texto: A empresa fica com 12 € e o cliente com 8 €
+        certa: true
+        porque: 42 − 30 = 12 € e 50 − 42 = 8 €. Ao todo, 20 €.
+      - texto: A empresa fica com 42 €
+        certa: false
+        porque: 42 € é o preço. Falta descontar o custo de 30 €.
+  - id: 4-02-b
+    aula: 4-02
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O Café Rápido quer passar a ter também mesas, menu longo e música ao vivo, com os mesmos preços. Qual é o maior risco?
+    opcoes:
+      - texto: Os custos subirem e perder a rapidez que o distinguia
+        certa: true
+        porque: As escolhas novas contrariam as que o tornavam barato e rápido.
+      - texto: Ter clientes a mais
+        certa: false
+        porque: Pode acontecer, mas o problema principal está na margem de cada um.
+      - texto: Passar a ser igual ao Café Lento, que ganha mais
+        certa: false
+        porque: O Lento ganha menos por dia, e vive de preços mais altos.
+  - id: 4-02-c
+    aula: 4-02
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Qual destas vantagens deve durar mais?
+    opcoes:
+      - texto: Um desconto de 10% durante o verão
+        certa: false
+        porque: Um rival pode igualá-lo no dia seguinte.
+      - texto: Uma máquina nova, à venda para todos
+        certa: false
+        porque: Quem a comprar fica com o mesmo.
+      - texto: Uma rede de técnicos formados na casa durante dez anos
+        certa: true
+        porque: Leva tempo a construir e depende de hábitos que não se compram.
+  - id: 4-02-d
+    aula: 4-02
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Os clientes pagariam até 24 € por um produto. A tua empresa produz por 11 € e a rival, com um produto que os clientes valorizam em 20 €, produz por 16 €. Quanto valor a mais crias em cada unidade?
+    resposta: 9
+    tolerancia: 0.01
+    unidade: €
+    resolucao: "A tua: 24 − 11 = 13 €. A rival: 20 − 16 = 4 €. Diferença: 13 − 4 = 9 €."
+  - id: 4-02-e
+    aula: 4-02
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Qual destas frases é uma estratégia?
+    opcoes:
+      - texto: Ser líder de mercado em cinco anos
+        certa: false
+        porque: É uma meta. Não diz como.
+      - texto: Oferecer sempre a melhor qualidade ao melhor preço
+        certa: false
+        porque: Não renuncia a nada, e serviria a qualquer empresa.
+      - texto: Reparar só bicicletas elétricas, em 24 horas, para empresas de entregas
+        certa: true
+        porque: Diz a quem serve, com quê, e o que fica de fora.
+  - id: 4-02-x
+    aula: 4-02
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que é uma vantagem competitiva?
+    opcoes:
+      - texto: Vender mais do que no ano anterior
+        certa: false
+        porque: O mercado todo pode ter crescido. A vantagem mede-se face às rivais.
+      - texto: Criar mais valor do que as rivais, entre o que o cliente paga e o que custa
+        certa: true
+        porque: É essa diferença que permite ganhar mais ou cobrar menos.
+      - texto: Ter o preço mais alto
+        certa: false
+        porque: Um preço alto só ajuda se o cliente o quiser pagar.
+  - id: 4-02-y
+    aula: 4-02
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma empresa pequena serve só dentistas, com um programa feito para eles. Que caminho é este?
+    opcoes:
+      - texto: Liderança de custos em todo o mercado
+        certa: false
+        porque: Não tenta servir todo o mercado.
+      - texto: Foco
+        certa: true
+        porque: Escolheu um grupo estreito e adapta-se a ele.
+      - texto: Falta de estratégia, por ter poucos clientes possíveis
+        certa: false
+        porque: Renunciar a clientes pode ser uma boa escolha.

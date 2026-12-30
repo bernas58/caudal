@@ -1,0 +1,101 @@
+perguntas:
+  - id: 5-10-a
+    aula: 5-10
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Num ano, o negócio rende exatamente os 5% que a dívida custa. O que acontece ao retorno dos sócios com mais dívida?
+    opcoes:
+      - texto: Sobe
+        certa: false
+        porque: Só sobe quando o negócio rende mais do que os juros.
+      - texto: Desce
+        certa: false
+        porque: Só desce quando rende menos.
+      - texto: Fica igual, em 5%
+        certa: true
+        porque: É o ponto em que a alavanca não ajuda nem prejudica.
+  - id: 5-10-b
+    aula: 5-10
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Num mundo sem impostos nem custos de falência, uma empresa troca ações por dívida. O que dizem Modigliani e Miller?
+    opcoes:
+      - texto: Vale mais, porque a dívida é barata
+        certa: false
+        porque: O custo dos sócios sobe e anula essa vantagem.
+      - texto: Vale o mesmo
+        certa: true
+        porque: O valor vem do negócio, e não da forma como se reparte.
+      - texto: Vale menos, porque deve dinheiro
+        certa: false
+        porque: Os sócios têm menos, mas também puseram menos.
+  - id: 5-10-c
+    aula: 5-10
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Qual destas empresas costuma aguentar mais dívida?
+    opcoes:
+      - texto: Uma que distribui água, com clientes certos
+        certa: true
+        porque: As receitas mal variam, e os juros pagam-se.
+      - texto: Uma que faz filmes
+        certa: false
+        porque: Um fracasso pode deixá-la sem dinheiro para os juros.
+      - texto: Uma que está a criar um medicamento
+        certa: false
+        porque: Ainda não tem receitas para pagar uma prestação.
+  - id: 5-10-d
+    aula: 5-10
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Um negócio de 200 000 € rende 20 000 € num ano. Metade é dívida, a 6%. Sem impostos, qual é o retorno dos sócios?
+    resposta: 14
+    tolerancia: 0.01
+    unidade: "%"
+    resolucao: "Juros: 100 000 × 6% = 6 000 €. 14 000 ÷ 100 000 = 14%."
+  - id: 5-10-e
+    aula: 5-10
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma empresa tem lucros que oscilam muito e quase não paga imposto. Que estrutura faz mais sentido?
+    opcoes:
+      - texto: Muita dívida, para poupar imposto
+        certa: false
+        porque: Quase não tem imposto a poupar.
+      - texto: Pouca dívida
+        certa: true
+        porque: O ganho fiscal é pequeno e o risco de não pagar é grande.
+      - texto: Só dívida, porque é mais barata
+        certa: false
+        porque: Bastava um ano mau para não conseguir pagar.
+  - id: 5-10-x
+    aula: 5-10
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Que efeito tem a dívida no retorno dos sócios?
+    opcoes:
+      - texto: Aumenta-o sempre
+        certa: false
+        porque: Num ano mau, faz o contrário.
+      - texto: Amplia ganhos e perdas
+        certa: true
+        porque: Os juros são fixos, e o que sobra varia mais.
+      - texto: Nenhum
+        certa: false
+        porque: O retorno deles muda, mesmo que o negócio seja o mesmo.
+  - id: 5-10-y
+    aula: 5-10
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Um negócio de 100 000 € rende 12 000 €. Os sócios puseram 40 000 €, e o resto é dívida que paga 4 000 € de juros. Sem impostos, qual é o retorno dos sócios?
+    resposta: 20
+    tolerancia: 0.01
+    unidade: "%"
+    resolucao: 12 000 − 4 000 = 8 000 €. 8 000 ÷ 40 000 = 20%.

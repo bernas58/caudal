@@ -3,10 +3,16 @@
 import Base, { DE_BASE } from './interacoes';
 import Contabilidade, { DE_CONTABILIDADE } from './interacoes-contabilidade';
 import Economia, { DE_ECONOMIA } from './interacoes-economia';
+import Financas, { DE_FINANCAS } from './interacoes-financas';
+import Gestao, { DE_GESTAO } from './interacoes-gestao';
+import Investimentos, { DE_INVESTIMENTOS } from './interacoes-investimentos';
 import '../../styles/grafico.css';
 const { nome } = Astro.props as { nome: string };
-if (![DE_BASE, DE_ECONOMIA, DE_CONTABILIDADE].some((d) => nome in d)) throw new Error(`Interação inexistente: ${nome}`);
+if ([DE_BASE, DE_ECONOMIA, DE_CONTABILIDADE, DE_GESTAO, DE_FINANCAS, DE_INVESTIMENTOS].filter((d) => nome in d).length !== 1) throw new Error(`Interação inexistente ou repetida: ${nome}`);
 ---
 {nome in DE_BASE && <Base client:visible nome={nome} />}
 {nome in DE_ECONOMIA && <Economia client:visible nome={nome} />}
 {nome in DE_CONTABILIDADE && <Contabilidade client:visible nome={nome} />}
+{nome in DE_GESTAO && <Gestao client:visible nome={nome} />}
+{nome in DE_FINANCAS && <Financas client:visible nome={nome} />}
+{nome in DE_INVESTIMENTOS && <Investimentos client:visible nome={nome} />}

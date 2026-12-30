@@ -1,0 +1,101 @@
+perguntas:
+  - id: 6-05-a
+    aula: 6-05
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Qual destas obrigações cai mais se as taxas subirem 1 ponto?
+    opcoes:
+      - texto: Uma a 2 anos
+        certa: false
+        porque: O dinheiro volta depressa, e o efeito é pequeno.
+      - texto: Uma a 5 anos
+        certa: false
+        porque: Cai mais do que a de 2 anos e menos do que a de 25.
+      - texto: Uma a 25 anos
+        certa: true
+        porque: A maior parte do dinheiro chega muito tarde.
+  - id: 6-05-b
+    aula: 6-05
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um fundo tem duração de 5. As taxas descem 0,5 pontos. O que acontece ao preço, aproximadamente?
+    opcoes:
+      - texto: Desce 2,5%
+        certa: false
+        porque: "O sinal é o contrário: taxas a descer fazem o preço subir."
+      - texto: Sobe 2,5%
+        certa: true
+        porque: 5 × 0,5% = 2,5%.
+      - texto: Sobe 10%
+        certa: false
+        porque: Dividiste em vez de multiplicar.
+  - id: 6-05-c
+    aula: 6-05
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma empresa oferece 14% por ano, quando outras do mesmo ramo pagam 5%. O que é mais provável?
+    opcoes:
+      - texto: Uma promoção para novos investidores
+        certa: false
+        porque: As empresas não pagam mais do que precisam.
+      - texto: O mercado acha que ela pode não pagar
+        certa: true
+        porque: Os 9 pontos a mais são o preço desse risco.
+      - texto: Um erro que convém aproveitar depressa
+        certa: false
+        porque: A pressa é má conselheira. Procura primeiro a razão.
+  - id: 6-05-d
+    aula: 6-05
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Uma obrigação tem duração modificada de 4. As taxas sobem 1,5 pontos. Em que percentagem cai o preço, aproximadamente?
+    resposta: 6
+    tolerancia: 0.01
+    unidade: "%"
+    resolucao: 4 × 1,5% = 6%.
+  - id: 6-05-e
+    aula: 6-05
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Precisas do dinheiro daqui a 2 anos. Qual destas características reduz o risco de taxa?
+    opcoes:
+      - texto: Um cupão muito alto
+        certa: false
+        porque: Ajuda um pouco, mas o prazo pesa mais.
+      - texto: Uma maturidade próxima dos 2 anos
+        certa: true
+        porque: Recebes o nominal quando precisas, e não dependes do preço de venda.
+      - texto: Uma notação AAA
+        certa: false
+        porque: Reduz o risco de crédito, e não o de taxa.
+  - id: 6-05-x
+    aula: 6-05
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que é o risco de crédito?
+    opcoes:
+      - texto: O preço descer porque as taxas subiram
+        certa: false
+        porque: Isso é o risco de taxa.
+      - texto: O devedor não pagar o que deve
+        certa: true
+        porque: Por isso se exige mais juro a uns do que a outros.
+      - texto: Não conseguires um empréstimo
+        certa: false
+        porque: Aqui és tu quem empresta.
+  - id: 6-05-y
+    aula: 6-05
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Um fundo de obrigações tem duração modificada de 10. As taxas sobem 1 ponto. Que percentagem perde, aproximadamente?
+    resposta: 10
+    tolerancia: 0.01
+    unidade: "%"
+    resolucao: 10 × 1% = 10%.

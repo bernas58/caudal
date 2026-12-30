@@ -1,0 +1,107 @@
+perguntas:
+  - id: 6-01-a
+    aula: 6-01
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O Miguel diz que aguenta tudo, mas vai precisar do dinheiro daqui a oito meses. Que risco pode correr?
+    opcoes:
+      - texto: Muito, porque é corajoso
+        certa: false
+        porque: A coragem não paga a despesa daqui a oito meses.
+      - texto: Pouco, porque o prazo é curto
+        certa: true
+        porque: "Conta a menor: a vontade é grande, a capacidade é pequena."
+      - texto: Depende só da idade dele
+        certa: false
+        porque: A idade diz menos do que a data em que precisa do dinheiro.
+  - id: 6-01-b
+    aula: 6-01
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Tens 5 000 € investidos e precisas de 4 000 € no próximo ano. Uma queda de 40% deixava-te com quanto, e o que concluis?
+    opcoes:
+      - texto: 3 000 €, e está bem, porque depois recupera
+        certa: false
+        porque: Pode recuperar depois de precisares dele.
+      - texto: "3 000 €, e não chega: há risco a mais para este prazo"
+        certa: true
+        porque: Faltavam 1 000 € na data em que são precisos.
+      - texto: 4 960 €, e está bem
+        certa: false
+        porque: 40% de 5 000 € são 2 000 €, e não 40 €.
+  - id: 6-01-c
+    aula: 6-01
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: '"Em 20 anos, as ações sobem sempre." O que respondes?'
+    opcoes:
+      - texto: É verdade, e está provado
+        certa: false
+        porque: Os dados do passado não obrigam o futuro.
+      - texto: O tempo aumentou as hipóteses em muitos casos, mas não é uma garantia
+        certa: true
+        porque: Há mercados e épocas em que não chegou.
+      - texto: "É falso: descem sempre"
+        certa: false
+        porque: Também não há prova disso.
+  - id: 6-01-d
+    aula: 6-01
+    uso: aula
+    tipo: numero
+    dificuldade: 1
+    enunciado: Investes 12 000 € e o valor cai 35%. Quanto fica?
+    resposta: 7800
+    tolerancia: 0.5
+    unidade: €
+    resolucao: 12 000 × 0,65 = 7 800 €.
+  - id: 6-01-e
+    aula: 6-01
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Tens 3 000 €, uma dívida de 2 000 € num cartão a 15% e nenhum fundo de emergência. O que faz mais sentido primeiro?
+    opcoes:
+      - texto: Investir tudo, para ganhar mais do que os 15%
+        certa: false
+        porque: Nada te garante 15%, e a dívida cobra-os de certeza.
+      - texto: Pagar a dívida e guardar o resto para emergências
+        certa: true
+        porque: Poupas 15% sem risco e ficas com alguma proteção.
+      - texto: Guardar tudo e continuar a pagar o mínimo
+        certa: false
+        porque: A dívida cresce mais depressa do que o dinheiro guardado.
+  - id: 6-01-x
+    aula: 6-01
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que deve vir antes de investir?
+    opcoes:
+      - texto: Escolher a melhor aplicação de telemóvel
+        certa: false
+        porque: Pode esperar.
+      - texto: Ter um fundo de emergência e pagar dívidas caras
+        certa: true
+        porque: Evita vender à pressa e poupa juros certos.
+      - texto: Esperar que os preços desçam
+        certa: false
+        porque: Ninguém sabe quando descem.
+  - id: 6-01-y
+    aula: 6-01
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: A tua vontade de arriscar é alta e a tua capacidade de perder é baixa. Qual manda?
+    opcoes:
+      - texto: A vontade
+        certa: false
+        porque: Sentires-te bem com o risco não paga a perda.
+      - texto: A capacidade
+        certa: true
+        porque: Conta sempre a menor das duas.
+      - texto: A média
+        certa: false
+        porque: A média ainda te deixava com risco a mais.

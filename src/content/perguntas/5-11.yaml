@@ -1,0 +1,107 @@
+perguntas:
+  - id: 5-11-a
+    aula: 5-11
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O lucro total é igual ao do ano passado, e o lucro por ação subiu 8%. O que aconteceu, provavelmente?
+    opcoes:
+      - texto: A empresa ficou mais eficiente
+        certa: false
+        porque: O lucro total não mudou.
+      - texto: Há menos ações, porque houve recompras
+        certa: true
+        porque: O mesmo lucro divide-se por menos.
+      - texto: As ações subiram 8%
+        certa: false
+        porque: O preço não entra no lucro por ação.
+  - id: 5-11-b
+    aula: 5-11
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma empresa recompra ações por 20 €, quando valem 12 €. Quem ganha?
+    opcoes:
+      - texto: Quem vende
+        certa: true
+        porque: Recebe 20 € por algo que vale 12 €, à custa de quem fica.
+      - texto: Quem fica
+        certa: false
+        porque: Fica com uma empresa que pagou a mais.
+      - texto: Ninguém, porque uma recompra é neutra
+        certa: false
+        porque: Só é neutra ao preço justo.
+  - id: 5-11-c
+    aula: 5-11
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma empresa corta o dividendo para construir uma fábrica com VAL positivo, sem o explicar. O que pode acontecer ao preço?
+    opcoes:
+      - texto: Sobe de certeza, porque o projeto é bom
+        certa: false
+        porque: Os investidores não sabem do projeto.
+      - texto: Pode descer, porque o corte é lido como sinal de problemas
+        certa: true
+        porque: Sem explicação, supõe-se o pior.
+      - texto: Não muda, porque o dividendo é irrelevante
+        certa: false
+        porque: Seria assim se todos soubessem o mesmo.
+  - id: 5-11-d
+    aula: 5-11
+    uso: aula
+    tipo: numero
+    dificuldade: 1
+    enunciado: Uma ação vale 25 € e a empresa paga um dividendo de 1,50 €. Sem mais notícias nem impostos, quanto deve valer a ação a seguir?
+    resposta: 23.5
+    tolerancia: 0.01
+    unidade: €
+    resolucao: 25 − 1,50 = 23,50 €.
+  - id: 5-11-e
+    aula: 5-11
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Os sócios exigem 10%. A empresa consegue investir os lucros a 6%. O que é melhor para eles?
+    opcoes:
+      - texto: Reter tudo, para crescer
+        certa: false
+        porque: Crescer a 6% quando se exige 10% destrói valor.
+      - texto: Distribuir, se não houver projetos melhores
+        certa: true
+        porque: Eles conseguem 10% noutro lado com o mesmo risco.
+      - texto: Pagar mais aos gestores
+        certa: false
+        porque: Não resolve a falta de bons projetos.
+  - id: 5-11-x
+    aula: 5-11
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que é uma recompra de ações?
+    opcoes:
+      - texto: Os clientes voltarem a comprar
+        certa: false
+        porque: O nome refere-se à empresa e não a clientes.
+      - texto: A empresa comprar ações suas a quem as quer vender
+        certa: true
+        porque: Distribui dinheiro e reduz o número de ações.
+      - texto: Os sócios comprarem mais ações novas
+        certa: false
+        porque: Isso seria um aumento de capital.
+  - id: 5-11-y
+    aula: 5-11
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Quando é que reter lucros cria valor para os sócios?
+    opcoes:
+      - texto: Sempre, porque a empresa cresce
+        certa: false
+        porque: Pode crescer com maus projetos.
+      - texto: Quando o retorno dos projetos é maior do que o exigido
+        certa: true
+        porque: É a mesma regra do VAL positivo.
+      - texto: Nunca
+        certa: false
+        porque: Há empresas que os investem muito bem.

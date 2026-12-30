@@ -1,0 +1,140 @@
+---
+id: 5-12
+modulo: 5
+ordem: 12
+titulo: Tesouraria e ciclo de conversão de caixa
+minutos: 7
+objetivos:
+  - Calcular quantos dias o dinheiro fica preso
+  - Avaliar o custo de recusar um desconto
+  - Fazer uma previsão de tesouraria
+prerequisitos:
+  - 5-02
+valoresLegais: []
+fontes:
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/19-1-what-is-working-capital
+    seccao: Secção 19.1, "Goal of Working Capital Management" e "Components of Working Capital Management"
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/19-2-what-is-trade-credit
+    seccao: Secção 19.2, "How Trade Credit Works" e "Trade Credit Terms"
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/19-3-cash-management
+    seccao: Secção 19.3, "Cash Holdings" e "Footnotes"
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/19-4-receivables-management
+    seccao: Secção 19.4, "Determining the Credit Policy" e "Establishing Credit Terms"
+    consultadaEm: '2026-12-30'
+---
+
+<Cartao tipo="explicacao" titulo="Quantos dias estás a financiar?">
+
+Compras mercadoria, guardas, vendes, esperas que paguem. Entretanto, o fornecedor também espera por ti.
+
+<Formula bloco tex="\text{ciclo} = \text{dias em stock} + \text{dias a receber} - \text{dias a pagar}" />
+
+É o <Termo id="ciclo-de-caixa">ciclo de conversão de caixa</Termo>: os dias em que o dinheiro é teu e não está na conta.
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Uma loja de móveis">
+
+Guarda os móveis 45 dias, recebe a 60 e paga a 30.
+
+**1.** Ciclo: 45 + 60 − 30 = 75 dias.
+
+**2.** Gasta cerca de 1 000 € por dia. Tem perto de 75 000 € presos.
+
+**3.** Se os clientes pagarem a 40 dias, o ciclo desce para 55 e libertam-se cerca de 20 000 €.
+
+**4.** Se as vendas crescerem 50% com o mesmo ciclo, precisa de mais 37 500 €. Crescer gasta dinheiro.
+
+Uma loja que recebe na hora, vende em 10 dias e paga a 60 tem um ciclo de −50. São os fornecedores que a financiam.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+<Interacao nome="ciclo-caixa" />
+
+<Pergunta id="5-12-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="O desconto que parece pequeno">
+
+O fornecedor propõe 2% de desconto se pagares em 10 dias, em vez de 30.
+
+Recusar é pagar 2 € por cada 98 € para os teres mais 20 dias. Num ano há 18,25 períodos destes: cerca de **37% por ano**.
+
+Se conseguires um crédito a 8%, compensa usá-lo para pagar cedo.
+
+<Pergunta id="5-12-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Prever o saldo">
+
+Uma previsão de tesouraria é simples: saldo inicial, o que vai entrar, o que vai sair, saldo final. Semana a semana.
+
+| | Janeiro | Fevereiro |
+|---|---|---|
+| Saldo inicial | 12 000 € | 7 000 € |
+| Entra | 20 000 € | 18 000 € |
+| Sai | 25 000 € | 27 000 € |
+| **Saldo final** | **7 000 €** | **−2 000 €** |
+
+O problema de fevereiro vê-se em janeiro, quando ainda há tempo para cobrar, adiar uma compra ou negociar com o banco.
+
+<Pergunta id="5-12-c" />
+
+<Aprofundar titulo="Quanto ter em caixa">
+
+**Custo de recusar o desconto.** Com desconto <Formula tex="d" /> até ao dia <Formula tex="p" />, e prazo total <Formula tex="n" />:
+
+<Formula bloco tex="\text{taxa simples} = \frac{d}{1-d}\times\frac{365}{n-p}" />
+
+Com 2/10 e 30 dias: <Formula tex="\frac{0{,}02}{0{,}98}\times\frac{365}{20} = 37{,}2\%" />. Com capitalização, <Formula tex="(1{,}0204)^{18{,}25}-1 = 44{,}6\%" />.
+
+**Quanto guardar.** Ter dinheiro parado custa o que ele podia render. Ter pouco custa em descobertos e vendas perdidas. É a mesma conta dos stocks. Se gastas <Formula tex="T" /> por ano, cada transferência custa <Formula tex="b" /> e o dinheiro rende <Formula tex="i" /> noutro lado, o modelo de Baumol dá
+
+<Formula bloco tex="C^* = \sqrt{\frac{2bT}{i}}" />
+
+Com <Formula tex="T = 365\,000" />, <Formula tex="b = 20" /> € e <Formula tex="i = 4\%" />: cerca de 19 100 €. O modelo supõe gastos certos. Quando os saldos são irregulares, junta-se uma reserva calculada a partir da variação que tiveram.
+
+**Qualidade da previsão.** Prevê com datas de **pagamento**, e não de fatura. Usa o atraso real de cada cliente. Compara todas as semanas o previsto com o que aconteceu: os erros repetidos mostram onde o modelo falha.
+
+Faz também um cenário mau: e se o maior cliente pagar 45 dias mais tarde? Se o saldo ficar negativo, combina uma linha de crédito antes de precisares dela.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Vender mais para resolver a falta de dinheiro.** Se recebes tarde, pode piorá-la.
+
+**Pagar sempre no último dia.** Pode custar um desconto valioso ou um fornecedor.
+
+**Confundir saldo com lucro.** Parte do dinheiro na conta já tem dono: salários, impostos, fornecedores.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Quantos dias?">
+
+<Pergunta id="5-12-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Falta dinheiro em março">
+
+<Pergunta id="5-12-e" />
+
+</Cartao>

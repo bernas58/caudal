@@ -1,0 +1,107 @@
+perguntas:
+  - id: 6-02-a
+    aula: 6-02
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um título tem compra a 4,80 € e venda a 5,20 €. Compras uma ação e vendes logo. Quanto perdes, em percentagem do que pagaste?
+    opcoes:
+      - texto: Nada, se não houver comissão
+        certa: false
+        porque: Compraste ao preço de venda e vendeste ao de compra.
+      - texto: 4%
+        certa: false
+        porque: A diferença é de 0,40 €, e não de 0,20 €.
+      - texto: Cerca de 7,7%
+        certa: true
+        porque: 0,40 ÷ 5,20. É um spread enorme.
+  - id: 6-02-b
+    aula: 6-02
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma ordem stop de venda está nos 9 €. Durante a noite sai uma má notícia, e o título abre a 6 €. A que preço vendes?
+    opcoes:
+      - texto: A 9 €, porque foi o que pedi
+        certa: false
+        porque: O stop só ativa a ordem.
+      - texto: Perto de 6 €
+        certa: true
+        porque: Passou a ordem ao mercado, e já não havia compradores a 9 €.
+      - texto: Não vende
+        certa: false
+        porque: O nível foi ultrapassado, por isso a ordem ativou-se.
+  - id: 6-02-c
+    aula: 6-02
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: As ações que tens numa corretora autorizada desceram 50%. O sistema de compensação paga-te a diferença?
+    opcoes:
+      - texto: Sim, até ao limite
+        certa: false
+        porque: O sistema é para quando a empresa não devolve o que é teu.
+      - texto: "Não: ele cobre a falha do intermediário, e não a descida do preço"
+        certa: true
+        porque: O risco do investimento é sempre teu.
+      - texto: Sim, se te queixares a tempo
+        certa: false
+        porque: A queixa não muda o que está coberto.
+  - id: 6-02-d
+    aula: 6-02
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Há 100 ações à venda a 20,00 € e 300 a 20,10 €. Compras 250 ao mercado. Qual é o preço médio?
+    resposta: 20.06
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 100 × 20 + 150 × 20,10 = 2 000 + 3 015 = 5 015 €. 5 015 ÷ 250 = 20,06 €.
+  - id: 6-02-e
+    aula: 6-02
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Queres comprar um título pouco trocado e não tens pressa. Que ordem faz mais sentido?
+    opcoes:
+      - texto: Ao mercado
+        certa: false
+        porque: Sem ofertas suficientes, podes subir vários degraus do livro.
+      - texto: Limitada, ao preço máximo que aceitas
+        certa: true
+        porque: Podes ter de esperar, mas não pagas mais do que decidiste.
+      - texto: Stop de compra acima do preço atual
+        certa: false
+        porque: Vira ordem ao mercado quando o preço já subiu.
+  - id: 6-02-x
+    aula: 6-02
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que é o spread?
+    opcoes:
+      - texto: A comissão da corretora
+        certa: false
+        porque: É outro custo, que se soma a este.
+      - texto: A diferença entre o melhor preço de compra e o de venda
+        certa: true
+        porque: É um custo de quem compra e depois vende.
+      - texto: A subida do preço num dia
+        certa: false
+        porque: Isso é a variação do preço.
+  - id: 6-02-y
+    aula: 6-02
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Compras ações na bolsa a outro investidor. Quem recebe o dinheiro?
+    opcoes:
+      - texto: A empresa que emitiu as ações
+        certa: false
+        porque: Já o recebeu quando as vendeu pela primeira vez.
+      - texto: O investidor que vendeu
+        certa: true
+        porque: É o mercado secundário.
+      - texto: A bolsa
+        certa: false
+        porque: Pode cobrar uma taxa, mas o preço vai para quem vende.

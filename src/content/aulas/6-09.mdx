@@ -1,0 +1,137 @@
+---
+id: 6-09
+modulo: 6
+ordem: 9
+titulo: Construir uma carteira
+minutos: 7
+objetivos:
+  - Escolher uma repartição a partir do objetivo
+  - Reequilibrar quando ela se afasta
+  - Conhecer a fronteira eficiente e os seus limites
+prerequisitos:
+  - 6-08
+valoresLegais: []
+fontes:
+  - titulo: Asset Allocation and Diversification (em inglês)
+    entidade: Investor.gov, SEC
+    url: https://www.investor.gov/introduction-investing/getting-started/asset-allocation
+    seccao: '"What is asset allocation?"'
+    consultadaEm: '2026-12-30'
+  - titulo: Rebalancing (em inglês)
+    entidade: Investor.gov, SEC
+    url: https://www.investor.gov/introduction-investing/investing-basics/glossary/rebalancing
+    seccao: Página inteira
+    consultadaEm: '2026-12-30'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/15-2-risk-and-return-to-multiple-assets
+    seccao: Secção 15.2, "Learning Outcomes" e "Diversification"
+    consultadaEm: '2026-12-30'
+  - titulo: Prémio de Ciências Económicas de 1990, comunicado (em inglês)
+    entidade: The Nobel Prize
+    url: https://www.nobelprize.org/prizes/economic-sciences/1990/press-release/
+    seccao: Contributos de Markowitz, Sharpe e Miller
+    consultadaEm: '2026-12-30'
+---
+
+<Cartao tipo="explicacao" titulo="A decisão que mais pesa">
+
+A <Termo id="alocacao">alocação</Termo> é a repartição entre tipos de ativos: ações, obrigações, liquidez. Costuma influenciar mais as oscilações da carteira do que a escolha de cada título.
+
+Não há uma repartição certa para todos. Há a que combina com a data, o objetivo e a perda que aguentas.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Partir da perda">
+
+Em vez de "quanto quero ganhar?", começa por "quanto posso ver descer?".
+
+Se achas que as ações podem cair 50% numa crise e só aguentas perder 20% do total, a parte em ações não devia passar de 20 ÷ 50 = 40%.
+
+É uma conta simples e imperfeita: a queda pode ser maior, e o resto também pode descer.
+
+<Interacao nome="alocacao" />
+
+<Pergunta id="6-09-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Uma carteira de 60/40">
+
+Ações: retorno esperado de 6%, volatilidade de 16%. Obrigações: 2% e 5%. Correlação: 0,1.
+
+**1.** Retorno esperado: 0,6 × 6% + 0,4 × 2% = 4,4%.
+
+**2.** Volatilidade: cerca de 10%, e não os 11,6% da média.
+
+**3.** Num ano, as ações sobem 20% e as obrigações ficam iguais. De 100 € passas a 72 € e 40 €.
+
+**4.** As ações são agora 64% da carteira. Tens mais risco do que escolheste, sem teres decidido nada.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Reequilibrar">
+
+<Termo id="reequilibrar">Reequilibrar</Termo> é voltar às percentagens escolhidas. No exemplo, passar 4,80 € de ações para obrigações.
+
+Obriga-te a vender um pouco do que subiu e a comprar do que desceu, sem adivinhar nada. O objetivo é controlar o risco. Não garante mais retorno.
+
+Uma ou duas vezes por ano chega. Podes usar o dinheiro novo para o fazer e evitar custos.
+
+<Pergunta id="6-09-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Escreve as regras antes">
+
+Num papel, num dia calmo: para que é o dinheiro, que repartição, quando reequilibras, o que farias se caísse 30%.
+
+Quando cair, lês o que escreveste em vez de decidir com medo.
+
+<Pergunta id="6-09-c" />
+
+<Aprofundar titulo="Fronteira eficiente e instabilidade">
+
+Para cada retorno esperado, há uma carteira com o menor risco possível. O conjunto delas é a **fronteira eficiente**, proposta por Harry Markowitz.
+
+<Formula bloco tex="\min_w\; w^\top\Sigma w \quad \text{com} \quad w^\top\mu = m,\; w^\top\mathbf{1} = 1" />
+
+Com dois ativos, a carteira de menor risco tem
+
+<Formula bloco tex="w_1 = \frac{\sigma_2^2-\rho\sigma_1\sigma_2}{\sigma_1^2+\sigma_2^2-2\rho\sigma_1\sigma_2}" />
+
+No exemplo: <Formula tex="0{,}0017/0{,}0265 = 6{,}4\%" /> em ações. Curiosamente, menos arriscada do que 0% em ações.
+
+**O problema.** A solução confia cegamente nas estimativas. Imagina dois ativos quase iguais: volatilidade de 20%, correlação de 0,95 e o mesmo retorno esperado. A solução é metade em cada um. Agora aumenta em **um ponto** o retorno esperado do primeiro. Com aversão ao risco de 4:
+
+<Formula bloco tex="w_1 - w_2 = \frac{\Delta\mu}{A\,\sigma^2(1-\rho)} = \frac{0{,}01}{4\times 0{,}04\times 0{,}05} = 1{,}25" />
+
+Dá 112,5% no primeiro e −12,5% no segundo. Um erro de um ponto, muito menor do que o que se comete a prever retornos, vira a carteira do avesso.
+
+Por isso se usam limites aos pesos, estimativas encolhidas para a média ou regras simples.
+
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Copiar a carteira de outra pessoa.** Não conheces o prazo nem as dívidas dela.
+
+**Mudar a repartição depois de cada notícia.** Deixa de ser um plano.
+
+**Esquecer o resto da tua vida.** Emprego, casa e dívidas também são ativos e riscos.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Quanto em ações?">
+
+<Pergunta id="6-09-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Voltar ao plano">
+
+<Pergunta id="6-09-e" />
+
+</Cartao>
