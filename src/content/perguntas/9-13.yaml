@@ -1,0 +1,107 @@
+perguntas:
+  - id: 9-13-a
+    aula: 9-13
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Porque é que dever em moeda estrangeira é mais perigoso para um Estado?
+    opcoes:
+      - texto: Porque os estrangeiros não aceitam negociar
+        certa: false
+        porque: Negoceiam, como os outros.
+      - texto: Porque não a pode criar
+        certa: true
+        porque: Tem de a ganhar com exportações ou de a pedir emprestada.
+      - texto: Porque os juros são sempre mais altos
+        certa: false
+        porque: Muitas vezes até são mais baixos. O perigo é outro.
+  - id: 9-13-b
+    aula: 9-13
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma reestruturação não corta o valor da dívida. Só adia o pagamento 15 anos, com juro muito baixo. Quem emprestou perde?
+    opcoes:
+      - texto: Só perde se vender
+        certa: false
+        porque: Também perde se ficar. Podia ter o dinheiro noutro lado.
+      - texto: Perde, porque o dinheiro mais tarde vale menos
+        certa: true
+        porque: É o valor do dinheiro no tempo.
+      - texto: Não, porque recebe tudo
+        certa: false
+        porque: Recebe os mesmos euros, mas muito mais tarde.
+  - id: 9-13-c
+    aula: 9-13
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Porque é que um credor pode querer recusar um bom acordo?
+    opcoes:
+      - texto: Porque a lei o proíbe de aceitar
+        certa: false
+        porque: Pode aceitar. A escolha é dele.
+      - texto: Porque espera que os outros aceitem e que lhe paguem tudo
+        certa: true
+        porque: É aproveitar-se do esforço dos outros.
+      - texto: Porque recebe mais se o país falhar
+        certa: false
+        porque: Se o país falhar, perdem todos.
+  - id: 9-13-d
+    aula: 9-13
+    uso: aula
+    tipo: numero
+    dificuldade: 3
+    enunciado: Trocam-te 1 000 € que vencem hoje por 1 000 € daqui a 1 ano, sem juro. A taxa de mercado é 25%. Quanto perdes, em %?
+    resposta: 20
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: 1 000 ÷ 1,25 = 800 €. Perdes 20%.
+  - id: 9-13-e
+    aula: 9-13
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Um fundo comprou dívida de um país em crise, que pagava 12%, quando os outros pagavam 3%. O país reestrutura. O que era a diferença?
+    opcoes:
+      - texto: Um juro garantido pelo FMI
+        certa: false
+        porque: O FMI não garante os investidores privados.
+      - texto: O pagamento por correr o risco de isto acontecer
+        certa: true
+        porque: Os 9 pontos a mais eram o preço do perigo.
+      - texto: Um erro do mercado
+        certa: false
+        porque: O mercado estava a avisar.
+  - id: 9-13-x
+    aula: 9-13
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O que é reestruturar uma dívida?
+    opcoes:
+      - texto: Pedir mais dinheiro ao mesmo credor
+        certa: false
+        porque: Pode acontecer, mas não é isso.
+      - texto: "Mudar as condições: valor, prazo ou juro"
+        certa: true
+        porque: Quase sempre com perda para quem emprestou.
+      - texto: Pagar tudo antes do prazo
+        certa: false
+        porque: Isso é um reembolso antecipado.
+  - id: 9-13-y
+    aula: 9-13
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Para que serve uma cláusula de ação coletiva?
+    opcoes:
+      - texto: Para juntar vários países numa só dívida
+        certa: false
+        porque: Trata-se dos credores de um título.
+      - texto: Para uma grande maioria de credores obrigar os restantes
+        certa: true
+        porque: Evita que um só bloqueie o acordo.
+      - texto: Para o Estado decidir sozinho quanto paga
+        certa: false
+        porque: É preciso o voto dos credores.

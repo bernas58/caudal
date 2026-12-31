@@ -1,0 +1,101 @@
+perguntas:
+  - id: 9-02-a
+    aula: 9-02
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: As famílias americanas cortam nos gastos. Porque é que isso se sente no mundo inteiro?
+    opcoes:
+      - texto: Porque os EUA exportam quase tudo o que fazem
+        certa: false
+        porque: As exportações pesam pouco no PIB deles.
+      - texto: Porque os outros países usam todos o dólar em casa
+        certa: false
+        porque: Não usam. O dólar pesa sobretudo no comércio e nas finanças.
+      - texto: Porque o seu consumo é uma parte enorme da procura mundial
+        certa: true
+        porque: 68% de uma economia que é um quarto do mundo.
+  - id: 9-02-b
+    aula: 9-02
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um país tem um défice com o exterior. O que tem de acontecer do outro lado da conta?
+    opcoes:
+      - texto: O país imprime a diferença e fica resolvido
+        certa: false
+        porque: O exterior tem de querer aceitar essa moeda ou esses títulos.
+      - texto: Nada, é só uma estatística
+        certa: false
+        porque: As contas têm de fechar, com dívida ou com venda de ativos.
+      - texto: Entra dinheiro de fora, como empréstimo ou investimento
+        certa: true
+        porque: Quem gasta mais do que produz precisa que alguém financie a diferença.
+  - id: 9-02-c
+    aula: 9-02
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O petróleo sobe muito. O que muda num país que exporta energia, face a um que a importa?
+    opcoes:
+      - texto: Nada, o preço é igual para todos
+        certa: false
+        porque: O preço é igual, mas o dinheiro vai para sítios diferentes.
+      - texto: O país que exporta não sente nada
+        certa: false
+        porque: Os consumidores pagam mais na mesma.
+      - texto: Uma parte da perda dos consumidores fica com os produtores do próprio país
+        certa: true
+        porque: No que importa, esse dinheiro sai para fora.
+  - id: 9-02-d
+    aula: 9-02
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: "Em % do PIB: poupança privada 20, investimento 22 e défice do Estado de 3. Qual é o saldo com o exterior?"
+    resposta: -5
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: 20 − 22 − 3 = −5% do PIB.
+  - id: 9-02-e
+    aula: 9-02
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Um político promete acabar com o défice externo só com tarifas, e baixar impostos ao mesmo tempo. O que não bate certo?
+    opcoes:
+      - texto: Nada, as tarifas chegam
+        certa: false
+        porque: O saldo externo depende da poupança e do investimento do país.
+      - texto: As tarifas não dão receita
+        certa: false
+        porque: Dão alguma. O problema é o efeito dos impostos mais baixos.
+      - texto: Baixar impostos aumenta o défice do Estado, e isso puxa pelo défice externo
+        certa: true
+        porque: A igualdade das contas aponta para o lado contrário da promessa.
+  - id: 9-02-x
+    aula: 9-02
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O que pesa mais no PIB dos Estados Unidos?
+    opcoes:
+      - texto: As exportações
+        certa: false
+        porque: Pesam cerca de um décimo.
+      - texto: A agricultura
+        certa: false
+        porque: Fica perto de 1%.
+      - texto: O consumo das famílias
+        certa: true
+        porque: São cerca de dois terços.
+  - id: 9-02-y
+    aula: 9-02
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 3
+    enunciado: "Em % do PIB: poupança privada 25, investimento 20 e défice do Estado de 4. Qual é o saldo com o exterior?"
+    resposta: 1
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: 25 − 20 − 4 = 1% do PIB.

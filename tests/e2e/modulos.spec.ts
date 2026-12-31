@@ -21,9 +21,9 @@ test('sair de uma aula volta ao módulo dela', async ({ page }) => {
   await expect(page.locator('[data-passo="2-02"]')).toHaveAttribute('data-estado', 'bloqueada');
 });
 test('um endereço com um módulo que não existe abre o primeiro', async ({ page }) => {
-  await page.goto('/#modulo-9'); await expect(page.getByRole('heading', { level: 1 })).toHaveText('Base');
+  await page.goto('/#modulo-12'); await expect(page.getByRole('heading', { level: 1 })).toHaveText('Base');
 });
-for (const [n, esquema] of [[2, 'light'], [3, 'dark'], [4, 'light'], [5, 'dark'], [6, 'light']] as const) test(`mapa do módulo ${n}: acessível, cabe no ecrã e os passos não se sobrepõem`, async ({ page }) => {
+for (const [n, esquema] of [[2, 'light'], [3, 'dark'], [4, 'light'], [5, 'dark'], [6, 'light'], [7, 'dark'], [8, 'light'], [9, 'dark']] as const) test(`mapa do módulo ${n}: acessível, cabe no ecrã e os passos não se sobrepõem`, async ({ page }) => {
   await page.emulateMedia({ colorScheme: esquema, reducedMotion: 'reduce' });
   await page.goto(`/#modulo-${n}`);
   await expect(page.locator(`[data-modulo="${n}"]`)).toBeVisible();

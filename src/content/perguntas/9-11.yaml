@@ -1,0 +1,95 @@
+perguntas:
+  - id: 9-11-a
+    aula: 9-11
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Uma seca estraga 5% da colheita mundial de trigo. Porque é que o preço sobe muito mais do que 5%?
+    opcoes:
+      - texto: Porque os agricultores são gananciosos
+        certa: false
+        porque: Os preços fazem-se num mercado mundial, com muitos vendedores.
+      - texto: Porque 5% é metade da colheita
+        certa: false
+        porque: É uma parte pequena. A procura é que não cede.
+      - texto: Porque quase ninguém consegue comer menos nem plantar mais nesse ano
+        certa: true
+        porque: O preço sobe até alguém desistir de comprar.
+  - id: 9-11-b
+    aula: 9-11
+    uso: aula
+    tipo: numero
+    dificuldade: 3
+    enunciado: Faltam 3% de um metal. As elasticidades da procura e da oferta somam 0,2. Quanto sobe o preço, em %?
+    resposta: 15
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: 3 ÷ 0,2 = 15%.
+  - id: 9-11-c
+    aula: 9-11
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O trigo sobe 40% e pesa 10% no preço do pão. Se o resto não mudar, quanto sobe o pão?
+    opcoes:
+      - texto: Nada
+        certa: false
+        porque: O trigo pesa pouco, mas pesa.
+      - texto: Cerca de 4%
+        certa: true
+        porque: 10% × 40%.
+      - texto: 40%
+        certa: false
+        porque: Só se o pão fosse feito só de trigo.
+  - id: 9-11-d
+    aula: 9-11
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Um índice está em 120. Está 20% abaixo do seu máximo. Qual foi o máximo?
+    resposta: 150
+    tolerancia: 0.001
+    unidade: pontos
+    resolucao: 120 ÷ 0,8 = 150.
+  - id: 9-11-e
+    aula: 9-11
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Os cereais dispararam. Um governo quer proteger as famílias pobres e manter os agricultores a plantar. O que faz melhor as duas coisas?
+    opcoes:
+      - texto: Proibir as exportações
+        certa: false
+        porque: Baixa o preço aos agricultores e agrava a crise lá fora.
+      - texto: Dar dinheiro às famílias pobres e deixar o preço subir
+        certa: true
+        porque: Protege quem precisa, e mantém o sinal para plantar mais.
+      - texto: Tabelar o preço baixo para toda a gente
+        certa: false
+        porque: Desanima quem planta e pode criar faltas.
+  - id: 9-11-x
+    aula: 9-11
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Porque oscilam tanto os preços das matérias-primas?
+    opcoes:
+      - texto: Porque os governos os mudam todos os dias
+        certa: false
+        porque: Fazem-se em mercados mundiais.
+      - texto: Porque os custos mudam todos os dias
+        certa: false
+        porque: Os custos mexem-se devagar.
+      - texto: Porque a oferta e a procura reagem devagar
+        certa: true
+        porque: Um pequeno desequilíbrio exige um grande salto no preço.
+  - id: 9-11-y
+    aula: 9-11
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 3
+    enunciado: Faltam 4% de um produto e as elasticidades somam 0,5. Quanto sobe o preço, em %?
+    resposta: 8
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: 4 ÷ 0,5 = 8%.

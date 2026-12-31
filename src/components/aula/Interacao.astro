@@ -7,10 +7,11 @@ import Economia, { DE_ECONOMIA } from './interacoes-economia';
 import Financas, { DE_FINANCAS } from './interacoes-financas';
 import Gestao, { DE_GESTAO } from './interacoes-gestao';
 import Investimentos, { DE_INVESTIMENTOS } from './interacoes-investimentos';
+import Mundo, { DE_MUNDO } from './interacoes-mundo';
 import Portugal, { DE_PORTUGAL } from './interacoes-portugal';
 import '../../styles/grafico.css';
 const { nome } = Astro.props as { nome: string };
-if ([DE_BASE, DE_ECONOMIA, DE_CONTABILIDADE, DE_GESTAO, DE_FINANCAS, DE_INVESTIMENTOS, DE_AVANCADO, DE_PORTUGAL].filter((d) => nome in d).length !== 1) throw new Error(`Interação inexistente ou repetida: ${nome}`);
+if ([DE_BASE, DE_ECONOMIA, DE_CONTABILIDADE, DE_GESTAO, DE_FINANCAS, DE_INVESTIMENTOS, DE_AVANCADO, DE_PORTUGAL, DE_MUNDO].filter((d) => nome in d).length !== 1) throw new Error(`Interação inexistente ou repetida: ${nome}`);
 ---
 {nome in DE_BASE && <Base client:visible nome={nome} />}
 {nome in DE_ECONOMIA && <Economia client:visible nome={nome} />}
@@ -20,3 +21,4 @@ if ([DE_BASE, DE_ECONOMIA, DE_CONTABILIDADE, DE_GESTAO, DE_FINANCAS, DE_INVESTIM
 {nome in DE_INVESTIMENTOS && <Investimentos client:visible nome={nome} />}
 {nome in DE_AVANCADO && <Avancado client:visible nome={nome} />}
 {nome in DE_PORTUGAL && <Portugal client:visible nome={nome} />}
+{nome in DE_MUNDO && <Mundo client:visible nome={nome} />}

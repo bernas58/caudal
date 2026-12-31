@@ -11,12 +11,15 @@
 - { id: balanca-corrente, termo: Balança corrente, aula: 2-16, definicao: 'O que um país recebe do exterior menos o que lá gasta, em bens, serviços, rendimentos e transferências.' }
 - { id: balanco, termo: Balanço, aula: 3-02, definicao: 'O que uma empresa tem, o que deve e a parte dos sócios, num certo dia.' }
 - { id: banco-central, termo: Banco central, aula: 2-11, definicao: 'Instituição que emite a moeda, serve os bancos e procura manter os preços estáveis.' }
+- { id: banco-mundial, termo: Banco Mundial, aula: 9-15, definicao: 'Instituição que financia projetos e reformas em países mais pobres.' }
 - { id: bem-publico, termo: Bem público, aula: 2-06, definicao: 'Um bem que todos podem usar ao mesmo tempo e do qual não se consegue excluir ninguém, como a iluminação das ruas.' }
 - { id: beta, termo: Beta, aula: 5-07, definicao: 'Quanto uma empresa costuma mexer quando o mercado mexe.' }
 - { id: black-scholes, termo: Black-Scholes, aula: 7-06, definicao: 'Fórmula de 1973 que dá o preço de uma opção a partir de cinco números.' }
 - { id: blockchain, termo: Cadeia de blocos, aula: 6-13, definicao: 'Um registo partilhado por muitos computadores, em que cada bloco se liga ao anterior.' }
 - { id: bola-de-neve, termo: Método da bola de neve, aula: 1-12, definicao: Pagar o mínimo de todas as dívidas e pôr o que sobra na mais pequena. Acabas uma mais cedo e pagas um pouco mais de juros. }
+- { id: bretton-woods, termo: Bretton Woods, aula: 9-08, definicao: 'Acordo de 1944 que ligou as moedas ao dólar, e o dólar ao ouro.' }
 - { id: cabaz, termo: Cabaz, aula: 1-07, definicao: 'O conjunto de bens e serviços, com pesos, que se usa para medir a inflação.' }
+- { id: cadeia-de-valor, termo: Cadeia de valor global, aula: 9-06, definicao: 'Produção dividida por vários países, em que cada um faz uma parte.' }
 - { id: caminho-critico, termo: Caminho crítico, aula: 4-13, definicao: 'A sequência mais longa de tarefas dependentes, que decide a data final.' }
 - { id: capacidade, termo: Capacidade, aula: 4-08, definicao: 'O máximo que uma etapa ou uma fábrica consegue fazer num certo tempo.' }
 - { id: capital-proprio, termo: Capital próprio, aula: 3-02, definicao: 'O ativo menos o passivo. É a parte que cabe aos sócios.' }
@@ -30,16 +33,19 @@
 - { id: ciclo-de-caixa, termo: Ciclo de conversão de caixa, aula: 5-12, definicao: 'Os dias entre pagar aos fornecedores e receber dos clientes.' }
 - { id: ciclo-economico, termo: Ciclo económico, aula: 2-14, definicao: 'As subidas e descidas da atividade à volta da tendência de longo prazo.' }
 - { id: circulo-bancos-estados, termo: Círculo bancos-Estados, aula: 7-15, definicao: 'Bancos fracos pesam no Estado, e um Estado fraco pesa nos bancos que têm a dívida dele.' }
+- { id: clausula-acao-coletiva, termo: Cláusula de ação coletiva, aula: 9-13, definicao: 'Regra que obriga todos os credores a aceitar o que uma grande maioria aprovou.' }
 - { id: cmpc, termo: Custo médio ponderado do capital (CMPC), aula: 5-09, definicao: 'A média do custo da dívida e do capital próprio, com o peso de cada um.' }
 - { id: cobertura, termo: Cobertura, aula: 7-01, definicao: 'Uma posição que perde quando a outra ganha, para reduzir um risco que já tens.' }
 - { id: coleta, termo: Coleta, aula: 8-04, definicao: 'O imposto que resulta dos escalões, antes de tirar as deduções.' }
 - { id: compromisso-previo, termo: Compromisso prévio, aula: 7-12, definicao: 'Decidir antes, com calma, o que vais fazer quando estiveres nervoso.' }
 - { id: concorrencia, termo: Concorrência, aula: 2-05, definicao: 'Haver várias empresas a disputar os mesmos clientes, o que limita o preço que cada uma consegue cobrar.' }
+- { id: condicionalidade, termo: Condicionalidade, aula: 9-15, definicao: 'As medidas que um país promete cumprir para receber um empréstimo.' }
 - { id: contraparte, termo: Contraparte, aula: 7-01, definicao: 'Quem está do outro lado de um contrato e pode não cumprir.' }
 - { id: contrato-a-prazo, termo: Contrato a prazo, aula: 7-02, definicao: 'Acordo entre duas partes para comprar e vender mais tarde a um preço fechado hoje.' }
 - { id: coorte, termo: Coorte, aula: 4-07, definicao: 'Um grupo de clientes que começou na mesma altura e se segue ao longo do tempo.' }
 - { id: correlacao, termo: Correlação, aula: 6-08, definicao: 'De −1 a 1, quanto duas coisas se mexem juntas.' }
 - { id: corrida-aos-bancos, termo: Corrida aos bancos, aula: 7-13, definicao: 'Muita gente levanta o dinheiro ao mesmo tempo, com medo de que os outros o façam primeiro.' }
+- { id: corte-do-credor, termo: Perda do credor, aula: 9-13, definicao: 'A parte do valor que quem emprestou perde numa reestruturação.' }
 - { id: credito-contabilistico, termo: Crédito (contabilidade), aula: 3-03, definicao: 'O lado direito de uma conta. Não quer dizer empréstimo.' }
 - { id: cupao, termo: Cupão, aula: 6-04, definicao: 'O juro que uma obrigação paga em cada período.' }
 - { id: custo-de-aquisicao, termo: Custo de aquisição de um cliente, aula: 4-07, definicao: 'O que se gastou em vendas e marketing, a dividir pelos clientes novos.' }
@@ -53,10 +59,12 @@
 - { id: debito, termo: Débito (contabilidade), aula: 3-03, definicao: 'O lado esquerdo de uma conta. Não quer dizer coisa má.' }
 - { id: deducao-a-coleta, termo: Dedução à coleta, aula: 8-04, definicao: 'Um valor que se tira diretamente ao imposto, e não ao rendimento.' }
 - { id: defice, termo: Défice orçamental, aula: 2-13, definicao: 'O que o Estado gasta a mais do que recebe num ano.' }
+- { id: defices-gemeos, termo: Défices gémeos, aula: 9-02, definicao: 'Quando um país tem ao mesmo tempo um défice do Estado e um défice com o exterior.' }
 - { id: deflacao, termo: Deflação, aula: 1-07, definicao: Descida geral dos preços. É diferente de a inflação abrandar. }
 - { id: delta, termo: Delta, aula: 7-07, definicao: 'Quanto muda o preço de uma opção quando a ação sobe 1 €.' }
 - { id: demonstracao-resultados, termo: Demonstração dos resultados, aula: 3-04, definicao: 'O mapa que vai das vendas até ao lucro ou prejuízo de um período.' }
 - { id: demonstracoes-financeiras, termo: Demonstrações financeiras, aula: 3-01, definicao: 'O conjunto de mapas com as contas de uma empresa: balanço, resultados, fluxos de caixa e anexo, entre outros.' }
+- { id: dependencia-energetica, termo: Dependência energética, aula: 9-10, definicao: 'A parte da energia que um país tem de comprar ao exterior.' }
 - { id: dependente, termo: Dependente, aula: 8-05, definicao: 'Quem entra na declaração de IRS de outra pessoa, como um filho que ainda estuda.' }
 - { id: deposito-a-prazo, termo: Depósito a prazo, aula: 1-14, definicao: Dinheiro que deixas no banco durante um tempo combinado, em troca de juros. }
 - { id: depreciacao, termo: Depreciação, aula: 3-06, definicao: 'Repartir o custo de uma coisa que dura pelos anos em que é usada.' }
@@ -66,9 +74,11 @@
 - { id: desemprego, termo: Desempregado, aula: 2-08, definicao: 'Quem não tem trabalho, procurou-o nas últimas semanas e está disponível para começar.' }
 - { id: despesa, termo: Despesa, aula: 1-01, definicao: O que sai num período, por exemplo por mês. }
 - { id: despesas-essenciais, termo: Despesas essenciais, aula: 1-13, definicao: 'As que tens mesmo de pagar, mesmo sem rendimento: casa, comida, contas, saúde e prestações.' }
+- { id: desvio-de-comercio, termo: Desvio de comércio, aula: 9-16, definicao: 'Quando um acordo leva a comprar a um parceiro mais caro, só por não pagar tarifa.' }
 - { id: diluicao, termo: Diluição, aula: 4-15, definicao: 'A descida da tua percentagem numa empresa quando se criam ações novas.' }
 - { id: diversificacao, termo: Diversificação, aula: 6-08, definicao: 'Juntar investimentos que não correm mal todos pela mesma razão.' }
 - { id: divida-publica, termo: Dívida pública, aula: 2-13, definicao: 'Tudo o que o Estado deve, acumulado ao longo dos anos.' }
+- { id: dividendo-demografico, termo: Dividendo demográfico, aula: 9-05, definicao: 'Período em que há muitas pessoas em idade de trabalhar para cada dependente.' }
 - { id: dividendos, termo: Dividendos, aula: 3-08, definicao: 'A parte do lucro que é entregue aos sócios.' }
 - { id: duracao, termo: Duração, aula: 6-05, definicao: 'Uma medida, em anos, de quanto o preço de uma obrigação reage às taxas.' }
 - { id: ebitda, termo: EBITDA, aula: 3-04, definicao: 'Resultado antes de juros, impostos e depreciações. Não é o mesmo que dinheiro.' }
@@ -85,6 +95,7 @@
 - { id: estrutura-de-capital, termo: Estrutura de capital, aula: 5-10, definicao: 'A repartição entre dívida e dinheiro dos sócios.' }
 - { id: etf, termo: ETF, aula: 6-10, definicao: 'Um fundo que se compra e vende em bolsa, como uma ação.' }
 - { id: euribor, termo: Euribor, aula: 1-11, definicao: Taxa de referência do mercado entre bancos em euros. Serve de base a muitos créditos de taxa variável. }
+- { id: eurodolar, termo: Eurodólar, aula: 9-09, definicao: 'Dólar depositado ou emprestado fora dos Estados Unidos. Não tem a ver com o euro.' }
 - { id: excesso-de-confianca, termo: Excesso de confiança, aula: 7-11, definicao: 'Achar que se sabe mais, ou com mais certeza, do que se sabe.' }
 - { id: externalidade, termo: Externalidade, aula: 2-06, definicao: 'Um efeito sobre quem não participou na compra nem na venda, como a poluição.' }
 - { id: falha-de-mercado, termo: Falha de mercado, aula: 2-06, definicao: 'Uma situação em que o mercado sozinho produz a mais ou a menos do que seria bom para todos.' }
@@ -92,6 +103,7 @@
 - { id: fluxo-de-caixa-livre, termo: Fluxo de caixa livre, aula: 5-14, definicao: 'O que sobra da atividade depois de impostos e do investimento necessário.' }
 - { id: fluxo-incremental, termo: Fluxo incremental, aula: 5-02, definicao: 'O dinheiro que só entra ou sai se o projeto for feito.' }
 - { id: fluxos-de-caixa, termo: Demonstração dos fluxos de caixa, aula: 3-07, definicao: 'O mapa que mostra de onde veio e para onde foi o dinheiro.' }
+- { id: fmi, termo: 'Fundo Monetário Internacional (FMI)', aula: 9-15, definicao: 'Instituição que empresta a países sem dinheiro para pagar ao exterior, e vigia a economia mundial.' }
 - { id: fundo-de-emergencia, termo: Fundo de emergência, aula: 1-13, definicao: Dinheiro guardado para o que não consegues prever, como perder o trabalho ou uma avaria. }
 - { id: fundo-de-maneio, termo: Fundo de maneio, aula: 5-02, definicao: 'O dinheiro preso em stocks e clientes, menos o que ainda se deve a fornecedores.' }
 - { id: fundo-imobiliario, termo: Fundo imobiliário, aula: 6-14, definicao: 'Um fundo ou uma sociedade que junta dinheiro para ter imóveis.' }
@@ -101,8 +113,10 @@
 - { id: gargalo, termo: Gargalo, aula: 4-08, definicao: 'A etapa com menos capacidade, que limita o processo inteiro.' }
 - { id: gestao-ativa, termo: Gestão ativa, aula: 6-12, definicao: 'Escolher títulos ou momentos para tentar fazer melhor do que o mercado.' }
 - { id: gestao, termo: Gestão, aula: 4-01, definicao: 'Decidir para onde vão pessoas, tempo e dinheiro, e garantir que o trabalho acontece.' }
+- { id: hhi, termo: Índice de Herfindahl-Hirschman, aula: 9-07, definicao: 'Medida de concentração: soma dos quadrados das quotas de cada um.' }
 - { id: hiato, termo: Hiato do produto, aula: 2-14, definicao: 'A diferença, em percentagem, entre o que a economia produz e o que conseguiria manter sem pressão nos preços.' }
 - { id: homologa, termo: Taxa homóloga, aula: 1-07, definicao: 'Variação face ao mesmo mês do ano anterior.' }
+- { id: icor, termo: 'Rácio capital-produto incremental (ICOR)', aula: 9-03, definicao: 'Quanto investimento é preciso para crescer mais um ponto.' }
 - { id: idade-reforma, termo: Idade normal da reforma, aula: 8-13, definicao: 'A idade a partir da qual recebes a pensão sem cortes.' }
 - { id: imi, termo: IMI, aula: 8-12, definicao: 'Imposto que o dono de uma casa paga todos os anos ao município.' }
 - { id: imt, termo: IMT, aula: 8-12, definicao: 'Imposto que se paga uma vez, quando se compra uma casa ou um terreno.' }
@@ -131,20 +145,28 @@
 - { id: margem-contribuicao, termo: Margem de contribuição, aula: 3-11, definicao: 'O preço menos o custo variável de uma unidade.' }
 - { id: margem-de-erro, termo: Margem de erro, aula: 4-05, definicao: 'Quanto o resultado de uma amostra se pode afastar do verdadeiro, só por acaso.' }
 - { id: margem-de-garantia, termo: Margem de garantia, aula: 7-02, definicao: 'Dinheiro depositado para provar que se consegue cobrir as perdas de um contrato.' }
+- { id: materia-critica, termo: Matéria-prima crítica, aula: 9-07, definicao: 'Material importante para a economia, com um fornecimento arriscado.' }
+- { id: materia-prima, termo: Matéria-prima, aula: 9-11, definicao: 'Produto básico, como trigo, cobre ou petróleo, parecido venha de quem vier.' }
 - { id: maturidade, termo: Maturidade, aula: 6-04, definicao: 'A data em que se devolve o valor nominal de uma obrigação.' }
 - { id: media-geometrica, termo: Média geométrica, aula: 6-06, definicao: 'A taxa constante que dava o mesmo resultado final.' }
 - { id: melhor-alternativa, termo: Melhor alternativa, aula: 4-12, definicao: 'O que fazes se a negociação falhar.' }
 - { id: mercado-eficiente, termo: Mercado eficiente, aula: 6-12, definicao: 'Um mercado em que os preços já refletem a informação conhecida.' }
+- { id: mercado-unico, termo: Mercado único, aula: 9-04, definicao: 'Espaço onde bens, serviços, pessoas e capitais circulam quase como num só país.' }
 - { id: modelo-de-negocio, termo: Modelo de negócio, aula: 4-14, definicao: 'Para quem, o quê, como e de onde vem o dinheiro.' }
+- { id: modelo-gravidade, termo: Modelo de gravidade, aula: 9-14, definicao: 'Ideia de que o comércio cresce com o tamanho dos países e desce com a distância.' }
+- { id: moeda-de-reserva, termo: Moeda de reserva, aula: 9-09, definicao: 'Moeda que os bancos centrais de outros países guardam.' }
 - { id: momento-minsky, termo: Momento Minsky, aula: 7-13, definicao: 'O ponto em que quem vivia de novas dívidas tem de começar a vender.' }
 - { id: monopolio, termo: Monopólio, aula: 2-05, definicao: 'Um mercado com um só vendedor e sem substitutos próximos.' }
 - { id: mtic, termo: MTIC, aula: 1-09, definicao: 'Montante total imputado ao consumidor: tudo o que pagas por um crédito, incluindo o que te emprestaram.' }
 - { id: multiplo, termo: Múltiplo, aula: 5-13, definicao: 'O preço de uma empresa a dividir por uma medida dela, como o lucro.' }
+- { id: nacao-mais-favorecida, termo: Nação mais favorecida, aula: 9-16, definicao: 'Regra que manda dar a todos os membros o que se dá ao melhor parceiro.' }
 - { id: obrigacao, termo: Obrigação, aula: 6-04, definicao: 'Um empréstimo a uma empresa ou a um Estado, dividido em partes.' }
 - { id: oferta, termo: Oferta, aula: 2-02, definicao: 'A quantidade que os vendedores querem vender a cada preço.' }
 - { id: oligopolio, termo: Oligopólio, aula: 2-05, definicao: 'Um mercado com poucas empresas grandes, em que cada uma olha para as decisões das outras.' }
+- { id: omc, termo: 'Organização Mundial do Comércio (OMC)', aula: 9-16, definicao: 'Instituição onde os países combinam as regras do comércio e resolvem disputas.' }
 - { id: opcao, termo: Opção, aula: 7-04, definicao: 'Contrato que dá o direito, e não a obrigação, de comprar ou vender a um preço marcado.' }
 - { id: orcamento, termo: Orçamento, aula: 1-02, definicao: Um plano que diz para onde vai o dinheiro antes de o gastares. }
+- { id: ordem-de-merito, termo: Ordem de mérito, aula: 9-10, definicao: 'Lista das centrais elétricas, da mais barata para a mais cara, pela ordem em que são chamadas.' }
 - { id: partidas-dobradas, termo: Partidas dobradas, aula: 3-03, definicao: 'Registar cada operação em pelo menos duas contas, com o mesmo total a débito e a crédito.' }
 - { id: passivo, termo: Passivo, aula: 1-01, definicao: 'Dinheiro que deves num certo dia.' }
 - { id: patrimonio, termo: Património líquido, aula: 1-01, definicao: 'O que tens menos o que deves, num certo dia.' }
@@ -157,10 +179,12 @@
 - { id: politica-orcamental, termo: Política orçamental, aula: 2-13, definicao: 'As decisões do Estado sobre impostos e despesa.' }
 - { id: ponto-critico, termo: Ponto crítico, aula: 3-11, definicao: 'A quantidade vendida em que não há lucro nem prejuízo.' }
 - { id: populacao-ativa, termo: População ativa, aula: 2-08, definicao: 'As pessoas que trabalham mais as que procuram trabalho.' }
+- { id: ppc, termo: 'Paridade de poder de compra (PPC)', aula: 9-01, definicao: 'Forma de comparar países com os mesmos preços, para ver o que o dinheiro compra em cada um.' }
 - { id: ppr, termo: PPR, aula: 8-11, definicao: 'Plano poupança-reforma. É um produto para o longo prazo, com benefício no IRS e regras para sair.' }
 - { id: prazo-de-recuperacao, termo: Prazo de recuperação, aula: 5-05, definicao: 'O tempo até as entradas cobrirem o investimento.' }
 - { id: preco-de-exercicio, termo: Preço de exercício, aula: 7-04, definicao: 'O preço marcado a que uma opção deixa comprar ou vender.' }
 - { id: preco-de-reserva, termo: Preço de reserva, aula: 4-12, definicao: 'O limite a partir do qual preferes não fazer negócio.' }
+- { id: preco-marginal, termo: Preço marginal, aula: 9-10, definicao: 'O preço da última unidade que foi preciso comprar.' }
 - { id: premio-da-opcao, termo: Prémio da opção, aula: 7-04, definicao: 'O que se paga para ter o direito que a opção dá.' }
 - { id: probabilidade-de-incumprimento, termo: Probabilidade de incumprimento, aula: 7-09, definicao: 'A hipótese de um devedor falhar num certo prazo.' }
 - { id: probabilidade-neutra-ao-risco, termo: Probabilidade neutra ao risco, aula: 7-05, definicao: 'Probabilidade de cálculo que faz todos os ativos renderem a taxa sem risco. Não é a real.' }
@@ -169,11 +193,15 @@
 - { id: produtividade, termo: Produtividade, aula: 2-15, definicao: 'Quanto se produz com as mesmas pessoas e máquinas. Mede-se muitas vezes por hora de trabalho.' }
 - { id: qualidade-resultados, termo: Qualidade dos resultados, aula: 3-12, definicao: 'Até que ponto o lucro se transforma em dinheiro e se pode repetir.' }
 - { id: queda-maxima, termo: Queda máxima, aula: 6-07, definicao: 'A maior perda entre um ponto alto e o ponto mais baixo a seguir.' }
+- { id: quota-fmi, termo: Quota do FMI, aula: 9-15, definicao: 'O que cada país põe no FMI. Decide os votos e quanto pode pedir.' }
+- { id: racio-da-divida, termo: Rácio da dívida, aula: 9-12, definicao: 'A dívida do Estado a dividir pelo PIB do país.' }
 - { id: racio, termo: Rácio, aula: 3-09, definicao: 'Um valor a dividir por outro, para poder comparar.' }
 - { id: recessao, termo: Recessão, aula: 2-14, definicao: 'Uma queda clara e geral da atividade económica, que dura mais do que alguns meses.' }
 - { id: recibo-verde, termo: Recibo verde, aula: 8-06, definicao: 'O recibo que um trabalhador independente passa quando presta um serviço.' }
 - { id: reembolso-irs, termo: Reembolso de IRS, aula: 8-04, definicao: 'A devolução do que adiantaste a mais durante o ano.' }
 - { id: reequilibrar, termo: Reequilibrar, aula: 6-09, definicao: 'Voltar às percentagens escolhidas para uma carteira.' }
+- { id: reequilibrio, termo: Reequilíbrio, aula: 9-03, definicao: 'Passagem de um crescimento feito de investimento e exportações para um feito de consumo.' }
+- { id: reestruturacao, termo: Reestruturação da dívida, aula: 9-13, definicao: 'Acordo para mudar uma dívida: pagar menos, mais tarde ou com juros mais baixos.' }
 - { id: regime-simplificado, termo: Regime simplificado, aula: 8-06, definicao: 'Forma de calcular o IRS em que o Estado assume uma parte fixa de despesas.' }
 - { id: renda, termo: Renda (matemática financeira), aula: 1-06, definicao: 'Uma série de pagamentos iguais e regulares. Não é a renda da casa.' }
 - { id: rendimento-coletavel, termo: Rendimento coletável, aula: 8-03, definicao: 'A parte do rendimento sobre a qual se aplicam as taxas de IRS.' }
@@ -185,6 +213,7 @@
 - { id: resultado-liquido, termo: Resultado líquido, aula: 3-04, definicao: 'O lucro ou prejuízo que fica para os sócios depois de todos os gastos, juros e impostos.' }
 - { id: resultado-operacional, termo: Resultado operacional, aula: 3-04, definicao: 'O que o negócio rende antes de juros e impostos. Também se chama EBIT.' }
 - { id: retencao-na-fonte, termo: Retenção na fonte, aula: 8-01, definicao: 'Imposto que alguém desconta por ti e entrega logo ao Estado, por conta do imposto final.' }
+- { id: revisao-estatistica, termo: Revisão, aula: 9-01, definicao: 'Correção de um número já publicado, quando chegam dados mais completos.' }
 - { id: risco-de-credito, termo: Risco de crédito, aula: 6-05, definicao: 'O risco de quem deve não pagar.' }
 - { id: risco-de-modelo, termo: Risco de modelo, aula: 7-10, definicao: 'O risco de decidir mal porque o modelo está errado ou foi mal usado.' }
 - { id: risco-sistematico, termo: Risco sistemático, aula: 5-07, definicao: 'O risco que atinge quase todas as empresas e não se elimina ao diversificar.' }
@@ -193,12 +222,15 @@
 - { id: roe, termo: ROE, aula: 3-10, definicao: 'Rendibilidade do capital próprio: resultado líquido a dividir pelo capital próprio.' }
 - { id: salario-bruto, termo: Salário bruto, aula: 8-01, definicao: 'O salário combinado no contrato, antes de qualquer desconto.' }
 - { id: salario-liquido, termo: Salário líquido, aula: 8-01, definicao: 'O que chega à tua conta, depois dos descontos.' }
+- { id: saldo-primario, termo: Saldo primário, aula: 9-12, definicao: 'Receitas menos despesas do Estado, sem contar com os juros.' }
+- { id: sancao-economica, termo: Sanção económica, aula: 9-14, definicao: 'Proibição de comerciar ou de usar dinheiro, para pressionar um país.' }
 - { id: segmentacao, termo: Segmentação, aula: 4-05, definicao: 'Dividir um mercado em grupos de pessoas que querem coisas parecidas.' }
 - { id: sensibilidade, termo: Análise de sensibilidade, aula: 5-06, definicao: 'Mudar um valor de cada vez para ver quanto pesa no resultado.' }
 - { id: sinergia, termo: Sinergia, aula: 5-15, definicao: 'O valor a mais que duas empresas criam por estarem juntas.' }
 - { id: spread-de-mercado, termo: Spread de mercado, aula: 6-02, definicao: 'A diferença entre o melhor preço de compra e o melhor preço de venda.' }
 - { id: spread, termo: Spread, aula: 1-11, definicao: 'A margem do banco, que se soma à Euribor num crédito de taxa variável.' }
 - { id: stock-de-seguranca, termo: Stock de segurança, aula: 4-09, definicao: 'O que se guarda a mais para cobrir atrasos e procura inesperada.' }
+- { id: superciclo, termo: Superciclo, aula: 9-11, definicao: 'Muitos anos seguidos com preços de matérias-primas acima ou abaixo do normal.' }
 - { id: swap, termo: Swap, aula: 7-03, definicao: 'Contrato para trocar uma série de pagamentos por outra, durante um prazo.' }
 - { id: taeg, termo: TAEG, aula: 1-09, definicao: 'Taxa anual de encargos efetiva global: os juros e os outros custos obrigatórios de um crédito, numa taxa anual. Serve para comparar propostas.' }
 - { id: tael, termo: TAEL, aula: 1-05, definicao: 'Taxa anual efetiva líquida: já conta com o imposto e com a capitalização dos juros.' }
@@ -223,9 +255,12 @@
 - { id: tir, termo: Taxa interna de rentabilidade (TIR), aula: 5-04, definicao: 'A taxa de desconto que põe o VAL a zero.' }
 - { id: titularizacao, termo: Titularização, aula: 7-14, definicao: 'Juntar muitos créditos e vender títulos que recebem os pagamentos deles.' }
 - { id: tranche, termo: Tranche, aula: 7-14, definicao: 'Fatia de uma titularização. As de baixo perdem primeiro.' }
+- { id: transformacao-estrutural, termo: Transformação estrutural, aula: 9-05, definicao: 'Passagem de pessoas de setores que produzem pouco para outros que produzem mais.' }
 - { id: transmissao, termo: Transmissão da política monetária, aula: 2-12, definicao: 'O caminho que vai de uma decisão do banco central até ao crédito, ao consumo e aos preços.' }
 - { id: tributacao-autonoma, termo: Tributação autónoma, aula: 8-09, definicao: 'Imposto sobre certas despesas de uma empresa, mesmo que ela tenha prejuízo.' }
+- { id: trindade-impossivel, termo: Trindade impossível, aula: 9-08, definicao: 'Um país não pode ter ao mesmo tempo câmbio fixo, capitais livres e juros próprios.' }
 - { id: val, termo: Valor atual líquido (VAL), aula: 5-03, definicao: 'A soma dos fluxos de um projeto trazidos para hoje, menos o investimento.' }
+- { id: valor-acrescentado-exportado, termo: Valor acrescentado nas exportações, aula: 9-06, definicao: 'A parte de uma exportação que foi mesmo feita no país.' }
 - { id: valor-acrescentado, termo: Valor acrescentado, aula: 2-07, definicao: 'O que uma empresa vende menos o que comprou a outras para o produzir.' }
 - { id: valor-da-empresa, termo: Valor da empresa, aula: 5-13, definicao: 'O valor das ações mais a dívida, menos o dinheiro em caixa.' }
 - { id: valor-presente, termo: Valor presente, aula: 5-01, definicao: 'Quanto vale hoje um montante que só se recebe no futuro.' }
@@ -236,3 +271,4 @@
 - { id: vies, termo: Viés, aula: 7-11, definicao: 'Erro que se repete sempre para o mesmo lado, e que por isso se pode prever.' }
 - { id: volatilidade-implicita, termo: Volatilidade implícita, aula: 7-06, definicao: 'A oscilação que faz a fórmula dar o preço que o mercado paga.' }
 - { id: volatilidade, termo: Volatilidade, aula: 6-07, definicao: 'Quanto os retornos oscilam à volta da média.' }
+- { id: zona-monetaria-otima, termo: Zona monetária ótima, aula: 9-04, definicao: 'Conjunto de regiões a que convém ter a mesma moeda.' }

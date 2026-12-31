@@ -1,0 +1,121 @@
+---
+id: 9-11
+modulo: 9
+ordem: 11
+titulo: Metais e alimentos
+minutos: 6
+objetivos:
+  - Explicar porque estes preços oscilam tanto
+  - Usar elasticidades para estimar uma subida
+  - Reconhecer um ciclo longo de preços
+prerequisitos:
+  - 2-03
+  - 9-10
+valoresLegais: []
+fontes:
+  - titulo: FAO Food Price Index (em inglês)
+    entidade: FAO
+    url: https://www.fao.org/worldfoodsituation/foodpricesindex/en/
+    seccao: Índice de novembro de 2026
+    consultadaEm: '2026-12-31'
+  - titulo: Commodity Markets (em inglês)
+    entidade: Banco Mundial
+    url: https://www.worldbank.org/en/research/commodity-markets
+    seccao: Página de dezembro de 2026
+    consultadaEm: '2026-12-31'
+  - titulo: Global Critical Minerals Outlook 2025 (em inglês)
+    entidade: Agência Internacional de Energia
+    url: https://www.iea.org/reports/global-critical-minerals-outlook-2025/executive-summary
+    seccao: Executive summary
+    consultadaEm: '2026-12-31'
+---
+
+<Cartao tipo="explicacao" titulo="Preços aos saltos">
+
+O preço de um corte de cabelo quase não mexe. O do trigo pode subir 50% num ano. Porquê?
+
+- **A oferta é lenta.** Uma colheita por ano. Uma mina demora muitos anos.
+- **A procura é teimosa.** Ninguém deixa de comer pão.
+- **O produto é igual.** Trigo é trigo, e o preço é mundial.
+
+Um pequeno desvio chega para um grande salto.
+
+<Pergunta id="9-11-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Estimar o salto">
+
+Se o preço sobe 1%, as pessoas compram 0,15% menos e os agricultores oferecem 0,10% mais. Juntos: 0,25%.
+
+Para tapar uma falta de 5%: 5 ÷ 0,25 = **+20%**.
+
+Com elasticidades quatro vezes maiores, bastava uma subida de 5%.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+<Interacao nome="choque-colheita" />
+
+<Pergunta id="9-11-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Quem sente mais">
+
+Numa família pobre, a comida leva grande parte do dinheiro. Numa rica, uma parte pequena. A mesma subida pesa de forma muito diferente.
+
+O índice de preços dos alimentos da FAO estava em 132 em novembro de 2026. O valor 100 é a média de 2014 a 2016. Continuava 17,6% abaixo do máximo de março de 2022.
+
+E um índice que desce não quer dizer que o supermercado desça logo. No preço do pão, o trigo é só uma parte. O resto é energia, salários e renda.
+
+<Pergunta id="9-11-c" />
+
+<Aprofundar titulo="Superciclos e a armadilha do investimento">
+
+Com elasticidades <Formula tex="\varepsilon_d" /> e <Formula tex="\varepsilon_s" /> em valor absoluto, uma quebra de oferta de <Formula tex="q" /> por cento dá:
+
+<Formula bloco tex="\frac{\Delta p}{p} \approx \frac{q}{\varepsilon_d + \varepsilon_s}" />
+
+É uma aproximação para mudanças pequenas. **Com o tempo**, as duas elasticidades crescem, e o preço volta para trás.
+
+**Um <Termo id="superciclo">superciclo</Termo> nasce daqui.**
+
+1. A procura cresce depressa, por exemplo com um país a industrializar-se.
+2. A oferta não acompanha. O preço sobe durante anos.
+3. Abrem-se minas, com muitos anos de atraso.
+4. Chegam todas ao mesmo tempo, quando a procura já abrandou. O preço cai, e fica baixo.
+
+É o mesmo mecanismo dos stocks da aula 4.9, com atrasos de anos em vez de dias.
+
+**Guardar estabiliza.** Quem guarda cereais compra barato e vende caro, e isso suaviza o preço. Mas quando os stocks acabam, já não há travão. Por isso os saltos são quase sempre para cima.
+
+**Proibir exportações.** Numa crise, um país proíbe a exportação para segurar o preço em casa. Se vários o fizerem, a oferta mundial encolhe e o preço sobe ainda mais. Protege-se cada um, e perdem todos. É um problema de coordenação.
+
+**E tu?** Uma subida passada não diz nada sobre a próxima. Estes mercados estão entre os mais difíceis de prever.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Culpar só a especulação.** Pode exagerar um movimento. Mas faltas reais chegam para explicar grandes saltos.
+
+**Confundir nível com subida.** Um preço parado e alto já não faz inflação.
+
+**Investir numa matéria-prima porque subiu.** O preço alto é o que traz a oferta que o baixa.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Faz a conta">
+
+<Pergunta id="9-11-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="A ajuda certa">
+
+<Pergunta id="9-11-e" />
+
+</Cartao>

@@ -30,7 +30,7 @@ O diretor de um banco pergunta: "quanto podemos perder amanhã?" A resposta hone
 
 O <Termo id="var">VaR</Termo> muda a pergunta: **que perda só é ultrapassada em 1 dia em cada 100?**
 
-"VaR a 99% de 10 000 €, a um dia" quer dizer: em 99 dias em 100, a perda fica abaixo de 10 000 €.
+"VaR a 99% de 10 000 €, a um dia" quer dizer: em 99 dias em 100, a perda fica abaixo de 10 000 €.
 
 <Pergunta id="7-08-a" />
 
@@ -60,7 +60,7 @@ O segundo número é a <Termo id="perda-esperada">perda esperada</Termo> na caud
 
 <Cartao tipo="explicacao" titulo="O que o VaR esconde">
 
-Duas carteiras têm o mesmo VaR de 10 000 €. Nos dias maus, uma perde 11 000 € e a outra perde 500 000 €. O VaR não vê a diferença.
+Duas carteiras têm o mesmo VaR de 10 000 €. Nos dias maus, uma perde 11 000 € e a outra perde 500 000 €. O VaR não vê a diferença.
 
 A perda esperada vê. Por isso o Comité de Basileia passou a usá-la, em vez do VaR, para calcular o capital que os bancos precisam contra o risco de mercado.
 
@@ -74,9 +74,9 @@ A perda esperada vê. Por isso o Comité de Basileia passou a usá-la, em vez do
 
 <Formula bloco tex="\text{VaR}_{99\%} = 2{,}326\,\sigma V \qquad \text{ES}_{\alpha} = \sigma V\,\frac{\varphi(z_\alpha)}{1-\alpha}" />
 
-Com <Formula tex="V = 100\,000" /> € e <Formula tex="\sigma = 1\%" /> por dia, o VaR a 99% é 2 326 €. A perda esperada a 97,5% é 2 338 €: com a curva normal, os dois quase coincidem. Com caudas mais gordas, não.
+Com <Formula tex="V = 100\,000" /> € e <Formula tex="\sigma = 1\%" /> por dia, o VaR a 99% é 2 326 €. A perda esperada a 97,5% é 2 338 €: com a curva normal, os dois quase coincidem. Com caudas mais gordas, não.
 
-Para 10 dias costuma multiplicar-se por <Formula tex="\sqrt{10}" />: 7 357 €. Só é válido se os dias forem independentes e a volatilidade não mudar. Numa crise, falham as duas coisas.
+Para 10 dias costuma multiplicar-se por <Formula tex="\sqrt{10}" />: 7 357 €. Só é válido se os dias forem independentes e a volatilidade não mudar. Numa crise, falham as duas coisas.
 
 **Monte Carlo.** Sorteias milhares de futuros a partir de um modelo e contas os piores. Serve para carteiras com opções. É tão bom quanto o modelo.
 

@@ -35,10 +35,10 @@ test('sem deslocamento horizontal', async ({ page }) => {
   expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0);
 });
 
-test('o mapa leva à aula disponível e distingue as que faltam', async ({ page }) => {
+test('o mapa leva à aula disponível e distingue as que ainda estão fechadas', async ({ page }) => {
   await page.goto('/');
   await expect(page.getByRole('listitem').filter({ hasText: 'Fazer um orçamento' })).toContainText('Fechada');
-  await expect(page.getByRole('listitem').filter({ hasText: 'Avançado' })).toContainText('Em preparação');
+  await expect(page.getByText('Em preparação')).toHaveCount(0);
   await page.getByRole('link', { name: /O teu balanço pessoal/ }).first().click();
   await expect(page).toHaveURL(/\/aula\/1-01\/$/);
 });

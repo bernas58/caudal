@@ -95,3 +95,9 @@ test('módulo 8: os recibos verdes parecem mais por mês, ganham no 1.º ano e p
     expect(k.primeiroRecibos).toBeGreaterThan(k.primeiroContrato!); expect(k.normalContrato).toBeGreaterThan(k.normalRecibos!); expect(k.protecaoFora).toBeLessThan(k.bruto!);
   }
 });
+test('módulo 9: o importador perde, o exportador ganha, e a dívida em dólares cresce mais do que o câmbio', () => {
+  for (let t = 0; t < 200; t++) {
+    const k = BOSSES[9]!.gerarCaso(t).contas;
+    expect(k.subida).toBeCloseTo(k.falta! / 0.2, 6); expect(k.perdaFabril).toBeCloseTo((6 * k.subida!) / 100, 6); expect(k.sobeDivida).toBeGreaterThan(k.quedaMoeda!); expect(k.racioCalmo).toBeLessThan(100); expect(k.racioChoque).toBeGreaterThan(100); expect(k.precoNovo).toBeGreaterThan(k.precoAntes!);
+  }
+});

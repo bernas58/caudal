@@ -1,0 +1,101 @@
+perguntas:
+  - id: 9-04-a
+    aula: 9-04
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Um país está na União Europeia e não usa o euro. É possível?
+    opcoes:
+      - texto: Não, o euro é obrigatório desde o primeiro dia
+        certa: false
+        porque: Há condições para entrar, e alguns países ficaram de fora.
+      - texto: Sim, mas não entra no mercado único
+        certa: false
+        porque: O mercado único é de todos os 27.
+      - texto: Sim, há países assim
+        certa: true
+        porque: Em 2026, 21 dos 27 usam o euro.
+  - id: 9-04-b
+    aula: 9-04
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: A taxa do BCE é 3%. Num país da zona euro, a inflação é 5%. Qual é o juro real, mais ou menos, em %?
+    resposta: -2
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: 3 − 5 = −2%.
+  - id: 9-04-c
+    aula: 9-04
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um choque atinge só um país da zona euro. Que ajuda não tem?
+    opcoes:
+      - texto: Usar o seu orçamento
+        certa: false
+        porque: Pode, dentro das regras europeias e do que os mercados emprestarem.
+      - texto: Deixar os trabalhadores procurar emprego noutro país
+        certa: false
+        porque: Pode. É uma das vantagens do mercado único.
+      - texto: Baixar a sua taxa de juro ou desvalorizar a moeda
+        certa: true
+        porque: Essas decisões já não são suas.
+  - id: 9-04-d
+    aula: 9-04
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Um exportador vendia 200 000 € por ano para outro país e pagava 1,5% em trocas de moeda. Quanto poupa por ano se os dois usarem o euro?
+    resposta: 3000
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 200 000 × 1,5% = 3 000 €.
+  - id: 9-04-e
+    aula: 9-04
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Que dois países têm mais a ganhar com uma moeda comum?
+    opcoes:
+      - texto: Trocam pouco e um vive do petróleo
+        certa: false
+        porque: Os choques eram opostos, e o ganho pequeno.
+      - texto: Têm a mesma língua, mas ciclos contrários
+        certa: false
+        porque: A língua ajuda, mas a mesma taxa de juro servia mal a um deles.
+      - texto: Trocam muito entre si, têm ciclos parecidos e as pessoas mudam-se facilmente
+        certa: true
+        porque: São os critérios de uma boa zona monetária.
+  - id: 9-04-x
+    aula: 9-04
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O que perde um país quando adota o euro?
+    opcoes:
+      - texto: O direito de cobrar impostos
+        certa: false
+        porque: Continua a cobrá-los.
+      - texto: O acesso ao mercado único
+        certa: false
+        porque: Já o tinha, e mantém-no.
+      - texto: A sua própria política de juros e de câmbio
+        certa: true
+        porque: Passam a ser decididas para todos.
+  - id: 9-04-y
+    aula: 9-04
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Quantos países da União Europeia usam o euro, em 2026?
+    opcoes:
+      - texto: Todos os 27
+        certa: false
+        porque: Há países com moeda própria.
+      - texto: 12 dos 27
+        certa: false
+        porque: Já são muitos mais.
+      - texto: 21 dos 27
+        certa: true
+        porque: Os outros mantêm a sua moeda.

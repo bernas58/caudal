@@ -1,0 +1,128 @@
+---
+id: 9-10
+modulo: 9
+ordem: 10
+titulo: Petróleo, gás e eletricidade
+minutos: 8
+objetivos:
+  - Explicar porque o preço da energia chega a tudo
+  - Ler a ordem de mérito no mercado da eletricidade
+  - Dizer porque a dependência de fora importa
+prerequisitos:
+  - 2-02
+  - 2-03
+  - 9-06
+valoresLegais: []
+fontes:
+  - titulo: Oil Shock of 1973-74 (em inglês)
+    entidade: Federal Reserve History
+    url: https://www.federalreservehistory.org/essays/oil-shock-of-1973-74
+    seccao: Página inteira
+    consultadaEm: '2026-12-31'
+  - titulo: Electricity market design (em inglês)
+    entidade: Comissão Europeia
+    url: https://energy.ec.europa.eu/topics/markets-and-consumers/electricity-market-design_en
+    seccao: Página inteira
+    consultadaEm: '2026-12-31'
+  - titulo: Energy imports dependency (em inglês)
+    entidade: Eurostat
+    url: https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_id/default/table?lang=en
+    seccao: Total, 2025, quadro nrg_ind_id
+    consultadaEm: '2026-12-31'
+  - titulo: Commodity Markets (em inglês)
+    entidade: Banco Mundial
+    url: https://www.worldbank.org/en/research/commodity-markets
+    seccao: Página de dezembro de 2026
+    consultadaEm: '2026-12-31'
+  - titulo: Energy imports, net (em inglês)
+    entidade: Banco Mundial, World Development Indicators
+    url: https://data.worldbank.org/indicator/EG.IMP.CONS.ZS
+    seccao: Último ano disponível em 31/12/2026
+    consultadaEm: '2026-12-31'
+---
+
+<Cartao tipo="explicacao" titulo="Um preço dentro de todos os preços">
+
+O petróleo move camiões, o gás aquece fornos, a eletricidade liga tudo. Quando a energia sobe, sobem o pão, o vidro e os bilhetes.
+
+No fim de 1973, houve um corte na oferta de petróleo. O barril passou de 2,90 para 11,65 dólares, quatro vezes mais. A inflação e o desemprego subiram ao mesmo tempo.
+
+Doeu tanto porque, a curto prazo, ninguém troca de carro ou de caldeira. A procura é pouco elástica.
+
+<Pergunta id="9-10-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Quem importa mais sofre mais">
+
+A <Termo id="dependencia-energetica">dependência energética</Termo> da União Europeia foi de 57% em 2025. A de Portugal foi de 65%.
+
+Quando a energia encarece, um país importador manda mais dinheiro para fora. Fica mais pobre no conjunto, e a discussão é sobre quem paga: famílias, empresas ou Estado.
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="A eletricidade e a última central">
+
+Numa certa hora são precisas 70 unidades. As centrais oferecem:
+
+- **Vento:** 40 unidades, a 0 €.
+- **Nuclear:** 20 unidades, a 15 €.
+- **Carvão:** 20 unidades, a 90 €.
+- **Gás:** 30 unidades, a 120 €.
+
+Entram pela <Termo id="ordem-de-merito">ordem de mérito</Termo>. Vento e nuclear dão 60. Faltam 10, e entra o carvão. **Toda a eletricidade dessa hora é paga a 90 €**, o <Termo id="preco-marginal">preço marginal</Termo>.
+
+Se forem precisas 90, entra o gás, e o preço passa a 120 €.
+
+<Interacao nome="ordem-merito" />
+
+<Pergunta id="9-10-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Porque se paga a todos o preço do último?">
+
+Parece injusto pagar 90 € ao vento, que não gasta combustível. Mas se cada um recebesse o que pede, todos tentavam adivinhar o preço mais alto, em vez de dizerem o seu custo.
+
+Assim, quem produz barato ganha uma margem. É ela que paga a turbina. A desvantagem: quando o gás dispara, a eletricidade toda dispara.
+
+<Pergunta id="9-10-c" />
+
+<Aprofundar titulo="Contratos, volatilidade e quem paga">
+
+O preço de uma hora é o custo da central que fecha a conta:
+
+<Formula bloco tex="p = c_k \quad \text{com} \quad \sum_{i<k} Q_i < D \le \sum_{i\le k} Q_i" />
+
+No exemplo com 70 unidades, a renda acima do custo é <Formula tex="40 \times 90 + 20 \times 75 + 0 = 5\,100" /> €. É ela que cobre o investimento.
+
+**O problema das renováveis.** Quando há muito vento, o preço cai para perto de zero, e é nessa hora que as turbinas vendem mais. Quanto mais vento se instala, menos recebe cada uma. Baterias, ligações a outros países e consumo flexível ajudam a segurar o preço.
+
+**Contratos por diferenças.** O Estado combina um preço, por exemplo 60 €. Se o mercado der 90 €, o produtor devolve 30 €. Se der 40 €, recebe 20 €. É um swap, como na aula 7.3: o produtor fica com o preço fixo, e o consumidor fica protegido nos picos. A reforma europeia do mercado aposta mais nestes contratos.
+
+**Quanto passa para a inflação?** Uma conta rápida: se a energia pesa 9% no cabaz e sobe 40%, soma <Formula tex="0{,}09 \times 40 = 3{,}6" /> pontos à inflação nesse ano. Depois há a segunda volta, quando os outros preços e os salários reagem.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Confundir o preço do petróleo com o da gasolina.** Há impostos, refinação e câmbio pelo meio.
+
+**Achar que o preço da energia só desce com mais produção.** Gastar menos também o faz descer, sobretudo nas horas de ponta.
+
+**Prever o preço do petróleo.** Quem o faz bem uma vez, em regra não o repete.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Faz a conta">
+
+<Pergunta id="9-10-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Uma noite sem vento">
+
+<Pergunta id="9-10-e" />
+
+</Cartao>

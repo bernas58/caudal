@@ -1,0 +1,119 @@
+---
+id: 9-07
+modulo: 9
+ordem: 7
+titulo: Semicondutores e matérias críticas
+minutos: 7
+objetivos:
+  - Explicar porque poucos países controlam alguns produtos
+  - Medir a concentração de um mercado
+  - Pesar o custo de depender menos
+prerequisitos:
+  - 9-06
+  - 2-05
+valoresLegais: []
+fontes:
+  - titulo: Global Critical Minerals Outlook 2025 (em inglês)
+    entidade: Agência Internacional de Energia
+    url: https://www.iea.org/reports/global-critical-minerals-outlook-2025/executive-summary
+    seccao: Executive summary
+    consultadaEm: '2026-12-31'
+  - titulo: Critical raw materials (em inglês)
+    entidade: Comissão Europeia
+    url: https://single-market-economy.ec.europa.eu/sectors/raw-materials/areas-specific-interest/critical-raw-materials_en
+    seccao: Página inteira
+    consultadaEm: '2026-12-31'
+  - titulo: European Chips Act (em inglês)
+    entidade: Comissão Europeia
+    url: https://digital-strategy.ec.europa.eu/en/policies/european-chips-act
+    seccao: Página inteira
+    consultadaEm: '2026-12-31'
+  - titulo: Herfindahl-Hirschman Index (em inglês)
+    entidade: Departamento de Justiça dos EUA
+    url: https://www.justice.gov/atr/herfindahl-hirschman-index
+    seccao: Página inteira
+    consultadaEm: '2026-12-31'
+---
+
+<Cartao tipo="explicacao" titulo="Pequeno e indispensável">
+
+Um chip está no telemóvel, no carro e na máquina de lavar. Fazê-lo exige máquinas muito caras e anos de experiência. Poucos o conseguem.
+
+Com muitos minerais passa-se algo parecido. Às vezes o difícil nem é extrair: é **refinar**. Em 2024, os três maiores países refinadores de minerais para a energia tinham em média 86% do mercado. Em 2020 eram 82%.
+
+A União Europeia chama <Termo id="materia-critica">matérias críticas</Termo> às que são importantes e arriscadas. Exemplos: 100% das terras raras pesadas que usa vêm da China, e 99% do boro vem da Turquia.
+
+<Pergunta id="9-07-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Medir a concentração">
+
+Três países fornecem um mineral: 50%, 30% e 20%.
+
+O <Termo id="hhi">índice de Herfindahl</Termo> soma os quadrados: 50² + 30² + 20² = 2 500 + 900 + 400 = **3 800**.
+
+Com quatro países de 25%, dava 2 500. Com um só, 10 000. Nos EUA, as autoridades da concorrência falam de mercado muito concentrado acima de 1 800.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+<Interacao nome="concentracao" />
+
+<Pergunta id="9-07-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Porque não abrir outra mina?">
+
+Demora muitos anos, custa muito e o preço muda pelo caminho. O lítio subiu oito vezes em 2021 e 2022. Depois caiu mais de 80%. Quem começou uma mina no topo ficou com as contas estragadas.
+
+Por isso os Estados entram: apoios, compras garantidas e reservas. A lei europeia dos chips mobilizou mais de 80 mil milhões de euros de investimento.
+
+**Tudo isto custa.** Depender menos quer dizer pagar mais, em impostos ou no preço.
+
+<Pergunta id="9-07-c" />
+
+<Aprofundar titulo="Concentração, poder e seguro">
+
+<Formula bloco tex="H = \sum_i s_i^2 \qquad N_{\text{eq}} = \frac{10\,000}{H}" />
+
+<Formula tex="N_{\text{eq}}" /> é o número de fornecedores iguais que dava a mesma concentração. Com 3 800, são 2,6.
+
+**Concentração não é só poder.** Se for fácil entrar no mercado, um líder com 80% não pode abusar muito. Se demorar dez anos, pode. Por isso se olha para o <Formula tex="H" /> e também para o tempo que um novo fornecedor demora.
+
+**Quanto vale um seguro.** Chama <Formula tex="p" /> à probabilidade anual de um corte, <Formula tex="L" /> à perda, e <Formula tex="c" /> ao custo extra de comprar noutro sítio. Um cálculo neutro ao risco diz para pagar se:
+
+<Formula bloco tex="c < p\,L" />
+
+Com <Formula tex="p = 2\%" /> e <Formula tex="L = 50" /> mil milhões, vale até 1 000 milhões por ano. O difícil é <Formula tex="p" />: ninguém o mede. Quem defende a fábrica escolhe um <Formula tex="p" /> alto, e quem é contra escolhe um baixo. Pede sempre o número.
+
+**Os preços sozinhos podem não chegar.** Uma empresa conta com a sua perda, mas não com a dos clientes dos seus clientes. É uma externalidade, como na aula 2.6. É o argumento económico para o Estado entrar, e também para não entrar em tudo.
+
+**A percentagem engana.** Subir 700% (oito vezes) e cair 80% não anula: <Formula tex="8 \times 0{,}2 = 1{,}6" />. O preço ainda fica 60% acima do início.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Confundir mina com refinaria.** Um país pode extrair muito e refinar noutro sítio.
+
+**Querer produzir tudo em casa.** Trocas um risco por um custo certo.
+
+**Achar que o preço alto dura.** Atrai minas novas, e depois cai.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Faz a conta">
+
+<Pergunta id="9-07-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Qual é mais frágil?">
+
+<Pergunta id="9-07-e" />
+
+</Cartao>

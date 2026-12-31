@@ -1,0 +1,95 @@
+perguntas:
+  - id: 9-09-a
+    aula: 9-09
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Porque é que é difícil uma moeda nova substituir o dólar?
+    opcoes:
+      - texto: Porque o dólar nunca desce
+        certa: false
+        porque: Desce e sobe como as outras moedas.
+      - texto: Porque cada um usa a moeda que os outros já usam
+        certa: true
+        porque: Mudar sozinho traz custos e poucos ganhos.
+      - texto: Porque a lei internacional obriga a usar dólares
+        certa: false
+        porque: Não há essa lei. É um hábito com vantagens.
+  - id: 9-09-b
+    aula: 9-09
+    uso: aula
+    tipo: numero
+    dificuldade: 3
+    enunciado: Uma dívida de 100 000 dólares, com o dólar a 4 pesos. O dólar passa a 5 pesos. Quanto sobe a dívida, em %?
+    resposta: 25
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: De 400 000 para 500 000 pesos. Sobe 25%.
+  - id: 9-09-c
+    aula: 9-09
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O que protege um país quando o dólar sobe muito?
+    opcoes:
+      - texto: Não ter comércio com os EUA
+        certa: false
+        porque: As dívidas e muitos preços continuam em dólares.
+      - texto: Ter pouca dívida em dólares e muitas reservas
+        certa: true
+        porque: A dívida cresce menos, e há dólares para pagar.
+      - texto: Dever tudo em dólares, porque é a moeda mais forte
+        certa: false
+        porque: É isso que faz a dívida crescer.
+  - id: 9-09-d
+    aula: 9-09
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: O preço do petróleo é 80 dólares. 1 euro compra 1,25 dólares. Quanto custa um barril em euros?
+    resposta: 64
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 80 ÷ 1,25 = 64 €.
+  - id: 9-09-e
+    aula: 9-09
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Um banco oferece-te crédito para casa em francos suíços, com metade do juro. Ganhas em euros. Qual é o risco?
+    opcoes:
+      - texto: O banco mudar para euros
+        certa: false
+        porque: O perigo principal é o câmbio.
+      - texto: O franco subir, e a dívida em euros crescer
+        certa: true
+        porque: Tens rendimento numa moeda e dívida noutra.
+      - texto: Nenhum, porque o juro é mais baixo
+        certa: false
+        porque: O câmbio pode custar muito mais do que poupas.
+  - id: 9-09-x
+    aula: 9-09
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Porque é que muitos países guardam dólares?
+    opcoes:
+      - texto: Porque rende mais do que tudo
+        certa: false
+        porque: Guarda-se por segurança e utilidade.
+      - texto: Porque o FMI obriga
+        certa: false
+        porque: É uma escolha dos bancos centrais.
+      - texto: Para pagar importações e dívidas, e defender a sua moeda
+        certa: true
+        porque: O dólar é aceite quase em todo o lado.
+  - id: 9-09-y
+    aula: 9-09
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 3
+    enunciado: Uma dívida de 1 000 dólares. O dólar passa de 0,80 € para 1,00 €. Quanto sobe a dívida em euros, em %?
+    resposta: 25
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: De 800 € para 1 000 €. Sobe 25%.

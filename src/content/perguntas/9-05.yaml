@@ -1,0 +1,101 @@
+perguntas:
+  - id: 9-05-a
+    aula: 9-05
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O PIB cresceu 7,8% e a população 0,9%. Quanto cresceu, mais ou menos, o PIB por pessoa?
+    opcoes:
+      - texto: 7,8%
+        certa: false
+        porque: Isso é o total, a dividir por mais gente.
+      - texto: 8,7%
+        certa: false
+        porque: Somaste, e era para subtrair.
+      - texto: Cerca de 6,9%
+        certa: true
+        porque: 7,8 − 0,9. É este que mede a melhoria por pessoa.
+  - id: 9-05-b
+    aula: 9-05
+    uso: aula
+    tipo: numero
+    dificuldade: 3
+    enunciado: "100 trabalhadores: 50 produzem 1 e 50 produzem 3. Passam 10 do primeiro para o segundo grupo. Quanto sobe a produção total, em %?"
+    resposta: 10
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: De 200 para 40 + 180 = 220. Sobe 10%.
+  - id: 9-05-c
+    aula: 9-05
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O que transforma uma população jovem em crescimento?
+    opcoes:
+      - texto: O número de pessoas, por si só
+        certa: false
+        porque: Há países com muitos jovens que não crescem.
+      - texto: Ter menos comércio com o exterior
+        certa: false
+        porque: O comércio costuma ajudar a criar empregos.
+      - texto: Escola, saúde e empregos que cheguem para todos
+        certa: true
+        porque: Sem isso, o dividendo não aparece.
+  - id: 9-05-d
+    aula: 9-05
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: O PIB cresce 6% e a população 2%. Quanto cresce o PIB por pessoa, mais ou menos, em %?
+    resposta: 4
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: 6 − 2 = 4%.
+  - id: 9-05-e
+    aula: 9-05
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Num país, metade das pessoas trabalha em campos que produzem pouco. O que faz crescer mais a produção total?
+    opcoes:
+      - texto: Proibir as pessoas de mudar para as cidades
+        certa: false
+        porque: Trava a mudança que faz crescer.
+      - texto: Criar empregos onde cada pessoa produz mais, e formação para lá chegar
+        certa: true
+        porque: Junta a mudança de setor com o que a torna possível.
+      - texto: Pôr mais pessoas nos mesmos campos
+        certa: false
+        porque: Cada uma acrescenta cada vez menos.
+  - id: 9-05-x
+    aula: 9-05
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O que é a transformação estrutural?
+    opcoes:
+      - texto: Construir mais estradas
+        certa: false
+        porque: Pode ajudar, mas é investimento.
+      - texto: Mudar a moeda do país
+        certa: false
+        porque: Não tem a ver com isso.
+      - texto: Pessoas a passar para setores onde produzem mais
+        certa: true
+        porque: Faz crescer mesmo sem ninguém ficar mais produtivo no seu posto.
+  - id: 9-05-y
+    aula: 9-05
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Porque pode um país ter um PIB enorme e pessoas pobres?
+    opcoes:
+      - texto: Porque o PIB está mal calculado
+        certa: false
+        porque: Está a medir o total, e não a média.
+      - texto: Porque exporta muito
+        certa: false
+        porque: Exportar não explica isso.
+      - texto: Porque o PIB se divide por muita gente
+        certa: true
+        porque: Olha para o PIB por pessoa.

@@ -1,0 +1,122 @@
+---
+id: 9-14
+modulo: 9
+ordem: 14
+titulo: Geopolítica e economia
+minutos: 7
+objetivos:
+  - Explicar como a política muda o comércio
+  - Seguir uma sanção até às empresas
+  - Usar o modelo de gravidade
+prerequisitos:
+  - 9-06
+  - 9-09
+  - 2-16
+valoresLegais: []
+fontes:
+  - titulo: Sanctions adopted following Russia’s military aggression against Ukraine (em inglês)
+    entidade: Comissão Europeia
+    url: https://finance.ec.europa.eu/eu-and-world/sanctions-restrictive-measures/sanctions-adopted-following-russias-military-aggression-against-ukraine_en
+    seccao: Economic sanctions
+    consultadaEm: '2026-12-31'
+  - titulo: "The gravity model of international trade: a user guide (em inglês)"
+    entidade: ESCAP, Nações Unidas
+    url: https://www.unescap.org/resources/gravity-model-international-trade-user-guide
+    seccao: Resumo
+    consultadaEm: '2026-12-31'
+  - titulo: OTC foreign exchange turnover in April 2025 (em inglês)
+    entidade: Banco de Pagamentos Internacionais (BIS)
+    url: https://www.bis.org/statistics/rpfx25_fx.htm
+    seccao: Turnover by currency
+    consultadaEm: '2026-12-31'
+  - titulo: Prémio de Ciências Económicas de 2008, comunicado (em inglês)
+    entidade: Fundação Nobel
+    url: https://www.nobelprize.org/prizes/economic-sciences/2008/press-release/
+    seccao: Press release
+    consultadaEm: '2026-12-31'
+---
+
+<Cartao tipo="explicacao" titulo="O mapa também conta">
+
+O comércio não se faz no vazio. Passa por estreitos, canais, cabos e bancos. Quem os controla tem poder.
+
+Por isso os Estados usam a economia como instrumento:
+
+- **Sanções:** proibir vendas ou congelar dinheiro.
+- **Controlo de exportações:** não vender certos chips ou máquinas.
+- **Tarifas e subsídios:** puxar fábricas para casa.
+
+<Pergunta id="9-14-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="O que congelar quer dizer">
+
+Depois da invasão da Ucrânia em 2022, a União Europeia proibiu as operações com as reservas do banco central russo que estavam na União.
+
+As reservas continuam lá, nos livros. Mas não se podem usar. É como ter o dinheiro numa conta bloqueada.
+
+Outros países aprenderam uma lição: uma reserva só é segura se quem a guarda continuar amigo.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Tamanho e distância">
+
+Porque é que Portugal troca tanto com Espanha? Porque é grande e está ao lado.
+
+O <Termo id="modelo-gravidade">modelo de gravidade</Termo> diz isso com uma conta: o comércio entre dois países cresce com o PIB dos dois e desce com a distância. A "distância" não são só quilómetros. São também tarifas, línguas, e <Termo id="sancao-economica">sanções</Termo>.
+
+<Interacao nome="gravidade" />
+
+<Pergunta id="9-14-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Quem paga uma sanção?">
+
+Os dois lados. Quem a sofre perde vendas, tecnologia e dinheiro. Quem a aplica perde um cliente ou um fornecedor.
+
+E há fugas: o produto passa por um terceiro país, mais caro. Funciona melhor quando muitos países a aplicam ao mesmo tempo, e quando não há substitutos.
+
+<Pergunta id="9-14-c" />
+
+<Aprofundar titulo="A equação de gravidade">
+
+<Formula bloco tex="X_{ij} = G\,\frac{Y_i^{\alpha}\,Y_j^{\beta}}{D_{ij}^{\theta}}" />
+
+<Formula tex="X_{ij}" /> é o comércio, <Formula tex="Y" /> são os PIB e <Formula tex="D" /> é a distância. Em logaritmos fica linear, e estima-se com uma regressão:
+
+<Formula bloco tex="\ln X_{ij} = \ln G + \alpha\ln Y_i + \beta\ln Y_j - \theta\ln D_{ij} + u_{ij}" />
+
+Em muitos estudos, <Formula tex="\alpha" />, <Formula tex="\beta" /> e <Formula tex="\theta" /> andam perto de 1. É uma das regularidades mais fortes da economia.
+
+**Usar o modelo.** Um canal fecha, e o caminho entre dois portos fica 30% mais longo. Com <Formula tex="\theta = 1" />, o comércio desce para <Formula tex="1 \div 1{,}3 = 77\%" />. São menos 23%. É uma ordem de grandeza: só parte do custo depende dos quilómetros.
+
+**O erro mais comum.** O comércio entre dois países depende também de como cada um está ligado a **todos os outros**. Portugal e Espanha trocam muito também porque estão os dois longe do resto. Esquecer isto dá efeitos exagerados às fronteiras e aos acordos.
+
+**Fragmentação.** Se o mundo se dividir em blocos, cada um perde o que comprava barato no outro. Perdem mais os países pequenos e abertos, que têm menos mercado em casa. Quanto se perde depende das elasticidades, e as estimativas variam muito. Desconfia de um número único.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Achar que as sanções funcionam logo.** Muitas demoram anos, e algumas falham o objetivo.
+
+**Pensar que a economia impede as guerras.** O comércio aumenta o custo de um conflito. Não o torna impossível.
+
+**Mudar os teus investimentos a cada notícia.** O mercado já leu a mesma notícia.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Faz a conta">
+
+<Pergunta id="9-14-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Um sinal no meio do barulho">
+
+<Pergunta id="9-14-e" />
+
+</Cartao>

@@ -1,0 +1,120 @@
+---
+id: 9-06
+modulo: 9
+ordem: 6
+titulo: Cadeias de abastecimento
+minutos: 7
+objetivos:
+  - Seguir um produto pelos países onde é feito
+  - Explicar porque uma peça parada trava uma fábrica longe
+  - Calcular quanto um setor precisa dos outros
+prerequisitos:
+  - 2-16
+  - 4-09
+valoresLegais: []
+fontes:
+  - titulo: World Development Report 2020 (em inglês)
+    entidade: Banco Mundial
+    url: https://www.worldbank.org/en/publication/wdr2020
+    seccao: About
+    consultadaEm: '2026-12-31'
+  - titulo: Trade (% of GDP) (em inglês)
+    entidade: Banco Mundial, World Development Indicators
+    url: https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS
+    seccao: Último ano disponível em 31/12/2026
+    consultadaEm: '2026-12-31'
+  - titulo: "The gravity model of international trade: a user guide (em inglês)"
+    entidade: ESCAP, Nações Unidas
+    url: https://www.unescap.org/resources/gravity-model-international-trade-user-guide
+    seccao: Resumo
+    consultadaEm: '2026-12-31'
+---
+
+<Cartao tipo="explicacao" titulo="Feito em todo o lado">
+
+Uma bicicleta diz "fabricada em Portugal". O quadro pode vir de um país, os travões de outro e os pneus de um terceiro.
+
+É uma <Termo id="cadeia-de-valor">cadeia de valor global</Termo>. Segundo o Banco Mundial, estas cadeias são quase metade do comércio no mundo.
+
+Funciona porque cada um faz o que faz melhor. E porque transportar e comunicar ficou barato.
+
+<Pergunta id="9-06-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="O que fica no país">
+
+Uma fábrica exporta um telemóvel por 500 €. Importou 420 € de peças.
+
+A estatística normal do comércio diz: exportou 500 €.
+
+O <Termo id="valor-acrescentado-exportado">valor acrescentado</Termo> no país foi 500 − 420 = **80 €**. É com isto que se pagam salários e lucros.
+
+Um país pode ser um grande exportador e ficar com uma parte pequena.
+
+<Pergunta id="9-06-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Uma peça de 1 €">
+
+Um carro de 30 000 € não sai da fábrica se faltar uma peça de 1 €. O valor da peça não diz quanto ela é importante.
+
+As empresas defendem-se com:
+
+- **dois fornecedores** em sítios diferentes;
+- **stock de segurança** das peças críticas;
+- **produzir mais perto**, mesmo que custe mais.
+
+Tudo isto é um seguro. Paga-se todos os anos, e só se nota quando corre mal.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+<Interacao nome="setores-ligados" />
+
+<Pergunta id="9-06-c" />
+
+<Aprofundar titulo="A matriz de Leontief">
+
+Para fazer 1 € de um bem gastam-se outros bens. Junta tudo numa matriz <Formula tex="A" />: <Formula tex="a_{ij}" /> é o que o setor <Formula tex="j" /> compra ao setor <Formula tex="i" /> por cada euro. A produção total <Formula tex="x" /> tem de servir os outros setores e o consumo final <Formula tex="y" />:
+
+<Formula bloco tex="x = Ax + y \quad\Rightarrow\quad x = (I-A)^{-1}y" />
+
+**Exemplo com dois setores.** O setor 1 é a energia, e o 2 é a indústria:
+
+<Formula bloco tex="A=\begin{pmatrix}0{,}2&0{,}3\\0{,}4&0{,}1\end{pmatrix}\qquad (I-A)^{-1}=\begin{pmatrix}1{,}5&0{,}5\\0{,}67&1{,}33\end{pmatrix}" />
+
+Para entregar 100 € de energia aos consumidores, é preciso produzir **150 €** de energia e **66,67 €** de indústria. O resto é gasto pelo caminho.
+
+**Ao contrário, dá o alcance de um choque.** Se a indústria perder 100 € de procura final, a energia perde 50 €, sem que ninguém tenha deixado de lhe comprar diretamente.
+
+**O que o modelo não vê.** As proporções são fixas e não há substituição. A curto prazo é quase verdade, e por isso as faltas doem tanto. Com tempo, as empresas mudam de fornecedor e de receita.
+
+Wassily Leontief construiu estas tabelas. Hoje os institutos de estatística publicam-nas, e é com elas que se mede o valor acrescentado das exportações.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Medir a importância pelo preço.** Uma peça barata pode parar tudo.
+
+**Ver só os teus fornecedores.** O risco pode estar no fornecedor do teu fornecedor.
+
+**Achar que fazer tudo em casa é seguro.** Uma cheia ou uma greve em casa também pára a produção.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Faz a conta">
+
+<Pergunta id="9-06-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Onde pôr o stock">
+
+<Pergunta id="9-06-e" />
+
+</Cartao>

@@ -1,0 +1,138 @@
+---
+id: 9-03
+modulo: 9
+ordem: 3
+titulo: China
+minutos: 7
+objetivos:
+  - Descrever o modelo de crescimento da China
+  - Explicar porque investir muito rende cada vez menos
+  - Dizer o que é o reequilíbrio
+prerequisitos:
+  - 9-01
+  - 2-15
+valoresLegais: []
+fontes:
+  - titulo: "China: Overview (em inglês)"
+    entidade: Banco Mundial
+    url: https://www.worldbank.org/en/country/china/overview
+    seccao: About e Economy
+    consultadaEm: '2026-12-31'
+  - titulo: GDP (current US$) (em inglês)
+    entidade: Banco Mundial, World Development Indicators
+    url: https://data.worldbank.org/indicator/NY.GDP.MKTP.CD
+    seccao: Último ano disponível em 31/12/2026
+    consultadaEm: '2026-12-31'
+  - titulo: Gross capital formation (% of GDP) (em inglês)
+    entidade: Banco Mundial, World Development Indicators
+    url: https://data.worldbank.org/indicator/NE.GDI.TOTL.ZS
+    seccao: Último ano disponível em 31/12/2026
+    consultadaEm: '2026-12-31'
+  - titulo: Households consumption (% of GDP) (em inglês)
+    entidade: Banco Mundial, World Development Indicators
+    url: https://data.worldbank.org/indicator/NE.CON.PRVT.ZS
+    seccao: Último ano disponível em 31/12/2026
+    consultadaEm: '2026-12-31'
+  - titulo: Manufacturing, value added (% of GDP) (em inglês)
+    entidade: Banco Mundial, World Development Indicators
+    url: https://data.worldbank.org/indicator/NV.IND.MANF.ZS
+    seccao: Último ano disponível em 31/12/2026
+    consultadaEm: '2026-12-31'
+  - titulo: Population (em inglês)
+    entidade: Banco Mundial, World Development Indicators
+    url: https://data.worldbank.org/indicator/SP.POP.TOTL
+    seccao: Último ano disponível em 31/12/2026
+    consultadaEm: '2026-12-31'
+  - titulo: GDP growth (annual %) (em inglês)
+    entidade: Banco Mundial, World Development Indicators
+    url: https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG
+    seccao: Último ano disponível em 31/12/2026
+    consultadaEm: '2026-12-31'
+---
+
+<Cartao tipo="explicacao" titulo="Quarenta anos muito rápidos">
+
+Desde 1978, a China cresceu em média mais de 9% por ano. Segundo o Banco Mundial, quase 800 milhões de pessoas saíram da pobreza extrema.
+
+Pela regra do 72, a 9% uma economia duplica a cada 8 anos.
+
+A receita foi simples de dizer: poupar muito, investir em fábricas, estradas e casas, e vender ao mundo.
+
+<Pergunta id="9-03-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="O retrato de 2025">
+
+| Em % do PIB | China | EUA |
+|---|---|---|
+| Investimento | 39 | 21 |
+| Consumo das famílias | 40 | 68 |
+| Indústria | 25 | 10 |
+
+A China investe quase o dobro. As famílias consomem muito menos.
+
+O que as famílias não compram tem de ser investido, ou vendido lá fora. O saldo externo foi de +3,8% do PIB.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Porque o modelo se gasta">
+
+A primeira autoestrada entre duas cidades muda tudo. A quinta muda pouco. O investimento rende cada vez menos.
+
+Sinais de que o modelo está no limite: casas a mais, dívida de governos locais, e uma população que já desce 0,2% por ano. As mulheres têm em média 1 filho.
+
+O caminho chama-se <Termo id="reequilibrio">reequilíbrio</Termo>: mais consumo, mais serviços, mais apoio social. Para o ano de 2026, o Banco Mundial apontava para um crescimento de cerca de 4,5%.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+<Interacao nome="investir-crescer" />
+
+<Pergunta id="9-03-b" />
+
+<Pergunta id="9-03-c" />
+
+<Aprofundar titulo="Medir o cansaço do investimento">
+
+O <Termo id="icor">ICOR</Termo> divide a taxa de investimento pelo crescimento:
+
+<Formula bloco tex="\text{ICOR} = \frac{I/Y}{g}" />
+
+**Com dados de 2025.** China: <Formula tex="38{,}9 \div 5{,}0 = 7{,}8" />. Índia: <Formula tex="34{,}9 \div 7{,}8 = 4{,}5" />. A China precisa de investir muito mais por cada ponto de crescimento.
+
+O valor sobe quando um país já tem muito capital, e também quando se constrói o que não faz falta. O número não distingue as duas coisas. E num só ano oscila muito.
+
+**Uma conta de reequilíbrio.** Se o consumo é 40% do PIB e o objetivo é 50% em 10 anos, com o PIB a crescer 4% por ano, quanto tem de crescer o consumo?
+
+<Formula bloco tex="1+g_c = 1{,}04 \times \left(\frac{50}{40}\right)^{1/10} \Rightarrow g_c = 6{,}3\%" />
+
+O consumo tem de crescer 6,3% por ano, bem mais do que o PIB. Só dá se os salários ou os apoios às famílias subirem mais depressa do que a produção. Alguém tem de ficar com uma fatia menor: empresas ou governos.
+
+**Porque interessa ao mundo.** Se um país do tamanho da China consome pouco e investe menos, sobra produção. Os outros têm de a comprar, ou de se proteger dela.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Projetar o passado para sempre.** Crescer 9% é mais fácil quando se parte de pouco.
+
+**Dizer "a China é rica" ou "é pobre" sem medida.** Em tamanho é a segunda economia. Por pessoa, tem menos de metade do PIB de Portugal, ao câmbio.
+
+**Ler só um número oficial.** Compara com energia, comércio e salários.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Faz a conta">
+
+<Pergunta id="9-03-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Sobra produção">
+
+<Pergunta id="9-03-e" />
+
+</Cartao>

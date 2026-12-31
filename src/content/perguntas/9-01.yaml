@@ -1,0 +1,101 @@
+perguntas:
+  - id: 9-01-a
+    aula: 9-01
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Um país cresce 6% por ano. O que sabes sobre ele?
+    opcoes:
+      - texto: Que é rico
+        certa: false
+        porque: Crescimento é velocidade, e não nível.
+      - texto: Que vai continuar assim
+        certa: false
+        porque: O passado não garante o futuro.
+      - texto: "Pouco: falta ver a inflação, o emprego, a dívida e o exterior"
+        certa: true
+        porque: Pode crescer bem, ou crescer com dívida que não aguenta.
+  - id: 9-01-b
+    aula: 9-01
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Queres comparar o nível de vida de um professor em dois países. O que usas?
+    opcoes:
+      - texto: O rendimento ao câmbio do dia
+        certa: false
+        porque: Ignora que os preços são diferentes.
+      - texto: O PIB total
+        certa: false
+        porque: Um país grande pode ter um PIB enorme e pessoas pobres.
+      - texto: O rendimento em paridade de poder de compra
+        certa: true
+        porque: Conta com o que as coisas custam em cada sítio.
+  - id: 9-01-c
+    aula: 9-01
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O PIB de um trimestre saiu em +0,2%. Três meses depois passou a −0,1%. O que aconteceu?
+    opcoes:
+      - texto: Alguém falsificou os dados
+        certa: false
+        porque: As revisões são públicas e fazem parte do método.
+      - texto: A economia mudou depois de o trimestre acabar
+        certa: false
+        porque: O trimestre é o mesmo. Mudou a medição.
+      - texto: Chegaram dados mais completos e houve uma revisão
+        certa: true
+        porque: É normal. O primeiro número é uma estimativa.
+  - id: 9-01-d
+    aula: 9-01
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: O PIB por pessoa é 20 000 ao câmbio e 40 000 em PPC. Qual é o nível de preços, em % do país de referência?
+    resposta: 50
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: 20 000 ÷ 40 000 = 50%.
+  - id: 9-01-e
+    aula: 9-01
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Um país cresce 5%, tem inflação de 12%, saldo externo de −9% do PIB e dívida a subir. O que mostra?
+    opcoes:
+      - texto: Uma economia saudável, porque cresce
+        certa: false
+        porque: Os outros quatro números contam outra história.
+      - texto: Falta de procura
+        certa: false
+        porque: Com inflação alta e muito défice externo, há procura a mais.
+      - texto: Gasta mais do que produz, e depende de dinheiro de fora
+        certa: true
+        porque: O crescimento parece bom, mas os outros números avisam.
+  - id: 9-01-x
+    aula: 9-01
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Para que serve a paridade de poder de compra?
+    opcoes:
+      - texto: Para comparar o que o dinheiro compra em cada país
+        certa: true
+        porque: Corrige as diferenças de preços.
+      - texto: Para prever a taxa de câmbio de amanhã
+        certa: false
+        porque: Não serve para prever a curto prazo.
+      - texto: Para medir a dívida
+        certa: false
+        porque: A dívida compara-se com o PIB do próprio país.
+  - id: 9-01-y
+    aula: 9-01
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: O país A tem um PIB de 900 mil milhões e 30 milhões de pessoas. Qual é o PIB por pessoa?
+    resposta: 30000
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 900 000 milhões ÷ 30 milhões = 30 000.

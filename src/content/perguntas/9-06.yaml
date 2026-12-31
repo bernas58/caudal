@@ -1,0 +1,95 @@
+perguntas:
+  - id: 9-06-a
+    aula: 9-06
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Porque é que uma empresa compra peças em vários países?
+    opcoes:
+      - texto: Porque a lei obriga
+        certa: false
+        porque: Em regra é uma escolha da empresa.
+      - texto: Porque assim o produto tem menos risco
+        certa: false
+        porque: Muitas vezes tem mais, porque depende de mais gente.
+      - texto: Porque cada peça é feita onde sai melhor ou mais barata
+        certa: true
+        porque: É a vantagem comparativa, peça a peça.
+  - id: 9-06-b
+    aula: 9-06
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Um país exporta 300 € de um produto e importou 180 € de peças para o fazer. Que parte do valor ficou no país, em %?
+    resposta: 40
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: 120 ÷ 300 = 40%.
+  - id: 9-06-c
+    aula: 9-06
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma empresa passa a comprar tudo a um só fornecedor, 5% mais barato. O que mudou?
+    opcoes:
+      - texto: Só ganhou, porque poupa
+        certa: false
+        porque: Perdeu o plano B.
+      - texto: Só perdeu, porque um fornecedor é sempre pior
+        certa: false
+        porque: Pode ser melhor em peças fáceis de substituir.
+      - texto: Poupa 5% e fica mais exposta a uma paragem
+        certa: true
+        porque: Pode valer a pena. Mas tem de contar com esse risco.
+  - id: 9-06-d
+    aula: 9-06
+    uso: aula
+    tipo: numero
+    dificuldade: 3
+    enunciado: Para fazer 1 € de pão, uma padaria gasta 0,25 € do seu próprio pão. Quanto tem de produzir para vender 90 €?
+    resposta: 120
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 90 ÷ (1 − 0,25) = 120 €. É a fórmula de Leontief com um só setor.
+  - id: 9-06-e
+    aula: 9-06
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Tens dinheiro para guardar stock extra de uma só peça. Qual escolhes?
+    opcoes:
+      - texto: A que usas em menor quantidade
+        certa: false
+        porque: Só importa se for difícil de substituir.
+      - texto: Uma peça barata, com um só fornecedor, que trava tudo
+        certa: true
+        porque: Custa pouco guardar e evita uma perda grande.
+      - texto: A peça mais cara
+        certa: false
+        porque: Pode ter muitos fornecedores, e sai caro guardá-la.
+  - id: 9-06-x
+    aula: 9-06
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O que é uma cadeia de valor global?
+    opcoes:
+      - texto: Uma loja com filiais em vários países
+        certa: false
+        porque: Isso é uma rede de vendas.
+      - texto: Uma lista de preços mundiais
+        certa: false
+        porque: Trata-se de produção.
+      - texto: Um produto feito por partes em vários países
+        certa: true
+        porque: Cada um acrescenta uma parte do valor.
+  - id: 9-06-y
+    aula: 9-06
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Um país exporta 1 000 € e usou 650 € de peças importadas. Quanto valor acrescentou?
+    resposta: 350
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 1 000 − 650 = 350 €.

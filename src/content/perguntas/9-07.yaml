@@ -1,0 +1,95 @@
+perguntas:
+  - id: 9-07-a
+    aula: 9-07
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que torna uma matéria-prima "crítica"?
+    opcoes:
+      - texto: Ser cara
+        certa: false
+        porque: Há materiais caros e fáceis de comprar em muitos sítios.
+      - texto: Ser rara na natureza
+        certa: false
+        porque: Algumas são comuns, mas refinadas em poucos países.
+      - texto: Ser importante e ter um fornecimento arriscado
+        certa: true
+        porque: São precisas as duas coisas.
+  - id: 9-07-b
+    aula: 9-07
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: "Dois países dividem um mercado: 60% e 40%. Qual é o índice de Herfindahl?"
+    resposta: 5200
+    tolerancia: 0.001
+    unidade: pontos
+    resolucao: 60² + 40² = 3 600 + 1 600 = 5 200.
+  - id: 9-07-c
+    aula: 9-07
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Um governo paga 2 mil milhões para ter uma fábrica de chips no país. Qual é o melhor argumento a favor?
+    opcoes:
+      - texto: Os chips feitos em casa são sempre mais baratos
+        certa: false
+        porque: Em regra saem mais caros. Daí o apoio.
+      - texto: É um seguro contra uma falha muito cara, se o risco for real
+        certa: true
+        porque: Tem de se comparar o prémio com a perda evitada.
+      - texto: Assim o país deixa de depender dos outros
+        certa: false
+        porque: Continua a precisar de máquinas, materiais e desenhos de fora.
+  - id: 9-07-d
+    aula: 9-07
+    uso: aula
+    tipo: numero
+    dificuldade: 3
+    enunciado: Um preço sobe de 100 para 500 e depois cai 80%. A quanto fica?
+    resposta: 100
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 500 × 20% = 100. Subiu 400% e uma queda de 80% apagou tudo.
+  - id: 9-07-e
+    aula: 9-07
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: O mercado A tem um índice de 6 000, mas em 3 meses há fornecedores novos. O B tem 4 000, e um fornecedor novo demora 10 anos. Qual assusta mais?
+    opcoes:
+      - texto: São iguais, porque estão ambos acima de 1 800
+        certa: false
+        porque: O limite é uma regra prática, e não mede a fragilidade.
+      - texto: O B, porque não há substituto durante anos
+        certa: true
+        porque: A concentração conta menos quando é fácil entrar.
+      - texto: O A, porque o índice é maior
+        certa: false
+        porque: O índice não mede o tempo para substituir.
+  - id: 9-07-x
+    aula: 9-07
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Quatro fornecedores têm 25% cada um. Qual é o índice de Herfindahl?
+    resposta: 2500
+    tolerancia: 0.001
+    unidade: pontos
+    resolucao: 4 × 25² = 2 500.
+  - id: 9-07-y
+    aula: 9-07
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Porque custa dinheiro depender menos de um fornecedor?
+    opcoes:
+      - texto: Porque a lei cobra uma multa
+        certa: false
+        porque: Não é essa a razão.
+      - texto: Não custa nada, só se ganha
+        certa: false
+        porque: Se fosse grátis, já estava feito.
+      - texto: Porque se troca o mais barato por outro mais caro ou por stock
+        certa: true
+        porque: É como pagar um seguro.

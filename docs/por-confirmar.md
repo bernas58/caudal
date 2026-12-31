@@ -78,3 +78,19 @@ O site do Fundo de Garantia de Depósitos recusou a leitura automática. O limit
 | Contas paradas | Não encontrei uma regra sobre contas gratuitas sem uso. |
 | Servidor publicado | No ar desde 2026-12-26, com a base de dados limitada à União Europeia. |
 | iPhone e Android | Testado no Edge, com o tamanho de ecrã de um telemóvel. Não em aparelhos reais. |
+
+## Módulos 7, 8 e 9
+
+Consultado a 31/12/2026.
+
+| Assunto | Situação |
+|---|---|
+| Valores de 2027: escalões do IRS, mínimo de existência, salário mínimo e IAS | Li valores em propostas e notícias, mas não os confirmei no Diário da República nem no Portal das Finanças. As aulas usam os de 2026, que também valem para o IRS entregue na primavera de 2027. É preciso rever no início de 2027. |
+| Limite da derrama municipal | Não consegui confirmar o número. A aula 8.9 diz só que há um limite na lei. |
+| Cálculo do mínimo de existência | O artigo 70.º foi lido. A fórmula intermédia é uma interpretação, testada por não dar saltos. Serve para simular, e não substitui o simulador das Finanças. |
+| Tabelas de retenção | Só a tabela I (não casado, sem dependentes). Não inclui o acerto único de novembro de 2026. |
+| Pensões | A simulação não inclui o complemento até à pensão mínima nem regimes especiais. |
+| Regiões autónomas | Os valores são os do continente. Açores e Madeira têm taxas próprias. |
+| Relatório americano sobre a crise de 2008 (FCIC) | O texto extraído perdeu alguns algarismos. A aula 7.14 só usa frases sem números desse relatório. |
+| Sites do FMI, OCDE, EIA, USGS, OPEP e Clube de Paris | Não abriram à leitura automática. Sobre o FMI, as aulas citam o Serviço de Investigação do Congresso dos EUA. |
+| Dados por país | São os últimos do Banco Mundial e do Eurostat nesse dia, e podem ser revistos. |

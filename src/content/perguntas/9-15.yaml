@@ -1,0 +1,101 @@
+perguntas:
+  - id: 9-15-a
+    aula: 9-15
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Um país não consegue pagar as importações do próximo mês. A quem recorre primeiro?
+    opcoes:
+      - texto: À Organização Mundial do Comércio
+        certa: false
+        porque: Trata das regras do comércio, e não empresta.
+      - texto: Ao FMI
+        certa: true
+        porque: "É o seu trabalho: crises de pagamentos ao exterior."
+      - texto: Ao Banco Mundial
+        certa: false
+        porque: Financia sobretudo projetos de longo prazo.
+  - id: 9-15-b
+    aula: 9-15
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Uma decisão precisa de 85% dos votos. Que percentagem tem de se juntar, no mínimo, para a poder travar? Escreve o número a partir do qual o bloqueio é possível.
+    resposta: 15
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: Com mais de 15%, os outros já não chegam a 85%.
+  - id: 9-15-c
+    aula: 9-15
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Porque é que o FMI põe condições?
+    opcoes:
+      - texto: Para ficar a governar o país
+        certa: false
+        porque: O governo continua a decidir. Mas, sem cumprir, o dinheiro pára.
+      - texto: Para o país corrigir o problema e conseguir devolver
+        certa: true
+        porque: O dinheiro é dos outros membros, e volta a ser preciso para a crise seguinte.
+      - texto: Para ganhar dinheiro com os países
+        certa: false
+        porque: Cobra juros, mas a função não é o lucro.
+  - id: 9-15-d
+    aula: 9-15
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Um país tem 4% da quota do FMI. São distribuídos 200 mil milhões em SDR pelas quotas. Quantos milhares de milhões recebe?
+    resposta: 8
+    tolerancia: 0.001
+    unidade: mil milhões
+    resolucao: 200 × 4% = 8 mil milhões.
+  - id: 9-15-e
+    aula: 9-15
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Um país deve 200% do PIB, não cresce e já não consegue pagar. O FMI empresta mais, sem reestruturar. O que é provável?
+    opcoes:
+      - texto: Os credores antigos perdem logo tudo
+        certa: false
+        porque: Pelo contrário. Muitas vezes são pagos com o dinheiro novo.
+      - texto: Ganha tempo, mas a dívida continua grande demais
+        certa: true
+        porque: Falta de dinheiro resolve-se com um empréstimo. Dívida a mais, não.
+      - texto: Fica resolvido
+        certa: false
+        porque: O empréstimo novo também é dívida.
+  - id: 9-15-x
+    aula: 9-15
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Qual é a principal diferença entre o FMI e o Banco Mundial?
+    opcoes:
+      - texto: O FMI dá, e o Banco Mundial empresta
+        certa: false
+        porque: O FMI também empresta.
+      - texto: O FMI acode a crises de pagamentos, e o Banco Mundial financia o desenvolvimento
+        certa: true
+        porque: Bombeiro e construtor.
+      - texto: O FMI é europeu, e o Banco Mundial é americano
+        certa: false
+        porque: Os dois têm membros do mundo inteiro.
+  - id: 9-15-y
+    aula: 9-15
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: De que dependem os votos de um país no FMI?
+    opcoes:
+      - texto: São iguais para todos
+        certa: false
+        porque: Só uma pequena parte é igual.
+      - texto: Sobretudo da sua quota, ligada ao tamanho da economia
+        certa: true
+        porque: Há também alguns votos básicos iguais para todos.
+      - texto: Da sua população
+        certa: false
+        porque: Não é um voto por pessoa.

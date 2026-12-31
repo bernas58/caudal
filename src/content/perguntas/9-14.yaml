@@ -1,0 +1,101 @@
+perguntas:
+  - id: 9-14-a
+    aula: 9-14
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que é uma sanção económica?
+    opcoes:
+      - texto: Um imposto normal sobre importações
+        certa: false
+        porque: Isso é uma tarifa.
+      - texto: Uma proibição de comerciar ou de usar dinheiro, para pressionar um país
+        certa: true
+        porque: Pode ser contra um Estado, empresas ou pessoas.
+      - texto: Uma multa por não pagar impostos
+        certa: false
+        porque: Isso é entre um Estado e os seus contribuintes.
+  - id: 9-14-b
+    aula: 9-14
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: No modelo mais simples, o comércio desce na mesma proporção em que a distância sobe. Dois países trocam 90 €. A distância triplica. Quanto passam a trocar?
+    resposta: 30
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 90 ÷ 3 = 30 €.
+  - id: 9-14-c
+    aula: 9-14
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um só país pequeno proíbe a venda de trigo a outro. O que é provável?
+    opcoes:
+      - texto: O preço mundial duplica
+        certa: false
+        porque: Um país pequeno quase não mexe no preço mundial.
+      - texto: O outro compra o trigo noutro lado
+        certa: true
+        porque: Um produto igual em toda a parte tem muitos vendedores.
+      - texto: O outro fica sem pão
+        certa: false
+        porque: Só se quase todos os vendedores se juntassem.
+  - id: 9-14-d
+    aula: 9-14
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: No modelo mais simples, o comércio é proporcional ao PIB de cada país. O PIB de um sobe 10% e o do outro 20%. Quanto sobe o comércio entre eles, em %?
+    resposta: 32
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: 1,10 × 1,20 = 1,32. Sobe 32%.
+  - id: 9-14-e
+    aula: 9-14
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Uma empresa portuguesa compra 90% de um componente a um país em tensão. O que é mais sensato?
+    opcoes:
+      - texto: Apostar em como não acontece nada
+        certa: false
+        porque: Pode ter sorte. Mas a perda, se correr mal, é grande.
+      - texto: Preparar um segundo fornecedor, mesmo que custe mais
+        certa: true
+        porque: É um seguro. Faz-se antes de ser preciso.
+      - texto: Esperar pela crise para decidir
+        certa: false
+        porque: Nessa altura, todos procuram o mesmo.
+  - id: 9-14-x
+    aula: 9-14
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O que diz o modelo de gravidade?
+    opcoes:
+      - texto: Que todos os países trocam o mesmo
+        certa: false
+        porque: Há diferenças enormes.
+      - texto: Que se troca mais com países grandes e próximos
+        certa: true
+        porque: O tamanho puxa, e a distância afasta.
+      - texto: Que se troca mais com países distantes
+        certa: false
+        porque: A distância reduz o comércio.
+  - id: 9-14-y
+    aula: 9-14
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Quando é que uma sanção tem mais efeito?
+    opcoes:
+      - texto: Quando o produto se encontra em toda a parte
+        certa: false
+        porque: Aí é fácil de contornar.
+      - texto: Quando muitos países a aplicam e não há substitutos
+        certa: true
+        porque: É mais difícil fugir-lhe.
+      - texto: Quando é aplicada por um só país pequeno
+        certa: false
+        porque: Compra-se noutro lado.

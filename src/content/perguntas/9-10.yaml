@@ -1,0 +1,101 @@
+perguntas:
+  - id: 9-10-a
+    aula: 9-10
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Porque é que um pequeno corte de petróleo faz subir tanto o preço?
+    opcoes:
+      - texto: Porque os postos combinam os preços
+        certa: false
+        porque: Pode haver casos, mas não é preciso isso para explicar.
+      - texto: Porque o petróleo acaba
+        certa: false
+        porque: Fala-se de um corte, e não do fim.
+      - texto: Porque as pessoas não conseguem deixar de o usar de um dia para o outro
+        certa: true
+        porque: Com procura pouco elástica, o preço tem de subir muito.
+  - id: 9-10-b
+    aula: 9-10
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Com as mesmas centrais, o vento sobe de 40 para 60 unidades. Continuam a ser precisas 70. A quanto fica o preço?
+    opcoes:
+      - texto: 90 €
+        certa: false
+        porque: O carvão deixou de ser preciso.
+      - texto: 0 €
+        certa: false
+        porque: O vento sozinho não chega às 70.
+      - texto: 15 €
+        certa: true
+        porque: Vento 60 e nuclear 10. O carvão já não entra.
+  - id: 9-10-c
+    aula: 9-10
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: O gás duplica de preço. A última central é quase sempre a gás. O que acontece a uma empresa de vento sem contratos de preço fixo?
+    opcoes:
+      - texto: Fica igual
+        certa: false
+        porque: O preço que recebe sobe com o da última central.
+      - texto: Ganha muito mais, com o mesmo custo
+        certa: true
+        porque: Recebe o preço marginal. Por isso há quem peça um imposto ou contratos de longo prazo.
+      - texto: Perde dinheiro, porque o gás está caro
+        certa: false
+        porque: Não usa gás.
+  - id: 9-10-d
+    aula: 9-10
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: A energia pesa 10% nos gastos de uma família e sobe 30%. Quanto sobem os gastos totais, em %, se consumir o mesmo?
+    resposta: 3
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: 10% × 30% = 3%.
+  - id: 9-10-e
+    aula: 9-10
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Um país tem muito vento e sol, e o gás só trabalha à noite. Porque é que o preço à noite continua alto?
+    opcoes:
+      - texto: Porque de noite se gasta mais
+        certa: false
+        porque: Pode gastar-se menos. O que conta é quem fecha a conta.
+      - texto: Porque a última central necessária nessa hora é a gás
+        certa: true
+        porque: O preço faz-se hora a hora. Só desce se o gás deixar de ser preciso.
+      - texto: Porque o vento é mais caro à noite
+        certa: false
+        porque: O custo dele é quase zero a qualquer hora.
+  - id: 9-10-x
+    aula: 9-10
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: No mercado da eletricidade, quem marca o preço de uma hora?
+    opcoes:
+      - texto: A central mais barata
+        certa: false
+        porque: Entra primeiro, mas não marca o preço.
+      - texto: A média de todas
+        certa: false
+        porque: O preço é o da última.
+      - texto: A central mais cara que foi preciso ligar
+        certa: true
+        porque: Todas recebem esse preço.
+  - id: 9-10-y
+    aula: 9-10
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 3
+    enunciado: "Vento: 50 unidades a 0 €. Gás: 50 unidades a 100 €. São precisas 60. Qual é o preço, em €?"
+    resposta: 100
+    tolerancia: 0.001
+    unidade: €
+    resolucao: O vento não chega. A última central é o gás, a 100 €.

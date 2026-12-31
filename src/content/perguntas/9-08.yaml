@@ -1,0 +1,103 @@
+perguntas:
+  - id: 9-08-a
+    aula: 9-08
+    uso: aula
+    tipo: ordenar
+    dificuldade: 1
+    enunciado: Ordena, do mais antigo para o mais recente.
+    itens:
+      - As moedas valem uma quantidade de ouro
+      - Bretton Woods liga as moedas ao dólar
+      - Os EUA deixam de trocar dólares por ouro
+      - As grandes moedas flutuam
+    porque: Bretton Woods foi em 1944, e o fim da troca por ouro em 1971.
+  - id: 9-08-b
+    aula: 9-08
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um país do euro tem câmbio fixo com os outros e capitais livres. De que abdicou?
+    opcoes:
+      - texto: Dos capitais livres
+        certa: false
+        porque: O dinheiro circula sem barreiras na União.
+      - texto: De ter juros próprios
+        certa: true
+        porque: O BCE decide por todos.
+      - texto: Do câmbio fixo
+        certa: false
+        porque: Entre países do euro, o câmbio desapareceu. Mais fixo não há.
+  - id: 9-08-c
+    aula: 9-08
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Um país tem câmbio fixo, capitais livres e reservas de 40 mil milhões. Saem 5 mil milhões por mês. O que acontece se nada mudar?
+    opcoes:
+      - texto: Aguenta para sempre se imprimir moeda
+        certa: false
+        porque: Imprimir a sua moeda faz com que ela valha menos.
+      - texto: Em 8 meses fica sem reservas, e o câmbio pode cair antes
+        certa: true
+        porque: Quem percebe isso vende já. A fuga acelera.
+      - texto: Nada, porque o câmbio é fixo por lei
+        certa: false
+        porque: Só é fixo enquanto houver reservas para o defender.
+  - id: 9-08-d
+    aula: 9-08
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Em 1944, uma onça de ouro valia 35 dólares. Quantos dólares eram precisos para 100 onças?
+    resposta: 3500
+    tolerancia: 0.001
+    unidade: dólares
+    resolucao: 100 × 35 = 3 500 dólares.
+  - id: 9-08-e
+    aula: 9-08
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Um país deixa a moeda flutuar, tem capitais livres e baixa os juros numa crise. O que é provável?
+    opcoes:
+      - texto: Os capitais ficam proibidos de sair
+        certa: false
+        porque: São livres. É por isso que o câmbio se mexe.
+      - texto: A moeda desce, e isso ajuda as exportações
+        certa: true
+        porque: Abdicou do câmbio fixo, e o câmbio passa a absorver parte do choque.
+      - texto: A moeda fica igual
+        certa: false
+        porque: Não prometeu mantê-la. Com juros mais baixos, tende a descer.
+  - id: 9-08-x
+    aula: 9-08
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O que diz a trindade impossível?
+    opcoes:
+      - texto: Que três moedas não podem existir no mesmo continente
+        certa: false
+        porque: Não é sobre o número de moedas.
+      - texto: Que um país não pode ter dívida, défice e inflação
+        certa: false
+        porque: Pode, e às vezes tem os três.
+      - texto: Que não se pode ter câmbio fixo, capitais livres e juros próprios ao mesmo tempo
+        certa: true
+        porque: É preciso abdicar de um.
+  - id: 9-08-y
+    aula: 9-08
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O que mudou em 1971?
+    opcoes:
+      - texto: Nasceu o euro
+        certa: false
+        porque: Foi muito mais tarde.
+      - texto: O ouro foi proibido
+        certa: false
+        porque: Continuou a comprar-se e a vender-se.
+      - texto: Os EUA deixaram de trocar dólares por ouro
+        certa: true
+        porque: O sistema de Bretton Woods perdeu a sua âncora.

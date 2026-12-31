@@ -1,0 +1,122 @@
+---
+id: 9-13
+modulo: 9
+ordem: 13
+titulo: Crises de dívida soberana
+minutos: 7
+objetivos:
+  - Contar como um Estado deixa de conseguir pagar
+  - Calcular a perda de quem emprestou
+  - Explicar porque é difícil juntar todos os credores
+prerequisitos:
+  - 9-12
+  - 7-15
+valoresLegais: []
+fontes:
+  - titulo: Government deficit/surplus, debt and associated data (em inglês)
+    entidade: Eurostat
+    url: https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=en
+    seccao: Dívida bruta em % do PIB, quadro gov_10dd_edpt1
+    consultadaEm: '2026-12-31'
+  - titulo: Sovereign Debt Information (em inglês)
+    entidade: ICMA
+    url: https://www.icmagroup.org/resources/Sovereign-Debt-Information/
+    seccao: Collective action clauses
+    consultadaEm: '2026-12-31'
+  - titulo: Greece (em inglês)
+    entidade: Mecanismo Europeu de Estabilidade
+    url: https://www.esm.europa.eu/assistance/greece
+    seccao: ESM Disbursements to Greece
+    consultadaEm: '2026-12-31'
+  - titulo: The International Monetary Fund, R49499 (em inglês)
+    entidade: Serviço de Investigação do Congresso dos EUA
+    url: https://www.everycrsreport.com/reports/R49499.html
+    seccao: Conditionality
+    consultadaEm: '2026-12-31'
+  - titulo: The 2012 private sector involvement in Greece (em inglês)
+    entidade: Mecanismo Europeu de Estabilidade
+    url: https://www.esm.europa.eu/publications/2012-private-sector-involvement-greece
+    seccao: Resumo
+    consultadaEm: '2026-12-31'
+---
+
+<Cartao tipo="explicacao" titulo="Um Estado não vai à falência como uma loja">
+
+Uma loja falida fecha, e um tribunal divide o que sobra. Um país não fecha, e não há um tribunal mundial.
+
+Quando não consegue pagar, tem três caminhos, muitas vezes misturados:
+
+- **Pedir ajuda**, por exemplo ao FMI, com condições.
+- **Imprimir dinheiro**, se dever na sua moeda. Paga com inflação.
+- **Fazer uma <Termo id="reestruturacao">reestruturação</Termo>**: combinar com os credores pagar menos ou mais tarde.
+
+<Pergunta id="9-13-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Quanto perde quem emprestou?">
+
+Tens um título de 100 € que vence hoje. O Estado propõe trocá-lo por outro: 50 €, daqui a 10 anos, com 3% de juro.
+
+"Perco 50%", dizes. É pior. Num país em crise, o mercado pede 8%. A essa taxa, o título novo vale hoje **33 €**.
+
+A <Termo id="corte-do-credor">perda</Termo> é de **67%**. Conta o corte, mas também o prazo e o juro.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+<Interacao nome="perda-credor" />
+
+<Pergunta id="9-13-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="O último a aceitar">
+
+Se quase todos aceitarem perder metade, o país volta a poder pagar. Então compensa a um credor recusar, e exigir 100%. Se todos pensarem assim, não há acordo.
+
+A solução é a <Termo id="clausula-acao-coletiva">cláusula de ação coletiva</Termo>. Está escrita no título desde o início: se uma grande maioria aceitar, todos ficam obrigados.
+
+<Pergunta id="9-13-c" />
+
+<Aprofundar titulo="Medir a perda e a solução">
+
+Com cupão <Formula tex="c" /> sobre o novo valor <Formula tex="N" />, prazo <Formula tex="n" /> e taxa de saída <Formula tex="y" />:
+
+<Formula bloco tex="\text{perda} = 1 - \frac{1}{100}\left[cN\,\frac{1-(1+y)^{-n}}{y} + \frac{N}{(1+y)^n}\right]" />
+
+Com <Formula tex="N = 50" />, <Formula tex="c = 3\%" />, <Formula tex="n = 10" /> e <Formula tex="y = 8\%" />: <Formula tex="10{,}07 + 23{,}16 = 33{,}22" />. Perda de **66,8%**.
+
+**A taxa de saída muda tudo.** Com <Formula tex="y = 5\%" />, a perda era 57,7%. Quem apresenta o acordo escolhe a taxa que lhe convém. Pergunta qual foi.
+
+**Chega para o país?** O rácio tem de parar de crescer. Pela aula 9.12, com <Formula tex="r - g = 2\%" /> e um excedente possível de 2% do PIB, o país aguenta à volta de 100% do PIB. Se deve 180%, tem de cortar perto de 45%. Pedir um excedente de 6% durante trinta anos fecha a conta no papel, mas quase ninguém o consegue.
+
+**Um caso real.** Em 2012, os privados que tinham dívida grega aceitaram um corte de 53,5% no valor dos títulos. A dívida da Grécia, em percentagem do PIB: 147,8% em 2010, 209,4% em 2020 e 145,4% em 2025. Cortar dívida e ao mesmo tempo encolher o PIB pode deixar o rácio parado durante anos.
+
+**Porque pagam os Estados, se ninguém os pode penhorar?** Para poderem voltar a pedir, para protegerem os seus bancos, que têm essa dívida, e para manterem o comércio. Quando o custo de pagar passa o custo de falhar, falham.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**"Um país não pode falhar."** Muitos já falharam, alguns várias vezes.
+
+**"Basta não pagar."** Os bancos e as pensões do próprio país têm essa dívida. E o crédito seca.
+
+**Olhar só para o corte no valor.** Vê também o prazo e o juro.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Faz a conta">
+
+<Pergunta id="9-13-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Quem emprestou a 12%">
+
+<Pergunta id="9-13-e" />
+
+</Cartao>

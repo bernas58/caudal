@@ -35,7 +35,7 @@ const escritas = new Set(aulas.map((a) => a.data.id));
     </div>
     {escritos.map((m, i) => <div data-painel={m.numero} hidden={i > 0}><Mapa modulo={m} escritas={escritas} /></div>)}
 
-    <h2>A seguir</h2>
+    {porEscrever.length > 0 && <><h2>A seguir</h2>
     <ol class="outros">
       {porEscrever.map((m) => (
         <li style={`--cor: var(--cor-modulo-${m.numero})`}>
@@ -43,7 +43,7 @@ const escritas = new Set(aulas.map((a) => a.data.id));
           <div><h3>{m.titulo}</h3><p>{m.resumo}</p><p class="nota">Em preparação</p></div>
         </li>
       ))}
-    </ol>
+    </ol></>}
   </div>
 </Pagina>
 <script>import '../components/jogo/mapa-vivo';</script>

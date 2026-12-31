@@ -1,0 +1,148 @@
+---
+id: 9-01
+modulo: 9
+ordem: 1
+titulo: Ler um país em cinco números
+minutos: 7
+objetivos:
+  - Ler cinco números e contar a história de um país
+  - Usar a paridade de poder de compra para comparar níveis de vida
+  - Desconfiar de um número sozinho
+prerequisitos:
+  - 2-07
+  - 2-08
+  - 2-09
+valoresLegais: []
+fontes:
+  - titulo: GDP growth (annual %) (em inglês)
+    entidade: Banco Mundial, World Development Indicators
+    url: https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG
+    seccao: Último ano disponível em 31/12/2026
+    consultadaEm: '2026-12-31'
+  - titulo: Inflation, consumer prices (em inglês)
+    entidade: Banco Mundial, World Development Indicators
+    url: https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG
+    seccao: Último ano disponível em 31/12/2026
+    consultadaEm: '2026-12-31'
+  - titulo: Unemployment (em inglês)
+    entidade: Banco Mundial, World Development Indicators
+    url: https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS
+    seccao: Último ano disponível em 31/12/2026
+    consultadaEm: '2026-12-31'
+  - titulo: Current account balance (% of GDP) (em inglês)
+    entidade: Banco Mundial, World Development Indicators
+    url: https://data.worldbank.org/indicator/BN.CAB.XOKA.GD.ZS
+    seccao: Último ano disponível em 31/12/2026
+    consultadaEm: '2026-12-31'
+  - titulo: Government deficit/surplus, debt and associated data (em inglês)
+    entidade: Eurostat
+    url: https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=en
+    seccao: Dívida bruta em % do PIB, quadro gov_10dd_edpt1
+    consultadaEm: '2026-12-31'
+  - titulo: GDP per capita (current US$) (em inglês)
+    entidade: Banco Mundial, World Development Indicators
+    url: https://data.worldbank.org/indicator/NY.GDP.PCAP.CD
+    seccao: Último ano disponível em 31/12/2026
+    consultadaEm: '2026-12-31'
+  - titulo: GDP per capita, PPP (em inglês)
+    entidade: Banco Mundial, World Development Indicators
+    url: https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.CD
+    seccao: Último ano disponível em 31/12/2026
+    consultadaEm: '2026-12-31'
+  - titulo: World Bank country and lending groups (em inglês)
+    entidade: Banco Mundial
+    url: https://datahelpdesk.worldbank.org/knowledgebase/articles/906519-world-bank-country-and-lending-groups
+    seccao: Ano fiscal de 2027
+    consultadaEm: '2026-12-31'
+---
+
+<Cartao tipo="explicacao" titulo="Um exame rápido">
+
+Um médico mede a temperatura, a tensão e o pulso. Para um país, começa com cinco medidas:
+
+- **Crescimento:** a produção está a subir?
+- **Inflação:** os preços estão estáveis?
+- **Desemprego:** há trabalho?
+- **Saldo com o exterior:** o país vive com o seu dinheiro ou com o dos outros?
+- **Dívida pública:** quanto deve o Estado?
+
+Nenhum chega sozinho. A história está na combinação.
+
+<Pergunta id="9-01-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Portugal em 2025">
+
+| Medida | Portugal |
+|---|---|
+| Crescimento | 1,9% |
+| Inflação | 2,3% |
+| Desemprego | 6,2% |
+| Saldo externo | +1,2% do PIB |
+| Dívida pública | 89,2% do PIB |
+
+**Leitura:** cresce devagar, com preços quase estáveis. Vende ao exterior um pouco mais do que compra. A dívida é alta, mas já esteve em 134,1% em 2020.
+
+O sentido em que um número anda diz tanto como o número.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Rico em quê?">
+
+O PIB por pessoa em Portugal foi de 30 568 dólares em 2025. Na Índia, 2 670. Mas um corte de cabelo na Índia custa muito menos.
+
+A <Termo id="ppc">paridade de poder de compra</Termo> corrige isso. Com os mesmos preços, Portugal passa a 50 637 e a Índia a 11 825. A distância encolhe de 11 vezes para 4.
+
+Usa a PPC para comparar níveis de vida. Usa o câmbio normal para saber quanto um país pode comprar lá fora.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+<Interacao nome="cinco-numeros" />
+
+<Pergunta id="9-01-b" />
+
+<Pergunta id="9-01-c" />
+
+<Aprofundar titulo="PPC, preços e revisões">
+
+O **nível de preços** de um país é a razão entre as duas medidas:
+
+<Formula bloco tex="\text{nível de preços} = \frac{\text{PIB pc ao câmbio}}{\text{PIB pc em PPC}}" />
+
+Portugal: <Formula tex="30\,568 \div 50\,637 = 60\%" /> do nível dos EUA. Índia: <Formula tex="2\,670 \div 11\,825 = 23\%" />.
+
+**Porque são os países pobres mais baratos?** Os bens que se trocam entre países têm preços parecidos. Os serviços locais dependem dos salários locais, que são baixos onde a produtividade é baixa. É o efeito Balassa-Samuelson. Quando um país se desenvolve, os seus preços aproximam-se.
+
+**Limites da PPC.** Depende de um cabaz comum, e as pessoas não compram o mesmo em toda a parte. E não serve para importar petróleo: isso paga-se ao câmbio do dia.
+
+**<Termo id="revisao-estatistica">Revisões</Termo>.** A primeira estimativa do PIB usa dados incompletos. Quando uma diferença entre dois trimestres é menor do que a revisão habitual, não quer dizer nada.
+
+**Limites por rendimento.** O Banco Mundial chama "rendimento alto" a um país acima de 14 375 dólares por pessoa. É outra medida, parecida com o PIB por pessoa.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Confundir tamanho com riqueza.** Um PIB grande pode ser dividido por muita gente.
+
+**Comparar anos diferentes.** Confirma sempre a data de cada número.
+
+**Escolher só o número que confirma a tua ideia.** Olha para os cinco.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Faz a conta">
+
+<Pergunta id="9-01-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Lê o quadro">
+
+<Pergunta id="9-01-e" />
+
+</Cartao>

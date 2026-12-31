@@ -41,18 +41,17 @@ test('falhar não tira nada; passar com o teclado dá 100 XP uma vez', async ({ 
   await page.getByRole('link', { name: 'Terminar por hoje' }).click();
   await expect(page.locator('[data-modulo="1"] [data-passo="boss"]')).toHaveAttribute('data-estado', 'feita');
 });
-test('as páginas do caso e do diagnóstico são acessíveis e cabem no ecrã', async ({ page }) => {
-  test.setTimeout(45_000);
+for (const m of [1, 2, 3, 4, 5, 6, 7, 8, 9]) test(`as páginas do caso e do diagnóstico ${m} são acessíveis e cabem no ecrã`, async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
-  await preparar(page, { aulas: { ...feitas(14), ...feitas(17, 2), ...feitas(12, 3), ...feitas(15, 4), ...feitas(15, 5), ...feitas(15, 6) } });
-  for (const u of [1, 2, 3, 4, 5, 6].map((m) => `/boss/${m}/`).concat([1, 2, 3, 4, 5, 6].map((m) => `/diagnostico/${m}/`))) {
+  await preparar(page, { aulas: { ...feitas(14), ...feitas(17, 2), ...feitas(12, 3), ...feitas(15, 4), ...feitas(15, 5), ...feitas(15, 6), ...feitas(15, 7), ...feitas(13, 8), ...feitas(16, 9) } });
+  for (const u of [`/boss/${m}/`, `/diagnostico/${m}/`]) {
     if (u.startsWith('/diag')) await page.evaluate(() => localStorage.clear());
     await page.goto(u); await page.getByRole('button', { name: 'Começar' }).click();
     expect((await new AxeBuilder({ page }).analyze()).violations.map((v) => `${u} ${v.id}: ${v.nodes[0]?.html}`)).toEqual([]);
     expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0);
   }
 });
-for (const [modulo, n] of [[2, 17], [3, 12], [4, 15], [5, 15], [6, 15]] as const) test(`o caso final do módulo ${modulo} faz-se até ao fim e volta ao mapa certo`, async ({ page }) => {
+for (const [modulo, n] of [[2, 17], [3, 12], [4, 15], [5, 15], [6, 15], [7, 15], [8, 13], [9, 16]] as const) test(`o caso final do módulo ${modulo} faz-se até ao fim e volta ao mapa certo`, async ({ page }) => {
   test.setTimeout(45_000);
   await preparar(page, { aulas: feitas(n, modulo) });
   await page.goto(`/boss/${modulo}/`);

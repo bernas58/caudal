@@ -1,0 +1,122 @@
+---
+id: 9-12
+modulo: 9
+ordem: 12
+titulo: Dívida pública
+minutos: 8
+objetivos:
+  - Comparar a dívida com o PIB
+  - Explicar porque o crescimento pode baixar o rácio
+  - Calcular o saldo que mantém a dívida estável
+prerequisitos:
+  - 2-13
+  - 1-08
+valoresLegais: []
+fontes:
+  - titulo: Government deficit/surplus, debt and associated data (em inglês)
+    entidade: Eurostat
+    url: https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=en
+    seccao: Dívida bruta em % do PIB, quadro gov_10dd_edpt1
+    consultadaEm: '2026-12-31'
+  - titulo: Principles of Economics 3e (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-economics-3e/pages/19-4-comparing-gdp-among-countries
+    seccao: Secção 19.4
+    consultadaEm: '2026-12-31'
+  - titulo: Debt Sustainability Analysis (em inglês)
+    entidade: Banco Mundial
+    url: https://www.worldbank.org/en/programs/debt-toolkit/dsa
+    seccao: Página inteira
+    consultadaEm: '2026-12-31'
+---
+
+<Cartao tipo="explicacao" titulo="Muito, comparado com quê?">
+
+"O Estado deve 300 mil milhões." É muito? Depende do tamanho do país.
+
+Uma dívida de 200 000 € é enorme para quem ganha 15 000 € por ano, e pequena para quem ganha 300 000 €. Por isso se usa o <Termo id="racio-da-divida">rácio da dívida</Termo>: dívida a dividir pelo PIB.
+
+Portugal em percentagem do PIB: 99,9% em 2010, 134,1% em 2020, 89,2% em 2025.
+
+<Pergunta id="9-12-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Um ano de contas">
+
+Dívida de 100, PIB de 100. O rácio é 100%.
+
+O juro médio é 3%, e a economia cresce 4% em euros, com a inflação incluída. O Estado gasta exatamente o que recebe, sem contar com os juros.
+
+**1.** Dívida no fim do ano: 100 × 1,03 = 103.
+
+**2.** PIB: 100 × 1,04 = 104.
+
+**3.** Rácio: 103 ÷ 104 = **99,04%**.
+
+A dívida subiu 3, e o rácio desceu. **Conta a corrida entre o juro e o crescimento.**
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+<Interacao nome="racio-divida" />
+
+<Pergunta id="9-12-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="O que o Estado controla">
+
+Três alavancas:
+
+- **<Termo id="saldo-primario">Saldo primário</Termo>:** receitas menos despesas, sem os juros. É a mais direta.
+- **Crescimento:** reduz o rácio sem cortes, mas não se decide por lei.
+- **Juro:** depende da confiança dos mercados e do banco central.
+
+Uma inflação inesperada também baixa o rácio, porque faz subir o PIB em euros. Quem paga é quem emprestou.
+
+<Pergunta id="9-12-c" />
+
+<Aprofundar titulo="A dinâmica do rácio">
+
+<Formula bloco tex="d_{t+1} = \frac{1+r}{1+g}\,d_t - s" />
+
+<Formula tex="d" /> é o rácio, <Formula tex="r" /> o juro médio, <Formula tex="g" /> o crescimento nominal e <Formula tex="s" /> o saldo primário, em % do PIB. Para o rácio ficar parado:
+
+<Formula bloco tex="s^{*} = \frac{r-g}{1+g}\,d" />
+
+**Exemplo.** <Formula tex="d = 100" />, <Formula tex="r = 4\%" />, <Formula tex="g = 2\%" />: <Formula tex="s^* = 1{,}96" />. É preciso um excedente de quase 2% do PIB, todos os anos, só para não piorar. Sem ele, em 10 anos o rácio chega a 121,4%.
+
+**Se <Formula tex="r < g" />**, o rácio desce sozinho, e o Estado até pode ter um pequeno défice primário. Parece um almoço grátis. O risco é que <Formula tex="r" /> mude depressa e <Formula tex="d" /> devagar. Com <Formula tex="d = 130" />, cada ponto a mais no juro médio custa 1,3% do PIB por ano.
+
+**O prazo médio protege.** Se só um oitavo da dívida se renova por ano, uma subida de 2 pontos no mercado soma no primeiro ano <Formula tex="0{,}125 \times 2 = 0{,}25" /> pontos ao juro médio.
+
+**O círculo mau.** Dívida alta, juros mais altos, dívida ainda mais alta. Há mais do que um equilíbrio possível: com o mesmo <Formula tex="d" />, um país acalmado paga pouco e aguenta, e um país assustado paga muito e não aguenta. Foi isso que o BCE travou em 2012 (aula 7.15).
+
+**Não há um limite mágico.** Contam o prazo, a moeda, quem são os credores, o crescimento e a capacidade de cobrar impostos.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Comparar um Estado com uma família em tudo.** Um Estado não se reforma, e pode renovar a dívida. Mas também paga juros.
+
+**Confundir défice com dívida.** O défice é o que falta num ano. A dívida é a soma dos anos.
+
+**Olhar só para o número de hoje.** Conta também para onde vai.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Faz a conta">
+
+<Pergunta id="9-12-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Dois países">
+
+<Pergunta id="9-12-e" />
+
+</Cartao>

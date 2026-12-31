@@ -1,0 +1,95 @@
+perguntas:
+  - id: 9-12-a
+    aula: 9-12
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: A dívida em euros ficou igual e o rácio desceu. Como é possível?
+    opcoes:
+      - texto: Não é possível
+        certa: false
+        porque: O rácio tem duas partes, e só uma é a dívida.
+      - texto: O PIB cresceu
+        certa: true
+        porque: A mesma dívida ficou mais pequena face à economia.
+      - texto: O Estado escondeu dívida
+        certa: false
+        porque: Não é preciso. Basta o PIB subir.
+  - id: 9-12-b
+    aula: 9-12
+    uso: aula
+    tipo: numero
+    dificuldade: 3
+    enunciado: A dívida é 120 e o PIB é 100. O juro é 2%, o PIB cresce 2% e o saldo primário é zero. Qual é o rácio no ano seguinte, em %?
+    resposta: 120
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: 122,4 ÷ 102 = 120%. Com juro igual ao crescimento, o rácio não mexe.
+  - id: 9-12-c
+    aula: 9-12
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um Estado corta muito na despesa durante uma recessão. Porque pode o rácio subir na mesma?
+    opcoes:
+      - texto: Porque o rácio só depende dos juros
+        certa: false
+        porque: Depende também do PIB e do saldo.
+      - texto: Porque o corte pode encolher o PIB, que é a parte de baixo da divisão
+        certa: true
+        porque: Depende do tamanho do efeito na economia.
+      - texto: Porque cortar despesa aumenta a dívida
+        certa: false
+        porque: Reduz a dívida nova. O problema é o PIB.
+  - id: 9-12-d
+    aula: 9-12
+    uso: aula
+    tipo: numero
+    dificuldade: 3
+    enunciado: Rácio de 100%. O juro é 5%, o PIB nominal cresce 5% e o saldo primário é um excedente de 2% do PIB. Qual é o rácio no ano seguinte, em %?
+    resposta: 98
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: 105 ÷ 105 = 100%. Menos 2 de excedente, 98%.
+  - id: 9-12-e
+    aula: 9-12
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: O país A deve 130% do PIB, com juro de 2% e crescimento de 4%. O B deve 60%, com juro de 9% e crescimento de 1%. Têm saldo primário zero. Em qual sobe o rácio?
+    opcoes:
+      - texto: Nos dois
+        certa: false
+        porque: No A, o crescimento é maior do que o juro.
+      - texto: No B
+        certa: true
+        porque: "60 × 1,09 ÷ 1,01 = 64,8. No A desce: 130 × 1,02 ÷ 1,04 = 127,5."
+      - texto: No A, porque deve mais
+        certa: false
+        porque: O nível é alto, mas o crescimento ganha ao juro.
+  - id: 9-12-x
+    aula: 9-12
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Porque se compara a dívida com o PIB?
+    opcoes:
+      - texto: Porque a dívida tem de ser paga com o PIB de um ano
+        certa: false
+        porque: Não se paga toda de uma vez. É só uma medida.
+      - texto: Porque a lei proíbe dívidas acima do PIB
+        certa: false
+        porque: Há países acima de 100%.
+      - texto: Porque o PIB mostra o tamanho da economia que a vai pagar
+        certa: true
+        porque: A mesma dívida pesa menos num país maior.
+  - id: 9-12-y
+    aula: 9-12
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 3
+    enunciado: Dívida de 50, PIB de 100. O juro é 10%, o PIB não cresce e o saldo primário é zero. Qual é o rácio no ano seguinte, em %?
+    resposta: 55
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: 50 × 1,10 ÷ 100 = 55%.

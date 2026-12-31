@@ -1,0 +1,101 @@
+perguntas:
+  - id: 9-16-a
+    aula: 9-16
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que faz a OMC?
+    opcoes:
+      - texto: Empresta dinheiro a países em crise
+        certa: false
+        porque: Isso é o FMI.
+      - texto: Combina regras de comércio entre países e resolve disputas
+        certa: true
+        porque: Quem decide as regras são os próprios membros.
+      - texto: Decide os preços dos produtos
+        certa: false
+        porque: Os preços fazem-se nos mercados.
+  - id: 9-16-b
+    aula: 9-16
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um membro da OMC baixa a tarifa dos relógios a um só país, sem acordo de comércio livre. O que podem dizer os outros?
+    opcoes:
+      - texto: Que têm de subir as suas
+        certa: false
+        porque: Podem queixar-se. Não são obrigados a responder.
+      - texto: Que têm direito à mesma tarifa
+        certa: true
+        porque: É a regra da nação mais favorecida.
+      - texto: Nada, cada país faz o que quer
+        certa: false
+        porque: Aceitaram regras comuns quando entraram.
+  - id: 9-16-c
+    aula: 9-16
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O que acontece a um regulamento quando o árbitro não pode decidir?
+    opcoes:
+      - texto: Fica mais forte
+        certa: false
+        porque: Perde força quando não há decisão final.
+      - texto: Continua a orientar, mas quem não cumpre arrisca menos
+        certa: true
+        porque: Por isso alguns membros criaram um recurso alternativo entre si.
+      - texto: Desaparece logo
+        certa: false
+        porque: A maior parte do comércio continua a segui-lo.
+  - id: 9-16-d
+    aula: 9-16
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Um produto custa 80 € no estrangeiro e paga uma tarifa de 15%. A quanto chega ao país, sem outros custos?
+    resposta: 92
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 80 × 1,15 = 92 €.
+  - id: 9-16-e
+    aula: 9-16
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Com um acordo, um país deixa de fazer sapatos a 60 € e passa a comprá-los ao parceiro por 40 €. O parceiro é o mais barato do mundo. O que é isto?
+    opcoes:
+      - texto: Criação de comércio
+        certa: true
+        porque: Troca-se produção cara por produção mais barata. Mesmo assim, quem fazia os sapatos precisa de apoio para mudar.
+      - texto: Desvio de comércio
+        certa: false
+        porque: Havia desvio se o parceiro fosse mais caro do que outro país.
+      - texto: Nenhum dos dois
+        certa: false
+        porque: É o caso típico de criação.
+  - id: 9-16-x
+    aula: 9-16
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O que quer dizer "nação mais favorecida"?
+    opcoes:
+      - texto: Que os países pobres não pagam tarifas
+        certa: false
+        porque: Há vantagens para eles, mas isso é uma exceção à regra.
+      - texto: Que se dá a todos os membros a mesma tarifa que ao melhor parceiro
+        certa: true
+        porque: É uma regra de igualdade.
+      - texto: Que um país tem privilégios
+        certa: false
+        porque: O nome engana. É o contrário.
+  - id: 9-16-y
+    aula: 9-16
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 3
+    enunciado: X vende a 50 € e Y a 54 €. A tarifa é 10% para todos. Assinas um acordo só com Y. Quanto passa a pagar o consumidor pelo mais barato?
+    resposta: 54
+    tolerancia: 0.001
+    unidade: €
+    resolucao: X custa 55 € com tarifa. Y custa 54 € sem tarifa. Compra-se a Y.

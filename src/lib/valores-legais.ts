@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import dados from '../dados/valores-legais.json';
+import dados from '../dados/valores-legais.json' with { type: 'json' };
 import { fonteSchema } from './conteudo';
 import { somarMeses, type Dia } from './datas';
 import { euros, numero } from './numeros';

@@ -1,0 +1,107 @@
+perguntas:
+  - id: 9-03-a
+    aula: 9-03
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Com 9% por ano, quantos anos demora uma economia a duplicar, mais ou menos?
+    opcoes:
+      - texto: 11 anos
+        certa: false
+        porque: Isso era somar 9% onze vezes, sem o efeito composto.
+      - texto: 20 anos
+        certa: false
+        porque: Isso corresponde a cerca de 3,6% por ano.
+      - texto: 8 anos
+        certa: true
+        porque: 72 ÷ 9 = 8.
+  - id: 9-03-b
+    aula: 9-03
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Porque é que uma família chinesa poupa muito?
+    opcoes:
+      - texto: Porque os juros são muito altos
+        certa: false
+        porque: Não é preciso isso para poupar por precaução.
+      - texto: Porque não há nada para comprar
+        certa: false
+        porque: Há. A cautela pesa mais.
+      - texto: Porque conta menos com o Estado para a doença e para a velhice
+        certa: true
+        porque: É uma das explicações mais usadas. Mais proteção social pode soltar o consumo.
+  - id: 9-03-c
+    aula: 9-03
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: A China passa a crescer 4% e a consumir mais. O que muda para quem lhe vende minério de ferro?
+    opcoes:
+      - texto: Nada, porque a China continua a crescer
+        certa: false
+        porque: Conta a composição do crescimento, e não só o tamanho.
+      - texto: Vende mais, porque há mais consumo
+        certa: false
+        porque: O consumo das famílias usa pouco minério.
+      - texto: Vende menos, porque se constrói menos
+        certa: true
+        porque: Prédios e pontes gastam muito aço. Serviços gastam pouco.
+  - id: 9-03-d
+    aula: 9-03
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Um país investe 30% do PIB e cresce 6%. Qual é o ICOR?
+    resposta: 5
+    tolerancia: 0.001
+    unidade: pontos
+    resolucao: 30 ÷ 6 = 5 pontos de investimento por cada ponto de crescimento.
+  - id: 9-03-e
+    aula: 9-03
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: As famílias de um país grande consomem pouco e o investimento em casas cai. As fábricas continuam a produzir. O que é provável?
+    opcoes:
+      - texto: Mais inflação nesse país
+        certa: false
+        porque: Com produção a sobrar, os preços tendem a cair.
+      - texto: Mais importações
+        certa: false
+        porque: Com menos procura, compra-se menos lá fora.
+      - texto: Mais exportações, e queixas de outros países
+        certa: true
+        porque: O que não se compra em casa procura comprador lá fora.
+  - id: 9-03-x
+    aula: 9-03
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O que distingue mais a economia chinesa da americana?
+    opcoes:
+      - texto: Tem menos indústria
+        certa: false
+        porque: Tem mais, em percentagem do PIB.
+      - texto: Tem mais défice externo
+        certa: false
+        porque: Tem excedente.
+      - texto: Investe muito mais e consome muito menos
+        certa: true
+        porque: É a base do seu modelo de crescimento.
+  - id: 9-03-y
+    aula: 9-03
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O que é o reequilíbrio da China?
+    opcoes:
+      - texto: Equilibrar o orçamento do Estado
+        certa: false
+        porque: É outra coisa.
+      - texto: Deixar de exportar
+        certa: false
+        porque: Não é o objetivo. Trata-se de depender menos disso.
+      - texto: Crescer mais com consumo e menos com investimento
+        certa: true
+        porque: É difícil, porque obriga a mudar quem fica com o rendimento.
