@@ -1,0 +1,111 @@
+---
+id: 7-05
+modulo: 7
+ordem: 5
+titulo: "Preço de uma opção: árvore binomial"
+minutos: 8
+objetivos:
+  - Copiar uma opção com ações e dívida
+  - Calcular o preço numa árvore de um passo
+  - Explicar porque a probabilidade de subir não entra
+prerequisitos:
+  - 7-04
+  - 5-01
+valoresLegais: []
+fontes:
+  - titulo: Prémio de Ciências Económicas de 1997, comunicado (em inglês)
+    entidade: Fundação Nobel
+    url: https://www.nobelprize.org/prizes/economic-sciences/1997/press-release/
+    seccao: A descrição do método
+    consultadaEm: '2026-12-31'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/20-3-exchange-rates-and-risk
+    seccao: Secção 20.3, "Options"
+    consultadaEm: '2026-12-31'
+---
+
+<Cartao tipo="explicacao" titulo="A pergunta">
+
+Quanto vale hoje o direito de comprar uma ação a 100 € daqui a um ano?
+
+Parece preciso saber se a ação vai subir. Não é. Essa foi a grande descoberta.
+
+A ideia: construir com ações e dívida uma <Termo id="carteira-replicante">carteira que paga o mesmo</Termo> do que a opção. Se paga o mesmo, custa o mesmo.
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Um mundo com dois futuros">
+
+A ação custa 100 €. Daqui a um ano vale 120 € ou 90 €. O juro é de 5%.
+
+A opção de compra a 100 € paga 20 € ou 0 €.
+
+**1.** Quantas ações? O suficiente para a diferença ser a mesma: 20 ÷ 30 = 0,667.
+
+**2.** Se descer, essas ações valem 60 €. Então pede emprestado o que hoje vale 60 €: 60 ÷ 1,05 = 57,14 €.
+
+**3.** Custo de hoje: 66,67 − 57,14 = **9,52 €**.
+
+**4.** Confirma: se subir, 80 − 60 = 20 €. Se descer, 60 − 60 = 0 €. Igual à opção.
+
+<Pergunta id="7-05-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+<Interacao nome="arvore" />
+
+<Pergunta id="7-05-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Onde está a probabilidade?">
+
+Em lado nenhum usámos a probabilidade de a ação subir. Já está no preço da ação: se todos a achassem melhor, ela não custava 100 €.
+
+Dois investidores, um otimista e um pessimista, chegam ao mesmo preço da opção.
+
+<Pergunta id="7-05-c" />
+
+<Aprofundar titulo="A probabilidade neutra ao risco">
+
+Há um atalho. Procura a probabilidade <Formula tex="p" /> que faz a ação render exatamente o juro:
+
+<Formula bloco tex="p = \frac{(1+r) - d}{u - d} = \frac{1{,}05 - 0{,}9}{1{,}2 - 0{,}9} = 0{,}5" />
+
+O preço é a média com esse <Formula tex="p" />, trazida para hoje:
+
+<Formula bloco tex="C = \frac{p \times 20 + (1-p)\times 0}{1{,}05} = 9{,}52" />
+
+Dá o mesmo que a carteira. Mas <Formula tex="p" /> é uma <Termo id="probabilidade-neutra-ao-risco">probabilidade de cálculo</Termo>. Não diz se a ação vai subir.
+
+Com dois passos, a mesma ação pode acabar em 144, 108 ou 81 €. Faz-se a conta do fim para o princípio, nó a nó, e a opção a dois anos vale 13,61 €. Em cada nó, a carteira tem de ser ajustada.
+
+Com muitos passos muito curtos, a árvore aproxima-se da fórmula da próxima aula.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Usar a tua previsão para dar preço à opção.** A previsão diz se gostas da ação, e não quanto vale o contrato.
+
+**Confundir <Formula tex="p" /> com a realidade.** É um instrumento de cálculo.
+
+**Esquecer que copiar exige negociar.** Com custos altos ou mercados parados, a cópia falha.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Faz a cópia">
+
+<Pergunta id="7-05-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="O que muda o preço">
+
+<Pergunta id="7-05-e" />
+
+</Cartao>

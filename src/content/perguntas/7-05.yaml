@@ -1,0 +1,101 @@
+perguntas:
+  - id: 7-05-a
+    aula: 7-05
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Se a opção custasse 12 € em vez de 9,52 €, o que se podia fazer?
+    opcoes:
+      - texto: Nada, porque depende de a ação subir
+        certa: false
+        porque: A carteira cobre os dois casos.
+      - texto: Vendê-la e montar a carteira por 9,52 €
+        certa: true
+        porque: Ficavas com 2,48 € sem risco nenhum. Muitos fariam o mesmo, até o preço descer.
+      - texto: Comprá-la, porque vai subir
+        certa: false
+        porque: Está cara. O mesmo resultado custa 9,52 €.
+  - id: 7-05-b
+    aula: 7-05
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Aumentas a distância entre o preço que sobe e o que desce. O que acontece ao preço da opção?
+    opcoes:
+      - texto: Fica igual
+        certa: false
+        porque: A distância é o que mais conta.
+      - texto: Sobe
+        certa: true
+        porque: A opção aproveita a subida maior e ignora a descida maior.
+      - texto: Desce
+        certa: false
+        porque: Mais risco baixa o valor de muita coisa, mas aqui a perda está limitada.
+  - id: 7-05-c
+    aula: 7-05
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Um amigo acha que a ação tem 90% de hipóteses de subir. Quanto vale para ele a opção do exemplo?
+    opcoes:
+      - texto: 9,52 €, porque pode copiá-la por esse preço
+        certa: true
+        porque: Se acredita tanto, pode achar a ação barata. A opção segue o preço da ação.
+      - texto: 17,14 €, porque 90% de 20 € são 18 €
+        certa: false
+        porque: Ninguém paga isso pelo que se copia por 9,52 €.
+      - texto: Zero, porque não tem a certeza
+        certa: false
+        porque: O direito tem sempre valor enquanto puder pagar.
+  - id: 7-05-d
+    aula: 7-05
+    uso: aula
+    tipo: numero
+    dificuldade: 3
+    enunciado: Uma ação de 50 € vai valer 60 € ou 40 €. O juro é de 4%. A opção de compra é a 50 €. Quanto vale hoje, em euros?
+    resposta: 5.77
+    tolerancia: 0.02
+    unidade: €
+    resolucao: p = (1,04 − 0,8) ÷ (1,2 − 0,8) = 0,6. Preço = 0,6 × 10 ÷ 1,04 = 5,77 €.
+  - id: 7-05-e
+    aula: 7-05
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Qual destas notícias NÃO muda, por si só, o preço da opção?
+    opcoes:
+      - texto: Um analista acha a subida mais provável, e a ação fica no mesmo preço
+        certa: true
+        porque: O preço da opção segue o da ação. Se este não mexe, nada muda.
+      - texto: A ação passa a oscilar mais
+        certa: false
+        porque: Mais oscilação aumenta o valor da opção.
+      - texto: O preço da ação sobe
+        certa: false
+        porque: O direito de comprar fica mais valioso.
+  - id: 7-05-x
+    aula: 7-05
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Como se encontra o preço de uma opção numa árvore?
+    opcoes:
+      - texto: Fazendo a média dos preços passados
+        certa: false
+        porque: O passado serve para estimar a oscilação, e não o preço.
+      - texto: Montando uma carteira que paga o mesmo
+        certa: true
+        porque: O que paga o mesmo tem de custar o mesmo.
+      - texto: Adivinhando a probabilidade de subir
+        certa: false
+        porque: Essa probabilidade não entra na conta.
+  - id: 7-05-y
+    aula: 7-05
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 3
+    enunciado: Uma opção paga 20 € se a ação subir para 120 € e 0 € se descer para 80 €. Quantas ações precisas para a copiar?
+    resposta: 0.5
+    tolerancia: 0.001
+    unidade: ações
+    resolucao: 20 ÷ (120 − 80) = 0,5.

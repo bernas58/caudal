@@ -1,0 +1,101 @@
+perguntas:
+  - id: 7-14-a
+    aula: 7-14
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Porque é que a queda dos preços piorou a crise dos anos 30?
+    opcoes:
+      - texto: As dívidas ficaram mais pesadas em termos reais
+        certa: true
+        porque: Deves o mesmo número de dólares, mas ganhas menos.
+      - texto: Os preços baixos fizeram as pessoas comprar mais
+        certa: false
+        porque: Quem espera preços ainda mais baixos adia a compra.
+      - texto: Os bancos ficaram mais ricos
+        certa: false
+        porque: Muitos devedores deixaram de pagar, e os bancos caíram.
+  - id: 7-14-b
+    aula: 7-14
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: A fatia de cima só começa a perder quando as perdas passam de 20%. O que a torna perigosa?
+    opcoes:
+      - texto: Os créditos falharem todos pela mesma razão
+        certa: true
+        porque: Com causas separadas, 20% de perdas é quase impossível. Com uma causa comum, não é.
+      - texto: Render mais do que as outras
+        certa: false
+        porque: Rende menos, porque parece mais segura.
+      - texto: Ter um prazo mais longo
+        certa: false
+        porque: O problema não estava no prazo.
+  - id: 7-14-c
+    aula: 7-14
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O que fizeram os bancos centrais em 2008 que não tinham feito nos anos 30?
+    opcoes:
+      - texto: Emprestaram muito e depressa, para a moeda não encolher
+        certa: true
+        porque: Foi a lição da Grande Depressão.
+      - texto: Subiram os juros para acalmar os mercados
+        certa: false
+        porque: Desceram-nos até perto de zero.
+      - texto: Deixaram os bancos resolver sozinhos
+        certa: false
+        porque: Foi o que se fez em 1930.
+  - id: 7-14-d
+    aula: 7-14
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Um conjunto de 100 tem uma fatia de baixo de 10, uma do meio de 20 e uma de cima de 70. Perdem-se 16. Quanto perde a do meio?
+    resposta: 6
+    tolerancia: 0.001
+    unidade: unidades
+    resolucao: A de baixo absorve 10. Sobram 6 para a do meio.
+  - id: 7-14-e
+    aula: 7-14
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O que juntou 1929 e 2008?
+    opcoes:
+      - texto: Uma guerra
+        certa: false
+        porque: Nenhuma das duas começou assim.
+      - texto: Uma subida dos impostos
+        certa: false
+        porque: Não foi essa a causa.
+      - texto: Muita gente a comprar com dinheiro emprestado
+        certa: true
+        porque: Ações num caso, casas no outro. A dívida multiplicou a queda.
+  - id: 7-14-x
+    aula: 7-14
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O que é a titularização?
+    opcoes:
+      - texto: Juntar créditos e vender títulos que recebem os pagamentos
+        certa: true
+        porque: O risco passa de quem emprestou para quem compra.
+      - texto: Transformar uma empresa em sociedade anónima
+        certa: false
+        porque: Isso é outra operação.
+      - texto: Dar títulos de propriedade aos inquilinos
+        certa: false
+        porque: Não tem relação.
+  - id: 7-14-y
+    aula: 7-14
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Uma ação comprada com 10% de dinheiro próprio e 90% de dívida cai 10%. Que percentagem do teu dinheiro perdes?
+    resposta: 100
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: 10% do valor total é exatamente o que puseste.

@@ -1,0 +1,145 @@
+---
+id: 7-14
+modulo: 7
+ordem: 14
+titulo: 1929 e 2008
+minutos: 8
+objetivos:
+  - Contar as duas crises em poucas frases
+  - Comparar as respostas
+  - Explicar as fatias de uma titularização
+prerequisitos:
+  - 7-13
+  - 7-10
+valoresLegais: []
+fontes:
+  - titulo: Stock Market Crash of 1929 (em inglês)
+    entidade: Federal Reserve History
+    url: https://www.federalreservehistory.org/essays/stock-market-crash-of-1929
+    seccao: Página inteira
+    consultadaEm: '2026-12-31'
+  - titulo: The Great Depression (em inglês)
+    entidade: Federal Reserve History
+    url: https://www.federalreservehistory.org/essays/great-depression
+    seccao: Página inteira
+    consultadaEm: '2026-12-31'
+  - titulo: Banking Panics of 1930-31 (em inglês)
+    entidade: Federal Reserve History
+    url: https://www.federalreservehistory.org/essays/banking-panics-1930-31
+    seccao: Página inteira
+    consultadaEm: '2026-12-31'
+  - titulo: Subprime Mortgage Crisis (em inglês)
+    entidade: Federal Reserve History
+    url: https://www.federalreservehistory.org/essays/subprime-mortgage-crisis
+    seccao: Página inteira
+    consultadaEm: '2026-12-31'
+  - titulo: The Great Recession and Its Aftermath (em inglês)
+    entidade: Federal Reserve History
+    url: https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath
+    seccao: Página inteira
+    consultadaEm: '2026-12-31'
+  - titulo: The Financial Crisis Inquiry Report (em inglês)
+    entidade: Comissão de inquérito à crise, EUA, 2011
+    url: https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf
+    seccao: "Capítulo 8: The CDO Machine"
+    consultadaEm: '2026-12-31'
+---
+
+<Cartao tipo="explicacao" titulo="1929">
+
+Nos anos 20, muita gente comprava ações nos EUA com dinheiro emprestado. Punha uma pequena parte, em geral 10%, e devia o resto.
+
+Em 28 de outubro de 1929, o índice Dow Jones caiu quase 13%. No dia seguinte, quase 12%. No verão de 1932 estava 89% abaixo do máximo. Só voltou lá em novembro de 1954.
+
+A queda da bolsa não explica sozinha a Grande Depressão. A partir de 1930 vieram vagas de falências de bancos. A quantidade de moeda caiu quase 30%, e os preços caíram também.
+
+<Pergunta id="7-14-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="2008">
+
+Nos EUA, a dívida das famílias em crédito à habitação passou de 61% do PIB em 1998 para 97% em 2006. Emprestou-se a quem dificilmente podia pagar.
+
+Os créditos eram juntos e vendidos em títulos, a <Termo id="titularizacao">titularização</Termo>. Quem emprestava já não ficava com o risco, e tinha menos razões para ter cuidado.
+
+Os preços das casas pararam de subir. Ninguém sabia que banco tinha os títulos maus, e deixaram de emprestar uns aos outros. O PIB dos EUA caiu 4,3%, e o desemprego passou de menos de 5% para 10%.
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="As fatias">
+
+Um conjunto de créditos vale 100. É dividido em três <Termo id="tranche">fatias</Termo>. As perdas enchem-se de baixo para cima:
+
+- fatia de baixo: 5;
+- fatia do meio: 15;
+- fatia de cima: 80.
+
+Os devedores falham e perdem-se 12.
+
+**1.** A de baixo perde os 5 e desaparece.
+
+**2.** A do meio perde 7, quase metade.
+
+**3.** A de cima não perde nada.
+
+A de cima parece segura. É, desde que as perdas não passem de 20.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+<Interacao nome="tranches" />
+
+<Pergunta id="7-14-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Respostas diferentes">
+
+Nos anos 30, o banco central dos EUA deixou cair milhares de bancos e a moeda encolher.
+
+Em 2008, os bancos centrais desceram os juros até perto de zero e emprestaram em grande escala. Os Estados salvaram bancos. A recessão foi funda, mas não foi a dos anos 30.
+
+Ficou uma conta política: os prejuízos foram de todos, e os ganhos anteriores não.
+
+<Pergunta id="7-14-c" />
+
+<Aprofundar titulo="CDO: titularizar o que sobrou">
+
+As fatias do meio eram difíceis de vender. A solução foi juntá-las de muitos conjuntos e voltar a cortá-las em fatias. O novo produto chamava-se **CDO**. Segundo a comissão de inquérito dos EUA, a maior parte dessas fatias voltava a ter a nota mais alta, embora viesse de títulos com notas baixas.
+
+Vê a conta, com fatias do meio entre 5 e 20 e um CDO em que a parte de cima aguenta 40% de perdas:
+
+- perda de 8% nos créditos: a fatia do meio perde 3 de 15, ou 20%. O topo do CDO não perde nada;
+- perda de 14%: a do meio perde 9 de 15, ou 60%. O topo do CDO perde <Formula tex="(60-40)/60 = 33\%" />;
+- perda de 20%: a do meio desaparece. O topo do CDO perde tudo.
+
+De 8% para 20% de perdas, passa-se de "seguro" a zero. Diversificar entre fatias do meio só ajudava se os conjuntos falhassem por razões diferentes. A razão era a mesma: o preço das casas.
+
+Juntaram-se seguros contra incumprimento, os CDS, vendidos por quem não tinha reservas para os pagar. E um modelo de negócio de notação pago por quem pedia a nota.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Dizer que a queda da bolsa causou tudo.** Em 1929 e em 2008, o que fez a depressão foi o crédito e os bancos.
+
+**Achar que titularizar é mau.** Pode espalhar o risco. Falhou por esconder quem o tinha.
+
+**Contar a história como se fosse óbvia.** Na altura, muita gente séria não viu.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Faz a conta às fatias">
+
+<Pergunta id="7-14-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="O que têm em comum">
+
+<Pergunta id="7-14-e" />
+
+</Cartao>

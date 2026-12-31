@@ -1,0 +1,109 @@
+---
+id: 7-07
+modulo: 7
+ordem: 7
+titulo: As gregas
+minutos: 7
+objetivos:
+  - Usar o delta para prever uma mudança de preço
+  - Cobrir uma opção com ações
+  - Explicar porque a cobertura tem de ser refeita
+prerequisitos:
+  - 7-06
+valoresLegais: []
+fontes:
+  - titulo: Prémio de Ciências Económicas de 1997, comunicado (em inglês)
+    entidade: Fundação Nobel
+    url: https://www.nobelprize.org/prizes/economic-sciences/1997/press-release/
+    seccao: Press release
+    consultadaEm: '2026-12-31'
+  - titulo: An Introduction to Options (em inglês)
+    entidade: Investor.gov, SEC
+    url: https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-63
+    seccao: Boletim ao investidor
+    consultadaEm: '2026-12-31'
+---
+
+<Cartao tipo="explicacao" titulo="Quanto mexe, e com quê">
+
+Os preços das opções mexem por várias razões ao mesmo tempo. As "gregas" medem uma de cada vez:
+
+- **<Termo id="delta">Delta</Termo>:** se a ação subir 1 €.
+- **<Termo id="gama">Gama</Termo>:** quanto muda o próprio delta.
+- **Vega:** se a volatilidade subir 1 ponto.
+- **<Termo id="teta">Teta</Termo>:** se passar um dia.
+
+São para as opções o que a <Termo id="duracao">duração</Termo> é para as obrigações.
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Ler as gregas">
+
+Opção de compra da aula anterior: ação a 100 €, um ano, 20% de volatilidade. Custa 9,41 €.
+
+- Delta 0,60: se a ação subir 1 €, a opção sobe cerca de 0,60 €.
+- Vega 0,39: mais 1 ponto de volatilidade, mais 0,39 €.
+- Teta −0,015: cada dia custa cerca de 1,5 cêntimos.
+
+<Pergunta id="7-07-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+<Interacao nome="gregas" />
+
+<Pergunta id="7-07-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Cobrir com o delta">
+
+Um banco vendeu 1 000 opções com delta 0,60. Se a ação subir 1 €, perde cerca de 600 €.
+
+Compra 600 ações. Agora ganha 600 € com elas. As duas coisas anulam-se.
+
+Mas o delta muda. Se a ação subir para 101 €, já é 0,618. O banco tem de comprar mais 18 ações. Se descer, tem de vender.
+
+<Pergunta id="7-07-c" />
+
+<Aprofundar titulo="Cobertura dinâmica">
+
+Para um movimento <Formula tex="dS" /> num tempo <Formula tex="dt" />, com o delta coberto:
+
+<Formula bloco tex="dC - \Delta\,dS \approx \tfrac12\,\Gamma\,(dS)^2 + \Theta\,dt" />
+
+Quem **comprou** a opção tem <Formula tex="\Gamma > 0" /> e <Formula tex="\Theta < 0" />: ganha com qualquer movimento grande e paga um pouco todos os dias. Quem **vendeu** tem o contrário.
+
+Na equação de Black-Scholes, sem juros, <Formula tex="\Theta = -\tfrac12\sigma^2S^2\Gamma" />. Os dois lados equilibram-se se a ação mexer exatamente <Formula tex="\sigma" />. Se mexer mais, ganha quem comprou. Por isso se diz que negociar opções cobertas é negociar **volatilidade**, e não direção.
+
+Exemplo: <Formula tex="\Gamma = 0{,}0193" />. Se a ação saltar 5 €, o ganho extra é cerca de <Formula tex="\tfrac12 \times 0{,}0193 \times 25 = 0{,}24" /> € por opção.
+
+O gama é maior perto do fim do prazo e do preço de exercício. Aí a cobertura muda muito depressa. E se o mercado saltar de um preço para outro, sem passar pelo meio, não há tempo de ajustar.
+
+Quando muitos vendedores se cobrem ao mesmo tempo, todos compram na subida e vendem na descida. A cobertura de cada um pode aumentar o movimento de todos.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Tratar o delta como fixo.** Muda com o preço e com o tempo.
+
+**Esquecer o teta.** Podes acertar na direção e perder, se demorar.
+
+**Pensar que coberto quer dizer sem risco.** Sobra o gama, a volatilidade e os saltos.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Calcula a cobertura">
+
+<Pergunta id="7-07-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Passou o tempo">
+
+<Pergunta id="7-07-e" />
+
+</Cartao>

@@ -1,0 +1,110 @@
+---
+id: 7-10
+modulo: 7
+ordem: 10
+titulo: Quando os modelos falham
+minutos: 7
+objetivos:
+  - Encontrar a hipótese frágil de um modelo
+  - Explicar porque a correlação sobe nas crises
+  - Fazer três perguntas a qualquer número de risco
+prerequisitos:
+  - 7-08
+  - 7-09
+valoresLegais: []
+fontes:
+  - titulo: The Financial Crisis Inquiry Report (em inglês)
+    entidade: Comissão de inquérito à crise, EUA, 2011
+    url: https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf
+    seccao: "Capítulo 8: The CDO Machine"
+    consultadaEm: '2026-12-31'
+  - titulo: Stress testing principles (em inglês)
+    entidade: Comité de Basileia, BIS
+    url: https://www.bis.org/bcbs/publ/d450.htm
+    seccao: Resumo
+    consultadaEm: '2026-12-31'
+  - titulo: Minimum capital requirements for market risk (em inglês)
+    entidade: Comité de Basileia, BIS
+    url: https://www.bis.org/bcbs/publ/d457.htm
+    seccao: "Resumo: expected shortfall"
+    consultadaEm: '2026-12-31'
+---
+
+<Cartao tipo="explicacao" titulo="Um mapa não é o terreno">
+
+Todos os modelos deixam coisas de fora. É para isso que servem. O problema é quando o que ficou de fora era o que importava.
+
+O <Termo id="risco-de-modelo">risco de modelo</Termo> aparece de três formas:
+
+- a **hipótese** é falsa;
+- os **dados** não incluem um caso mau;
+- o modelo está certo, mas é **usado** para outra coisa.
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Cinco empréstimos">
+
+Cinco empréstimos têm, cada um, 10% de hipóteses de falhar. Qual é a probabilidade de falharem todos?
+
+**1.** Se forem independentes: 0,1 × 0,1 × 0,1 × 0,1 × 0,1 = 0,00001. Uma em cem mil.
+
+**2.** Se dependerem todos da mesma coisa: 10%. Uma em dez.
+
+Mesmos empréstimos, mesmas probabilidades. A hipótese sobre a ligação entre eles mudou o resultado dez mil vezes.
+
+<Pergunta id="7-10-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+<Interacao nome="modelo-correlacao" />
+
+<Pergunta id="7-10-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Foi o que aconteceu em 2008">
+
+A comissão que investigou a crise nos EUA descreve-o assim: títulos feitos de créditos à habitação foram tratados como se as perdas de uma região fossem compensadas por outras. Quando os preços das casas caíram em todo o lado, falharam juntos.
+
+Muitos desses títulos tinham a nota mais alta. A nota vinha do modelo.
+
+<Pergunta id="7-10-c" />
+
+<Aprofundar titulo="Caudas, regimes e reflexos">
+
+**Caudas gordas.** Com a curva normal, um dia a 5 desvios-padrão aconteceria uma vez em milhares de anos. Nos mercados acontece bem mais. Na segunda-feira, 28 de outubro de 1929, o índice Dow Jones caiu quase 13%, e no dia seguinte quase 12%.
+
+**Regimes.** Volatilidade e correlações não são constantes. Vêm em períodos calmos e agitados. Nas quedas grandes, quase tudo cai junto, e a <Termo id="diversificacao">diversificação</Termo> falha quando mais se precisa dela.
+
+**O modelo muda o mundo.** Se todos usam o mesmo VaR, todos vendem quando ele sobe. A venda aumenta a volatilidade, o VaR sobe outra vez, e vende-se mais. O modelo era razoável para um, e perigoso para todos.
+
+**Estimar também erra.** Com pouca informação, a incerteza dos parâmetros pode ser maior do que o risco que medem. Uma probabilidade estimada em 0,1% com poucos casos podia ser 0,5%.
+
+**Defesas:** usar mais do que um modelo, testes de esforço com cenários inventados, limites simples que não dependem de nenhum modelo, como dívida máxima, e alguém com poder para dizer que não.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Confiar mais porque é complicado.** Um modelo complexo tem mais sítios onde esconder uma hipótese.
+
+**Deitar fora todos os modelos.** Decidir sem modelo é usar um que ninguém escreveu.
+
+**Mostrar um número sem dizer o que o faria mudar.**
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Independentes ou não?">
+
+<Pergunta id="7-10-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="A melhor pergunta">
+
+<Pergunta id="7-10-e" />
+
+</Cartao>

@@ -1,0 +1,126 @@
+---
+id: 7-01
+modulo: 7
+ordem: 1
+titulo: O que é um derivado
+minutos: 6
+objetivos:
+  - Explicar de onde vem o valor de um derivado
+  - Distinguir cobrir um risco de apostar nele
+  - Dizer quem fica do outro lado do contrato
+prerequisitos:
+  - 6-05
+  - 6-07
+valoresLegais: []
+fontes:
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/20-1-the-importance-of-risk-management
+    seccao: Secção 20.1, "Hedging and Speculating"
+    consultadaEm: '2026-12-31'
+  - titulo: OTC derivatives statistics at end-June 2025 (em inglês)
+    entidade: Banco de Pagamentos Internacionais (BIS)
+    url: https://www.bis.org/publ/otc_hy2512.htm
+    seccao: Key takeaways
+    consultadaEm: '2026-12-31'
+  - titulo: Clearing obligation and risk mitigation techniques under EMIR (em inglês)
+    entidade: ESMA
+    url: https://www.esma.europa.eu/post-trading/clearing-obligation-and-risk-mitigation-techniques-under-emir
+    seccao: Clearing obligation
+    consultadaEm: '2026-12-31'
+---
+
+<Cartao tipo="explicacao" titulo="Um contrato sobre outra coisa">
+
+Um <Termo id="derivado">derivado</Termo> é um contrato cujo valor depende do preço de outra coisa: trigo, petróleo, uma taxa de juro, uma ação.
+
+Não compras o trigo. Combinas hoje o que acontece conforme o preço que ele tiver.
+
+Há três famílias, e este módulo trata delas:
+
+- **Contratos a prazo e futuros:** preço fechado hoje, entrega mais tarde.
+- **Swaps:** trocar uma série de pagamentos por outra.
+- **Opções:** o direito de comprar ou vender, sem a obrigação.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Cobrir ou apostar">
+
+O mesmo contrato serve para duas coisas opostas.
+
+**<Termo id="cobertura">Cobrir</Termo>:** já tens um risco e livras-te dele. Um agricultor fecha hoje o preço da colheita.
+
+**Apostar:** não tinhas risco nenhum e passas a ter.
+
+<Pergunta id="7-01-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="O agricultor e a moagem">
+
+Um agricultor vai colher 100 toneladas de trigo. Combina vendê-las a uma moagem, daqui a 6 meses, a 200 € cada.
+
+**1.** Se o trigo descer para 170 €, o mercado pagava 17 000 €. Pelo contrato recebe 20 000 €. O contrato vale-lhe 3 000 €.
+
+**2.** Se subir para 240 €, o mercado pagava 24 000 €. Recebe na mesma 20 000 €. O contrato custa-lhe 4 000 €.
+
+**3.** Nos dois casos fica com 20 000 €. Trocou a hipótese de ganhar mais pela certeza de não perder.
+
+O que um ganha no contrato, o outro perde. A soma é sempre zero.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+<Interacao nome="contrato-prazo" />
+
+<Pergunta id="7-01-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Quem está do outro lado">
+
+Um contrato só vale se a outra parte cumprir. Esse é o risco de <Termo id="contraparte">contraparte</Termo>.
+
+Os derivados negociados fora de bolsa são enormes. Em junho de 2025, os contratos em aberto referiam-se a 846 biliões de dólares, contados à maneira portuguesa (846 milhões de milhões).
+
+Esse número é o **valor nocional**: a base das contas, e não o que se pode perder. O valor de mercado era de 21,8 biliões.
+
+<Pergunta id="7-01-c" />
+
+<Aprofundar titulo="A câmara de compensação">
+
+Numa rede de contratos entre muitos bancos, a queda de um pode arrastar os outros. Ninguém sabe ao certo quem deve a quem.
+
+Uma **contraparte central** mete-se no meio de cada contrato: é a compradora de quem vende e a vendedora de quem compra. Assim:
+
+- Soma as posições de cada um. Se A deve 10 a B, B deve 10 a C e C deve 10 a A, sobra zero.
+- Pede uma garantia à entrada e outra todos os dias, conforme o preço mexe.
+- Se um membro falha, usa primeiro as garantias dele, depois um fundo de todos.
+
+Na União Europeia, o regulamento EMIR obriga a compensar assim certas classes de derivados. O risco não desaparece: concentra-se numa entidade que não pode falhar.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Achar que derivado quer dizer aposta.** Muitas empresas usam-nos para terem menos risco.
+
+**Ler o valor nocional como perda possível.** É a base da conta.
+
+**Esquecer a contraparte.** Um seguro só protege se quem o vendeu puder pagar.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Faz a conta">
+
+<Pergunta id="7-01-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Cobertura ou aposta?">
+
+<Pergunta id="7-01-e" />
+
+</Cartao>

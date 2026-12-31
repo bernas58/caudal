@@ -1,0 +1,107 @@
+perguntas:
+  - id: 7-11-a
+    aula: 7-11
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Tens duas ações. Uma subiu 30%, a outra desceu 30%. Precisas de dinheiro. O que conta para escolher qual vender?
+    opcoes:
+      - texto: O que esperas de cada uma daqui para a frente, e os impostos
+        certa: true
+        porque: O passado não diz qual vai render mais.
+      - texto: Vender a que subiu, porque o ganho fica garantido
+        certa: false
+        porque: É a aversão à perda a falar.
+      - texto: Nunca vender a que desceu, porque só perdes se venderes
+        certa: false
+        porque: Já perdeste. Vale menos, vendas ou não.
+  - id: 7-11-b
+    aula: 7-11
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: '"Já investi tanto nisto que agora não posso parar." Que erro é este?'
+    opcoes:
+      - texto: Custo irrecuperável
+        certa: true
+        porque: O que já gastaste não volta em nenhum dos casos. Decide pelo que falta.
+      - texto: Ancoragem
+        certa: false
+        porque: Aí o que prende é um número que se viu primeiro.
+      - texto: Excesso de confiança
+        certa: false
+        porque: Aqui a pessoa pode até estar com dúvidas.
+  - id: 7-11-c
+    aula: 7-11
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Como te defendes de uma moldura?
+    opcoes:
+      - texto: Reescrevendo a frase ao contrário e em euros
+        certa: true
+        porque: Se a decisão mudar, era a moldura que estava a decidir.
+      - texto: Escolhendo a frase mais simpática
+        certa: false
+        porque: É exatamente o que quem escreve espera.
+      - texto: Ignorando os números
+        certa: false
+        porque: Os números ajudam. O problema é a forma de os mostrar.
+  - id: 7-11-d
+    aula: 7-11
+    uso: aula
+    tipo: numero
+    dificuldade: 3
+    enunciado: Usa v(x) = √x nos ganhos e −2√|x| nas perdas. Quanto vale uma aposta com 50% de ganhar 400 € e 50% de perder 100 €?
+    resposta: 0
+    tolerancia: 0.001
+    unidade: pontos
+    resolucao: 0,5 × 20 − 0,5 × 2 × 10 = 0. Só aceita se o ganho for quatro vezes a perda, com estes números.
+  - id: 7-11-e
+    aula: 7-11
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: '"A casa valia 300 000 € em 2022, por isso não vendo por menos." Que viés pesa mais?'
+    opcoes:
+      - texto: Ancoragem num preço antigo
+        certa: true
+        porque: Os compradores de hoje não querem saber do preço de 2022.
+      - texto: Efeito de manada
+        certa: false
+        porque: Aqui ninguém está a copiar os outros.
+      - texto: Confirmação
+        certa: false
+        porque: Seria procurar só notícias que lhe dessem razão.
+  - id: 7-11-x
+    aula: 7-11
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que é a aversão à perda?
+    opcoes:
+      - texto: Perder dói mais do que agrada ganhar o mesmo
+        certa: true
+        porque: Leva a guardar o que desceu e a vender o que subiu.
+      - texto: Não gostar de correr riscos em nenhum caso
+        certa: false
+        porque: Nas perdas, muita gente até arrisca mais.
+      - texto: Ter medo de gastar
+        certa: false
+        porque: É outra coisa.
+  - id: 7-11-y
+    aula: 7-11
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um viés distingue-se de um erro ao acaso porque...
+    opcoes:
+      - texto: Puxa sempre para o mesmo lado
+        certa: true
+        porque: Por isso se pode prever e contrariar.
+      - texto: É sempre maior
+        certa: false
+        porque: O tamanho não é o que os separa.
+      - texto: Só acontece a quem não estudou
+        certa: false
+        porque: Os especialistas também os têm.

@@ -1,0 +1,111 @@
+---
+id: 7-03
+modulo: 7
+ordem: 3
+titulo: Swaps
+minutos: 6
+objetivos:
+  - Explicar uma troca de juros
+  - Calcular o custo de um crédito depois do swap
+  - Perceber porque um swap ganha ou perde valor
+prerequisitos:
+  - 7-02
+  - 1-11
+valoresLegais: []
+fontes:
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/20-4-interest-rate-risk
+    seccao: Secção 20.4, "Swap-Based Hedging"
+    consultadaEm: '2026-12-31'
+  - titulo: OTC derivatives statistics at end-June 2025 (em inglês)
+    entidade: Banco de Pagamentos Internacionais (BIS)
+    url: https://www.bis.org/publ/otc_hy2512.htm
+    seccao: Key takeaways
+    consultadaEm: '2026-12-31'
+---
+
+<Cartao tipo="explicacao" titulo="Trocar pagamentos">
+
+Um <Termo id="swap">swap</Termo> é um acordo para trocar pagamentos durante uns anos.
+
+O mais comum é o de taxa de juro. Um lado paga uma taxa **fixa**. O outro paga uma taxa **variável**, por exemplo a <Termo id="euribor">Euribor</Termo>.
+
+A dívida original não muda. O swap fica por cima dela.
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="De variável para fixa">
+
+Uma empresa deve 1 000 000 € e paga Euribor + 1%. Tem medo de que a Euribor suba.
+
+Faz um swap: paga 3% fixos e recebe a Euribor.
+
+**1.** No crédito, paga Euribor + 1%.
+
+**2.** No swap, paga 3% e recebe a Euribor.
+
+**3.** A Euribor entra e sai. Sobra 3% + 1% = **4%**, seja ela qual for.
+
+São 40 000 € por ano, garantidos. Se a Euribor descer para 1%, continua a pagar 4%.
+
+<Pergunta id="7-03-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+<Interacao nome="swap" />
+
+<Pergunta id="7-03-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Quanto vale um swap">
+
+No início, um swap a preços justos vale zero: nenhum lado paga ao outro.
+
+Depois as taxas mexem. Se pagas 3% e um contrato novo já custa 4%, o teu é melhor e vale dinheiro. Para o outro lado, vale o mesmo com sinal menos.
+
+<Pergunta id="7-03-c" />
+
+<Aprofundar titulo="Valorizar um swap">
+
+O valor, para quem paga a taxa fixa, é a diferença de taxas em cada ano, trazida para hoje:
+
+<Formula bloco tex="V = \sum_{t=1}^{n} \frac{N\,(y - c)}{(1+y)^t}" />
+
+Com <Formula tex="N = 1\,000\,000" /> €, taxa fixa <Formula tex="c = 3\%" />, taxa de mercado <Formula tex="y = 4\%" /> e 2 anos pela frente:
+
+10 000 ÷ 1,04 + 10 000 ÷ 1,04² = **18 861 €**.
+
+É como ter duas obrigações de sinal contrário: deves uma de taxa fixa e tens uma de taxa variável. A de taxa variável vale sempre perto do nominal, e por isso é a fixa que mexe.
+
+Na prática usa-se uma taxa diferente para cada prazo, tirada da curva de juros. A lógica é a mesma.
+
+Por esta razão o swap tem <Termo id="duracao">duração</Termo>. Bancos e seguradoras usam-no para acertar o prazo do que têm com o prazo do que devem.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Pensar que o swap substitui o empréstimo.** São dois contratos. Se pagares o crédito mais cedo, o swap continua.
+
+**Achar que fixar poupa dinheiro.** Compra certeza. Às vezes sai mais caro.
+
+**Assinar sem saber o custo de sair.** Quando as taxas descem, sair pode custar muito.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Calcula o custo final">
+
+<Pergunta id="7-03-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Quem precisa de quê">
+
+<Pergunta id="7-03-e" />
+
+</Cartao>

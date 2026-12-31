@@ -1,0 +1,101 @@
+perguntas:
+  - id: 7-07-a
+    aula: 7-07
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: A ação sobe 2 €. Em quanto muda, mais ou menos, esta opção?
+    opcoes:
+      - texto: Sobe cerca de 1,20 €
+        certa: true
+        porque: 2 × 0,60 €.
+      - texto: Sobe 2 €
+        certa: false
+        porque: Só acontece quando a opção já se comporta como a própria ação, com delta 1.
+      - texto: Sobe 0,30 €
+        certa: false
+        porque: Dividiste em vez de multiplicar.
+  - id: 7-07-b
+    aula: 7-07
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Quando a ação está muito acima do preço de exercício, o delta aproxima-se de...
+    opcoes:
+      - texto: "1"
+        certa: true
+        porque: É quase certo que a opção será usada. Mexe como a ação.
+      - texto: "0"
+        certa: false
+        porque: Isso acontece muito abaixo do preço de exercício.
+      - texto: 0,5
+        certa: false
+        porque: É perto do meio, com a ação perto do preço de exercício.
+  - id: 7-07-c
+    aula: 7-07
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Quem vendeu opções e se cobre assim, o que faz quando a ação sobe?
+    opcoes:
+      - texto: Compra mais ações, já mais caras
+        certa: true
+        porque: Compra caro e vende barato. É esse o custo que o prémio tem de pagar.
+      - texto: Vende ações, para realizar o ganho
+        certa: false
+        porque: Ficava descoberto do lado que mais dói.
+      - texto: Nada, porque já estava coberto
+        certa: false
+        porque: Estava coberto para o preço anterior.
+  - id: 7-07-d
+    aula: 7-07
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Vendeste 400 opções de compra com delta 0,35. Quantas ações tens de comprar para ficares coberto?
+    resposta: 140
+    tolerancia: 0.01
+    unidade: ações
+    resolucao: 400 × 0,35 = 140.
+  - id: 7-07-e
+    aula: 7-07
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Compraste uma opção de compra. Passaram 3 meses e a ação está exatamente no mesmo preço. O que aconteceu à opção, se nada mais mudou?
+    opcoes:
+      - texto: Perdeu valor
+        certa: true
+        porque: Há menos tempo para a ação subir. É o teta.
+      - texto: Ficou igual
+        certa: false
+        porque: O tempo é um dos cinco números da fórmula.
+      - texto: Ganhou valor
+        certa: false
+        porque: Mais tempo daria mais valor. Aqui há menos.
+  - id: 7-07-x
+    aula: 7-07
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O que mede o delta?
+    opcoes:
+      - texto: A diferença entre o preço de compra e o de venda
+        certa: false
+        porque: Isso é o spread de mercado.
+      - texto: Quanto muda a opção quando a ação sobe 1 €
+        certa: true
+        porque: É a sensibilidade mais usada.
+      - texto: Quanto perde a opção por dia
+        certa: false
+        porque: Isso é o teta.
+  - id: 7-07-y
+    aula: 7-07
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Uma opção tem delta 0,4. A ação sobe 5 €. Quanto sobe a opção, em euros, aproximadamente?
+    resposta: 2
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 5 × 0,4 = 2 €.

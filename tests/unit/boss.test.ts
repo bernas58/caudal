@@ -79,3 +79,12 @@ test('módulo 6: a entrada da casa não aguenta a queda e reequilibrar volta aos
     expect(k.fica).toBeLessThan(k.casa!); expect((k.acoesDepois! + k.mover!) / k.totalDepois!).toBeCloseTo(0.6, 9); expect(k.risco).toBeLessThan(k.riscoSomado!);
   }
 });
+test('módulo 7: sem proteção passa o limite, com proteção cumpre-o no cenário, e o choque real é pior', () => {
+  for (let t = 0; t < 200; t++) {
+    const k = BOSSES[7]!.gerarCaso(t).contas;
+    expect(k.perdaCenario).toBeGreaterThan(k.limite!); expect(k.cobrir).toBeLessThan(6000000);
+    expect(((6000000 - k.cobrir!) * k.queda!) / 100 + k.perdaObrigacoes!).toBeCloseTo(k.limite!, 4);
+    expect(k.perdaReal).toBeCloseTo(k.semProtecao! - k.ganhoFuturos!, 4); expect(k.perdaReal).toBeGreaterThan(k.limite!); expect(k.perdaReal).toBeLessThan(k.semProtecao!);
+    expect(k.cauda).toBeGreaterThan(k.var!);
+  }
+});

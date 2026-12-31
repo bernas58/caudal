@@ -1,0 +1,101 @@
+perguntas:
+  - id: 7-02-a
+    aula: 7-02
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Porque é que a bolsa pede margem e acerta contas todos os dias?
+    opcoes:
+      - texto: Para baixar o preço do contrato
+        certa: false
+        porque: A margem não mexe no preço.
+      - texto: Para as perdas nunca crescerem sem haver dinheiro que as cubra
+        certa: true
+        porque: Quem não consegue pagar sai cedo, com uma perda pequena.
+      - texto: Para cobrar uma comissão
+        certa: false
+        porque: As comissões são à parte. A margem continua a ser tua.
+  - id: 7-02-b
+    aula: 7-02
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: A margem é 10% do valor do contrato. O preço mexe 3% contra ti. Quanto perdes, em percentagem da margem?
+    opcoes:
+      - texto: 13%
+        certa: false
+        porque: Não se somam. A perda é calculada sobre o valor inteiro.
+      - texto: 30%
+        certa: true
+        porque: Com 10% de margem, tudo é multiplicado por 10.
+      - texto: 3%
+        certa: false
+        porque: Isso é o que mexeu o preço. Tu só puseste um décimo.
+  - id: 7-02-c
+    aula: 7-02
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O preço a prazo está acima do preço de hoje. O que podes concluir?
+    opcoes:
+      - texto: Que comprar hoje dá lucro certo
+        certa: false
+        porque: O lucro é comido pelos juros e pelo armazém.
+      - texto: Que juros e armazém custam dinheiro, e pouco mais
+        certa: true
+        porque: A diferença pode vir toda da conta, sem ninguém achar que o preço vai subir.
+      - texto: Que o mercado prevê uma subida
+        certa: false
+        porque: É o engano mais comum. A fórmula não tem lá nenhuma previsão.
+  - id: 7-02-d
+    aula: 7-02
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Uma tonelada de cobre custa hoje 8 000 €. O juro é de 5% e guardar custa 100 € por ano. Qual é o preço a prazo a um ano?
+    resposta: 8500
+    tolerancia: 0.5
+    unidade: €
+    resolucao: 8 000 × 1,05 + 100 = 8 500 €.
+  - id: 7-02-e
+    aula: 7-02
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma empresa precisa de 137 toneladas de um metal raro, a 12 de março. O que encaixa melhor?
+    opcoes:
+      - texto: Guardar dinheiro e esperar
+        certa: false
+        porque: Fica com o risco todo do preço.
+      - texto: Um contrato a prazo feito à medida
+        certa: true
+        porque: Aceita qualquer quantidade e qualquer data. Em troca, tem de confiar na contraparte.
+      - texto: Um futuro de bolsa
+        certa: false
+        porque: Só existem tamanhos e datas normalizados, e pode nem haver para esse metal.
+  - id: 7-02-x
+    aula: 7-02
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Quem acerta contas todos os dias?
+    opcoes:
+      - texto: Nenhum dos dois
+        certa: false
+        porque: O acerto diário é a grande marca dos futuros.
+      - texto: Os futuros de bolsa
+        certa: true
+        porque: O ganho e a perda passam de conta para conta no fim de cada dia.
+      - texto: Os contratos a prazo privados
+        certa: false
+        porque: Em regra, só se acertam no fim.
+  - id: 7-02-y
+    aula: 7-02
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: "Preço de hoje: 400 €. Juro: 2%. Sem custos de guardar. Qual é o preço a prazo a um ano?"
+    resposta: 408
+    tolerancia: 0.01
+    unidade: €
+    resolucao: 400 × 1,02 = 408 €.

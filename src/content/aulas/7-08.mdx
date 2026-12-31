@@ -1,0 +1,108 @@
+---
+id: 7-08
+modulo: 7
+ordem: 8
+titulo: VaR e perda esperada
+minutos: 8
+objetivos:
+  - Ler um VaR sem o confundir com a perda máxima
+  - Calcular um VaR a partir de perdas passadas
+  - Explicar porque se usa também a perda esperada
+prerequisitos:
+  - 6-07
+valoresLegais: []
+fontes:
+  - titulo: Minimum capital requirements for market risk (em inglês)
+    entidade: Comité de Basileia, BIS
+    url: https://www.bis.org/bcbs/publ/d457.htm
+    seccao: "Resumo: expected shortfall"
+    consultadaEm: '2026-12-31'
+  - titulo: Stress testing principles (em inglês)
+    entidade: Comité de Basileia, BIS
+    url: https://www.bis.org/bcbs/publ/d450.htm
+    seccao: Resumo
+    consultadaEm: '2026-12-31'
+---
+
+<Cartao tipo="explicacao" titulo="Um número para o risco">
+
+O diretor de um banco pergunta: "quanto podemos perder amanhã?" A resposta honesta é "tudo". Não ajuda.
+
+O <Termo id="var">VaR</Termo> muda a pergunta: **que perda só é ultrapassada em 1 dia em cada 100?**
+
+"VaR a 99% de 10 000 €, a um dia" quer dizer: em 99 dias em 100, a perda fica abaixo de 10 000 €.
+
+<Pergunta id="7-08-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Contar os piores dias">
+
+Tens os últimos 100 dias de uma carteira. As cinco maiores perdas foram:
+
+5,2%, 4,1%, 3,3%, 2,9% e 2,4%.
+
+**1.** VaR a 95%: a quinta pior. **2,4%**.
+
+**2.** E quando é pior do que isso, quanto se perde em média? (5,2 + 4,1 + 3,3 + 2,9 + 2,4) ÷ 5 = **3,58%**.
+
+O segundo número é a <Termo id="perda-esperada">perda esperada</Termo> na cauda. Olha para dentro dos dias maus.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+<Interacao nome="var" />
+
+<Pergunta id="7-08-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="O que o VaR esconde">
+
+Duas carteiras têm o mesmo VaR de 10 000 €. Nos dias maus, uma perde 11 000 € e a outra perde 500 000 €. O VaR não vê a diferença.
+
+A perda esperada vê. Por isso o Comité de Basileia passou a usá-la, em vez do VaR, para calcular o capital que os bancos precisam contra o risco de mercado.
+
+<Pergunta id="7-08-c" />
+
+<Aprofundar titulo="Três maneiras de calcular">
+
+**Histórica.** Ordenas as perdas passadas, como no exemplo. Não supõe nenhuma curva. Mas só conhece o que já aconteceu.
+
+**Paramétrica.** Supões que os retornos seguem a curva normal, com volatilidade <Formula tex="\sigma" />:
+
+<Formula bloco tex="\text{VaR}_{99\%} = 2{,}326\,\sigma V \qquad \text{ES}_{\alpha} = \sigma V\,\frac{\varphi(z_\alpha)}{1-\alpha}" />
+
+Com <Formula tex="V = 100\,000" /> € e <Formula tex="\sigma = 1\%" /> por dia, o VaR a 99% é 2 326 €. A perda esperada a 97,5% é 2 338 €: com a curva normal, os dois quase coincidem. Com caudas mais gordas, não.
+
+Para 10 dias costuma multiplicar-se por <Formula tex="\sqrt{10}" />: 7 357 €. Só é válido se os dias forem independentes e a volatilidade não mudar. Numa crise, falham as duas coisas.
+
+**Monte Carlo.** Sorteias milhares de futuros a partir de um modelo e contas os piores. Serve para carteiras com opções. É tão bom quanto o modelo.
+
+**Verificar.** Conta os dias em que a perda passou o VaR. Com 250 dias a 99%, esperam-se 2 ou 3. Se foram 12, o modelo está errado. E completa com **testes de esforço**: "e se 2008 se repetisse?"
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Chamar-lhe perda máxima.** É o princípio da zona má, e não o fim.
+
+**Medir em anos calmos.** O VaR é mais baixo mesmo antes de uma crise.
+
+**Escolher só o nível de confiança que dá um número bonito.** Mostra sempre o nível e o prazo.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Calcula a média da cauda">
+
+<Pergunta id="7-08-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Confirmar o modelo">
+
+<Pergunta id="7-08-e" />
+
+</Cartao>

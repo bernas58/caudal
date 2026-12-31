@@ -1,0 +1,101 @@
+perguntas:
+  - id: 7-01-a
+    aula: 7-01
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Uma companhia aérea fecha hoje o preço do combustível do próximo ano. O que está a fazer?
+    opcoes:
+      - texto: A garantir que paga o preço mais baixo
+        certa: false
+        porque: Se o preço cair, paga mais do que os outros. Garante um preço certo, e não o melhor.
+      - texto: A cobrir um risco que já tem
+        certa: true
+        porque: Vai precisar do combustível de qualquer maneira. O contrato torna o custo conhecido.
+      - texto: A apostar na subida do petróleo
+        certa: false
+        porque: Seria uma aposta se não precisasse do combustível.
+  - id: 7-01-b
+    aula: 7-01
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O trigo subiu e o agricultor "perdeu" no contrato. A cobertura correu mal?
+    opcoes:
+      - texto: Sim, porque a moagem ganhou
+        certa: false
+        porque: A moagem também se protegeu, da subida.
+      - texto: Não, porque o trigo dele vale mais na mesma medida
+        certa: true
+        porque: O contrato e a colheita anulam-se. Era esse o objetivo.
+      - texto: Sim, porque teria ganho mais sem contrato
+        certa: false
+        porque: Isso só se sabe depois. Na altura de decidir, o preço podia ter caído.
+  - id: 7-01-c
+    aula: 7-01
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Duas empresas trocam juros sobre 1 milhão de euros. O milhão nunca muda de mãos. Como se chama esse milhão?
+    opcoes:
+      - texto: Capital próprio
+        certa: false
+        porque: Isso é o que sobra numa empresa depois das dívidas.
+      - texto: Valor nocional
+        certa: true
+        porque: Só serve para calcular os pagamentos.
+      - texto: Valor de mercado
+        certa: false
+        porque: O valor de mercado é quanto custaria hoje substituir o contrato. É muito menor.
+  - id: 7-01-d
+    aula: 7-01
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Uma moagem fechou 50 toneladas a 210 €. No dia da entrega, o mercado está a 235 €. Quantos euros poupou a moagem com o contrato?
+    resposta: 1250
+    tolerancia: 0.01
+    unidade: €
+    resolucao: (235 − 210) × 50 = 1 250 €. O agricultor deixou de ganhar o mesmo.
+  - id: 7-01-e
+    aula: 7-01
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma pessoa sem negócio nenhum compra um contrato que ganha se o petróleo subir. O que é isto?
+    opcoes:
+      - texto: Um investimento sem risco, porque há câmara de compensação
+        certa: false
+        porque: A câmara protege do incumprimento do outro, e não do preço.
+      - texto: Uma aposta, porque cria um risco que não existia
+        certa: true
+        porque: Antes, o preço do petróleo quase não lhe mexia no bolso.
+      - texto: Uma cobertura, porque o contrato é o mesmo
+        certa: false
+        porque: O contrato é o mesmo. O que muda é o que já tens.
+  - id: 7-01-x
+    aula: 7-01
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: De que depende o valor de um derivado?
+    opcoes:
+      - texto: Só da taxa do banco central
+        certa: false
+        porque: As taxas contam, mas um derivado pode referir-se a trigo ou a ações.
+      - texto: Do preço de outra coisa, a que o contrato se refere
+        certa: true
+        porque: É daí que vem o nome.
+      - texto: Dos lucros da empresa que o emitiu
+        certa: false
+        porque: Isso descreve uma ação.
+  - id: 7-01-y
+    aula: 7-01
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Fechaste a venda de 200 unidades a 15 €. No dia, o preço é 12 €. Quantos euros ganhas face a vender no mercado?
+    resposta: 600
+    tolerancia: 0.01
+    unidade: €
+    resolucao: (15 − 12) × 200 = 600 €.

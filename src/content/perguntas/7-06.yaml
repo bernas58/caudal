@@ -1,0 +1,107 @@
+perguntas:
+  - id: 7-06-a
+    aula: 7-06
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Qual destes não entra na fórmula?
+    opcoes:
+      - texto: A volatilidade
+        certa: false
+        porque: Entra, e é a parte mais difícil de saber.
+      - texto: O retorno esperado da ação
+        certa: true
+        porque: Tal como na árvore, já está dentro do preço dela.
+      - texto: O tempo que falta
+        certa: false
+        porque: Entra. Mais tempo dá mais oportunidades.
+  - id: 7-06-b
+    aula: 7-06
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Só a volatilidade sobe. O que acontece às opções de compra e de venda?
+    opcoes:
+      - texto: Sobem as duas
+        certa: true
+        porque: Cada uma aproveita o seu lado do movimento e perde só o prémio.
+      - texto: Sobe a de compra e desce a de venda
+        certa: false
+        porque: Isso acontece quando sobe o preço da ação.
+      - texto: Descem as duas
+        certa: false
+        porque: Seria assim se a perda não estivesse limitada.
+  - id: 7-06-c
+    aula: 7-06
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: As opções que pagam numa grande queda custam mais do que a fórmula diz. O que mostra isso?
+    opcoes:
+      - texto: Que o mercado teme quedas maiores do que o modelo admite
+        certa: true
+        porque: A fórmula usa a curva normal, que dá quase zero às quedas enormes.
+      - texto: Que há lucro certo em vendê-las
+        certa: false
+        porque: Muitos pensaram isso, até à queda seguinte.
+      - texto: Que a fórmula tem um erro de contas
+        certa: false
+        porque: As contas estão certas. As hipóteses é que são simples demais.
+  - id: 7-06-d
+    aula: 7-06
+    uso: aula
+    tipo: numero
+    dificuldade: 3
+    enunciado: Uma opção de compra vale 9,41 €. A ação está a 100 € e o preço de exercício, trazido para hoje, vale 97,04 €. Quanto vale a opção de venda, em euros?
+    resposta: 6.45
+    tolerancia: 0.02
+    unidade: €
+    resolucao: P = C − S + K de hoje = 9,41 − 100 + 97,04 = 6,45 €. Com mais casas decimais dá 6,46 €.
+  - id: 7-06-e
+    aula: 7-06
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Dois bancos usam a mesma fórmula e dão preços diferentes à mesma opção. Qual é a razão mais provável?
+    opcoes:
+      - texto: Estimam volatilidades diferentes
+        certa: true
+        porque: É o único dos cinco números que não se lê em lado nenhum.
+      - texto: Têm opiniões diferentes sobre a subida da ação
+        certa: false
+        porque: A fórmula não usa essa opinião.
+      - texto: Um deles fez mal as contas
+        certa: false
+        porque: Pode acontecer, mas a diferença costuma estar na volatilidade.
+  - id: 7-06-x
+    aula: 7-06
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O que acontece ao preço de uma opção se a ação passar a oscilar mais?
+    opcoes:
+      - texto: Nada
+        certa: false
+        porque: A volatilidade é um dos cinco números da fórmula.
+      - texto: Sobe
+        certa: true
+        porque: Mais movimento dá mais hipóteses de um ganho grande, com a mesma perda máxima.
+      - texto: Desce
+        certa: false
+        porque: O risco não prejudica quem tem a perda limitada.
+  - id: 7-06-y
+    aula: 7-06
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Que número da fórmula tem de ser estimado?
+    opcoes:
+      - texto: O prazo
+        certa: false
+        porque: Está escrito no contrato.
+      - texto: A volatilidade futura
+        certa: true
+        porque: Os outros leem-se diretamente.
+      - texto: O preço da ação
+        certa: false
+        porque: Está à vista no mercado.

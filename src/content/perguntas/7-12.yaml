@@ -1,0 +1,107 @@
+perguntas:
+  - id: 7-12-a
+    aula: 7-12
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Porque é que uma regra escrita em dias calmos ajuda numa queda?
+    opcoes:
+      - texto: Porque separa quem decide de quem está assustado
+        certa: true
+        porque: No dia mau só tens de cumprir.
+      - texto: Porque as regras acertam sempre
+        certa: false
+        porque: Não acertam. Evitam as piores decisões.
+      - texto: Porque impede a queda
+        certa: false
+        porque: O mercado não lê a tua folha.
+  - id: 7-12-b
+    aula: 7-12
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Queres reduzir compras por impulso no telemóvel. Qual é a defesa mais forte?
+    opcoes:
+      - texto: Apagar os dados do cartão guardados na loja
+        certa: true
+        porque: Muda a situação. Não dependes da tua força de vontade à noite.
+      - texto: Prometer a ti próprio que vais ter cuidado
+        certa: false
+        porque: É o que já tentaste.
+      - texto: Ler mais sobre vieses
+        certa: false
+        porque: Ajuda a perceber, mas quase não muda o comportamento.
+  - id: 7-12-c
+    aula: 7-12
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Qual destes te dá mais confiança?
+    opcoes:
+      - texto: Um efeito repetido em 19 países, com milhares de pessoas
+        certa: true
+        porque: Repetir é o teste mais difícil de passar por sorte.
+      - texto: Um efeito enorme num estudo com 24 alunos
+        certa: false
+        porque: Amostras pequenas dão efeitos grandes por acaso.
+      - texto: Um efeito de que toda a gente fala
+        certa: false
+        porque: Ser conhecido não é ser verdade.
+  - id: 7-12-d
+    aula: 7-12
+    uso: aula
+    tipo: numero
+    dificuldade: 3
+    enunciado: Em 200 pedidos de crédito, 20 são de pessoas que não vão pagar. Um teste marca 90% dessas e marca, por engano, 10% das outras. De todas as marcadas, que percentagem não vai mesmo pagar?
+    resposta: 50
+    tolerancia: 0.1
+    unidade: "%"
+    resolucao: "Marcadas certas: 18. Marcadas por engano: 10% de 180 = 18. 18 ÷ 36 = 50%."
+  - id: 7-12-e
+    aula: 7-12
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Tens tendência para vender tudo quando há quedas. O que ajuda mais?
+    opcoes:
+      - texto: Ter menos em ações e uma regra escrita para as quedas
+        certa: true
+        porque: Baixa o susto e tira a decisão do dia mau.
+      - texto: Ver as cotações mais vezes, para reagir depressa
+        certa: false
+        porque: Vais ver mais quedas e sentir mais medo.
+      - texto: Confiar que desta vez aguentas
+        certa: false
+        porque: O teu passado é a tua taxa de base.
+  - id: 7-12-x
+    aula: 7-12
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O que é a taxa de base?
+    opcoes:
+      - texto: A frequência com que uma coisa acontece em geral
+        certa: true
+        porque: É por ela que se começa, antes da história do caso.
+      - texto: A taxa mínima que o banco cobra
+        certa: false
+        porque: O nome parece, mas é outra coisa.
+      - texto: A taxa do banco central
+        certa: false
+        porque: Essa é uma taxa diretora.
+  - id: 7-12-y
+    aula: 7-12
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Qual destas é um compromisso prévio?
+    opcoes:
+      - texto: '"Se cair 20%, espero até janeiro para mexer"'
+        certa: true
+        porque: Está decidido antes, com calma.
+      - texto: '"Logo vejo o que faço quando acontecer"'
+        certa: false
+        porque: É o contrário.
+      - texto: '"Vendi porque estava a cair"'
+        certa: false
+        porque: Foi decidido no pior momento.

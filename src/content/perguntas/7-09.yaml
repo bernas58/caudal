@@ -1,0 +1,101 @@
+perguntas:
+  - id: 7-09-a
+    aula: 7-09
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O banco cobra mais 1,2 pontos a esta empresa. Está a ganhar com o risco?
+    opcoes:
+      - texto: Não, só cobre a perda média
+        certa: true
+        porque: Falta pagar a incerteza, o capital e os custos.
+      - texto: Sim, ganha 1 200 € por ano
+        certa: false
+        porque: Gasta-os, em média, com os que falham.
+      - texto: Sim, porque a maioria paga
+        certa: false
+        porque: O que os bons pagam a mais cobre os que não pagam.
+  - id: 7-09-b
+    aula: 7-09
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Dois créditos têm a mesma probabilidade de falhar. Um tem garantia, o outro não. O que muda na perda esperada?
+    opcoes:
+      - texto: A parte que se perde
+        certa: true
+        porque: A garantia recupera dinheiro depois da falha.
+      - texto: A probabilidade de falhar
+        certa: false
+        porque: O enunciado diz que é a mesma. A garantia só atua depois.
+      - texto: Nada
+        certa: false
+        porque: O que se recupera conta tanto como a probabilidade.
+  - id: 7-09-c
+    aula: 7-09
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Para que serve o capital de um banco, na parte do crédito?
+    opcoes:
+      - texto: Para aguentar perdas acima da média
+        certa: true
+        porque: A média já devia estar no juro e nas provisões.
+      - texto: Para pagar a perda esperada
+        certa: false
+        porque: Essa conhece-se à partida e entra no preço.
+      - texto: Para emprestar mais
+        certa: false
+        porque: O capital permite emprestar mais, mas a razão de existir é absorver perdas.
+  - id: 7-09-d
+    aula: 7-09
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Um crédito de 50 000 € tem 3% de probabilidade de falhar e 40% de perda se falhar. Qual é a perda esperada, em euros?
+    resposta: 600
+    tolerancia: 0.01
+    unidade: €
+    resolucao: 3% × 50 000 × 40% = 600 €.
+  - id: 7-09-e
+    aula: 7-09
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Uma empresa quase falida quer trocar o negócio por uma aposta muito arriscada. Quem ganha com isso, se nada a impedir?
+    opcoes:
+      - texto: Os sócios, porque já têm pouco a perder
+        certa: true
+        porque: Se corre bem, ficam com tudo o que passar da dívida. Se corre mal, a perda é dos credores.
+      - texto: Os credores, porque o ganho pode ser maior
+        certa: false
+        porque: Recebem no máximo o que lhes devem.
+      - texto: Todos por igual
+        certa: false
+        porque: O ganho e a perda não se repartem da mesma maneira.
+  - id: 7-09-x
+    aula: 7-09
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: De que três números sai a perda esperada de um crédito?
+    opcoes:
+      - texto: Probabilidade de falhar, exposição e parte perdida
+        certa: true
+        porque: Multiplicam-se os três.
+      - texto: Juro, prazo e comissão
+        certa: false
+        porque: Dão o custo para quem deve, e não a perda de quem empresta.
+      - texto: Lucro, vendas e capital
+        certa: false
+        porque: Ajudam a avaliar a empresa, mas não formam esta conta.
+  - id: 7-09-y
+    aula: 7-09
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Exposição de 10 000 €, probabilidade de 5%, perda de 50%. Qual é a perda esperada, em euros?
+    resposta: 250
+    tolerancia: 0.01
+    unidade: €
+    resolucao: 10 000 × 5% × 50% = 250 €.

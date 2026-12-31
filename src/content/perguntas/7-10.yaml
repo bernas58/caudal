@@ -1,0 +1,101 @@
+perguntas:
+  - id: 7-10-a
+    aula: 7-10
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Qual foi o número que o modelo não mostrou?
+    opcoes:
+      - texto: A ligação entre os empréstimos
+        certa: true
+        porque: Foi escolhida por alguém, e decidiu tudo.
+      - texto: A probabilidade de cada um falhar
+        certa: false
+        porque: Era 10% nos dois casos.
+      - texto: O número de empréstimos
+        certa: false
+        porque: Eram cinco nos dois casos.
+  - id: 7-10-b
+    aula: 7-10
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Sobes a ligação entre os créditos, sem mexer na probabilidade de cada um. O que acontece?
+    opcoes:
+      - texto: A perda média fica igual, e a perda grande fica muito mais provável
+        certa: true
+        porque: Olhar só para a média não mostrava nada.
+      - texto: A perda média sobe
+        certa: false
+        porque: Cada crédito continua a falhar com a mesma frequência.
+      - texto: Nada muda
+        certa: false
+        porque: Muda tudo na cauda.
+  - id: 7-10-c
+    aula: 7-10
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Porque é que um modelo feito com dados de bons anos parece tão bom?
+    opcoes:
+      - texto: Porque nunca viu o caso que o faria falhar
+        certa: true
+        porque: Ausência de crises nos dados não é ausência de risco.
+      - texto: Porque os bons anos são mais fáceis de prever
+        certa: false
+        porque: Prever bem quando nada acontece não prova nada.
+      - texto: Porque os computadores melhoraram
+        certa: false
+        porque: Um computador melhor faz a mesma hipótese errada mais depressa.
+  - id: 7-10-d
+    aula: 7-10
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Dois fornecedores falham, cada um, com 20% de probabilidade. Se forem independentes, qual é a probabilidade de falharem os dois, em %?
+    resposta: 4
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: 0,2 × 0,2 = 0,04, ou 4%. Se dependerem da mesma fábrica, são 20%.
+  - id: 7-10-e
+    aula: 7-10
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: 'Mostram-te um modelo que diz "probabilidade de perda grande: 0,01%". O que perguntas primeiro?'
+    opcoes:
+      - texto: Que hipótese faria este número disparar?
+        certa: true
+        porque: É a pergunta que encontra a parte frágil.
+      - texto: Quantas casas decimais tem?
+        certa: false
+        porque: Mais casas não corrigem uma hipótese errada.
+      - texto: Quem mais o usa?
+        certa: false
+        porque: Se todos o usam, falham todos ao mesmo tempo.
+  - id: 7-10-x
+    aula: 7-10
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O que é o risco de modelo?
+    opcoes:
+      - texto: A probabilidade que o modelo calcula
+        certa: false
+        porque: O risco de modelo está fora dessa conta.
+      - texto: Decidir mal porque o modelo está errado ou foi mal usado
+        certa: true
+        porque: Existe mesmo quando as contas estão certas.
+      - texto: O risco de o computador avariar
+        certa: false
+        porque: Isso é um risco operacional.
+  - id: 7-10-y
+    aula: 7-10
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Três créditos falham, cada um, com 10%. São independentes. Qual é a probabilidade de falharem os três, em %?
+    resposta: 0.1
+    tolerancia: 0.0001
+    unidade: "%"
+    resolucao: 0,1³ = 0,001, ou 0,1%.

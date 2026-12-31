@@ -1,0 +1,98 @@
+perguntas:
+  - id: 7-13-a
+    aula: 7-13
+    uso: aula
+    tipo: ordenar
+    dificuldade: 2
+    enunciado: Põe por ordem as fases de uma crise típica.
+    itens:
+      - Uma novidade abre oportunidades reais
+      - O crédito cresce e os preços sobem
+      - Os primeiros devedores falham
+      - Todos tentam vender ao mesmo tempo
+      - O Estado e o banco central intervêm
+    porque: O crédito cresce antes da queda. A intervenção costuma chegar só com o pânico instalado.
+  - id: 7-13-b
+    aula: 7-13
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O banco do exemplo tem ativos que valem mais do que os depósitos. Porque é que pode cair?
+    opcoes:
+      - texto: Porque não consegue transformar os créditos em dinheiro a tempo
+        certa: true
+        porque: Vende à pressa, com desconto, e o desconto é que o põe no vermelho.
+      - texto: Porque estava falido desde o início
+        certa: false
+        porque: Se todos esperassem, pagava a todos.
+      - texto: Porque os clientes estão a ser irracionais
+        certa: false
+        porque: Se achas que os outros vão levantar, levantar também é racional.
+  - id: 7-13-c
+    aula: 7-13
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Como é que a garantia de depósitos evita uma corrida?
+    opcoes:
+      - texto: Tira a razão para correr primeiro
+        certa: true
+        porque: Se o teu dinheiro está protegido, não ganhas nada em chegar antes.
+      - texto: Obriga os bancos a ter o dinheiro todo em caixa
+        certa: false
+        porque: Não obriga. Continuam a emprestá-lo.
+      - texto: Proíbe os levantamentos
+        certa: false
+        porque: Isso assustava ainda mais.
+  - id: 7-13-d
+    aula: 7-13
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Um fundo tem 10 de capital próprio e 90 de dívida. Os ativos caem 6%. Que percentagem do capital próprio perde?
+    resposta: 60
+    tolerancia: 0.01
+    unidade: "%"
+    resolucao: "Perde 6 em 10 de capital: 60%."
+  - id: 7-13-e
+    aula: 7-13
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Uma pessoa compra casas só com crédito. As rendas não chegam para os juros. Conta vendê-las mais caras. Na classificação de Minsky, é...
+    opcoes:
+      - texto: Ponzi
+        certa: true
+        porque: Só aguenta se os preços continuarem a subir.
+      - texto: Especulativo
+        certa: false
+        porque: Esse ainda consegue pagar os juros.
+      - texto: Coberto
+        certa: false
+        porque: Esse paga juros e capital com o que ganha.
+  - id: 7-13-x
+    aula: 7-13
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O que é uma corrida aos bancos?
+    opcoes:
+      - texto: Muita gente a levantar o dinheiro ao mesmo tempo, por medo
+        certa: true
+        porque: O medo pode fazer cair um banco que estava bem.
+      - texto: Bancos a competir por clientes
+        certa: false
+        porque: Isso é concorrência.
+      - texto: Muita gente a pedir crédito
+        certa: false
+        porque: Isso é procura de crédito.
+  - id: 7-13-y
+    aula: 7-13
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Uma empresa tem ativos de 200 e capital próprio de 20. Qual é a alavancagem, em vezes?
+    resposta: 10
+    tolerancia: 0.001
+    unidade: vezes
+    resolucao: 200 ÷ 20 = 10.

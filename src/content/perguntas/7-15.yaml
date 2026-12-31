@@ -1,0 +1,101 @@
+perguntas:
+  - id: 7-15-a
+    aula: 7-15
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Porque é que um país do euro é mais frágil a uma fuga de credores do que um com moeda própria?
+    opcoes:
+      - texto: Porque não controla o banco central que emite a moeda da dívida
+        certa: true
+        porque: Não pode garantir sozinho que haverá sempre euros para pagar.
+      - texto: Porque tem sempre mais dívida
+        certa: false
+        porque: Há países com moeda própria e mais dívida.
+      - texto: Porque o euro é uma moeda fraca
+        certa: false
+        porque: O problema não era o valor do euro.
+  - id: 7-15-b
+    aula: 7-15
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O valor da dívida do Estado cai. Porque sofrem os bancos do próprio país?
+    opcoes:
+      - texto: Porque têm muita dívida desse Estado
+        certa: true
+        porque: A perda come-lhes o capital, e emprestam menos.
+      - texto: Porque os clientes pagam menos impostos
+        certa: false
+        porque: Não é por essa via.
+      - texto: Porque o banco central fecha
+        certa: false
+        porque: Não fecha.
+  - id: 7-15-c
+    aula: 7-15
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Porque é que o anúncio do BCE baixou os juros?
+    opcoes:
+      - texto: Deixou de fazer sentido fugir por medo de os outros fugirem
+        certa: true
+        porque: É a lógica da garantia de depósitos, aplicada a Estados.
+      - texto: Porque o BCE pagou as dívidas
+        certa: false
+        porque: Não pagou as dívidas dos Estados.
+      - texto: Porque obrigou os bancos a comprar dívida
+        certa: false
+        porque: Não houve essa obrigação.
+  - id: 7-15-d
+    aula: 7-15
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Um banco tem capital de 10 mil milhões e 20 mil milhões em dívida do seu Estado. Essa dívida perde 15%. Que percentagem do capital desaparece?
+    resposta: 30
+    tolerancia: 0.01
+    unidade: "%"
+    resolucao: 20 × 15% = 3 mil milhões. 3 ÷ 10 = 30%.
+  - id: 7-15-e
+    aula: 7-15
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Um país consegue pagar com juros de 3%, mas não com juros de 8%. Os credores assustam-se e pedem 8%. Que tipo de problema é este?
+    opcoes:
+      - texto: Um problema só de contas públicas
+        certa: false
+        porque: Com 3% as contas fechavam.
+      - texto: Um problema da balança comercial
+        certa: false
+        porque: Pode contar, mas não é o que o enunciado descreve.
+      - texto: Um problema de confiança que se torna real
+        certa: true
+        porque: Quem o resolver tem de mudar as expectativas, e não só as contas.
+  - id: 7-15-x
+    aula: 7-15
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Porque pediu Portugal ajuda em 2011?
+    opcoes:
+      - texto: Porque os juros que lhe pediam se tornaram incomportáveis
+        certa: true
+        porque: Deixou de conseguir financiar-se a um preço aceitável.
+      - texto: Porque saiu do euro
+        certa: false
+        porque: Nunca saiu.
+      - texto: Porque não tinha impostos
+        certa: false
+        porque: Tinha. Não chegavam para os juros pedidos.
+  - id: 7-15-y
+    aula: 7-15
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Portugal teve um pacote de 78 mil milhões, em três partes iguais. Quanto deu cada parte, em mil milhões?
+    resposta: 26
+    tolerancia: 0.01
+    unidade: mil milhões €
+    resolucao: 78 ÷ 3 = 26.

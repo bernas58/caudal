@@ -1,0 +1,118 @@
+---
+id: 7-02
+modulo: 7
+ordem: 2
+titulo: Forwards e futuros
+minutos: 7
+objetivos:
+  - Distinguir um contrato a prazo de um futuro
+  - Explicar a margem e o acerto diário
+  - Calcular um preço a prazo sem adivinhar o futuro
+prerequisitos:
+  - 7-01
+valoresLegais: []
+fontes:
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/20-2-commodity-price-risk
+    seccao: Secção 20.2, "Futures Contracts"
+    consultadaEm: '2026-12-31'
+  - titulo: Futures Market Basics (em inglês)
+    entidade: CFTC, regulador dos EUA
+    url: https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/FuturesMarketBasics/index.htm
+    seccao: Página inteira
+    consultadaEm: '2026-12-31'
+---
+
+<Cartao tipo="explicacao" titulo="A mesma ideia, duas formas">
+
+Um <Termo id="contrato-a-prazo">contrato a prazo</Termo> (*forward*) é um acordo privado, feito à medida. Só se acertam contas no fim.
+
+Um <Termo id="futuros">futuro</Termo> é a versão de bolsa: tamanho e datas iguais para todos, com uma câmara no meio e contas acertadas todos os dias.
+
+O primeiro encaixa melhor na tua necessidade. O segundo é mais fácil de largar e tem menos risco de a outra parte falhar.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="A margem">
+
+Para abrir um futuro depositas uma <Termo id="margem-de-garantia">margem de garantia</Termo>. Não é uma entrada para comprar: é uma caução.
+
+Todos os dias, o que o preço mexeu sai da conta de um e entra na do outro. Se a tua margem descer demasiado, pedem-te mais dinheiro. Se não puseres, fecham-te a posição.
+
+<Pergunta id="7-02-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Pouco dinheiro, muito movimento">
+
+Um contrato refere-se a 100 unidades a 50 €. São 5 000 € de exposição. A margem pedida é de 500 €.
+
+**1.** O preço cai 4%, para 48 €.
+
+**2.** Perdes 2 × 100 = 200 €.
+
+**3.** Face aos 500 € que puseste, são 40%.
+
+Uma queda de 10% leva a margem inteira, e podes ficar a dever mais.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+<Interacao nome="futuro-margem" />
+
+<Pergunta id="7-02-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="De onde vem o preço a prazo">
+
+O preço a prazo não é uma previsão. Sai de uma conta.
+
+Se queres ouro daqui a um ano, podes comprá-lo hoje, pagar os juros do dinheiro e guardá-lo. O preço a prazo tem de custar o mesmo.
+
+<Formula bloco tex="F = S\,(1+r)^t + \text{custos de guardar}" />
+
+Ouro a 2 000 €, juro de 3%, 20 € de armazém: 2 000 × 1,03 + 20 = **2 080 €**.
+
+<Pergunta id="7-02-c" />
+
+<Aprofundar titulo="Porque é que a conta tem de bater certo">
+
+Se o preço a prazo fosse 2 150 €, em vez de 2 080 €, qualquer pessoa podia:
+
+- pedir 2 000 € emprestados e comprar ouro hoje;
+- fechar já a venda a prazo por 2 150 €;
+- pagar, ao fim de um ano, 2 060 € de dívida e 20 € de armazém.
+
+Sobram 70 € sem risco. É uma <Termo id="arbitragem">arbitragem</Termo>. Muitos fariam o mesmo, e a pressão levava o preço para 2 080 €.
+
+Com ativos que pagam rendimento, desconta-se esse rendimento <Formula tex="q" />: <Formula tex="F = S\,(1+r-q)^t" />, aproximadamente. Por isso o preço a prazo de um índice com dividendos altos pode ficar abaixo do de hoje.
+
+Em bens que não se guardam facilmente, como a eletricidade, a conta falha. Aí as expectativas contam mais. Em bens escassos, quem tem o produto na mão ganha uma vantagem, o **rendimento de conveniência**, que baixa o preço a prazo.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Ler um futuro como previsão.** É sobretudo o preço de hoje mais o custo de esperar.
+
+**Pensar que só arriscas a margem.** Podes perder mais do que depositaste.
+
+**Cobrir com uma data que não é a tua.** Se o contrato acaba antes de precisares, voltas a ter risco.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Calcula o preço a prazo">
+
+<Pergunta id="7-02-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Que contrato?">
+
+<Pergunta id="7-02-e" />
+
+</Cartao>

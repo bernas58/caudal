@@ -1,0 +1,110 @@
+---
+id: 7-04
+modulo: 7
+ordem: 4
+titulo: Opções
+minutos: 7
+objetivos:
+  - Distinguir o direito de comprar do direito de vender
+  - Calcular ganho, perda e ponto morto
+  - Explicar porque quem vende corre mais risco
+prerequisitos:
+  - 7-02
+valoresLegais: []
+fontes:
+  - titulo: An Introduction to Options (em inglês)
+    entidade: Investor.gov, SEC
+    url: https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-63
+    seccao: Boletim ao investidor
+    consultadaEm: '2026-12-31'
+  - titulo: Principles of Finance (em inglês)
+    entidade: OpenStax, Rice University
+    url: https://openstax.org/books/principles-finance/pages/20-3-exchange-rates-and-risk
+    seccao: Secção 20.3, "Options"
+    consultadaEm: '2026-12-31'
+---
+
+<Cartao tipo="explicacao" titulo="Um direito, e não uma obrigação">
+
+Uma <Termo id="opcao">opção</Termo> dá-te o direito de fazer um negócio a um preço marcado, o <Termo id="preco-de-exercicio">preço de exercício</Termo>. Se não te convier, deixas passar.
+
+- **Opção de compra** (*call*): direito de comprar. Ganha quando o preço sobe.
+- **Opção de venda** (*put*): direito de vender. Ganha quando o preço desce.
+
+Por esse direito pagas um <Termo id="premio-da-opcao">prémio</Termo>. Não o recuperas.
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Uma opção de compra">
+
+Pagas 3 € pelo direito de comprar uma ação a 50 €, daqui a 3 meses.
+
+**1.** A ação está a 60 €. Compras a 50 €, e o direito vale 10 €. Menos o prémio: ganhas 7 €.
+
+**2.** Está a 52 €. O direito vale 2 €. Usas o direito, mas perdes 1 € no total.
+
+**3.** Está a 40 €. Ninguém compra a 50 € o que custa 40 €. Deixas passar e perdes 3 €.
+
+O ponto morto é 50 + 3 = **53 €**.
+
+<Pergunta id="7-04-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+<Interacao nome="opcao" />
+
+<Pergunta id="7-04-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="O outro lado">
+
+Alguém vendeu a opção. Recebe o prémio e fica com a obrigação.
+
+Quem **vende** uma opção de compra sem ter a ação ganha pouco quase sempre, e pode perder muito. Se a ação passar de 50 para 120 €, perde 70 € menos o prémio.
+
+É o perfil de uma seguradora com um só cliente.
+
+<Pergunta id="7-04-c" />
+
+<Aprofundar titulo="Paridade put-call">
+
+Compara duas carteiras, com o mesmo preço de exercício <Formula tex="K" /> e o mesmo prazo:
+
+- **A:** uma opção de compra, mais <Formula tex="K/(1+r)^t" /> em dinheiro a render.
+- **B:** uma opção de venda, mais uma ação.
+
+No fim, se a ação valer mais do que <Formula tex="K" />, ambas valem o preço da ação. Se valer menos, ambas valem <Formula tex="K" />. Como dão sempre o mesmo, têm de custar o mesmo hoje:
+
+<Formula bloco tex="C + \frac{K}{(1+r)^t} = P + S" />
+
+Exemplo: ação a 50 €, <Formula tex="K = 50" /> €, juro de 4%, um ano. <Formula tex="50/1{,}04 = 48{,}08" />. Então <Formula tex="C - P = 1{,}92" />. Se a opção de compra custar 5 €, a de venda custa 3,08 €.
+
+Não foi preciso nenhum modelo sobre o futuro da ação. Vale para opções europeias, que só se usam no fim, e sem dividendos.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Comprar porque o prémio é barato.** Um prémio baixo costuma querer dizer pouca probabilidade.
+
+**Contar o prémio como parte da decisão final.** Já está pago. É um <Termo id="custo-irrecuperavel">custo irrecuperável</Termo>.
+
+**Vender opções como quem recebe juros.** Estás a vender seguros.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Calcula o resultado">
+
+<Pergunta id="7-04-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Proteger o que já tens">
+
+<Pergunta id="7-04-e" />
+
+</Cartao>

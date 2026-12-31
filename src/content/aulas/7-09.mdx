@@ -1,0 +1,113 @@
+---
+id: 7-09
+modulo: 7
+ordem: 9
+titulo: Risco de crédito
+minutos: 7
+objetivos:
+  - Decompor o risco de crédito em três números
+  - Calcular a perda esperada de um empréstimo
+  - Explicar porque a dívida se parece com uma opção vendida
+prerequisitos:
+  - 7-08
+  - 6-05
+valoresLegais: []
+fontes:
+  - titulo: "Basel III: international regulatory framework for banks (em inglês)"
+    entidade: Comité de Basileia, BIS
+    url: https://www.bis.org/bcbs/basel3.htm
+    seccao: Página inteira
+    consultadaEm: '2026-12-31'
+  - titulo: Prémio de Ciências Económicas de 1997, comunicado (em inglês)
+    entidade: Fundação Nobel
+    url: https://www.nobelprize.org/prizes/economic-sciences/1997/press-release/
+    seccao: Press release
+    consultadaEm: '2026-12-31'
+---
+
+<Cartao tipo="explicacao" titulo="Três números">
+
+Quando emprestas, o <Termo id="risco-de-credito">risco de crédito</Termo> divide-se em três perguntas:
+
+- **Com que probabilidade falha?** A <Termo id="probabilidade-de-incumprimento">probabilidade de incumprimento</Termo>.
+- **Quanto deve nesse dia?** A exposição.
+- **Que parte se perde?** A <Termo id="perda-dado-incumprimento">perda em caso de incumprimento</Termo>. Uma casa hipotecada recupera muito. Um cartão de crédito, pouco.
+
+<Formula bloco tex="\text{perda esperada} = \text{probabilidade} \times \text{exposição} \times \text{parte perdida}" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Um empréstimo a uma empresa">
+
+100 000 €, 2% de probabilidade de falhar num ano, 60% de perda se falhar.
+
+**1.** Perda esperada: 2% × 100 000 × 60% = **1 200 €** por ano.
+
+**2.** Em percentagem: 1,2%. É o mínimo que o juro tem de trazer a mais, só para empatar.
+
+**3.** Mas o resultado real nunca é 1 200 €. É 0 € quase sempre, ou 60 000 € de vez em quando.
+
+<Pergunta id="7-09-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+<Interacao nome="perda-credito" />
+
+<Pergunta id="7-09-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="O perigo é falharem juntos">
+
+Um banco tem mil créditos pequenos. Se falhassem cada um por sua razão, as perdas eram previsíveis.
+
+Mas o desemprego sobe para todos ao mesmo tempo. A <Termo id="correlacao">correlação</Termo> é que transforma uma perda média aceitável numa crise.
+
+Os bancos guardam provisões para a perda esperada e <Termo id="capital-proprio">capital</Termo> para a que surpreende.
+
+<Pergunta id="7-09-c" />
+
+<Aprofundar titulo="O modelo de Merton">
+
+Uma empresa tem ativos de 120 e deve 100, a pagar daqui a um ano.
+
+Se no fim os ativos valerem mais de 100, os sócios pagam e ficam com o resto. Se valerem menos, entregam a empresa. As ações são uma **opção de compra** sobre os ativos, com preço de exercício igual à dívida:
+
+<Formula bloco tex="E = V\,N(d_1) - D\,e^{-rt} N(d_2)" />
+
+Com volatilidade dos ativos de 25% e juro de 3%, as ações valem 25,9 e a dívida 94,1. Sem risco, a dívida valia 97,0. A diferença, cerca de 3, é o preço do incumprimento.
+
+A probabilidade (neutra ao risco) de falhar é <Formula tex="N(-d_2) = 23{,}4\%" />. Se a volatilidade subir para 40%, passa para 37,0%, as ações sobem para 31,0 e a dívida desce para 89,0.
+
+Repara: **mais risco passa valor dos credores para os sócios.** É por isso que os contratos de crédito limitam o que a empresa pode fazer.
+
+A dívida é, assim, dívida segura menos uma opção de venda. Quem empresta vendeu um seguro. Ganha pouco quase sempre e perde muito às vezes.
+
+O modelo prevê poucas falhas a prazos muito curtos, porque nada acontece de repente. A realidade tem saltos.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Olhar só para a probabilidade.** Falhar pouco e perder tudo pode ser pior do que falhar mais e recuperar quase tudo.
+
+**Diversificar por nomes, e não por razões.** Cem empresas de construção falham juntas.
+
+**Achar que o juro alto compensa sempre.** Compara-o com a perda esperada.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Calcula a perda esperada">
+
+<Pergunta id="7-09-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="De quem é o risco?">
+
+<Pergunta id="7-09-e" />
+
+</Cartao>

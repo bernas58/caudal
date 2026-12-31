@@ -1,0 +1,115 @@
+---
+id: 7-06
+modulo: 7
+ordem: 6
+titulo: Black-Scholes
+minutos: 8
+objetivos:
+  - Dizer o que entra na fórmula e o que fica de fora
+  - Prever para que lado mexe o preço
+  - Explicar a volatilidade implícita
+prerequisitos:
+  - 7-05
+valoresLegais: []
+fontes:
+  - titulo: Prémio de Ciências Económicas de 1997, comunicado (em inglês)
+    entidade: Fundação Nobel
+    url: https://www.nobelprize.org/prizes/economic-sciences/1997/press-release/
+    seccao: Press release
+    consultadaEm: '2026-12-31'
+---
+
+<Cartao tipo="explicacao" titulo="A árvore com infinitos passos">
+
+Se cortares o ano em passos cada vez mais curtos, a árvore transforma-se numa fórmula. Fischer Black e Myron Scholes publicaram-na em 1973, e Robert Merton chegou lá por outro caminho.
+
+Scholes e Merton receberam o prémio Nobel em 1997. Black tinha morrido em 1995.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Cinco números">
+
+A fórmula de <Termo id="black-scholes">Black-Scholes</Termo> só pede:
+
+- o preço da ação;
+- o preço de exercício;
+- o tempo que falta;
+- a taxa de juro;
+- a <Termo id="volatilidade">volatilidade</Termo>.
+
+Os primeiros quatro leem-se num ecrã. O quinto tem de ser estimado, e é aí que se discorda.
+
+<Pergunta id="7-06-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Um preço com a fórmula">
+
+Ação a 100 €, preço de exercício de 100 €, um ano, juro de 3%, volatilidade de 20%.
+
+**1.** Opção de compra: **9,41 €**.
+
+**2.** Opção de venda: 6,46 €.
+
+**3.** Se a volatilidade fosse 30%, a de compra custava 13,28 €.
+
+Ninguém disse que a ação ia subir. Só que ia mexer mais.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+<Interacao nome="black-scholes" />
+
+<Pergunta id="7-06-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Ao contrário">
+
+Na prática, o preço da opção já se vê no mercado. Então põe-se a fórmula ao contrário: que volatilidade dá este preço? É a <Termo id="volatilidade-implicita">volatilidade implícita</Termo>.
+
+Se a fórmula fosse perfeita, todas as opções da mesma ação davam o mesmo número. Não dão. As que protegem de grandes quedas saem mais caras do que o modelo prevê.
+
+<Pergunta id="7-06-c" />
+
+<Aprofundar titulo="A fórmula e a equação do calor">
+
+A ação segue um passeio ao acaso com volatilidade <Formula tex="\sigma" />: <Formula tex="dS = \mu S\,dt + \sigma S\,dW" />. Junta uma opção vendida e <Formula tex="\Delta = \partial C/\partial S" /> ações. O acaso de uma anula o da outra. Uma carteira sem risco só pode render <Formula tex="r" />. Daí sai:
+
+<Formula bloco tex="\frac{\partial C}{\partial t} + \tfrac12\sigma^2 S^2\frac{\partial^2 C}{\partial S^2} + rS\frac{\partial C}{\partial S} - rC = 0" />
+
+O <Formula tex="\mu" /> desapareceu. Com uma mudança de variáveis, esta equação é a da **difusão do calor**: o valor da opção espalha-se para trás no tempo como o calor numa barra. A solução é:
+
+<Formula bloco tex="C = S\,N(d_1) - K e^{-rt} N(d_2)" />
+
+<Formula bloco tex="d_1 = \frac{\ln(S/K) + (r + \sigma^2/2)\,t}{\sigma\sqrt{t}}, \qquad d_2 = d_1 - \sigma\sqrt{t}" />
+
+<Formula tex="N" /> é a curva normal acumulada. <Formula tex="N(d_2)" /> é a probabilidade neutra ao risco de a opção acabar a pagar.
+
+**As hipóteses:** volatilidade constante, sem saltos, sem custos, negociação contínua e juro fixo. Nenhuma é verdade. A fórmula serve de linguagem comum, e não de lei.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Pensar que a fórmula diz se a opção é boa compra.** Diz o preço coerente com as hipóteses que lhe deste.
+
+**Usar a volatilidade do ano passado como certeza.** A que conta é a que ainda não aconteceu.
+
+**Confundir muitas casas decimais com rigor.** Se a volatilidade está errada, o preço também está.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Usa a paridade">
+
+<Pergunta id="7-06-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="O número difícil">
+
+<Pergunta id="7-06-e" />
+
+</Cartao>

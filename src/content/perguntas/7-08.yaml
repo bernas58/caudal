@@ -1,0 +1,101 @@
+perguntas:
+  - id: 7-08-a
+    aula: 7-08
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um banco tem um VaR diário a 99% de 1 milhão. O que é verdade?
+    opcoes:
+      - texto: Em cerca de 1 dia em 100 perde mais de 1 milhão
+        certa: true
+        porque: E o VaR não diz quanto mais.
+      - texto: Nunca perde mais de 1 milhão
+        certa: false
+        porque: É o engano mais perigoso. O VaR não é um teto.
+      - texto: Perde 1 milhão em 99 dias por cada 100
+        certa: false
+        porque: Na maioria dos dias perde menos, ou ganha.
+  - id: 7-08-b
+    aula: 7-08
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Passas de um VaR a 95% para um VaR a 99%, com a mesma carteira. O número...
+    opcoes:
+      - texto: Sobe
+        certa: true
+        porque: Estás a olhar para dias mais raros, e esses são piores.
+      - texto: Desce
+        certa: false
+        porque: Uma confiança maior exige uma perda maior.
+      - texto: Fica igual
+        certa: false
+        porque: O risco é o mesmo, mas a pergunta mudou.
+  - id: 7-08-c
+    aula: 7-08
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Uma carteira que vende seguros contra catástrofes tem um VaR a 99% de quase zero. Porquê?
+    opcoes:
+      - texto: Porque a perda acontece menos de 1 vez em 100
+        certa: true
+        porque: Fica toda para lá do ponto onde o VaR olha.
+      - texto: Porque é uma carteira segura
+        certa: false
+        porque: Quando perde, perde muito.
+      - texto: Porque o VaR está mal calculado
+        certa: false
+        porque: Está certo. Só não responde a essa pergunta.
+  - id: 7-08-d
+    aula: 7-08
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Em 100 dias, as cinco piores perdas foram 6%, 5%, 4%, 3% e 2%. Qual é a perda esperada a 95%, em %?
+    resposta: 4
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: (6 + 5 + 4 + 3 + 2) ÷ 5 = 4%.
+  - id: 7-08-e
+    aula: 7-08
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Um banco usa um VaR a 99%. Em 250 dias, a perda passou o VaR 14 vezes. O que concluis?
+    opcoes:
+      - texto: O modelo subestima o risco
+        certa: true
+        porque: Esperavam-se 2 ou 3 vezes. Catorze é demasiado para ser azar.
+      - texto: O banco teve azar, e o modelo está certo
+        certa: false
+        porque: Era quase impossível passar tantas vezes só por azar.
+      - texto: O modelo é prudente demais
+        certa: false
+        porque: Se fosse prudente, passava menos vezes.
+  - id: 7-08-x
+    aula: 7-08
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O que diz um VaR a 95% a um dia?
+    opcoes:
+      - texto: A perda que só é ultrapassada em 5 dias por cada 100
+        certa: true
+        porque: Não diz quanto se perde nesses cinco.
+      - texto: A maior perda possível num dia
+        certa: false
+        porque: Não há número que diga isso.
+      - texto: A perda média de um dia normal
+        certa: false
+        porque: Olha para os dias maus, e não para os normais.
+  - id: 7-08-y
+    aula: 7-08
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Uma carteira de 200 000 € tem um VaR diário a 95% de 1,5%. Quanto é em euros?
+    resposta: 3000
+    tolerancia: 0.01
+    unidade: €
+    resolucao: 200 000 × 1,5% = 3 000 €.

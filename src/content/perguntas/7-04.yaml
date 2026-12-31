@@ -1,0 +1,101 @@
+perguntas:
+  - id: 7-04-a
+    aula: 7-04
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Compraste uma opção de venda. Quanto podes perder, no máximo?
+    opcoes:
+      - texto: Uma quantia sem limite
+        certa: false
+        porque: Isso pode acontecer a quem vende certas opções, e não a quem compra.
+      - texto: O prémio que pagaste
+        certa: true
+        porque: Se não te convier, não usas o direito.
+      - texto: O preço da ação
+        certa: false
+        porque: Só quem tem a ação perde isso.
+  - id: 7-04-b
+    aula: 7-04
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Preço de exercício de 50 €, prémio de 3 €. No fim, a ação está a 52 €. Deves usar a opção de compra?
+    opcoes:
+      - texto: É indiferente
+        certa: false
+        porque: São 2 € de diferença por ação.
+      - texto: Sim, porque recuperas 2 € dos 3 €
+        certa: true
+        porque: O prémio já foi pago. A escolha é entre perder 1 € e perder 3 €.
+      - texto: Não, porque dá prejuízo
+        certa: false
+        porque: Não usar dá um prejuízo maior.
+  - id: 7-04-c
+    aula: 7-04
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma estratégia de vender opções ganhou dinheiro em 23 meses seguidos. O que prova isso?
+    opcoes:
+      - texto: Que o gestor prevê bem o mercado
+        certa: false
+        porque: Receber prémios não exige prever nada.
+      - texto: Pouco, porque as perdas grandes são raras por natureza
+        certa: true
+        porque: O risco está no mês que ainda não aconteceu.
+      - texto: Que o risco é baixo
+        certa: false
+        porque: Ganhos pequenos e regulares são o disfarce habitual de uma perda rara e enorme.
+  - id: 7-04-d
+    aula: 7-04
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Pagaste 4 € por uma opção de venda com preço de exercício de 80 €. No fim, a ação está a 65 €. Quanto ganhas por ação, em euros?
+    resposta: 11
+    tolerancia: 0.01
+    unidade: €
+    resolucao: O direito vale 80 − 65 = 15 €. Menos o prémio de 4 €, são 11 €.
+  - id: 7-04-e
+    aula: 7-04
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Tens uma ação a 100 € e compras, por 5 €, o direito de a vender a 90 €. Qual é a tua maior perda?
+    opcoes:
+      - texto: 15 €
+        certa: true
+        porque: Perdes 10 € até chegares aos 90 €, e mais os 5 € do prémio.
+      - texto: 5 €
+        certa: false
+        porque: O seguro só começa aos 90 €. Os primeiros 10 € são teus.
+      - texto: 100 €
+        certa: false
+        porque: Era assim sem a opção.
+  - id: 7-04-x
+    aula: 7-04
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que dá uma opção de compra a quem a paga?
+    opcoes:
+      - texto: O direito de vender a um preço marcado
+        certa: false
+        porque: Isso é uma opção de venda.
+      - texto: O direito de comprar a um preço marcado
+        certa: true
+        porque: E pode deixar passar, se não lhe convier.
+      - texto: A obrigação de comprar a um preço marcado
+        certa: false
+        porque: Isso é um contrato a prazo.
+  - id: 7-04-y
+    aula: 7-04
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: "Prémio: 2 €. Opção de compra com preço de exercício de 30 €. A que preço da ação ficas sem ganhar nem perder, em euros?"
+    resposta: 32
+    tolerancia: 0.01
+    unidade: €
+    resolucao: 30 + 2 = 32 €.

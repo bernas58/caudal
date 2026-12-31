@@ -1,0 +1,101 @@
+perguntas:
+  - id: 7-03-a
+    aula: 7-03
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: A Euribor passa para 5%. Quanto custa por ano o crédito desta empresa, com o swap?
+    opcoes:
+      - texto: 9%
+        certa: false
+        porque: Somaste tudo. A Euribor que entra anula a que sai.
+      - texto: 4%
+        certa: true
+        porque: O que paga a mais no crédito recebe-o no swap.
+      - texto: 6%
+        certa: false
+        porque: "Seria sem o swap: 5% + 1%."
+  - id: 7-03-b
+    aula: 7-03
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Depois de fazer o swap, a Euribor desce muito. O que sente a empresa?
+    opcoes:
+      - texto: Pode ignorar o swap e pagar a variável
+        certa: false
+        porque: É um contrato. Para sair, tem de pagar o que ele vale.
+      - texto: Paga mais do que pagaria sem swap
+        certa: true
+        porque: É o preço da certeza. Não quer dizer que a decisão tenha sido má.
+      - texto: Fica com uma taxa mais baixa
+        certa: false
+        porque: Trocou a variável pela fixa. A descida já não lhe chega.
+  - id: 7-03-c
+    aula: 7-03
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Pagas 3% fixos. As taxas de mercado sobem para 4%. O teu swap...
+    opcoes:
+      - texto: Continua a valer zero
+        certa: false
+        porque: Só vale zero enquanto as taxas ficam como no início.
+      - texto: Ganhou valor
+        certa: true
+        porque: Um contrato igual, feito hoje, custava mais 1 ponto por ano.
+      - texto: Perdeu valor
+        certa: false
+        porque: Perde quem recebe a taxa fixa.
+  - id: 7-03-d
+    aula: 7-03
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Uma empresa paga Euribor + 1,5%. No swap paga 2,8% e recebe a Euribor. Que taxa total fica a pagar, em %?
+    resposta: 4.3
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: A Euribor anula-se. Sobra 1,5% + 2,8% = 4,3%.
+  - id: 7-03-e
+    aula: 7-03
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Um banco recebe juros fixos dos créditos que deu, e paga juros variáveis pelos depósitos. De que swap precisa para reduzir o risco?
+    opcoes:
+      - texto: Pagar fixa e receber variável
+        certa: true
+        porque: Passa a receber variável, como paga nos depósitos. A margem fica estável.
+      - texto: Pagar variável e receber fixa
+        certa: false
+        porque: Ficava ainda mais exposto a uma subida das taxas.
+      - texto: Nenhum, porque os créditos são seguros
+        certa: false
+        porque: Mesmo que todos paguem, uma subida das taxas come a margem.
+  - id: 7-03-x
+    aula: 7-03
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que se troca num swap de taxa de juro?
+    opcoes:
+      - texto: Ações por obrigações
+        certa: false
+        porque: Isso não é um swap de juros.
+      - texto: Pagamentos de juros fixos por pagamentos variáveis
+        certa: true
+        porque: O capital não muda de mãos.
+      - texto: A dívida de uma empresa pela de outra
+        certa: false
+        porque: Cada uma continua a dever o que devia.
+  - id: 7-03-y
+    aula: 7-03
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Pagas Euribor + 2% num crédito. No swap, pagas 3% e recebes a Euribor. Que taxa pagas no total, em %?
+    resposta: 5
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: 2% + 3% = 5%.

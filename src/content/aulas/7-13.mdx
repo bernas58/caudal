@@ -1,0 +1,119 @@
+---
+id: 7-13
+modulo: 7
+ordem: 13
+titulo: Anatomia de uma crise
+minutos: 7
+objetivos:
+  - Pôr por ordem as fases de uma crise
+  - Explicar o que a dívida faz a uma queda
+  - Dizer porque um banco saudável pode sofrer uma corrida
+prerequisitos:
+  - 2-13
+  - 7-09
+valoresLegais: []
+fontes:
+  - titulo: The Financial Instability Hypothesis (em inglês)
+    entidade: Hyman Minsky, Levy Economics Institute, 1992
+    url: https://www.levyinstitute.org/pubs/wp74.pdf
+    seccao: Páginas 6 a 8
+    consultadaEm: '2026-12-31'
+  - titulo: Prémio de Ciências Económicas de 2022, comunicado (em inglês)
+    entidade: Fundação Nobel
+    url: https://www.nobelprize.org/prizes/economic-sciences/2022/press-release/
+    seccao: Press release
+    consultadaEm: '2026-12-31'
+  - titulo: Banking Panics of 1930-31 (em inglês)
+    entidade: Federal Reserve History
+    url: https://www.federalreservehistory.org/essays/banking-panics-1930-31
+    seccao: Página inteira
+    consultadaEm: '2026-12-31'
+---
+
+<Cartao tipo="explicacao" titulo="As crises parecem-se">
+
+Mudam os nomes, mas o guião repete-se:
+
+- **Novidade:** uma tecnologia, uma lei, juros baixos.
+- **Crédito fácil:** os preços sobem e a dívida também.
+- **Euforia:** "desta vez é diferente".
+- **Viragem:** alguém não consegue pagar.
+- **Pânico:** todos querem vender ou levantar o dinheiro.
+- **Arrumação:** falências, ajudas, regras novas.
+
+<Pergunta id="7-13-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="O que a dívida faz">
+
+Duas empresas compram ativos de 100. Os ativos caem 5%.
+
+**1.** A primeira usou 100 de capital próprio. Perde 5% do que tinha.
+
+**2.** A segunda usou 5 de capital e 95 de dívida. A <Termo id="alavancagem">alavancagem</Termo> é de 20 vezes. Perde os 5: está falida.
+
+**3.** Antes de falir, vende à pressa. Os preços caem mais, e outras ficam no lugar dela.
+
+A dívida não cria a má notícia. Multiplica-a.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+<Interacao nome="corrida-banco" />
+
+<Pergunta id="7-13-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Uma profecia que se cumpre">
+
+Um banco pede emprestado a curto prazo, nos depósitos, e empresta a longo prazo. É útil e é frágil.
+
+Se um boato leva muitos a levantar o dinheiro ao mesmo tempo, dá-se uma <Termo id="corrida-aos-bancos">corrida</Termo>, e o boato torna-se verdade.
+
+Foi isto que Douglas Dybvig e Philip Diamond mostraram, no trabalho que lhes deu o Nobel em 2022, com Ben Bernanke. As duas defesas: garantia de depósitos e um banco central que empresta em último recurso.
+
+<Pergunta id="7-13-c" />
+
+<Aprofundar titulo="A hipótese de Minsky">
+
+Hyman Minsky defendeu que a estabilidade cria a instabilidade. Separou três tipos de devedor:
+
+- **Coberto:** o que ganha paga juros e capital.
+- **Especulativo:** paga os juros, mas tem de renovar a dívida.
+- **Ponzi:** nem os juros paga. Precisa de que o ativo suba ou de mais dívida.
+
+Depois de anos calmos, os credores relaxam e os devedores passam do primeiro grupo para os outros. Basta então uma subida de juros para muitos terem de vender. É o que outros chamaram <Termo id="momento-minsky">momento Minsky</Termo>.
+
+Podes ver a fragilidade com a alavancagem. Com ativos <Formula tex="A" /> e capital <Formula tex="E" />, uma queda <Formula tex="q" /> dos ativos leva a fração <Formula tex="q \times A/E" /> do capital. Se o banco quiser manter <Formula tex="A/E = 20" /> depois de perder 1 de capital, tem de vender 20 − 1 = 19 de ativos.
+
+**No modelo de Diamond e Dybvig** há dois equilíbrios: ninguém corre, ou correm todos. Os dois são racionais. O que escolhe entre eles é o que cada um acha que os outros vão fazer. Por isso as palavras de um banco central podem parar uma corrida sem gastar um euro.
+
+**Limite:** a garantia também reduz o cuidado de quem deposita. Por isso vem acompanhada de supervisão e de regras de capital.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Procurar um culpado único.** Quase sempre é crédito a mais, com uma faísca qualquer.
+
+**Achar que se consegue sair a tempo.** Se todos pensam assim, a porta é estreita.
+
+**Pensar que uma crise prevê a próxima.** O guião repete-se. A data não.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Quanto sobra?">
+
+<Pergunta id="7-13-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Coberto, especulativo ou Ponzi?">
+
+<Pergunta id="7-13-e" />
+
+</Cartao>
