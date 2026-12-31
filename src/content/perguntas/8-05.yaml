@@ -1,0 +1,95 @@
+perguntas:
+  - id: 8-05-a
+    aula: 8-05
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: No IRS Jovem, o que quer dizer "75% isento"?
+    opcoes:
+      - texto: Que só 25% do rendimento paga IRS
+        certa: true
+        porque: Até ao limite da lei, e com as taxas dos teus escalões.
+      - texto: Que pagas uma taxa de 75%
+        certa: false
+        porque: É ao contrário. 75% não paga.
+      - texto: Que recebes mais 75% de salário
+        certa: false
+        porque: O salário bruto não muda. Muda o imposto.
+  - id: 8-05-b
+    aula: 8-05
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: A tua coleta normal seria 2 000 €. Estás no 6.º ano, com 50% isento, e ficas abaixo do limite. Tens 250 € de deduções. Quanto pagas?
+    resposta: 750
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 2 000 × 50% = 1 000 €. Menos 250 € dá 750 €.
+  - id: 8-05-c
+    aula: 8-05
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Tens 22 anos, estudas, e ganhaste 3 000 € num trabalho de verão. O que faz sentido?
+    opcoes:
+      - texto: Simular com a família as duas opções
+        certa: true
+        porque: Com um rendimento tão baixo, a tua isenção pode valer pouco e a dedução dos teus pais pode valer mais.
+      - texto: Pedir logo o IRS Jovem, porque é sempre melhor
+        certa: false
+        porque: Sobre 3 000 € quase não havia imposto para poupar.
+      - texto: Não declarar nada, porque és estudante
+        certa: false
+        porque: Ser estudante não te dispensa. O que conta é o rendimento e o tipo de rendimento.
+  - id: 8-05-d
+    aula: 8-05
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Ganhas 20 000 € e estás no 3.º ano, com 75% isento. Quanto do teu rendimento bruto fica isento?
+    resposta: 15000
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 20 000 × 75% = 15 000 €. Está abaixo do limite.
+  - id: 8-05-e
+    aula: 8-05
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Estás no 4.º ano. No próximo, a isenção desce de 75% para 50%. O salário não muda. O que esperas?
+    opcoes:
+      - texto: Pagar o mesmo, porque o salário é igual
+        certa: false
+        porque: A parte que paga imposto passa de 25% para 50%.
+      - texto: Pagar menos, porque a isenção desce
+        certa: false
+        porque: Menos isenção quer dizer mais imposto.
+      - texto: Pagar mais IRS no próximo ano
+        certa: true
+        porque: Podes preparar-te já, e guardar a diferença.
+  - id: 8-05-x
+    aula: 8-05
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Quem pode pedir o IRS Jovem?
+    opcoes:
+      - texto: Quem tem até 35 anos, trabalha e não é dependente de ninguém no IRS
+        certa: true
+        porque: São as condições principais.
+      - texto: Qualquer pessoa no primeiro emprego, com qualquer idade
+        certa: false
+        porque: Há um limite de idade.
+      - texto: Só quem tem um curso superior
+        certa: false
+        porque: A lei atual não pede um curso.
+  - id: 8-05-y
+    aula: 8-05
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Coleta normal de 1 600 €, 25% isento, sem outras deduções. Quanto pagas?
+    resposta: 1200
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 1 600 × 75% = 1 200 €.

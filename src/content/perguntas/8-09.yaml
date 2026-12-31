@@ -1,0 +1,89 @@
+perguntas:
+  - id: 8-09-a
+    aula: 8-09
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Uma empresa vendeu 300 000 € e teve 310 000 € de gastos. Sobre que lucro paga IRC?
+    opcoes:
+      - texto: Sobre os 300 000 €
+        certa: false
+        porque: O IRC é sobre o lucro, e não sobre as vendas.
+      - texto: Sobre 10 000 €
+        certa: false
+        porque: Isso é o prejuízo.
+      - texto: Sobre nenhum, porque teve prejuízo
+        certa: true
+        porque: Pode ainda ter de pagar tributação autónoma sobre algumas despesas.
+  - id: 8-09-b
+    aula: 8-09
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Uma pequena empresa tem 60 000 € de lucro fiscal. Paga 15% até 50 000 € e 19% no resto. Quanto é o IRC?
+    resposta: 9400
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 7 500 + 10 000 × 19% = 9 400 €.
+  - id: 8-09-c
+    aula: 8-09
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Um carro da empresa custou 40 000 € e gastou 6 000 € este ano. A tributação autónoma é 25% desses gastos. Quanto paga?
+    resposta: 1500
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 6 000 × 25% = 1 500 €, mesmo que a empresa tenha prejuízo.
+  - id: 8-09-d
+    aula: 8-09
+    uso: aula
+    tipo: numero
+    dificuldade: 3
+    enunciado: Uma empresa teve 50 000 € de prejuízo num ano e 40 000 € de lucro no seguinte. Só pode descontar prejuízos até 65% do lucro. Sobre que valor paga IRC?
+    resposta: 14000
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 40 000 × 65% = 26 000 € descontados. Restam 14 000 €.
+  - id: 8-09-e
+    aula: 8-09
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O dono de uma empresa com prejuízo quer um carro de 50 000 € "porque desconta no imposto". O que lhe dizes?
+    opcoes:
+      - texto: Tem razão, desconta tudo
+        certa: false
+        porque: Só há desconto se houver lucro, e o carro tem um imposto próprio.
+      - texto: É indiferente
+        certa: false
+        porque: Gasta 50 000 € e soma-lhe imposto.
+      - texto: Sem lucro não há IRC para baixar, e o carro ainda paga tributação autónoma
+        certa: true
+        porque: Paga imposto sobre os gastos do carro, mesmo com prejuízo.
+  - id: 8-09-x
+    aula: 8-09
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Sobre o que se paga IRC?
+    opcoes:
+      - texto: Sobre as vendas
+        certa: false
+        porque: Sobre as vendas cobra-se IVA, que é outro imposto.
+      - texto: Sobre os salários
+        certa: false
+        porque: Sobre os salários há IRS e Segurança Social.
+      - texto: Sobre o lucro da empresa
+        certa: true
+        porque: Calculado com as regras das Finanças.
+  - id: 8-09-y
+    aula: 8-09
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Uma pequena empresa tem 40 000 € de lucro fiscal e paga 15%. Quanto é o IRC?
+    resposta: 6000
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 40 000 × 15% = 6 000 €.

@@ -1,0 +1,95 @@
+perguntas:
+  - id: 8-06-a
+    aula: 8-06
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Recebes 1 000 € de um cliente por recibo verde. Quanto podes gastar?
+    opcoes:
+      - texto: Menos de 1 000 €, porque falta tirar IRS e Segurança Social
+        certa: true
+        porque: Põe essa parte de lado no próprio dia.
+      - texto: 1 000 €, porque já descontaram tudo
+        certa: false
+        porque: A Segurança Social pagas tu, mais tarde.
+      - texto: 1 230 €, por causa do IVA
+        certa: false
+        porque: O IVA nunca é teu. Só passa por ti.
+  - id: 8-06-b
+    aula: 8-06
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Faturas 1 500 € num mês. A Segurança Social é 21,4% sobre 70% desse valor. Quanto pagas?
+    resposta: 224.7
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 1 500 × 0,7 × 0,214 = 224,70 €.
+  - id: 8-06-c
+    aula: 8-06
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Um cliente oferece 1 400 € por mês a recibos verdes. Outro oferece 1 200 € brutos com contrato. O que falta comparar?
+    opcoes:
+      - texto: Nada, 1 400 € é mais
+        certa: false
+        porque: Por ano são os mesmos 16 800 €, com menos proteção.
+      - texto: Só o IRS
+        certa: false
+        porque: Falta a Segurança Social, as férias pagas e o desemprego.
+      - texto: Os subsídios, os descontos, as férias e a proteção
+        certa: true
+        porque: 1 400 × 12 = 16 800 €, o mesmo que 1 200 × 14. E, com recibos, a Segurança Social toda sai do teu lado.
+  - id: 8-06-d
+    aula: 8-06
+    uso: aula
+    tipo: numero
+    dificuldade: 3
+    enunciado: Faturas 1 000 € num mês. Retêm 23% de IRS e pagas Segurança Social de 21,4% sobre 70%. Quanto sobra?
+    resposta: 620.2
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 1 000 − 230 − 149,80 = 620,20 €.
+  - id: 8-06-e
+    aula: 8-06
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Trabalhas todos os dias no escritório de um só cliente, com horário e chefe, a recibos verdes. O que é isto?
+    opcoes:
+      - texto: Trabalho independente normal
+        certa: false
+        porque: Um independente organiza o seu tempo e a sua forma de trabalhar.
+      - texto: Uma vantagem, porque pagas menos
+        certa: false
+        porque: Ficas sem férias pagas, subsídios e proteção.
+      - texto: Pode ser um contrato de trabalho disfarçado
+        certa: true
+        porque: Se há horário, chefe e local do cliente, há sinais de contrato. A Autoridade para as Condições do Trabalho trata destes casos.
+  - id: 8-06-x
+    aula: 8-06
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: De um recibo verde de 1 000 €, o que não é teu?
+    opcoes:
+      - texto: A Segurança Social, o IRS e o IVA
+        certa: true
+        porque: O IVA vem por cima dos 1 000 €, e também se entrega.
+      - texto: Só o IVA
+        certa: false
+        porque: Ainda há IRS e Segurança Social.
+      - texto: Nada
+        certa: false
+        porque: Tens impostos e descontos a pagar.
+  - id: 8-06-y
+    aula: 8-06
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 3
+    enunciado: Um independente fatura 20 000 € por ano em serviços. No simplificado, 75% são tributados. Qual é o rendimento coletável?
+    resposta: 15000
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 20 000 × 75% = 15 000 €.

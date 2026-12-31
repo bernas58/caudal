@@ -1,0 +1,95 @@
+perguntas:
+  - id: 8-03-a
+    aula: 8-03
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Sobes de escalão. O que paga a taxa nova?
+    opcoes:
+      - texto: Só a parte do rendimento que passou o limite
+        certa: true
+        porque: O resto continua nas taxas de baixo.
+      - texto: Todo o rendimento
+        certa: false
+        porque: É o engano mais comum. Só a parte de cima paga mais.
+      - texto: Nada, até ao ano seguinte
+        certa: false
+        porque: Paga já nesse ano, mas só a parte de cima.
+  - id: 8-03-b
+    aula: 8-03
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: O teu rendimento coletável passa de 13 000 € para 14 000 €. A taxa marginal é 20,7%. Quanto pagas a mais?
+    resposta: 207
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 1 000 × 20,7% = 207 €. Ficas com os outros 793 €.
+  - id: 8-03-c
+    aula: 8-03
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: A taxa marginal é 30,6% e a média é 18%. Fazes um trabalho extra. Com qual das duas estimas o imposto desse extra?
+    opcoes:
+      - texto: Com a marginal, 30,6%
+        certa: true
+        porque: O extra entra no balde de cima.
+      - texto: Com a média, 18%
+        certa: false
+        porque: A média descreve o que já ganhaste, e não o próximo euro.
+      - texto: Com nenhuma, porque os extras não pagam IRS
+        certa: false
+        porque: Em regra pagam, como o resto.
+  - id: 8-03-d
+    aula: 8-03
+    uso: aula
+    tipo: numero
+    dificuldade: 3
+    enunciado: Um país inventado cobra 10% até 10 000 € e 20% acima disso. Quanto paga quem tem 16 000 €?
+    resposta: 2200
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 10 000 × 10% + 6 000 × 20% = 1 000 + 1 200 = 2 200 €.
+  - id: 8-03-e
+    aula: 8-03
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um colega recusa um aumento de 1 000 € por ano, para não subir de escalão. O que lhe dizes?
+    opcoes:
+      - texto: Que só a parte acima do limite paga a taxa mais alta
+        certa: true
+        porque: Fica sempre com mais dinheiro depois do IRS.
+      - texto: Que tem razão
+        certa: false
+        porque: Os escalões nunca tiram mais do que o aumento.
+      - texto: Que peça o aumento em fevereiro
+        certa: false
+        porque: O IRS olha para o ano inteiro.
+  - id: 8-03-x
+    aula: 8-03
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: "Escalões inventados: 10% até 8 000 € e 25% acima. Quanto paga quem tem 12 000 €?"
+    resposta: 1800
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 800 + 4 000 × 25% = 1 800 €.
+  - id: 8-03-y
+    aula: 8-03
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O que é a taxa marginal?
+    opcoes:
+      - texto: A taxa que paga o próximo euro
+        certa: true
+        porque: É a que conta quando decides trabalhar mais.
+      - texto: O imposto total a dividir pelo rendimento
+        certa: false
+        porque: Essa é a taxa média.
+      - texto: A taxa mais alta que existe no país
+        certa: false
+        porque: É a do teu último euro, e não a mais alta de todas.

@@ -1,0 +1,107 @@
+perguntas:
+  - id: 8-10-a
+    aula: 8-10
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Quem te deve o dinheiro quando compras um Certificado de Aforro?
+    opcoes:
+      - texto: O Estado português
+        certa: true
+        porque: É uma dívida pública, vendida em pequenas partes.
+      - texto: O banco onde o compraste
+        certa: false
+        porque: O banco ou os correios só vendem.
+      - texto: As empresas da bolsa
+        certa: false
+        porque: Não tem nada a ver com ações.
+  - id: 8-10-b
+    aula: 8-10
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: A Euribor desce para 0,5% e fica lá. Qual dos dois sofre mais, para quem já os tem?
+    opcoes:
+      - texto: O do Tesouro, porque a taxa é fixa
+        certa: false
+        porque: Por ser fixa, não muda.
+      - texto: Nenhum
+        certa: false
+        porque: O de Aforro muda todos os trimestres.
+      - texto: O de Aforro, porque a taxa segue a Euribor
+        certa: true
+        porque: O do Tesouro tem a taxa de cada ano marcada.
+  - id: 8-10-c
+    aula: 8-10
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Compraste Certificados do Tesouro há 1 ano e 11 meses. Precisas do dinheiro. O que perdes se saíres já?
+    opcoes:
+      - texto: Uma parte do capital
+        certa: false
+        porque: O capital é garantido.
+      - texto: Nada
+        certa: false
+        porque: Os juros só se ganham em cada aniversário.
+      - texto: Os juros dos últimos 11 meses
+        certa: true
+        porque: Se puderes esperar 1 mês, recebes o ano inteiro.
+  - id: 8-10-d
+    aula: 8-10
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Tens 2 000 € num certificado que paga 2,35% no 1.º ano. O imposto é 28%. Quanto recebes de juros?
+    resposta: 33.84
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 2 000 × 2,35% = 47 €. 47 × 72% = 33,84 €.
+  - id: 8-10-e
+    aula: 8-10
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O teu fundo de emergência está todo em Certificados do Tesouro comprados ontem. Qual é o problema?
+    opcoes:
+      - texto: Podes perder o capital na bolsa
+        certa: false
+        porque: O capital é garantido pelo Estado, e não está na bolsa.
+      - texto: Não há problema
+        certa: false
+        porque: O dinheiro está seguro, mas preso.
+      - texto: Não podes levantar durante 1 ano
+        certa: true
+        porque: Uma emergência não espera. O fundo tem de estar acessível.
+  - id: 8-10-x
+    aula: 8-10
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Qual é a diferença principal entre os dois certificados?
+    opcoes:
+      - texto: Um segue a Euribor, e o outro tem taxas marcadas
+        certa: true
+        porque: Aforro é variável. Tesouro é fixo para cada ano.
+      - texto: Um é do Estado, e o outro é de um banco
+        certa: false
+        porque: São os dois do Estado.
+      - texto: Um garante o capital, e o outro não
+        certa: false
+        porque: Os dois garantem o capital.
+  - id: 8-10-y
+    aula: 8-10
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Um produto garante o capital e rende 1% líquido. A inflação é 3%. O que acontece?
+    opcoes:
+      - texto: O número sobe, mas compras menos com ele
+        certa: true
+        porque: Perdes cerca de 2% de poder de compra por ano.
+      - texto: Ficas mais rico
+        certa: false
+        porque: Tens mais euros, que valem menos.
+      - texto: Perdes euros
+        certa: false
+        porque: Os euros não descem. O que desce é o que compram.

@@ -1,0 +1,137 @@
+---
+id: 8-10
+modulo: 8
+ordem: 10
+titulo: Certificados de Aforro e do Tesouro
+minutos: 7
+objetivos:
+  - Dizer o que são os dois certificados
+  - Comparar uma taxa variável com uma taxa fixa por anos
+  - Ler as regras de saída antes de entrar
+prerequisitos:
+  - 1-14
+  - 8-07
+valoresLegais:
+  - imposto-juros-depositos
+  - aforro-maximo-taxa
+  - aforro-premios
+  - tesouro-taxas
+fontes:
+  - titulo: Condições de subscrição, Certificados de Aforro série F
+    entidade: IGCP, AforroNet
+    url: https://aforronet.igcp.pt/iimf.aforronet.ui/condicoes/CondicoesSubscricao.aspx
+    seccao: Página inteira
+    consultadaEm: '2026-12-31'
+  - titulo: Certificados de Aforro
+    entidade: IGCP
+    url: https://www.igcp.pt/pt/aforristas/certificados-de-aforro
+    seccao: Série F, taxa de dezembro de 2026
+    consultadaEm: '2026-12-31'
+  - titulo: Ficha técnica, certificados do tesouro série 5
+    entidade: IGCP
+    url: https://www.igcp.pt/pt/ficha-tecnica-certificados-do-tesouro-serie-5-0
+    seccao: Taxa de remuneração, resgate e garantia
+    consultadaEm: '2026-12-31'
+  - titulo: Código do IRS
+    entidade: Autoridade Tributária e Aduaneira
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs71.aspx
+    seccao: Artigo 71.º
+    consultadaEm: '2026-12-31'
+---
+
+<Cartao tipo="explicacao" titulo="Emprestar ao Estado">
+
+O Estado português pede dinheiro emprestado aos bancos e aos investidores. Também o pede às famílias. Em troca paga juros.
+
+Há dois produtos principais, vendidos pelo próprio Estado. Nos dois, o capital é garantido pelo Estado, e os juros pagam <Valor id="imposto-juros-depositos" /> de imposto.
+
+**<Termo id="certificado-de-aforro">Certificados de Aforro</Termo>, série F.** A taxa muda com a Euribor a 3 meses, e nunca passa de <Valor id="aforro-maximo-taxa" />. A partir do 2.º ano há um prémio. Os juros juntam-se ao capital de três em três meses.
+
+**<Termo id="certificado-do-tesouro">Certificados do Tesouro</Termo>, série 5.** A taxa de cada ano está marcada desde o início. Os juros vão para a tua conta uma vez por ano.
+
+<Pergunta id="8-10-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="As taxas, ano a ano">
+
+<Escaloes id="aforro-premios" eixo="anos" coluna="Prémio" />
+
+O prémio soma-se à taxa base.
+
+<Escaloes id="tesouro-taxas" eixo="anos" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="10 000 € durante 10 anos">
+
+**Certificados do Tesouro.** As taxas dos dez anos somam 27,10%. São 2 710 € brutos. Menos 28%: **1 951,20 €** líquidos. Recebes um pouco todos os anos.
+
+**Certificados de Aforro**, se a taxa base ficasse sempre em 2,5%: chegavas a 12 315,24 €. São **2 315,24 €** líquidos.
+
+O segundo número só é maior com essa hipótese. **Se a Euribor descer, rende menos.** O primeiro já o sabes hoje.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+<Interacao nome="certificados" />
+
+<Pergunta id="8-10-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Antes de entrar, vê a saída">
+
+**Aforro:** podes pedir o dinheiro depois dos primeiros 3 meses.
+
+**Tesouro:** só depois de 1 ano. E perdes os juros desde o último pagamento anual.
+
+Nenhum dos dois serve para o dinheiro de amanhã.
+
+<Pergunta id="8-10-c" />
+
+<Aprofundar titulo="Comparar com um depósito, em líquido">
+
+Com taxa bruta anual <Formula tex="r" />, imposto <Formula tex="t" /> e juros que se juntam por trimestre:
+
+<Formula bloco tex="V_n = C\left(1+\frac{r(1-t)}{4}\right)^{4n}" />
+
+No Aforro, <Formula tex="r" /> muda: é a base mais o prémio de cada ano. Com a base em 2,5%, 10 000 € dão 10 181,22 € no 1.º ano e 11 018,21 € no 5.º.
+
+**Taxa de indiferença.** Que depósito a 5 anos dava o mesmo? Resolve <Formula tex="(1+x(1-t))^5 = 1{,}101821" />:
+
+<Formula bloco tex="x = \frac{1{,}101821^{1/5}-1}{0{,}72} = 2{,}72\%" />
+
+Um depósito renovado todos os anos a menos do que 2,72% brutos ficava atrás, **com esta hipótese para a Euribor**.
+
+**Tesouro e juros pagos.** Os juros não se juntam ao capital. Para comparar, tens de dizer o que fazes com eles. Se os gastas, o rendimento é 1,95% líquido por ano, em média.
+
+**Risco de reinvestimento.** Na taxa variável, o risco é a taxa descer. Na fixa, é ela subir e ficares preso. Não há um que ganhe sempre.
+
+**E a inflação?** Com 2,3% de inflação, por exemplo, 1,95% líquidos perdem poder de compra. Capital garantido não é poder de compra garantido.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Olhar só para a taxa do último ano.** Conta a média de todos os anos que lá ficares.
+
+**Comparar taxas brutas com líquidas.** Passa tudo para líquido.
+
+**Esquecer a data.** As taxas dos produtos novos mudam. Confirma no site do IGCP antes de decidir.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Faz a conta">
+
+<Pergunta id="8-10-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Para que serve cada um">
+
+<Pergunta id="8-10-e" />
+
+</Cartao>

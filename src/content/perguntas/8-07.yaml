@@ -1,0 +1,95 @@
+perguntas:
+  - id: 8-07-a
+    aula: 8-07
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Sobre que valor pagas imposto quando vendes ações com lucro?
+    opcoes:
+      - texto: Sobre o lucro
+        certa: true
+        porque: O que investiste não paga outra vez.
+      - texto: Sobre tudo o que recebeste na venda
+        certa: false
+        porque: Só o ganho paga.
+      - texto: Sobre nada, se o dinheiro ficar na corretora
+        certa: false
+        porque: O imposto nasce com a venda, mesmo sem levantares.
+  - id: 8-07-b
+    aula: 8-07
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Tens 5 000 € num depósito a 3% durante um ano. Os juros pagam 28%. Quanto recebes de juros, já sem imposto?
+    resposta: 108
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 5 000 × 3% = 150 €. 150 × 72% = 108 €.
+  - id: 8-07-c
+    aula: 8-07
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma pessoa vende com prejuízo só para não pagar imposto. O que falta na ideia?
+    opcoes:
+      - texto: Nada, evitar impostos compensa sempre
+        certa: false
+        porque: Só paga imposto quem ganhou. Com o imposto pago, ainda fica com lucro.
+      - texto: Os prejuízos pagam 28%
+        certa: false
+        porque: Um prejuízo não paga imposto.
+      - texto: Perder 100 € para poupar 28 € continua a ser perder
+        certa: true
+        porque: O imposto não é razão para vender nem para ficar.
+  - id: 8-07-d
+    aula: 8-07
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Compraste por 2 000 € e vendeste por 2 600 €, um ano depois. A taxa é 28%. Quanto pagas de imposto?
+    resposta: 168
+    tolerancia: 0.001
+    unidade: €
+    resolucao: O ganho é 600 €. 600 × 28% = 168 €.
+  - id: 8-07-e
+    aula: 8-07
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: A tua taxa marginal é 34,6%. Tiveste 500 € de juros, já com 28% descontados. O que fazes?
+    opcoes:
+      - texto: Englobo, porque recupero os 28%
+        certa: false
+        porque: Recuperavas 28% e pagavas 34,6%.
+      - texto: É indiferente
+        certa: false
+        porque: Só era indiferente com uma marginal de 28%.
+      - texto: Não englobo
+        certa: true
+        porque: Passavas a pagar 34,6% sobre esses juros.
+  - id: 8-07-x
+    aula: 8-07
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Um depósito rende 100 € de juros brutos. A taxa é 28%. Quanto recebes?
+    resposta: 72
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 100 − 28 = 72 €.
+  - id: 8-07-y
+    aula: 8-07
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 3
+    enunciado: O que é englobar?
+    opcoes:
+      - texto: Juntar estes rendimentos aos outros e usar os escalões
+        certa: true
+        porque: Compensa quando a tua marginal é baixa.
+      - texto: Deixar de pagar imposto
+        certa: false
+        porque: Continuas a pagar, com outra taxa.
+      - texto: Juntar as contas de dois bancos
+        certa: false
+        porque: Fala-se de rendimentos no IRS, e não de contas.

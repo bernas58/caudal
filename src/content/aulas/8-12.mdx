@@ -1,0 +1,152 @@
+---
+id: 8-12
+modulo: 8
+ordem: 12
+titulo: Comprar ou arrendar casa
+minutos: 8
+objetivos:
+  - Somar todos os custos de comprar
+  - Comparar uma renda com a parte da prestação que se perde
+  - Calcular o ponto de indiferença
+prerequisitos:
+  - 1-10
+  - 1-11
+  - 8-07
+valoresLegais:
+  - imt-habitacao
+  - selo-imoveis
+  - selo-credito
+  - imt-jovem
+  - imi-minimo
+  - imi-maximo
+fontes:
+  - titulo: Código do IMT
+    entidade: Autoridade Tributária e Aduaneira
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cimt/Pages/cimt17.aspx
+    seccao: Artigo 17.º
+    consultadaEm: '2026-12-31'
+  - titulo: Código do IMT
+    entidade: Autoridade Tributária e Aduaneira
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cimt/Pages/cimt9.aspx
+    seccao: Artigo 9.º
+    consultadaEm: '2026-12-31'
+  - titulo: Tabela Geral do Imposto do Selo
+    entidade: Autoridade Tributária e Aduaneira
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/selo/Pages/ccod-selo-tabgiselo.aspx
+    seccao: Verbas 1.1 e 17.1.3
+    consultadaEm: '2026-12-31'
+  - titulo: Código do Imposto do Selo
+    entidade: Autoridade Tributária e Aduaneira
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/selo/Pages/selo7a.aspx
+    seccao: Artigo 7.º-A
+    consultadaEm: '2026-12-31'
+  - titulo: Sistema Fiscal Português, taxas aplicáveis em 2026
+    entidade: Autoridade Tributária e Aduaneira
+    url: https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/Folhetos_informativos/Documents/SFP-Taxas-2026.pdf
+    seccao: IMI, taxas gerais
+    consultadaEm: '2026-12-31'
+---
+
+<Cartao tipo="explicacao" titulo="Pagar renda não é deitar dinheiro fora">
+
+"Mais vale pagar uma prestação do que uma renda." Às vezes. Quem compra também tem dinheiro que não volta: juros, impostos, obras, condomínio.
+
+A pergunta certa é: **qual das duas opções tem menos dinheiro que não volta?**
+
+<Pergunta id="8-12-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Comprar custa logo no primeiro dia">
+
+Além da entrada, há impostos:
+
+**<Termo id="imt">IMT</Termo>**, para habitação própria e permanente:
+
+<Escaloes id="imt-habitacao" />
+
+**Imposto do Selo:** <Valor id="selo-imoveis" /> do preço, e mais <Valor id="selo-credito" /> do crédito.
+
+**Jovens até 35 anos**, na primeira casa: não pagam IMT nem este selo até <Valor id="imt-jovem" />, se cumprirem as condições da lei. Acima, pagam sobre o que passar.
+
+Todos os anos há o <Termo id="imi">IMI</Termo>. Cada município escolhe a taxa, em regra entre <Valor id="imi-minimo" /> e <Valor id="imi-maximo" /> do valor que as Finanças dão à casa.
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Uma casa de 200 000 €">
+
+Entrada de 20 000 €, crédito de 180 000 €. O comprador tem 40 anos.
+
+**1.** IMT: **3 542,04 €**.
+
+**2.** Selo da compra: 200 000 × 0,8% = **1 600 €**. Selo do crédito: 180 000 × 0,6% = **1 080 €**.
+
+**3.** Total no primeiro dia: 20 000 + 6 222,04 = **26 222,04 €**, mais escritura e avaliação.
+
+Com a isenção para jovens, os 5 142,04 € do ponto do IMT e do selo da compra desapareciam.
+
+<Pergunta id="8-12-b" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="O mês de quem comprou">
+
+Crédito de 180 000 € a 3,5%, em 35 anos. Prestação: 743,92 €.
+
+**Volta:** no primeiro mês, 218,92 € baixam a dívida.
+
+**Não volta:** 525 € de juros, mais IMI, condomínio, seguros e obras. Se forem 200 €, são **725 €**.
+
+É esse número que se compara com a renda. Falta ainda o que os 26 222 € podiam render noutro lado.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+<Interacao nome="comprar-arrendar" />
+
+<Pergunta id="8-12-c" />
+
+<Aprofundar titulo="O ponto de indiferença">
+
+O <Termo id="custo-de-uso">custo de uso</Termo> de uma casa de preço <Formula tex="P" />, por ano, é:
+
+<Formula bloco tex="U = P\,(r + m - g)" />
+
+<Formula tex="r" /> é o custo do dinheiro (juro do crédito e rendimento perdido na entrada), <Formula tex="m" /> são IMI, obras, seguros e condomínio, e <Formula tex="g" /> é a subida esperada do preço. Comprar e arrendar custam o mesmo quando a renda anual é igual a <Formula tex="U" />.
+
+**Exemplo.** <Formula tex="P = 200\,000" /> €, <Formula tex="r = 3{,}5\%" />, <Formula tex="m = 1{,}5\%" />.
+
+- Se a casa não valorizar: <Formula tex="U = 10\,000" /> € por ano, ou **833 € por mês**.
+- Se valorizar 2% por ano: <Formula tex="U = 6\,000" /> €, ou **500 € por mês**.
+
+Dois pontos de diferença em <Formula tex="g" /> mudam a resposta. E ninguém conhece <Formula tex="g" />. Quem diz "as casas sobem sempre" está a escolher o resultado.
+
+**Juntar os custos de entrada.** Se compra e venda custam <Formula tex="k = 8\%" /> e ficas <Formula tex="n" /> anos, soma <Formula tex="k/n" />. Com 2 anos são mais 4 pontos por ano. Com 20 anos, 0,4.
+
+**O risco.** Com crédito a 90%, uma queda de 10% no preço apaga toda a tua entrada. É a alavancagem da aula 6.14. Do outro lado, quem arrenda corre o risco de a renda subir ou de ter de sair.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Comparar a prestação com a renda.** Compara o que não volta com a renda.
+
+**Gastar o fundo de emergência na entrada.** Uma casa traz despesas, e no primeiro mês já podem aparecer.
+
+**Escolher a prestação máxima que o banco aceita.** A taxa pode subir. Faz a conta com mais 2 ou 3 pontos.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Faz a conta">
+
+<Pergunta id="8-12-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Duas casas iguais">
+
+<Pergunta id="8-12-e" />
+
+</Cartao>

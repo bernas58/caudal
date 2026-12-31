@@ -1,0 +1,95 @@
+perguntas:
+  - id: 8-12-a
+    aula: 8-12
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Numa prestação da casa, que parte não volta?
+    opcoes:
+      - texto: A amortização
+        certa: false
+        porque: Essa parte passa a ser casa tua.
+      - texto: Tudo
+        certa: false
+        porque: Uma parte fica contigo, em casa paga.
+      - texto: Os juros
+        certa: true
+        porque: A amortização baixa a tua dívida. Os juros são o preço do empréstimo.
+  - id: 8-12-b
+    aula: 8-12
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Uma casa custa 150 000 €. O selo da compra é 0,8%. Quanto é?
+    resposta: 1200
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 150 000 × 0,8% = 1 200 €.
+  - id: 8-12-c
+    aula: 8-12
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Contas mudar de cidade daqui a 2 anos. O que pesa mais contra comprar?
+    opcoes:
+      - texto: As rendas serem deitadas fora
+        certa: false
+        porque: Quem compra também perde juros, impostos e obras.
+      - texto: O IMI
+        certa: false
+        porque: É pequeno ao lado dos custos da compra.
+      - texto: Os custos de entrada e de saída, divididos por pouco tempo
+        certa: true
+        porque: Impostos e comissões pagam-se quase todos de uma vez. Em 2 anos pesam muito.
+  - id: 8-12-d
+    aula: 8-12
+    uso: aula
+    tipo: numero
+    dificuldade: 3
+    enunciado: Uma casa de 240 000 € tem um custo de uso de 4% por ano. A que renda mensal corresponde?
+    resposta: 800
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 240 000 × 4% = 9 600 € por ano. A dividir por 12, 800 €.
+  - id: 8-12-e
+    aula: 8-12
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Num prédio, o custo de uso de um apartamento é 900 € por mês. O igual ao lado arrenda-se por 700 €. O que mostra isto?
+    opcoes:
+      - texto: Que comprar é sempre pior
+        certa: false
+        porque: Só vale para este preço, esta renda e estas hipóteses.
+      - texto: Que arrendar é deitar fora 700 €
+        certa: false
+        porque: Quem compra perde 900 €, segundo a mesma conta.
+      - texto: Hoje, viver ali fica mais barato a arrendar
+        certa: true
+        porque: Com aquelas hipóteses. Se a subida esperada do preço mudar, a resposta pode mudar.
+  - id: 8-12-x
+    aula: 8-12
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O que se deve comparar com uma renda?
+    opcoes:
+      - texto: A prestação inteira
+        certa: false
+        porque: Uma parte da prestação fica contigo, em casa paga.
+      - texto: O preço da casa
+        certa: false
+        porque: Falta passá-lo para um custo por ano.
+      - texto: Os custos de comprar que não voltam
+        certa: true
+        porque: Juros, impostos, obras, seguros e condomínio.
+  - id: 8-12-y
+    aula: 8-12
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Crédito de 150 000 € com juro de 4% por ano. Quanto pagas de juros no primeiro mês?
+    resposta: 500
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 150 000 × 4% ÷ 12 = 500 €.

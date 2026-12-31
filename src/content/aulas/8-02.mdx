@@ -1,0 +1,119 @@
+---
+id: 8-02
+modulo: 8
+ordem: 2
+titulo: Segurança Social
+minutos: 6
+objetivos:
+  - Dizer para que servem os descontos
+  - Explicar como quem trabalha hoje paga as pensões de hoje
+  - Saber porque deves conferir a tua carreira contributiva
+prerequisitos:
+  - 8-01
+valoresLegais:
+  - ss-trabalhador
+  - ss-empregador
+fontes:
+  - titulo: Pagamento de contribuições da entidade empregadora
+    entidade: gov.pt
+    url: https://www.gov.pt/servicos/obter-informacoes-sobre-as-contribuicoes-para-a-seguranca-social-pagamento-de-entidade-empregadora-por-trabalhador-por-conta-de-outrem
+    seccao: Taxas contributivas
+    consultadaEm: '2026-12-31'
+  - titulo: "Guia prático: pensão de velhice"
+    entidade: Segurança Social
+    url: https://www.seg-social.pt/ptss/pssd/documento/cmc1zt9ae00lskl2ye2zwphdb
+    seccao: Idade, condições e cálculo
+    consultadaEm: '2026-12-31'
+  - titulo: "Guia prático: inscrição, alteração e cessação de trabalhador independente"
+    entidade: Segurança Social
+    url: https://www.seg-social.pt/ptss/pssd/documento/cmc1xyfxz00dekl2ynxz676sw
+    seccao: Obrigações e isenções
+    consultadaEm: '2026-12-31'
+---
+
+<Cartao tipo="explicacao" titulo="Um seguro que todos pagam">
+
+A Segurança Social é um seguro obrigatório. Descontas quando ganhas, e recebes quando não podes trabalhar: velhice, desemprego, doença, nascimento de um filho.
+
+Por conta de outrem, tu pagas <Valor id="ss-trabalhador" /> do bruto e a empresa paga <Valor id="ss-empregador" />. Juntos são mais de um terço do salário.
+
+<Pergunta id="8-02-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Quanto entra por mês">
+
+Um salário bruto de 1 200 €.
+
+**1.** Parte do trabalhador: 1 200 × 11% = **132 €**.
+
+**2.** Parte da empresa: 1 200 × 23,75% = **285 €**.
+
+**3.** Total: **417 €** por mês, ou 34,75% do bruto.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Não há uma conta com o teu nome">
+
+Muita gente imagina que os seus descontos ficam guardados. Não ficam. Os descontos deste mês pagam as pensões deste mês. Chama-se <Termo id="reparticao">repartição</Termo>.
+
+O que tu ganhas é um **direito**: a tua pensão vai ser calculada com a tua <Termo id="carreira-contributiva">carreira contributiva</Termo>.
+
+Por isso importa muito quantas pessoas trabalham por cada reformado.
+
+<Interacao nome="reparticao" />
+
+<Pergunta id="8-02-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Receber sem descontos">
+
+"Pago-te 1 000 € por fora, e poupas os descontos." Parece bom, mas perdes:
+
+- os anos contam para a reforma, e estes não contam;
+- a baixa e o desemprego calculam-se sobre o que foi declarado;
+- os bancos pedem recibos para dar crédito.
+
+Confere de vez em quando, na Segurança Social Direta, se os teus salários lá estão.
+
+<Pergunta id="8-02-c" />
+
+<Aprofundar titulo="A conta que decide se o sistema aguenta">
+
+Num sistema de repartição em equilíbrio, o que entra é igual ao que sai:
+
+<Formula bloco tex="\tau \, w \, L = p \, R \quad\Rightarrow\quad \tau = \frac{p}{w} \cdot \frac{R}{L}" />
+
+<Formula tex="\tau" /> é a taxa de desconto, <Formula tex="w" /> o salário médio, <Formula tex="L" /> os trabalhadores, <Formula tex="p" /> a pensão média e <Formula tex="R" /> os reformados.
+
+**Exemplo inventado.** Pensão média igual a 50% do salário médio, e 2,5 trabalhadores por reformado: <Formula tex="\tau = 0{,}5 \div 2{,}5 = 20\%" />. Se passar a haver 2 trabalhadores por reformado, são precisos 25%. Ou então a pensão média desce para 40% do salário.
+
+**As alavancas.** Subir <Formula tex="\tau" />, baixar <Formula tex="p/w" />, ou mexer em <Formula tex="R/L" />, com reformas mais tardias, mais emprego ou mais imigração. O salário médio sozinho não resolve: quando sobe, mais tarde sobem também as pensões.
+
+Em Portugal, a idade da reforma e o corte por antecipação dependem da esperança de vida. É uma maneira de mexer em <Formula tex="R/L" /> sem uma lei nova todos os anos. Vês isso na aula 8.13.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**"Os meus descontos estão guardados."** Pagam as pensões de hoje. Tu ficas com um direito.
+
+**"A Segurança Social é só para a reforma."** Também paga a baixa, o desemprego e a parentalidade.
+
+**Nunca conferir o registo.** Um erro com 20 anos é muito mais difícil de provar.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Faz a conta">
+
+<Pergunta id="8-02-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="A geração seguinte">
+
+<Pergunta id="8-02-e" />
+
+</Cartao>

@@ -1,0 +1,119 @@
+---
+id: 8-03
+modulo: 8
+ordem: 3
+titulo: "IRS: os escalões"
+minutos: 8
+objetivos:
+  - Calcular o IRS por escalões
+  - Separar taxa marginal de taxa média
+  - Explicar porque subir de escalão não te faz perder dinheiro
+prerequisitos:
+  - 8-01
+valoresLegais:
+  - irs-escaloes
+  - irs-deducao-especifica
+fontes:
+  - titulo: Código do IRS
+    entidade: Autoridade Tributária e Aduaneira
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs68.aspx
+    seccao: Artigo 68.º
+    consultadaEm: '2026-12-31'
+  - titulo: Código do IRS
+    entidade: Autoridade Tributária e Aduaneira
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs25.aspx
+    seccao: Artigo 25.º
+    consultadaEm: '2026-12-31'
+  - titulo: Código do IRS
+    entidade: Autoridade Tributária e Aduaneira
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs68a.aspx
+    seccao: Artigo 68.º-A
+    consultadaEm: '2026-12-31'
+---
+
+<Cartao tipo="explicacao" titulo="Um prédio com vários andares">
+
+"Não quero aumento, porque subo de escalão e fico a ganhar menos." É um dos enganos mais caros que há.
+
+Imagina uma série de baldes. O teu rendimento enche o primeiro, que paga pouco. O que sobra passa para o segundo, que paga um pouco mais. E assim por diante.
+
+Subir de escalão é começar a encher outro balde. **O que está nos baldes de baixo continua a pagar o mesmo.**
+
+<Pergunta id="8-03-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Os escalões de 2026">
+
+<Escaloes id="irs-escaloes" />
+
+As taxas aplicam-se ao <Termo id="rendimento-coletavel">rendimento coletável</Termo>. Não é o bruto. Primeiro tira-se a dedução específica, que em 2026 é de pelo menos <Valor id="irs-deducao-especifica" /> para quem trabalha por conta de outrem.
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Baldes, passo a passo">
+
+Rendimento coletável: 15 000 €.
+
+**1.** Os primeiros 8 342 € a 12,2%: 1 017,72 €.
+
+**2.** De 8 342 € a 12 587 €, a 15,2%: 645,24 €.
+
+**3.** De 12 587 € a 15 000 €, a 20,7%: 499,49 €.
+
+**4.** Total: **2 162,46 €**, com os arredondamentos.
+
+A <Termo id="taxa-marginal">taxa marginal</Termo> é 20,7%: é o que paga o próximo euro. A <Termo id="taxa-media">taxa média</Termo> é 14,4%: é o que pagas no total, por cada euro.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+<Interacao nome="escaloes-irs" />
+
+<Pergunta id="8-03-b" />
+
+<Pergunta id="8-03-c" />
+
+<Aprofundar titulo="Uma função com troços">
+
+O imposto é uma função contínua, com um troço por escalão. Em cada troço, a taxa <Formula tex="t_i" /> é constante:
+
+<Formula bloco tex="T(R) = \sum_{j<i} t_j\,(L_j - L_{j-1}) + t_i\,(R - L_{i-1})" />
+
+<Formula tex="L_j" /> são os limites dos escalões. Dá para arrumar tudo numa só conta, com uma **parcela a abater**:
+
+<Formula bloco tex="T(R) = t_i R - P_i \qquad P_i = P_{i-1} + (t_i - t_{i-1})\,L_{i-1}" />
+
+No terceiro escalão: <Formula tex="P = 8\,342 \times 0{,}03 + 12\,587 \times 0{,}055 = 942{,}55" />. Com <Formula tex="R = 15\,000" />: <Formula tex="3\,105 - 942{,}55 = 2\,162{,}45" /> €. Bate certo com os baldes, a menos de um cêntimo.
+
+**Porque nunca se perde.** <Formula tex="T" /> é contínua e a inclinação é sempre menor do que 1. Logo, <Formula tex="R - T(R)" /> sobe sempre.
+
+**Onde se pode mesmo perder.** Fora dos escalões. Se um apoio acaba de repente acima de um certo rendimento, ganhar mais 1 € pode custar centenas. O mínimo de existência, que protege quem ganha pouco, foi desenhado para desaparecer aos poucos e evitar isso. Mesmo assim, nessa zona cada euro a mais rende menos do que os escalões sugerem.
+
+**Rendimentos muito altos.** Acima de 80 000 € há ainda a taxa adicional de solidariedade.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Recusar um aumento por causa do escalão.** Os escalões nunca te deixam com menos.
+
+**Usar o bruto.** As taxas aplicam-se ao rendimento coletável.
+
+**Confundir as duas taxas.** A média diz quanto pagas. A marginal diz quanto custa ganhar mais.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Faz a conta">
+
+<Pergunta id="8-03-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="O aumento">
+
+<Pergunta id="8-03-e" />
+
+</Cartao>

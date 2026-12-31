@@ -1,38 +1,310 @@
 [
   {
     "id": "imposto-juros-depositos", "descricao": "Imposto retido sobre os juros de depósitos", "valor": 28, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-24",
-    "fonte": { "titulo": "Código do IRS", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs71.aspx", "seccao": "Artigo 71.º, n.º 1, alínea a): taxas liberatórias", "consultadaEm": "2026-12-24" }
+    "fonte": {"titulo": "Código do IRS", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs71.aspx", "seccao": "Artigo 71.º, n.º 1, alínea a): taxas liberatórias", "consultadaEm": "2026-12-24"}
   },
   {
     "id": "garantia-depositos", "descricao": "Limite da garantia de depósitos, por pessoa e por banco", "valor": 100000, "unidade": "€", "vigenteDesde": null, "verificadoEm": "2026-12-24",
-    "fonte": { "titulo": "Decreto-Lei n.º 119/2011, de 26 de dezembro", "entidade": "Procuradoria-Geral Regional de Lisboa", "url": "https://pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1841&nversao=&tabela=leis", "seccao": "Nova redação do artigo 166.º, n.º 1, do Regime Geral das Instituições de Crédito", "consultadaEm": "2026-12-24" }
+    "fonte": {"titulo": "Decreto-Lei n.º 119/2011, de 26 de dezembro", "entidade": "Procuradoria-Geral Regional de Lisboa", "url": "https://pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1841&nversao=&tabela=leis", "seccao": "Nova redação do artigo 166.º, n.º 1, do Regime Geral das Instituições de Crédito", "consultadaEm": "2026-12-24"}
   },
   {
     "id": "reembolso-taxa-variavel", "descricao": "Comissão máxima de reembolso antecipado no crédito à habitação, em taxa variável", "valor": 0.5, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-24",
-    "fonte": { "titulo": "Decreto-Lei n.º 74-A/2017, de 23 de junho", "entidade": "Procuradoria-Geral Regional de Lisboa", "url": "https://pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2842&tabela=leis", "seccao": "Artigo 23.º, n.º 5, alínea a)", "consultadaEm": "2026-12-24" }
+    "fonte": {"titulo": "Decreto-Lei n.º 74-A/2017, de 23 de junho", "entidade": "Procuradoria-Geral Regional de Lisboa", "url": "https://pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2842&tabela=leis", "seccao": "Artigo 23.º, n.º 5, alínea a)", "consultadaEm": "2026-12-24"}
   },
   {
     "id": "reembolso-taxa-fixa", "descricao": "Comissão máxima de reembolso antecipado no crédito à habitação, em taxa fixa", "valor": 2, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-24",
-    "fonte": { "titulo": "Decreto-Lei n.º 74-A/2017, de 23 de junho", "entidade": "Procuradoria-Geral Regional de Lisboa", "url": "https://pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2842&tabela=leis", "seccao": "Artigo 23.º, n.º 5, alínea b)", "consultadaEm": "2026-12-24" }
+    "fonte": {"titulo": "Decreto-Lei n.º 74-A/2017, de 23 de junho", "entidade": "Procuradoria-Geral Regional de Lisboa", "url": "https://pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2842&tabela=leis", "seccao": "Artigo 23.º, n.º 5, alínea b)", "consultadaEm": "2026-12-24"}
   },
   {
     "id": "defice-referencia", "descricao": "Valor de referência europeu para o défice público, em percentagem do PIB", "valor": 3, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-26",
-    "fonte": { "titulo": "Critérios de convergência", "entidade": "Banco Central Europeu", "url": "https://www.ecb.europa.eu/ecb/orga/escb/html/convergence-criteria.pt.html", "seccao": "Procedimento relativo aos défices excessivos, Protocolo n.º 12", "consultadaEm": "2026-12-26" }
+    "fonte": {"titulo": "Critérios de convergência", "entidade": "Banco Central Europeu", "url": "https://www.ecb.europa.eu/ecb/orga/escb/html/convergence-criteria.pt.html", "seccao": "Procedimento relativo aos défices excessivos, Protocolo n.º 12", "consultadaEm": "2026-12-26"}
   },
   {
     "id": "divida-referencia", "descricao": "Valor de referência europeu para a dívida pública, em percentagem do PIB", "valor": 60, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-26",
-    "fonte": { "titulo": "Critérios de convergência", "entidade": "Banco Central Europeu", "url": "https://www.ecb.europa.eu/ecb/orga/escb/html/convergence-criteria.pt.html", "seccao": "Procedimento relativo aos défices excessivos, Protocolo n.º 12", "consultadaEm": "2026-12-26" }
+    "fonte": {"titulo": "Critérios de convergência", "entidade": "Banco Central Europeu", "url": "https://www.ecb.europa.eu/ecb/orga/escb/html/convergence-criteria.pt.html", "seccao": "Procedimento relativo aos défices excessivos, Protocolo n.º 12", "consultadaEm": "2026-12-26"}
   },
   {
     "id": "objetivo-inflacao-bce", "descricao": "Objetivo de inflação do BCE a médio prazo", "valor": 2, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-26",
-    "fonte": { "titulo": "Two per cent inflation target (em inglês)", "entidade": "Banco Central Europeu", "url": "https://www.ecb.europa.eu/mopo/strategy/pricestab/html/index.en.html", "seccao": "Página inteira", "consultadaEm": "2026-12-26" }
+    "fonte": {"titulo": "Two per cent inflation target (em inglês)", "entidade": "Banco Central Europeu", "url": "https://www.ecb.europa.eu/mopo/strategy/pricestab/html/index.en.html", "seccao": "Página inteira", "consultadaEm": "2026-12-26"}
   },
   {
     "id": "reservas-minimas-bce", "descricao": "Reserva mínima obrigatória dos bancos na área do euro", "valor": 1, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-26",
-    "fonte": { "titulo": "Em que consistem as reservas mínimas obrigatórias?", "entidade": "Banco Central Europeu", "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/minimum_reserve_req.pt.html", "seccao": "Página inteira", "consultadaEm": "2026-12-26" }
+    "fonte": {"titulo": "Em que consistem as reservas mínimas obrigatórias?", "entidade": "Banco Central Europeu", "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/minimum_reserve_req.pt.html", "seccao": "Página inteira", "consultadaEm": "2026-12-26"}
   },
   {
     "id": "compensacao-investidores-ue", "descricao": "Compensação mínima por investidor nos sistemas da União Europeia, se o intermediário falhar", "valor": 20000, "unidade": "€", "vigenteDesde": null, "verificadoEm": "2026-12-30",
-    "fonte": { "titulo": "Investor compensation schemes (em inglês)", "entidade": "Comissão Europeia", "url": "https://finance.ec.europa.eu/capital-markets-union-and-financial-markets/financial-markets/securities-markets/investor-compensation-schemes_en", "seccao": "EU rules to protect investors", "consultadaEm": "2026-12-30" }
+    "fonte": {"titulo": "Investor compensation schemes (em inglês)", "entidade": "Comissão Europeia", "url": "https://finance.ec.europa.eu/capital-markets-union-and-financial-markets/financial-markets/securities-markets/investor-compensation-schemes_en", "seccao": "EU rules to protect investors", "consultadaEm": "2026-12-30"}
+  },
+  {
+    "id": "ias", "descricao": "Indexante dos apoios sociais (IAS) em 2026", "valor": 537.13, "unidade": "€", "vigenteDesde": "2026-01-01", "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Portaria n.º 480-A/2025/1", "entidade": "Diário da República", "url": "https://files.diariodarepublica.pt/1s/2025/12/25001/0000200002.pdf", "seccao": "Artigo que fixa o valor do IAS", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "salario-minimo", "descricao": "Salário mínimo mensal no continente em 2026", "valor": 920, "unidade": "€", "vigenteDesde": "2026-01-01", "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Decreto-Lei n.º 139/2025", "entidade": "Diário da República", "url": "https://files.diariodarepublica.pt/1s/2025/12/24900/0001400016.pdf", "seccao": "Artigo 3.º", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "ss-trabalhador", "descricao": "Desconto do trabalhador por conta de outrem para a Segurança Social", "valor": 11, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Pagamento de contribuições da entidade empregadora", "entidade": "gov.pt", "url": "https://www.gov.pt/servicos/obter-informacoes-sobre-as-contribuicoes-para-a-seguranca-social-pagamento-de-entidade-empregadora-por-trabalhador-por-conta-de-outrem", "seccao": "Taxas contributivas, entidades com fins lucrativos", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "ss-empregador", "descricao": "Contribuição da empresa para a Segurança Social", "valor": 23.75, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Pagamento de contribuições da entidade empregadora", "entidade": "gov.pt", "url": "https://www.gov.pt/servicos/obter-informacoes-sobre-as-contribuicoes-para-a-seguranca-social-pagamento-de-entidade-empregadora-por-trabalhador-por-conta-de-outrem", "seccao": "Taxas contributivas, entidades com fins lucrativos", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "ss-independentes", "descricao": "Taxa contributiva dos trabalhadores independentes", "valor": 21.4, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Trabalhadores independentes, perguntas frequentes", "entidade": "Segurança Social", "url": "https://www.seg-social.pt/ptss/pssd/documento/cmdddzytm006agq2y1ci6tibc", "seccao": "Cálculo da contribuição", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "ss-independentes-parte", "descricao": "Parte da prestação de serviços que conta para a Segurança Social", "valor": 70, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Trabalhadores independentes, perguntas frequentes", "entidade": "Segurança Social", "url": "https://www.seg-social.pt/ptss/pssd/documento/cmdddzytm006agq2y1ci6tibc", "seccao": "Rendimento relevante", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "ss-independentes-minimo", "descricao": "Contribuição mínima mensal dos trabalhadores independentes", "valor": 20, "unidade": "€", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Trabalhadores independentes, perguntas frequentes", "entidade": "Segurança Social", "url": "https://www.seg-social.pt/ptss/pssd/documento/cmdddzytm006agq2y1ci6tibc", "seccao": "Contribuição mínima", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "ss-independentes-maximo", "descricao": "Base máxima mensal dos trabalhadores independentes em 2026 (12 vezes o IAS)", "valor": 6445.56, "unidade": "€", "vigenteDesde": "2026-01-01", "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Guia prático: inscrição, alteração e cessação de trabalhador independente", "entidade": "Segurança Social", "url": "https://www.seg-social.pt/ptss/pssd/documento/cmc1xyfxz00dekl2ynxz676sw", "seccao": "Base de incidência contributiva", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "ss-independentes-acumula", "descricao": "Rendimento relevante mensal até ao qual quem também trabalha por conta de outrem pode ficar isento, em 2026 (4 vezes o IAS)", "valor": 2148.52, "unidade": "€", "vigenteDesde": "2026-01-01", "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Guia prático: inscrição, alteração e cessação de trabalhador independente", "entidade": "Segurança Social", "url": "https://www.seg-social.pt/ptss/pssd/documento/cmc1xyfxz00dekl2ynxz676sw", "seccao": "Isenção da obrigação de contribuir", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "irs-escaloes", "descricao": "Escalões do IRS para os rendimentos de 2026", "valor": 9, "unidade": "escalões", "vigenteDesde": "2026-01-01", "verificadoEm": "2026-12-31", "tabela": [{"ate": 8342, "taxa": 12.2},{"ate": 12587, "taxa": 15.2},{"ate": 17838, "taxa": 20.7},{"ate": 23089, "taxa": 23.6},{"ate": 29397, "taxa": 30.6},{"ate": 43090, "taxa": 34.6},{"ate": 46566, "taxa": 43.1},{"ate": 86634, "taxa": 44.6},{"ate": null, "taxa": 48}],
+    "fonte": {"titulo": "Código do IRS", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs68.aspx", "seccao": "Artigo 68.º, n.º 1", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "irs-solidariedade", "descricao": "Taxa adicional de solidariedade", "valor": 3, "unidade": "escalões", "vigenteDesde": null, "verificadoEm": "2026-12-31", "tabela": [{"ate": 80000, "taxa": 0},{"ate": 250000, "taxa": 2.5},{"ate": null, "taxa": 5}],
+    "fonte": {"titulo": "Código do IRS", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs68a.aspx", "seccao": "Artigo 68.º-A, n.º 1", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "irs-deducao-especifica", "descricao": "Dedução específica do trabalho dependente em 2026 (8,54 vezes o IAS)", "valor": 4587.09, "unidade": "€", "vigenteDesde": "2026-01-01", "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Código do IRS", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs25.aspx", "seccao": "Artigo 25.º, n.º 1, alínea a)", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "irs-minimo-existencia", "descricao": "Valor de referência do mínimo de existência em 2026", "valor": 12880, "unidade": "€", "vigenteDesde": "2026-01-01", "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Código do IRS", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs70.aspx", "seccao": "Artigo 70.º, n.º 1", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "irs-retencao", "descricao": "Retenção mensal, não casado sem dependentes, 2026", "valor": 12, "unidade": "escalões", "vigenteDesde": "2026-01-01", "verificadoEm": "2026-12-31", "tabela": [{"ate": 920, "taxa": 0},{"ate": 1042, "taxa": 12.5, "fator": 2.6, "base": 1273.85},{"ate": 1108, "taxa": 15.7, "fator": 1.35, "base": 1554.83},{"ate": 1154, "taxa": 15.7, "parcela": 94.71},{"ate": 1212, "taxa": 21.2, "parcela": 158.18},{"ate": 1819, "taxa": 24.1, "parcela": 193.33},{"ate": 2119, "taxa": 31.1, "parcela": 320.66},{"ate": 2499, "taxa": 34.9, "parcela": 401.19},{"ate": 3305, "taxa": 38.36, "parcela": 487.66},{"ate": 5547, "taxa": 39.69, "parcela": 531.62},{"ate": 20221, "taxa": 44.95, "parcela": 823.4},{"ate": null, "taxa": 47.17, "parcela": 1272.31}],
+    "fonte": {"titulo": "Tabelas de retenção na fonte de 2026", "entidade": "Despacho n.º 233-A/2026, Portal das Finanças", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/diplomas_legislativos/Documents/Despacho-233-A-2026.pdf", "seccao": "Tabela I", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "irs-jovem-idade", "descricao": "Idade máxima para o IRS Jovem", "valor": 35, "unidade": "anos", "vigenteDesde": "2025-01-01", "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Código do IRS", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs12b.aspx", "seccao": "Artigo 12.º-B, n.º 1", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "irs-jovem-limite", "descricao": "Rendimento máximo isento por ano no IRS Jovem em 2026 (55 vezes o IAS)", "valor": 29542.15, "unidade": "€", "vigenteDesde": "2026-01-01", "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Código do IRS", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs12b.aspx", "seccao": "Artigo 12.º-B, n.º 5", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "irs-jovem", "descricao": "Parte isenta no IRS Jovem, por ano de rendimentos", "valor": 5, "unidade": "escalões", "vigenteDesde": "2025-01-01", "verificadoEm": "2026-12-31", "tabela": [{"ate": 1, "taxa": 100},{"ate": 4, "taxa": 75},{"ate": 7, "taxa": 50},{"ate": 10, "taxa": 25},{"ate": null, "taxa": 0}],
+    "fonte": {"titulo": "Código do IRS", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs12b.aspx", "seccao": "Artigo 12.º-B, n.º 5", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "irs-dependente", "descricao": "Dedução por dependente com mais de 3 anos", "valor": 600, "unidade": "€", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Código do IRS", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs78a.aspx", "seccao": "Artigo 78.º-A, n.º 1", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "irs-gerais-parte", "descricao": "Parte das despesas gerais que se deduz", "valor": 35, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Código do IRS", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs78b.aspx", "seccao": "Artigo 78.º-B, n.º 1", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "irs-gerais-limite", "descricao": "Limite da dedução de despesas gerais, por contribuinte", "valor": 250, "unidade": "€", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Código do IRS", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs78b.aspx", "seccao": "Artigo 78.º-B, n.º 1", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "irs-saude-parte", "descricao": "Parte das despesas de saúde que se deduz", "valor": 15, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Código do IRS", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs78c.aspx", "seccao": "Artigo 78.º-C, n.º 1", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "irs-saude-limite", "descricao": "Limite da dedução de saúde, por agregado", "valor": 1000, "unidade": "€", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Código do IRS", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs78c.aspx", "seccao": "Artigo 78.º-C, n.º 1", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "irs-educacao-parte", "descricao": "Parte das despesas de educação que se deduz", "valor": 30, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Código do IRS", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs78d.aspx", "seccao": "Artigo 78.º-D, n.º 1", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "irs-educacao-limite", "descricao": "Limite da dedução de educação, por agregado", "valor": 800, "unidade": "€", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Código do IRS", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs78d.aspx", "seccao": "Artigo 78.º-D, n.º 1", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "irs-rendas-parte", "descricao": "Parte da renda de casa que se deduz", "valor": 15, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Código do IRS", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs78e.aspx", "seccao": "Artigo 78.º-E, n.º 1, alínea a)", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "irs-rendas-limite", "descricao": "Limite da dedução de rendas em 2026", "valor": 900, "unidade": "€", "vigenteDesde": "2026-01-01", "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Código do IRS", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs78e.aspx", "seccao": "Norma transitória do Decreto-Lei n.º 97/2026, artigo 15.º", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "irs-dispensa", "descricao": "Rendimento de trabalho até ao qual se pode não entregar IRS, sem retenção", "valor": 8500, "unidade": "€", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Código do IRS", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs58.aspx", "seccao": "Artigo 58.º, n.º 1", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "irs-dependente-idade", "descricao": "Idade até à qual um filho pode ser dependente no IRS", "valor": 25, "unidade": "anos", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Código do IRS", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs13.aspx", "seccao": "Artigo 13.º, n.º 5", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "irs-poupanca", "descricao": "Taxa autónoma sobre mais-valias e rendimentos de capitais", "valor": 28, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Código do IRS", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs72.aspx", "seccao": "Artigo 72.º, n.º 1", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "irs-rendas-habitacao", "descricao": "Taxa autónoma sobre rendas de habitação, contratos curtos", "valor": 25, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Código do IRS", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs72.aspx", "seccao": "Artigo 72.º, n.º 2", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "irs-tempo", "descricao": "Parte da mais-valia que não paga imposto, por anos de posse (ações e fundos cotados)", "valor": 4, "unidade": "escalões", "vigenteDesde": null, "verificadoEm": "2026-12-31", "tabela": [{"ate": 2, "taxa": 0},{"ate": 5, "taxa": 10},{"ate": 8, "taxa": 20},{"ate": null, "taxa": 30}],
+    "fonte": {"titulo": "Código do IRS", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs43.aspx", "seccao": "Artigo 43.º, n.º 5", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "irs-servicos", "descricao": "Parte dos serviços profissionais que é tributada no regime simplificado", "valor": 75, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Código do IRS", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs31.aspx", "seccao": "Artigo 31.º, n.º 1, alínea b)", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "irs-outros-servicos", "descricao": "Parte de outros serviços que é tributada no regime simplificado", "valor": 35, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Código do IRS", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs31.aspx", "seccao": "Artigo 31.º, n.º 1, alínea c)", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "irs-vendas", "descricao": "Parte das vendas que é tributada no regime simplificado", "valor": 15, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Código do IRS", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs31.aspx", "seccao": "Artigo 31.º, n.º 1, alínea a)", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "irs-despesas-minimas", "descricao": "Parte dos serviços que tem de ser justificada com despesas", "valor": 15, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Código do IRS", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs31.aspx", "seccao": "Artigo 31.º, n.º 13", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "irs-simplificado", "descricao": "Rendimento anual máximo do regime simplificado", "valor": 200000, "unidade": "€", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Código do IRS", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs28.aspx", "seccao": "Artigo 28.º, n.º 2", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "irs-retencao-servicos", "descricao": "Retenção na fonte dos serviços profissionais", "valor": 23, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Código do IRS", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs101.aspx", "seccao": "Artigo 101.º, n.º 1", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "iva-normal", "descricao": "Taxa normal de IVA no continente", "valor": 23, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Código do IVA", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/civa_rep/Pages/iva18.aspx", "seccao": "Artigo 18.º, n.º 1, alínea c)", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "iva-intermedia", "descricao": "Taxa intermédia de IVA no continente", "valor": 13, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Código do IVA", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/civa_rep/Pages/iva18.aspx", "seccao": "Artigo 18.º, n.º 1, alínea b)", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "iva-reduzida", "descricao": "Taxa reduzida de IVA no continente", "valor": 6, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Código do IVA", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/civa_rep/Pages/iva18.aspx", "seccao": "Artigo 18.º, n.º 1, alínea a)", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "iva-isencao", "descricao": "Volume de negócios anual até ao qual se pode ficar isento de IVA", "valor": 15000, "unidade": "€", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Código do IVA", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/civa_rep/Pages/artigo-53-o-do-civa.aspx", "seccao": "Artigo 53.º, n.º 1", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "iva-mensal", "descricao": "Volume de negócios a partir do qual o IVA é mensal", "valor": 650000, "unidade": "€", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Código do IVA", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/civa_rep/Pages/iva41.aspx", "seccao": "Artigo 41.º, n.º 1", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "irc-normal", "descricao": "Taxa normal de IRC em 2026", "valor": 19, "unidade": "%", "vigenteDesde": "2026-01-01", "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Código do IRC", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/CIRC_2R/Pages/irc87.aspx", "seccao": "Artigo 87.º, n.º 1", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "irc-pme", "descricao": "Taxa de IRC das pequenas e médias empresas na primeira parte do lucro", "valor": 15, "unidade": "%", "vigenteDesde": "2026-01-01", "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Código do IRC", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/CIRC_2R/Pages/irc87.aspx", "seccao": "Artigo 87.º, n.º 2", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "irc-pme-limite", "descricao": "Lucro a que se aplica a taxa das pequenas e médias empresas", "valor": 50000, "unidade": "€", "vigenteDesde": "2026-01-01", "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Código do IRC", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/CIRC_2R/Pages/irc87.aspx", "seccao": "Artigo 87.º, n.º 2", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "irc-prejuizos", "descricao": "Parte do lucro que pode ser apagada com prejuízos antigos", "valor": 65, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Código do IRC", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/CIRC_2R/Pages/irc52.aspx", "seccao": "Artigo 52.º, n.º 2", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "derrama-estadual", "descricao": "Derrama estadual no continente", "valor": 4, "unidade": "escalões", "vigenteDesde": null, "verificadoEm": "2026-12-31", "tabela": [{"ate": 1500000, "taxa": 0},{"ate": 7500000, "taxa": 3},{"ate": 35000000, "taxa": 5},{"ate": null, "taxa": 9}],
+    "fonte": {"titulo": "Código do IRC", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/CIRC_2R/Pages/irc87a.aspx", "seccao": "Artigo 87.º-A, n.º 1", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "irc-carros", "descricao": "Tributação autónoma sobre viaturas, por preço de compra", "valor": 3, "unidade": "escalões", "vigenteDesde": null, "verificadoEm": "2026-12-31", "tabela": [{"ate": 37500, "taxa": 8},{"ate": 45000, "taxa": 25},{"ate": null, "taxa": 32}],
+    "fonte": {"titulo": "Código do IRC", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/CIRC_2R/Pages/irc88.aspx", "seccao": "Artigo 88.º, n.º 3", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "imt-habitacao", "descricao": "IMT na compra de habitação própria e permanente em 2026", "valor": 7, "unidade": "escalões", "vigenteDesde": "2026-01-01", "verificadoEm": "2026-12-31", "tabela": [{"ate": 106346, "taxa": 0},{"ate": 145470, "taxa": 2},{"ate": 198347, "taxa": 5},{"ate": 330539, "taxa": 7},{"ate": 660982, "taxa": 8},{"ate": 1150853, "taxa": 6, "unica": true},{"ate": null, "taxa": 7.5, "unica": true}],
+    "fonte": {"titulo": "Código do IMT", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cimt/Pages/cimt17.aspx", "seccao": "Artigo 17.º, n.º 1, alínea a)", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "imt-jovem", "descricao": "Valor da casa até ao qual os jovens até 35 anos não pagam IMT, em 2026", "valor": 330539, "unidade": "€", "vigenteDesde": "2026-01-01", "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Código do IMT", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cimt/Pages/cimt9.aspx", "seccao": "Artigo 9.º, n.º 2", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "selo-imoveis", "descricao": "Imposto do Selo na compra de imóveis", "valor": 0.8, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Tabela Geral do Imposto do Selo", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/selo/Pages/ccod-selo-tabgiselo.aspx", "seccao": "Verba 1.1", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "selo-credito", "descricao": "Imposto do Selo sobre crédito a 5 ou mais anos", "valor": 0.6, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Tabela Geral do Imposto do Selo", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/selo/Pages/ccod-selo-tabgiselo.aspx", "seccao": "Verba 17.1.3", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "imi-minimo", "descricao": "Taxa mínima de IMI dos prédios urbanos", "valor": 0.3, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Sistema Fiscal Português, taxas aplicáveis em 2026", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/Folhetos_informativos/Documents/SFP-Taxas-2026.pdf", "seccao": "IMI, taxas gerais (artigo 112.º do Código do IMI)", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "imi-maximo", "descricao": "Taxa máxima geral de IMI dos prédios urbanos", "valor": 0.45, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Sistema Fiscal Português, taxas aplicáveis em 2026", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/Folhetos_informativos/Documents/SFP-Taxas-2026.pdf", "seccao": "IMI, taxas gerais (artigo 112.º do Código do IMI)", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "aforro-maximo-taxa", "descricao": "Taxa base máxima dos Certificados de Aforro da série F", "valor": 2.5, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Condições de subscrição, Certificados de Aforro série F", "entidade": "IGCP, AforroNet", "url": "https://aforronet.igcp.pt/iimf.aforronet.ui/condicoes/CondicoesSubscricao.aspx", "seccao": "Taxa de juro", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "aforro-premios", "descricao": "Prémio de permanência dos Certificados de Aforro da série F, por ano", "valor": 6, "unidade": "escalões", "vigenteDesde": null, "verificadoEm": "2026-12-31", "tabela": [{"ate": 1, "taxa": 0},{"ate": 5, "taxa": 0.25},{"ate": 9, "taxa": 0.5},{"ate": 11, "taxa": 1},{"ate": 13, "taxa": 1.5},{"ate": 15, "taxa": 1.75}],
+    "fonte": {"titulo": "Condições de subscrição, Certificados de Aforro série F", "entidade": "IGCP, AforroNet", "url": "https://aforronet.igcp.pt/iimf.aforronet.ui/condicoes/CondicoesSubscricao.aspx", "seccao": "Prémio de permanência", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "tesouro-taxas", "descricao": "Taxa fixa dos Certificados do Tesouro série 5, por ano", "valor": 6, "unidade": "escalões", "vigenteDesde": "2026-07-06", "verificadoEm": "2026-12-31", "tabela": [{"ate": 1, "taxa": 2.35},{"ate": 3, "taxa": 2.45},{"ate": 5, "taxa": 2.65},{"ate": 7, "taxa": 2.75},{"ate": 9, "taxa": 2.85},{"ate": 10, "taxa": 3.35}],
+    "fonte": {"titulo": "Ficha técnica, certificados do tesouro série 5", "entidade": "IGCP", "url": "https://www.igcp.pt/pt/ficha-tecnica-certificados-do-tesouro-serie-5-0", "seccao": "Taxa de remuneração", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "ppr-parte", "descricao": "Parte do que se põe num PPR que se deduz no IRS", "valor": 20, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Estatuto dos Benefícios Fiscais", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/bf_rep/Pages/ebf-artigo-21-ordm-.aspx", "seccao": "Artigo 21.º, n.º 2", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "ppr-limites", "descricao": "Limite da dedução de PPR, por idade", "valor": 3, "unidade": "escalões", "vigenteDesde": null, "verificadoEm": "2026-12-31", "tabela": [{"ate": 34, "taxa": 400},{"ate": 50, "taxa": 350},{"ate": null, "taxa": 300}],
+    "fonte": {"titulo": "Estatuto dos Benefícios Fiscais", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/bf_rep/Pages/ebf-artigo-21-ordm-.aspx", "seccao": "Artigo 21.º, n.º 2", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "ppr-imposto", "descricao": "Imposto efetivo sobre o ganho de um PPR dentro das condições", "valor": 8, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Estatuto dos Benefícios Fiscais", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/bf_rep/Pages/ebf-artigo-21-ordm-.aspx", "seccao": "Artigo 21.º, n.º 3, alínea b)", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "ppr-imposto-fora", "descricao": "Imposto sobre o ganho de um PPR fora das condições", "valor": 21.5, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Estatuto dos Benefícios Fiscais", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/bf_rep/Pages/ebf-artigo-21-ordm-.aspx", "seccao": "Artigo 21.º, n.º 5", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "ppr-penalizacao", "descricao": "Agravamento por ano na devolução das deduções do PPR", "valor": 10, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Estatuto dos Benefícios Fiscais", "entidade": "Autoridade Tributária e Aduaneira", "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/bf_rep/Pages/ebf-artigo-21-ordm-.aspx", "seccao": "Artigo 21.º, n.º 4", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "reforma-idade", "descricao": "Idade normal da reforma em 2026", "valor": 801, "unidade": "idade", "vigenteDesde": "2026-01-01", "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Portaria n.º 476/2025/1", "entidade": "Diário da República", "url": "https://files.diariodarepublica.pt/1s/2025/12/24900/0005500056.pdf", "seccao": "Idade normal de acesso à pensão", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "reforma-idade-2027", "descricao": "Idade normal da reforma em 2027", "valor": 803, "unidade": "idade", "vigenteDesde": "2027-01-01", "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Portaria n.º 476/2025/1", "entidade": "Diário da República", "url": "https://files.diariodarepublica.pt/1s/2025/12/24900/0005500056.pdf", "seccao": "Idade normal de acesso à pensão", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "reforma-minimo", "descricao": "Anos mínimos de descontos para a pensão de velhice", "valor": 15, "unidade": "anos", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Guia prático: pensão de velhice", "entidade": "Segurança Social", "url": "https://www.seg-social.pt/ptss/pssd/documento/cmc1zt9ae00lskl2ye2zwphdb", "seccao": "Prazo de garantia", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "reforma-sustentabilidade", "descricao": "Fator de sustentabilidade das pensões iniciadas em 2026", "valor": 0.8237, "unidade": "número", "vigenteDesde": "2026-01-01", "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Portaria n.º 476/2025/1", "entidade": "Diário da República", "url": "https://files.diariodarepublica.pt/1s/2025/12/24900/0005500056.pdf", "seccao": "Fator de sustentabilidade", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "reforma-antecipada", "descricao": "Corte na pensão por cada mês de antecipação", "valor": 0.5, "unidade": "%", "vigenteDesde": null, "verificadoEm": "2026-12-31",
+    "fonte": {"titulo": "Guia prático: pensão de velhice", "entidade": "Segurança Social", "url": "https://www.seg-social.pt/ptss/pssd/documento/cmc1zt9ae00lskl2ye2zwphdb", "seccao": "Pensão antecipada", "consultadaEm": "2026-12-31"}
+  },
+  {
+    "id": "reforma-taxas", "descricao": "Taxa de formação anual da pensão com 21 ou mais anos de descontos, por múltiplos do IAS", "valor": 5, "unidade": "escalões", "vigenteDesde": null, "verificadoEm": "2026-12-31", "tabela": [{"ate": 1.1, "taxa": 2.3},{"ate": 2, "taxa": 2.25},{"ate": 4, "taxa": 2.2},{"ate": 8, "taxa": 2.1},{"ate": null, "taxa": 2}],
+    "fonte": {"titulo": "Guia prático: pensão de velhice", "entidade": "Segurança Social", "url": "https://www.seg-social.pt/ptss/pssd/documento/cmc1zt9ae00lskl2ye2zwphdb", "seccao": "Cálculo da pensão", "consultadaEm": "2026-12-31"}
   }
 ]

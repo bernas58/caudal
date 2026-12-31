@@ -1,0 +1,101 @@
+perguntas:
+  - id: 8-02-a
+    aula: 8-02
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Quem paga à Segurança Social por um trabalhador por conta de outrem?
+    opcoes:
+      - texto: O trabalhador e a empresa
+        certa: true
+        porque: A parte da empresa é mais do dobro da tua.
+      - texto: Só o trabalhador
+        certa: false
+        porque: O teu desconto é a parte mais pequena.
+      - texto: Só a empresa
+        certa: false
+        porque: Também descontas. Está no teu recibo.
+  - id: 8-02-b
+    aula: 8-02
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Há menos trabalhadores por cada reformado. O que tem de acontecer num sistema de repartição?
+    opcoes:
+      - texto: Sobem os descontos, descem as pensões ou entra dinheiro de outro lado
+        certa: true
+        porque: A reforma mais tarde também ajuda, porque mexe nos dois lados.
+      - texto: Nada, porque cada um tem o seu dinheiro guardado
+        certa: false
+        porque: Não está guardado. Sai no mesmo mês em que entra.
+      - texto: Sobem as pensões
+        certa: false
+        porque: Isso agravava a falta de dinheiro.
+  - id: 8-02-c
+    aula: 8-02
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Aceitas metade do salário "por fora". O que muda na tua proteção?
+    opcoes:
+      - texto: Baixa, desemprego e pensão contam só com a metade declarada
+        certa: true
+        porque: O que não foi declarado não existe para a Segurança Social.
+      - texto: Nada, porque trabalhaste na mesma
+        certa: false
+        porque: O direito nasce do desconto, e não só do trabalho.
+      - texto: Só muda o IRS
+        certa: false
+        porque: Muda o IRS, e também toda a proteção.
+  - id: 8-02-d
+    aula: 8-02
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Um salário bruto de 1 400 € paga 34,75% no total à Segurança Social. Quanto é por mês?
+    resposta: 486.5
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 1 400 × 0,3475 = 486,50 €.
+  - id: 8-02-e
+    aula: 8-02
+    uso: aula
+    tipo: numero
+    dificuldade: 3
+    enunciado: Num sistema de repartição, a pensão média é 60% do salário médio e há 3 trabalhadores por reformado. Que taxa de desconto equilibra o sistema, em %?
+    resposta: 20
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: 60% ÷ 3 = 20%.
+  - id: 8-02-x
+    aula: 8-02
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Para onde vão os descontos que fazes este mês?
+    opcoes:
+      - texto: Para pagar pensões e apoios deste mês
+        certa: true
+        porque: É um sistema de repartição.
+      - texto: Para uma conta em teu nome
+        certa: false
+        porque: Ficas com um direito registado, e não com o dinheiro.
+      - texto: Para o teu banco
+        certa: false
+        porque: Vão para a Segurança Social.
+  - id: 8-02-y
+    aula: 8-02
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Porque convém conferires a tua carreira contributiva?
+    opcoes:
+      - texto: Porque a pensão e os apoios se calculam com ela
+        certa: true
+        porque: Um salário em falta baixa o que recebes.
+      - texto: Porque dá desconto no IRS
+        certa: false
+        porque: Não tem esse efeito.
+      - texto: Porque é preciso para abrir uma conta no banco
+        certa: false
+        porque: Não é preciso.

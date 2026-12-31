@@ -1,0 +1,115 @@
+---
+id: 8-01
+modulo: 8
+ordem: 1
+titulo: O recibo de vencimento
+minutos: 6
+objetivos:
+  - Ler um recibo de vencimento linha a linha
+  - Separar salário bruto, líquido e custo para a empresa
+  - Explicar o que é a retenção na fonte
+prerequisitos:
+  - 1-02
+valoresLegais:
+  - ss-trabalhador
+  - ss-empregador
+  - irs-retencao
+fontes:
+  - titulo: Tabelas de retenção na fonte de 2026
+    entidade: Despacho n.º 233-A/2026, Portal das Finanças
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/diplomas_legislativos/Documents/Despacho-233-A-2026.pdf
+    seccao: Tabela I
+    consultadaEm: '2026-12-31'
+  - titulo: Pagamento de contribuições da entidade empregadora
+    entidade: gov.pt
+    url: https://www.gov.pt/servicos/obter-informacoes-sobre-as-contribuicoes-para-a-seguranca-social-pagamento-de-entidade-empregadora-por-trabalhador-por-conta-de-outrem
+    seccao: Taxas contributivas
+    consultadaEm: '2026-12-31'
+  - titulo: Código do Trabalho
+    entidade: Diário da República
+    url: https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2009-34546475-56397971
+    seccao: Artigos 263.º e 264.º
+    consultadaEm: '2026-12-31'
+---
+
+<Cartao tipo="explicacao" titulo="O número do contrato não é o da conta">
+
+Assinas um contrato de 1 200 € e recebes 971,78 €. Ninguém se enganou.
+
+O número do contrato é o <Termo id="salario-bruto">salário bruto</Termo>. O que cai na conta é o <Termo id="salario-liquido">salário líquido</Termo>. No meio há dois descontos, e os dois vão para o Estado:
+
+- **Segurança Social:** <Valor id="ss-trabalhador" /> do bruto. Paga pensões, baixas e subsídios de desemprego.
+- **IRS:** um adiantamento do imposto do ano. Chama-se <Termo id="retencao-na-fonte">retenção na fonte</Termo>.
+
+<Pergunta id="8-01-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Linha a linha">
+
+A Rita ganha 1 200 € brutos. Não é casada nem tem filhos.
+
+**1.** Segurança Social: 1 200 × 11% = **132 €**.
+
+**2.** IRS, pela tabela de 2026: 1 200 × 21,2% − 158,18 = **96,22 €**.
+
+**3.** Líquido: 1 200 − 132 − 96,22 = **971,78 €**.
+
+A taxa da tabela é 21,2%, mas a Rita só desconta 8% de IRS. A parcela que se subtrai faz essa diferença.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+<Interacao nome="recibo-vencimento" />
+
+<Pergunta id="8-01-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="A parte que não vês">
+
+A empresa também paga Segurança Social por ti: <Valor id="ss-empregador" /> do bruto, por cima do salário. Raramente aparece no recibo.
+
+No caso da Rita são 285 €. Ela custa à empresa 1 485 € por mês, e recebe 971,78 €.
+
+Há mais uma coisa: em regra, recebes 14 vezes por ano. São 12 meses, mais o subsídio de férias e o subsídio de Natal.
+
+<Pergunta id="8-01-c" />
+
+<Aprofundar titulo="O custo total de um emprego">
+
+Chama <Formula tex="B" /> ao salário bruto mensal, <Formula tex="s" /> ao desconto do trabalhador e <Formula tex="e" /> à parte da empresa. O IRS retido é <Formula tex="I(B)" />.
+
+<Formula bloco tex="L = B(1-s) - I(B) \qquad C = B(1+e)" />
+
+Com <Formula tex="B = 1\,200" />: <Formula tex="L = 971{,}78" /> € e <Formula tex="C = 1\,485" /> €. O trabalhador leva 65% do que a empresa gasta.
+
+**Quem paga, afinal, a parte da empresa?** Na lei, a empresa. Na economia, depende. Se a empresa souber que cada pessoa lhe custa mais 23,75%, pode oferecer um salário bruto mais baixo. É a mesma ideia da elasticidade: paga mais quem tem menos alternativas.
+
+**Porque há parcela a abater?** A tabela dá um salário inteiro a uma só taxa. A parcela corrige os saltos, para que ganhar mais 1 € bruto nunca te faça levar menos dinheiro para casa.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Contar com o bruto no orçamento.** Só podes gastar o líquido.
+
+**Achar que a retenção é o imposto final.** É uma estimativa. O acerto faz-se no ano seguinte.
+
+**Comparar meses com subsídios.** Num mês com subsídio de férias entra quase o dobro. Não é um aumento.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Faz a conta">
+
+<Pergunta id="8-01-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Um aumento">
+
+<Pergunta id="8-01-e" />
+
+</Cartao>

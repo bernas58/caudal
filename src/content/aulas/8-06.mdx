@@ -1,0 +1,144 @@
+---
+id: 8-06
+modulo: 8
+ordem: 6
+titulo: Trabalho independente
+minutos: 8
+objetivos:
+  - Calcular o que sobra de um recibo verde
+  - Pôr de lado o dinheiro que não é teu
+  - Comparar um recibo verde com um contrato
+prerequisitos:
+  - 8-04
+valoresLegais:
+  - irs-retencao-servicos
+  - ss-independentes
+  - ss-independentes-parte
+  - iva-isencao
+  - irs-servicos
+fontes:
+  - titulo: Código do IRS
+    entidade: Autoridade Tributária e Aduaneira
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs31.aspx
+    seccao: Artigo 31.º
+    consultadaEm: '2026-12-31'
+  - titulo: Código do IRS
+    entidade: Autoridade Tributária e Aduaneira
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs28.aspx
+    seccao: Artigo 28.º
+    consultadaEm: '2026-12-31'
+  - titulo: Código do IRS
+    entidade: Autoridade Tributária e Aduaneira
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs101.aspx
+    seccao: Artigo 101.º
+    consultadaEm: '2026-12-31'
+  - titulo: Código do IRS
+    entidade: Autoridade Tributária e Aduaneira
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs101b.aspx
+    seccao: Artigo 101.º-B
+    consultadaEm: '2026-12-31'
+  - titulo: Código do IVA
+    entidade: Autoridade Tributária e Aduaneira
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/civa_rep/Pages/artigo-53-o-do-civa.aspx
+    seccao: Artigo 53.º
+    consultadaEm: '2026-12-31'
+  - titulo: Trabalhadores independentes, perguntas frequentes
+    entidade: Segurança Social
+    url: https://www.seg-social.pt/ptss/pssd/documento/cmdddzytm006agq2y1ci6tibc
+    seccao: Cálculo da contribuição
+    consultadaEm: '2026-12-31'
+  - titulo: "Guia prático: inscrição, alteração e cessação de trabalhador independente"
+    entidade: Segurança Social
+    url: https://www.seg-social.pt/ptss/pssd/documento/cmc1xyfxz00dekl2ynxz676sw
+    seccao: Obrigações e isenções
+    consultadaEm: '2026-12-31'
+---
+
+<Cartao tipo="explicacao" titulo="Quando a empresa és tu">
+
+Com um contrato, a empresa trata dos descontos. Com <Termo id="recibo-verde">recibos verdes</Termo>, tratas tu. O valor que recebes parece maior porque ainda não tiraste nada.
+
+De cada recibo saem até três coisas:
+
+- **IRS:** o cliente com contabilidade retém <Valor id="irs-retencao-servicos" /> nos serviços profissionais. É um adiantamento.
+- **Segurança Social:** <Valor id="ss-independentes" />, calculada sobre <Valor id="ss-independentes-parte" /> do que faturas em serviços.
+- **IVA:** cobras ao cliente e entregas ao Estado. Até <Valor id="iva-isencao" /> por ano podes ficar isento.
+
+Também não tens subsídio de férias nem de Natal. E, se não trabalhares, não recebes.
+
+<Pergunta id="8-06-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Um mês de recibos">
+
+O Rui fatura 2 000 € por mês em serviços profissionais, sem contar com o IVA.
+
+**1.** Retenção de IRS: 2 000 × 23% = **460 €**.
+
+**2.** Segurança Social: 2 000 × 70% × 21,4% = **299,60 €**.
+
+**3.** Sobra: 2 000 − 460 − 299,60 = **1 240,40 €**.
+
+Como fatura 24 000 € por ano, passa o limite da isenção. Tem de cobrar IVA e entregá-lo.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+<Interacao nome="recibos-verdes" />
+
+<Pergunta id="8-06-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="O IRS do Rui">
+
+No <Termo id="regime-simplificado">regime simplificado</Termo>, só <Valor id="irs-servicos" /> dos serviços profissionais pagam imposto. O Estado assume que o resto foi despesa.
+
+24 000 × 75% = 18 000 € de rendimento coletável. A coleta é 2 788,15 €.
+
+Ele já adiantou 12 × 460 = 5 520 €. Vai receber uma parte de volta. No primeiro ano de atividade pode pagar ainda menos.
+
+**Datas da Segurança Social:** declaras em janeiro, abril, julho e outubro. Pagas de 10 a 20 do mês seguinte. No primeiro início de atividade, os primeiros 12 meses estão isentos.
+
+<Pergunta id="8-06-c" />
+
+<Aprofundar titulo="Simplificado ou contabilidade organizada?">
+
+Com faturação <Formula tex="F" /> e despesas reais <Formula tex="D" />:
+
+<Formula bloco tex="\text{Simplificado: } R = 0{,}75\,F \qquad \text{Organizada: } R = F - D" />
+
+A organizada dá um rendimento tributável menor quando <Formula tex="F - D < 0{,}75\,F" />, ou seja, quando <Formula tex="D > 25\%" /> de <Formula tex="F" />. Mas tem custos: contabilista, e mais regras.
+
+**Exemplo.** <Formula tex="F = 24\,000" /> €. O ponto de viragem é <Formula tex="D = 6\,000" /> €. Com 9 000 € de despesas, tributas 15 000 € em vez de 18 000 €. A coleta desce de 2 788,15 € para 2 162,46 €. São 625,69 € por ano, que podem não chegar para o contabilista.
+
+**A regra dos 15%.** No simplificado, 15% do que faturas em serviços tem de estar justificado. Aqui são 3 600 €. A dedução específica do IRS já conta para isso, com 4 587,09 €. Com faturação mais alta, faltam faturas de despesas, e o que faltar soma-se ao rendimento.
+
+**O limite.** O simplificado vai até 200 000 € por ano.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Gastar o IVA.** Guarda-o numa conta à parte. Não é teu.
+
+**Esquecer o trimestre da Segurança Social.** A declaração faz-se mesmo que tenhas faturado pouco.
+
+**Pedir o mesmo valor que terias num contrato.** Pede mais, para pagar férias, doença e meses sem clientes.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Faz a conta">
+
+<Pergunta id="8-06-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Falso recibo verde">
+
+<Pergunta id="8-06-e" />
+
+</Cartao>

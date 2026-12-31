@@ -1,0 +1,30 @@
+---
+import { porExtenso } from '../../lib/datas';
+import { numero } from '../../lib/numeros';
+import { tabelaLegal, valorLegal } from '../../lib/valores-legais';
+// `eixo` diz o que está na primeira coluna: euros, anos ou idade.
+const { id, eixo = '€', coluna = 'Taxa' } = Astro.props as { id: string; eixo?: '€' | 'anos' | 'idade'; coluna?: string };
+const v = valorLegal(id), linhas = tabelaLegal(id), casas = (x: number) => (String(x).split('.')[1] ?? '').length;
+const euro = coluna === 'Limite' ? ' €' : '%';
+const faixa = (i: number) => {
+  const de = i ? linhas[i - 1]!.ate! : null, ate = linhas[i]!.ate;
+  if (eixo === '€') return ate === null ? `Acima de ${numero(de!)} €` : `Até ${numero(ate)} €`;
+  const nome = eixo === 'idade' ? ' anos' : 'º ano';
+  if (eixo === 'idade') return ate === null ? `Mais de ${de}${nome}` : de === null ? `Até ${ate}${nome}` : `${de + 1} a ${ate}${nome}`;
+  return ate === null ? `Depois do ${de}.${nome}` : (de ?? 0) + 1 === ate ? `${ate}.${nome}` : `${(de ?? 0) + 1}.º ao ${ate}.${nome}`;
+};
+---
+<table class="escaloes">
+  <caption>{v.descricao}</caption>
+  <thead><tr><th scope="col">{eixo === '€' ? 'Valor' : eixo === 'idade' ? 'Idade' : 'Ano'}</th><th scope="col">{coluna}</th></tr></thead>
+  <tbody>{linhas.map((l, i) => <tr><th scope="row">{faixa(i)}</th><td>{numero(l.taxa, casas(l.taxa))}{euro}{l.unica && ' sobre tudo'}</td></tr>)}</tbody>
+</table>
+<p class="nota"><a href={v.fonte.url} rel="noopener">{v.fonte.titulo}, {v.fonte.seccao}</a>. Verificado a {porExtenso(v.verificadoEm)}.</p>
+<style>
+  .escaloes { border-collapse: collapse; width: 100%; max-width: 26rem; font-variant-numeric: tabular-nums; }
+  .escaloes caption { text-align: left; font-weight: 700; padding-bottom: .4rem; }
+  .escaloes th, .escaloes td { padding: .25rem .6rem .25rem 0; text-align: left; border-bottom: 1px solid currentColor; }
+  .escaloes td, .escaloes thead th:last-child { text-align: right; padding-right: 0; }
+  .escaloes tbody th { font-weight: 400; }
+  .nota { font-size: .9em; }
+</style>

@@ -1,0 +1,92 @@
+perguntas:
+  - id: 8-04-a
+    aula: 8-04
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Recebes 400 € de reembolso. O que quer isto dizer?
+    opcoes:
+      - texto: Descontaste mais 400 € do que devias
+        certa: true
+        porque: O dinheiro já era teu.
+      - texto: O Estado deu-te um prémio
+        certa: false
+        porque: É a devolução de um adiantamento.
+      - texto: Não pagaste IRS nesse ano
+        certa: false
+        porque: Podes ter pago. Só não pagaste tanto como adiantaste.
+  - id: 8-04-b
+    aula: 8-04
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Gastaste 600 € em saúde, e deduzes 15%. Quanto baixa o teu IRS?
+    resposta: 90
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 600 × 15% = 90 €. Tira-se ao imposto.
+  - id: 8-04-c
+    aula: 8-04
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: 'Um amigo diz: "gastei 1 000 € em consultas, mas recupero tudo no IRS". O que está errado?'
+    opcoes:
+      - texto: Só recupera uma parte da despesa
+        certa: true
+        porque: Uma despesa que não era precisa nunca compensa por causa do IRS.
+      - texto: Nada, a saúde é toda devolvida
+        certa: false
+        porque: Só se deduz uma percentagem, até um limite.
+      - texto: A saúde não conta para o IRS
+        certa: false
+        porque: Conta, se a fatura tiver o número de contribuinte.
+  - id: 8-04-d
+    aula: 8-04
+    uso: aula
+    tipo: numero
+    dificuldade: 3
+    enunciado: A coleta é 1 800 €. Tens 250 € de despesas gerais e 100 € de saúde para deduzir. Adiantaste 1 700 €. De quanto é o reembolso?
+    resposta: 250
+    tolerancia: 0.001
+    unidade: €
+    resolucao: O imposto final é 1 800 − 350 = 1 450 €. 1 700 − 1 450 = 250 €.
+  - id: 8-04-e
+    aula: 8-04
+    uso: aula
+    tipo: ordenar
+    dificuldade: 2
+    enunciado: Ordena o caminho do IRS, do bruto ao acerto.
+    itens:
+      - Somar o rendimento bruto do ano
+      - Tirar a dedução específica
+      - Aplicar os escalões
+      - Tirar as deduções à coleta
+      - Comparar com o que já foi adiantado
+    porque: As deduções à coleta vêm depois dos escalões, porque se tiram ao imposto.
+  - id: 8-04-x
+    aula: 8-04
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Qual destas frases sobre o reembolso é verdadeira?
+    opcoes:
+      - texto: É dinheiro que adiantaste a mais
+        certa: true
+        porque: Por isso, um reembolso maior não quer dizer menos imposto.
+      - texto: É um apoio do Estado
+        certa: false
+        porque: Já era teu.
+      - texto: Quanto maior, menos imposto pagaste
+        certa: false
+        porque: Pode só querer dizer que adiantaste demais.
+  - id: 8-04-y
+    aula: 8-04
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: A coleta é 2 000 € e tens 400 € de deduções. Adiantaste 1 500 €. Quanto tens a pagar?
+    resposta: 100
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 2 000 − 400 = 1 600 €. Faltam 100 €.

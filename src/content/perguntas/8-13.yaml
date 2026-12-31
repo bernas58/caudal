@@ -1,0 +1,89 @@
+perguntas:
+  - id: 8-13-a
+    aula: 8-13
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Porque é que a idade da reforma muda?
+    opcoes:
+      - texto: Porque depende do teu salário
+        certa: false
+        porque: A idade é igual para todos. O valor da pensão é que depende do salário.
+      - texto: Porque o banco decide
+        certa: false
+        porque: Está na lei, e o valor sai todos os anos numa portaria.
+      - texto: Porque acompanha a esperança de vida
+        certa: true
+        porque: Se as pessoas vivem mais, a pensão tem de durar mais anos.
+  - id: 8-13-b
+    aula: 8-13
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Tens 18 anos de descontos e um salário médio de 1 000 €. Cada ano vale 2%. Qual é a pensão mensal?
+    resposta: 360
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 18 × 2% = 36%. 1 000 × 36% = 360 €. Pode haver depois um complemento até à pensão mínima.
+  - id: 8-13-c
+    aula: 8-13
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: A tua pensão seria de 1 000 €. Sais 24 meses mais cedo, com um corte de 0,5% por mês e mais nenhum. Com quanto ficas?
+    resposta: 880
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 24 × 0,5% = 12%. 1 000 − 120 = 880 €.
+  - id: 8-13-d
+    aula: 8-13
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: A pensão é 1 200 € e o último salário era 1 600 €. Qual é a taxa de substituição, em %?
+    resposta: 75
+    tolerancia: 0.001
+    unidade: "%"
+    resolucao: 1 200 ÷ 1 600 = 75%.
+  - id: 8-13-e
+    aula: 8-13
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Tens 38 anos de descontos, já fizeste a idade normal e gostas do trabalho. O que ganhas se trabalhares mais 2 anos?
+    opcoes:
+      - texto: Nada, porque a pensão já está fechada
+        certa: false
+        porque: Só chega ao máximo aos 40 anos de descontos.
+      - texto: Perdes 0,5% por mês
+        certa: false
+        porque: Esse corte é para quem sai antes da idade.
+      - texto: Mais dois anos de descontos, que aumentam a pensão
+        certa: true
+        porque: Contam até 40 anos. E, entretanto, recebes o salário.
+  - id: 8-13-x
+    aula: 8-13
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: De que depende a pensão de velhice?
+    opcoes:
+      - texto: Só do último salário
+        certa: false
+        porque: Contam os melhores 40 anos.
+      - texto: Do dinheiro que tens no banco
+        certa: false
+        porque: As tuas poupanças não entram na conta.
+      - texto: Dos salários da carreira e dos anos de descontos
+        certa: true
+        porque: Por isso é importante que tudo esteja registado.
+  - id: 8-13-y
+    aula: 8-13
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: A pensão sem cortes é 800 €. Antecipas 12 meses, com um corte de 0,5% por mês. Com quanto ficas?
+    resposta: 752
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 6% de 800 € são 48 €. Ficas com 752 €.

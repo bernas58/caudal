@@ -22,13 +22,17 @@
 - { id: capital-proprio, termo: Capital próprio, aula: 3-02, definicao: 'O ativo menos o passivo. É a parte que cabe aos sócios.' }
 - { id: capital, termo: Capital, aula: 1-04, definicao: 'A quantia de partida, sobre a qual se calculam os juros.' }
 - { id: capitalizar, termo: Capitalizar, aula: 1-04, definicao: 'Juntar os juros ao capital, para também passarem a render.' }
+- { id: carreira-contributiva, termo: Carreira contributiva, aula: 8-02, definicao: 'O registo dos anos e dos salários sobre os quais descontaste.' }
 - { id: carta-de-controlo, termo: Carta de controlo, aula: 4-10, definicao: 'Um gráfico com limites que ajuda a separar a variação normal de um problema.' }
 - { id: carteira-replicante, termo: Carteira replicante, aula: 7-05, definicao: 'Mistura de ações e dívida que paga exatamente o mesmo que um derivado.' }
+- { id: certificado-de-aforro, termo: Certificado de Aforro, aula: 8-10, definicao: 'Empréstimo que fazes ao Estado, com taxa que segue a Euribor e juros que se juntam ao capital.' }
+- { id: certificado-do-tesouro, termo: Certificado do Tesouro, aula: 8-10, definicao: 'Empréstimo que fazes ao Estado, com uma taxa fixa para cada ano e juros pagos uma vez por ano.' }
 - { id: ciclo-de-caixa, termo: Ciclo de conversão de caixa, aula: 5-12, definicao: 'Os dias entre pagar aos fornecedores e receber dos clientes.' }
 - { id: ciclo-economico, termo: Ciclo económico, aula: 2-14, definicao: 'As subidas e descidas da atividade à volta da tendência de longo prazo.' }
 - { id: circulo-bancos-estados, termo: Círculo bancos-Estados, aula: 7-15, definicao: 'Bancos fracos pesam no Estado, e um Estado fraco pesa nos bancos que têm a dívida dele.' }
 - { id: cmpc, termo: Custo médio ponderado do capital (CMPC), aula: 5-09, definicao: 'A média do custo da dívida e do capital próprio, com o peso de cada um.' }
 - { id: cobertura, termo: Cobertura, aula: 7-01, definicao: 'Uma posição que perde quando a outra ganha, para reduzir um risco que já tens.' }
+- { id: coleta, termo: Coleta, aula: 8-04, definicao: 'O imposto que resulta dos escalões, antes de tirar as deduções.' }
 - { id: compromisso-previo, termo: Compromisso prévio, aula: 7-12, definicao: 'Decidir antes, com calma, o que vais fazer quando estiveres nervoso.' }
 - { id: concorrencia, termo: Concorrência, aula: 2-05, definicao: 'Haver várias empresas a disputar os mesmos clientes, o que limita o preço que cada uma consegue cobrar.' }
 - { id: contraparte, termo: Contraparte, aula: 7-01, definicao: 'Quem está do outro lado de um contrato e pode não cumprir.' }
@@ -40,20 +44,24 @@
 - { id: cupao, termo: Cupão, aula: 6-04, definicao: 'O juro que uma obrigação paga em cada período.' }
 - { id: custo-de-aquisicao, termo: Custo de aquisição de um cliente, aula: 4-07, definicao: 'O que se gastou em vendas e marketing, a dividir pelos clientes novos.' }
 - { id: custo-de-oportunidade, termo: Custo de oportunidade, aula: 1-03, definicao: O valor da melhor alternativa que deixas para trás quando escolhes. }
+- { id: custo-de-uso, termo: Custo de uso, aula: 8-12, definicao: 'O que custa viver numa casa que é tua, por ano, sem contar com o que amortizas.' }
 - { id: custo-fixo, termo: Custo fixo, aula: 2-04, definicao: 'Um custo que não muda com a quantidade produzida, pelo menos durante algum tempo.' }
 - { id: custo-irrecuperavel, termo: Custo irrecuperável, aula: 1-03, definicao: 'Dinheiro que já saiu e que não volta, decidas o que decidires. Não deve pesar na escolha.' }
 - { id: custo-marginal, termo: Custo marginal, aula: 2-04, definicao: 'Quanto custa produzir mais uma unidade.' }
 - { id: custo-variavel, termo: Custo variável, aula: 2-04, definicao: 'Um custo que cresce com a quantidade produzida.' }
 - { id: custos-de-mudanca, termo: Custos de mudança, aula: 4-03, definicao: 'O que custa a um cliente trocar de fornecedor, em dinheiro, tempo ou esforço.' }
 - { id: debito, termo: Débito (contabilidade), aula: 3-03, definicao: 'O lado esquerdo de uma conta. Não quer dizer coisa má.' }
+- { id: deducao-a-coleta, termo: Dedução à coleta, aula: 8-04, definicao: 'Um valor que se tira diretamente ao imposto, e não ao rendimento.' }
 - { id: defice, termo: Défice orçamental, aula: 2-13, definicao: 'O que o Estado gasta a mais do que recebe num ano.' }
 - { id: deflacao, termo: Deflação, aula: 1-07, definicao: Descida geral dos preços. É diferente de a inflação abrandar. }
 - { id: delta, termo: Delta, aula: 7-07, definicao: 'Quanto muda o preço de uma opção quando a ação sobe 1 €.' }
 - { id: demonstracao-resultados, termo: Demonstração dos resultados, aula: 3-04, definicao: 'O mapa que vai das vendas até ao lucro ou prejuízo de um período.' }
 - { id: demonstracoes-financeiras, termo: Demonstrações financeiras, aula: 3-01, definicao: 'O conjunto de mapas com as contas de uma empresa: balanço, resultados, fluxos de caixa e anexo, entre outros.' }
+- { id: dependente, termo: Dependente, aula: 8-05, definicao: 'Quem entra na declaração de IRS de outra pessoa, como um filho que ainda estuda.' }
 - { id: deposito-a-prazo, termo: Depósito a prazo, aula: 1-14, definicao: Dinheiro que deixas no banco durante um tempo combinado, em troca de juros. }
 - { id: depreciacao, termo: Depreciação, aula: 3-06, definicao: 'Repartir o custo de uma coisa que dura pelos anos em que é usada.' }
 - { id: derivado, termo: Derivado, aula: 7-01, definicao: 'Contrato cujo valor depende do preço de outra coisa.' }
+- { id: derrama, termo: Derrama, aula: 8-09, definicao: 'Imposto a somar ao IRC, para o município ou para o Estado.' }
 - { id: descoberto, termo: Descoberto, aula: 1-12, definicao: 'Gastar mais do que tens na conta à ordem, com o banco a emprestar a diferença. Costuma ser caro.' }
 - { id: desemprego, termo: Desempregado, aula: 2-08, definicao: 'Quem não tem trabalho, procurou-o nas últimas semanas e está disponível para começar.' }
 - { id: despesa, termo: Despesa, aula: 1-01, definicao: O que sai num período, por exemplo por mês. }
@@ -68,6 +76,7 @@
 - { id: efeito-chicote, termo: Efeito chicote, aula: 4-09, definicao: 'A variação das encomendas aumenta à medida que se sobe na cadeia de abastecimento.' }
 - { id: efeito-de-rede, termo: Efeito de rede, aula: 4-03, definicao: 'Um produto fica mais útil quanto mais pessoas o usam.' }
 - { id: elasticidade, termo: Elasticidade, aula: 2-03, definicao: 'Quanto muda a quantidade, em percentagem, quando o preço muda 1%.' }
+- { id: englobar, termo: Englobar, aula: 8-07, definicao: 'Juntar um rendimento aos outros, para pagar as taxas dos escalões em vez da taxa fixa.' }
 - { id: equilibrio, termo: Preço de equilíbrio, aula: 2-02, definicao: 'O preço a que a quantidade procurada é igual à oferecida.' }
 - { id: escassez, termo: Escassez, aula: 2-01, definicao: 'Haver menos recursos do que aquilo que se quer fazer com eles.' }
 - { id: esquema-de-ponzi, termo: Esquema de Ponzi, aula: 6-15, definicao: 'Uma fraude que paga aos primeiros com o dinheiro dos seguintes.' }
@@ -79,6 +88,7 @@
 - { id: excesso-de-confianca, termo: Excesso de confiança, aula: 7-11, definicao: 'Achar que se sabe mais, ou com mais certeza, do que se sabe.' }
 - { id: externalidade, termo: Externalidade, aula: 2-06, definicao: 'Um efeito sobre quem não participou na compra nem na venda, como a poluição.' }
 - { id: falha-de-mercado, termo: Falha de mercado, aula: 2-06, definicao: 'Uma situação em que o mercado sozinho produz a mais ou a menos do que seria bom para todos.' }
+- { id: fator-sustentabilidade, termo: Fator de sustentabilidade, aula: 8-13, definicao: 'Corte em algumas pensões, que acompanha a subida da esperança de vida.' }
 - { id: fluxo-de-caixa-livre, termo: Fluxo de caixa livre, aula: 5-14, definicao: 'O que sobra da atividade depois de impostos e do investimento necessário.' }
 - { id: fluxo-incremental, termo: Fluxo incremental, aula: 5-02, definicao: 'O dinheiro que só entra ou sai se o projeto for feito.' }
 - { id: fluxos-de-caixa, termo: Demonstração dos fluxos de caixa, aula: 3-07, definicao: 'O mapa que mostra de onde veio e para onde foi o dinheiro.' }
@@ -93,6 +103,9 @@
 - { id: gestao, termo: Gestão, aula: 4-01, definicao: 'Decidir para onde vão pessoas, tempo e dinheiro, e garantir que o trabalho acontece.' }
 - { id: hiato, termo: Hiato do produto, aula: 2-14, definicao: 'A diferença, em percentagem, entre o que a economia produz e o que conseguiria manter sem pressão nos preços.' }
 - { id: homologa, termo: Taxa homóloga, aula: 1-07, definicao: 'Variação face ao mesmo mês do ano anterior.' }
+- { id: idade-reforma, termo: Idade normal da reforma, aula: 8-13, definicao: 'A idade a partir da qual recebes a pensão sem cortes.' }
+- { id: imi, termo: IMI, aula: 8-12, definicao: 'Imposto que o dono de uma casa paga todos os anos ao município.' }
+- { id: imt, termo: IMT, aula: 8-12, definicao: 'Imposto que se paga uma vez, quando se compra uma casa ou um terreno.' }
 - { id: incentivo, termo: Incentivo, aula: 2-01, definicao: 'Tudo o que torna uma escolha mais ou menos atraente.' }
 - { id: indicador, termo: Indicador, aula: 4-04, definicao: 'Um número que se acompanha para saber se algo está a correr bem.' }
 - { id: inflacao-de-custos, termo: Inflação de custos, aula: 2-09, definicao: 'Subida geral dos preços porque produzir ficou mais caro.' }
@@ -101,6 +114,10 @@
 - { id: informacao-assimetrica, termo: Informação assimétrica, aula: 2-06, definicao: 'Quando um dos lados de um negócio sabe mais do que o outro.' }
 - { id: instituicoes, termo: Instituições, aula: 2-15, definicao: 'As regras e organizações que tornam previsível o que os outros vão fazer, como tribunais e leis.' }
 - { id: inventario, termo: Inventário, aula: 3-06, definicao: 'Mercadoria e materiais que ainda não foram vendidos ou usados.' }
+- { id: irc, termo: IRC, aula: 8-09, definicao: 'O imposto sobre o lucro das empresas.' }
+- { id: irs-jovem, termo: IRS Jovem, aula: 8-05, definicao: 'Regime que isenta de IRS uma parte do que ganhas nos primeiros dez anos de trabalho.' }
+- { id: iva-deduzir, termo: Dedução do IVA, aula: 8-08, definicao: 'Quando uma empresa desconta o IVA das suas compras ao IVA que tem de entregar.' }
+- { id: iva, termo: IVA, aula: 8-08, definicao: 'Imposto sobre o consumo, cobrado em cada venda e pago no fim pelo consumidor.' }
 - { id: juro-composto, termo: Juro composto, aula: 1-04, definicao: 'Juro calculado sobre o capital e sobre os juros já ganhos. Cresce cada vez mais depressa.' }
 - { id: juro-simples, termo: Juro simples, aula: 1-04, definicao: 'Juro calculado sempre sobre o capital inicial. É igual todos os anos.' }
 - { id: juro, termo: Juro, aula: 1-04, definicao: O preço de usar dinheiro de outra pessoa durante algum tempo. }
@@ -140,6 +157,7 @@
 - { id: politica-orcamental, termo: Política orçamental, aula: 2-13, definicao: 'As decisões do Estado sobre impostos e despesa.' }
 - { id: ponto-critico, termo: Ponto crítico, aula: 3-11, definicao: 'A quantidade vendida em que não há lucro nem prejuízo.' }
 - { id: populacao-ativa, termo: População ativa, aula: 2-08, definicao: 'As pessoas que trabalham mais as que procuram trabalho.' }
+- { id: ppr, termo: PPR, aula: 8-11, definicao: 'Plano poupança-reforma. É um produto para o longo prazo, com benefício no IRS e regras para sair.' }
 - { id: prazo-de-recuperacao, termo: Prazo de recuperação, aula: 5-05, definicao: 'O tempo até as entradas cobrirem o investimento.' }
 - { id: preco-de-exercicio, termo: Preço de exercício, aula: 7-04, definicao: 'O preço marcado a que uma opção deixa comprar ou vender.' }
 - { id: preco-de-reserva, termo: Preço de reserva, aula: 4-12, definicao: 'O limite a partir do qual preferes não fazer negócio.' }
@@ -153,20 +171,28 @@
 - { id: queda-maxima, termo: Queda máxima, aula: 6-07, definicao: 'A maior perda entre um ponto alto e o ponto mais baixo a seguir.' }
 - { id: racio, termo: Rácio, aula: 3-09, definicao: 'Um valor a dividir por outro, para poder comparar.' }
 - { id: recessao, termo: Recessão, aula: 2-14, definicao: 'Uma queda clara e geral da atividade económica, que dura mais do que alguns meses.' }
+- { id: recibo-verde, termo: Recibo verde, aula: 8-06, definicao: 'O recibo que um trabalhador independente passa quando presta um serviço.' }
+- { id: reembolso-irs, termo: Reembolso de IRS, aula: 8-04, definicao: 'A devolução do que adiantaste a mais durante o ano.' }
 - { id: reequilibrar, termo: Reequilibrar, aula: 6-09, definicao: 'Voltar às percentagens escolhidas para uma carteira.' }
+- { id: regime-simplificado, termo: Regime simplificado, aula: 8-06, definicao: 'Forma de calcular o IRS em que o Estado assume uma parte fixa de despesas.' }
 - { id: renda, termo: Renda (matemática financeira), aula: 1-06, definicao: 'Uma série de pagamentos iguais e regulares. Não é a renda da casa.' }
+- { id: rendimento-coletavel, termo: Rendimento coletável, aula: 8-03, definicao: 'A parte do rendimento sobre a qual se aplicam as taxas de IRS.' }
 - { id: rendimento, termo: Rendimento, aula: 1-01, definicao: 'O que entra num período: salário, bolsa, juros.' }
 - { id: rendimentos-decrescentes, termo: Rendimentos decrescentes, aula: 2-15, definicao: 'Quando cada unidade a mais de uma coisa ajuda menos do que a anterior.' }
+- { id: reparticao, termo: Repartição, aula: 8-02, definicao: 'Sistema em que os descontos de quem trabalha hoje pagam as pensões de hoje.' }
 - { id: reservas-bancarias, termo: Reservas bancárias, aula: 2-10, definicao: 'O dinheiro que um banco tem no banco central e em notas.' }
 - { id: resgate-financeiro, termo: Programa de assistência, aula: 7-15, definicao: 'Empréstimo de outros países e instituições, com condições, a um Estado que não consegue financiar-se.' }
 - { id: resultado-liquido, termo: Resultado líquido, aula: 3-04, definicao: 'O lucro ou prejuízo que fica para os sócios depois de todos os gastos, juros e impostos.' }
 - { id: resultado-operacional, termo: Resultado operacional, aula: 3-04, definicao: 'O que o negócio rende antes de juros e impostos. Também se chama EBIT.' }
+- { id: retencao-na-fonte, termo: Retenção na fonte, aula: 8-01, definicao: 'Imposto que alguém desconta por ti e entrega logo ao Estado, por conta do imposto final.' }
 - { id: risco-de-credito, termo: Risco de crédito, aula: 6-05, definicao: 'O risco de quem deve não pagar.' }
 - { id: risco-de-modelo, termo: Risco de modelo, aula: 7-10, definicao: 'O risco de decidir mal porque o modelo está errado ou foi mal usado.' }
 - { id: risco-sistematico, termo: Risco sistemático, aula: 5-07, definicao: 'O risco que atinge quase todas as empresas e não se elimina ao diversificar.' }
 - { id: risco, termo: Risco, aula: 1-14, definicao: 'A possibilidade de o resultado ser pior do que esperavas, incluindo receber menos do que puseste.' }
 - { id: roa, termo: ROA, aula: 3-10, definicao: 'Rendibilidade do ativo: resultado líquido a dividir pelo ativo.' }
 - { id: roe, termo: ROE, aula: 3-10, definicao: 'Rendibilidade do capital próprio: resultado líquido a dividir pelo capital próprio.' }
+- { id: salario-bruto, termo: Salário bruto, aula: 8-01, definicao: 'O salário combinado no contrato, antes de qualquer desconto.' }
+- { id: salario-liquido, termo: Salário líquido, aula: 8-01, definicao: 'O que chega à tua conta, depois dos descontos.' }
 - { id: segmentacao, termo: Segmentação, aula: 4-05, definicao: 'Dividir um mercado em grupos de pessoas que querem coisas parecidas.' }
 - { id: sensibilidade, termo: Análise de sensibilidade, aula: 5-06, definicao: 'Mudar um valor de cada vez para ver quanto pesa no resultado.' }
 - { id: sinergia, termo: Sinergia, aula: 5-15, definicao: 'O valor a mais que duas empresas criam por estarem juntas.' }
@@ -187,14 +213,18 @@
 - { id: taxa-de-juro, termo: Taxa de juro, aula: 1-04, definicao: 'O juro em percentagem do capital, normalmente por ano.' }
 - { id: taxa-de-poupanca, termo: Taxa de poupança, aula: 1-02, definicao: A parte do rendimento que não gastas. }
 - { id: taxa-efetiva, termo: Taxa efetiva, aula: 1-05, definicao: 'O que ganhas ou pagas mesmo num ano, contando com os juros sobre juros.' }
+- { id: taxa-marginal, termo: Taxa marginal, aula: 8-03, definicao: 'O imposto que pagas sobre o próximo euro que ganhares.' }
+- { id: taxa-media, termo: Taxa média, aula: 8-03, definicao: 'O imposto total a dividir pelo rendimento.' }
 - { id: taxa-nominal, termo: Taxa nominal, aula: 1-05, definicao: 'A taxa anunciada, antes de contar com a capitalização dentro do ano.' }
 - { id: taxa-real, termo: Taxa de juro real, aula: 1-08, definicao: 'Quanto cresce o teu poder de compra, já sem o efeito da inflação.' }
+- { id: taxa-substituicao, termo: Taxa de substituição, aula: 8-13, definicao: 'A pensão a dividir pelo último salário.' }
 - { id: taxas-diretoras, termo: Taxas diretoras, aula: 2-11, definicao: 'As taxas que o banco central fixa e que orientam as outras taxas da economia.' }
 - { id: teta, termo: Teta, aula: 7-07, definicao: 'Quanto perde uma opção por cada dia que passa.' }
 - { id: tir, termo: Taxa interna de rentabilidade (TIR), aula: 5-04, definicao: 'A taxa de desconto que põe o VAL a zero.' }
 - { id: titularizacao, termo: Titularização, aula: 7-14, definicao: 'Juntar muitos créditos e vender títulos que recebem os pagamentos deles.' }
 - { id: tranche, termo: Tranche, aula: 7-14, definicao: 'Fatia de uma titularização. As de baixo perdem primeiro.' }
 - { id: transmissao, termo: Transmissão da política monetária, aula: 2-12, definicao: 'O caminho que vai de uma decisão do banco central até ao crédito, ao consumo e aos preços.' }
+- { id: tributacao-autonoma, termo: Tributação autónoma, aula: 8-09, definicao: 'Imposto sobre certas despesas de uma empresa, mesmo que ela tenha prejuízo.' }
 - { id: val, termo: Valor atual líquido (VAL), aula: 5-03, definicao: 'A soma dos fluxos de um projeto trazidos para hoje, menos o investimento.' }
 - { id: valor-acrescentado, termo: Valor acrescentado, aula: 2-07, definicao: 'O que uma empresa vende menos o que comprou a outras para o produzir.' }
 - { id: valor-da-empresa, termo: Valor da empresa, aula: 5-13, definicao: 'O valor das ações mais a dívida, menos o dinheiro em caixa.' }

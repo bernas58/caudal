@@ -1,0 +1,126 @@
+---
+id: 8-11
+modulo: 8
+ordem: 11
+titulo: PPR
+minutos: 7
+objetivos:
+  - Explicar o que é um PPR e que benefício tem
+  - Calcular o que perdes se saíres antes do tempo
+  - Comparar o benefício com as comissões
+prerequisitos:
+  - 6-11
+  - 8-04
+valoresLegais:
+  - ppr-parte
+  - ppr-limites
+  - ppr-imposto
+  - irs-poupanca
+  - ppr-penalizacao
+  - ppr-imposto-fora
+fontes:
+  - titulo: Estatuto dos Benefícios Fiscais
+    entidade: Autoridade Tributária e Aduaneira
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/bf_rep/Pages/ebf-artigo-21-ordm-.aspx
+    seccao: Artigo 21.º
+    consultadaEm: '2026-12-31'
+  - titulo: Código do IRS
+    entidade: Autoridade Tributária e Aduaneira
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs78.aspx
+    seccao: Artigo 78.º
+    consultadaEm: '2026-12-31'
+---
+
+<Cartao tipo="explicacao" titulo="Um embrulho, e não um investimento">
+
+PPR quer dizer plano poupança-reforma. O <Termo id="ppr">PPR</Termo> é um embrulho com regras de imposto. Lá dentro pode haver coisas muito diferentes: algumas garantem o capital, outras têm ações e podem perder valor.
+
+Por isso, "tenho um PPR" não diz se tens muito ou pouco risco.
+
+<Pergunta id="8-11-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="O que ganhas no imposto">
+
+**À entrada:** tiras ao IRS <Valor id="ppr-parte" /> do que lá puseres, até um limite que depende da idade:
+
+<Escaloes id="ppr-limites" eixo="idade" coluna="Limite" />
+
+**À saída**, dentro das condições da lei: o ganho paga <Valor id="ppr-imposto" />, em vez de <Valor id="irs-poupanca" />.
+
+Só podes tirar ao IRS se tiveres IRS a pagar. E, em rendimentos mais altos, há um limite para a soma das deduções.
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Pôr 1 000 €">
+
+Tens 30 anos e pões 1 000 € num PPR.
+
+**1.** Tiras ao IRS 1 000 × 20% = **200 €**.
+
+**2.** O limite na tua idade é 400 €. Chegavas lá com 2 000 €. Acima disso, a dedução não cresce.
+
+**3.** Anos depois, dentro das condições, o ganho é 500 €. Pagas 500 × 8% = **40 €**.
+
+<Pergunta id="8-11-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Sair antes do tempo">
+
+O benefício tem um preço: o dinheiro é para ficar. Só podes levantar com o benefício nas situações previstas na lei, como a reforma por velhice.
+
+Fora delas podes sair na mesma. Mas **devolves o que tiraste ao IRS, com mais <Valor id="ppr-penalizacao" /> por cada ano**. E o ganho passa a pagar até <Valor id="ppr-imposto-fora" />.
+
+<Pergunta id="8-11-c" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+<Interacao nome="ppr" />
+
+<Aprofundar titulo="Quando é que a comissão come o benefício?">
+
+O benefício entra uma vez. A comissão sai todos os anos. Compara 1 000 € num PPR com uma dedução <Formula tex="b" /> de 20%, que também investes, com 1 000 € num fundo mais barato. Sem contar com o imposto à saída, dão o mesmo quando:
+
+<Formula bloco tex="(1+b)(1+r_{\text{PPR}})^n = (1+r_{\text{fundo}})^n \;\Rightarrow\; n = \frac{\ln(1+b)}{\ln\dfrac{1+r_{\text{fundo}}}{1+r_{\text{PPR}}}}" />
+
+**Exemplo.** Os dois investem no mesmo, e rendem 4% antes da diferença de custos. O PPR custa mais 1,5 pontos por ano e fica com 2,5%:
+
+<Formula bloco tex="n = \frac{\ln 1{,}2}{\ln (1{,}04/1{,}025)} = 12{,}5 \text{ anos}" />
+
+Até aí, o benefício ganha. Depois, a comissão já o comeu. Com uma diferença de 0,5 pontos, são cerca de 38 anos.
+
+**O que falta na conta.**
+
+- O imposto à saída favorece o PPR: 8% em vez de 28%. Mas num fundo cotado com mais de 8 anos, 30% do ganho fica de fora.
+- Se gastares o reembolso em vez de o investires, o <Formula tex="b" /> desaparece do fim da conta.
+- A dedução só existe se tiveres coleta. Com IRS Jovem a 100%, pode valer zero.
+- O dinheiro fica preso. Isso tem um custo que a fórmula não vê.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Comprar em dezembro só pelo IRS.** Vê primeiro o que está lá dentro e quanto custa.
+
+**Pôr lá o fundo de emergência.** Sair cedo tem penalização.
+
+**Pagar 2% por ano sem dar por isso.** Lê o documento de informação e compara custos. Podes transferir um PPR para outro.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Faz a conta">
+
+<Pergunta id="8-11-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Quem aproveita">
+
+<Pergunta id="8-11-e" />
+
+</Cartao>

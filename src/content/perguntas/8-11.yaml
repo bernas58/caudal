@@ -1,0 +1,89 @@
+perguntas:
+  - id: 8-11-a
+    aula: 8-11
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Dois amigos têm um PPR. Têm o mesmo risco?
+    opcoes:
+      - texto: Sim, porque os PPR são todos iguais
+        certa: false
+        porque: Só as regras de imposto são parecidas.
+      - texto: Sim, porque o Estado garante os dois
+        certa: false
+        porque: O Estado dá um benefício fiscal, e não uma garantia.
+      - texto: Não se sabe sem ver o que está lá dentro
+        certa: true
+        porque: Pode ser um seguro com capital garantido ou um fundo com muitas ações.
+  - id: 8-11-b
+    aula: 8-11
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Tens 40 anos e puseste 1 200 € num PPR. Deduzes 20%, até 350 €. Quanto tiras ao IRS?
+    resposta: 240
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 1 200 × 20% = 240 €, abaixo do limite.
+  - id: 8-11-c
+    aula: 8-11
+    uso: aula
+    tipo: numero
+    dificuldade: 3
+    enunciado: Tiraste 200 € ao IRS por causa de um PPR. Sais fora das condições 3 anos depois, com mais 10% por ano. Quanto devolves?
+    resposta: 260
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 200 × (1 + 3 × 10%) = 260 €.
+  - id: 8-11-d
+    aula: 8-11
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Dentro das condições, um PPR teve 1 500 € de ganho. A taxa é 8%. Quanto pagas de imposto?
+    resposta: 120
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 1 500 × 8% = 120 €.
+  - id: 8-11-e
+    aula: 8-11
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Uma pessoa não tem IRS a pagar este ano. Põe 1 000 € num PPR a contar com 200 € de volta. O que acontece?
+    opcoes:
+      - texto: Recebe os 200 € na mesma
+        certa: false
+        porque: Não é um subsídio.
+      - texto: Recebe 200 € no ano seguinte
+        certa: false
+        porque: A dedução é do ano em que pôs o dinheiro.
+      - texto: Não há imposto para descontar, e os 200 € não aparecem
+        certa: true
+        porque: A dedução baixa o imposto. Não o torna negativo.
+  - id: 8-11-x
+    aula: 8-11
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O que é um PPR?
+    opcoes:
+      - texto: Uma poupança de longo prazo com regras de imposto próprias
+        certa: true
+        porque: O risco depende do que está lá dentro.
+      - texto: Um depósito garantido pelo Estado
+        certa: false
+        porque: Pode não garantir o capital.
+      - texto: Uma parte da pensão da Segurança Social
+        certa: false
+        porque: É privado, e separado.
+  - id: 8-11-y
+    aula: 8-11
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Puseste 3 000 € num PPR. Deduzes 20%, até 400 €. Quanto tiras ao IRS?
+    resposta: 400
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 20% são 600 €, mas o limite é 400 €.

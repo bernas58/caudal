@@ -88,3 +88,10 @@ test('módulo 7: sem proteção passa o limite, com proteção cumpre-o no cená
     expect(k.cauda).toBeGreaterThan(k.var!);
   }
 });
+test('módulo 8: os recibos verdes parecem mais por mês, ganham no 1.º ano e perdem num ano normal', () => {
+  for (let t = 0; t < 200; t++) {
+    const k = BOSSES[8]!.gerarCaso(t).contas;
+    expect(k.fatura).toBeGreaterThan(k.bruto!); expect(k.fatura! * 12).toBeGreaterThan(15000);
+    expect(k.primeiroRecibos).toBeGreaterThan(k.primeiroContrato!); expect(k.normalContrato).toBeGreaterThan(k.normalRecibos!); expect(k.protecaoFora).toBeLessThan(k.bruto!);
+  }
+});

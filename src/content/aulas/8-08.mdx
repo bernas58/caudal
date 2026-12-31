@@ -1,0 +1,135 @@
+---
+id: 8-08
+modulo: 8
+ordem: 8
+titulo: IVA
+minutos: 6
+objetivos:
+  - Tirar o IVA de um preço
+  - Explicar como uma empresa o entrega
+  - Dizer quem o paga no fim
+prerequisitos:
+  - 3-04
+valoresLegais:
+  - iva-normal
+  - iva-intermedia
+  - iva-reduzida
+  - iva-mensal
+  - iva-isencao
+fontes:
+  - titulo: Código do IVA
+    entidade: Autoridade Tributária e Aduaneira
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/civa_rep/Pages/iva18.aspx
+    seccao: Artigo 18.º
+    consultadaEm: '2026-12-31'
+  - titulo: Código do IVA
+    entidade: Autoridade Tributária e Aduaneira
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/civa_rep/Pages/iva20.aspx
+    seccao: Artigo 20.º
+    consultadaEm: '2026-12-31'
+  - titulo: Código do IVA
+    entidade: Autoridade Tributária e Aduaneira
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/civa_rep/Pages/iva41.aspx
+    seccao: Artigo 41.º
+    consultadaEm: '2026-12-31'
+  - titulo: Código do IVA
+    entidade: Autoridade Tributária e Aduaneira
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/civa_rep/Pages/artigo-53-o-do-civa.aspx
+    seccao: Artigo 53.º
+    consultadaEm: '2026-12-31'
+  - titulo: Código do IVA
+    entidade: Autoridade Tributária e Aduaneira
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/civa_rep/Pages/iva2.aspx
+    seccao: Artigo 2.º
+    consultadaEm: '2026-12-31'
+---
+
+<Cartao tipo="explicacao" titulo="O imposto que está em tudo">
+
+Compras um par de auscultadores por 123 €. A loja fica com 100 €. Os outros 23 € são <Termo id="iva">IVA</Termo>, e a loja só os guarda até os entregar ao Estado.
+
+Há três taxas no continente:
+
+- **Normal:** <Valor id="iva-normal" />. É a da maioria das coisas.
+- **Intermédia:** <Valor id="iva-intermedia" />.
+- **Reduzida:** <Valor id="iva-reduzida" />. É para bens como muitos alimentos básicos e livros.
+
+Nos Açores e na Madeira, as taxas são mais baixas.
+
+<Pergunta id="8-08-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Tirar o IVA de um preço">
+
+Preço com IVA a 23%: 123 €.
+
+**Errado:** 123 × 23% = 28,29 €.
+
+**Certo:** 123 ÷ 1,23 = 100 €. O IVA é **23 €**.
+
+A percentagem é sobre o preço sem IVA, e não sobre o preço final.
+
+<Pergunta id="8-08-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Cada um entrega a sua parte">
+
+Uma carpintaria compra madeira por 400 € + 92 € de IVA. Vende uma mesa por 1 000 € + 230 € de IVA.
+
+Entrega ao Estado 230 − 92 = **138 €**. Os 92 € já foram entregues pelo vendedor da madeira. Chama-se <Termo id="iva-deduzir">dedução</Termo>.
+
+No fim, o Estado recebeu 230 €, um pouco em cada etapa. Quem os pagou foi quem comprou a mesa.
+
+<Interacao nome="cadeia-iva" />
+
+<Pergunta id="8-08-c" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Prazos e isenção">
+
+As empresas mais pequenas declaram de três em três meses. A partir de <Valor id="iva-mensal" /> por ano, declaram todos os meses.
+
+Quem fatura até <Valor id="iva-isencao" /> por ano pode ficar isento. Não cobra IVA. Mas também não recupera o das compras.
+
+<Aprofundar titulo="Dedução, isenções e quem entrega">
+
+Numa cadeia com <Formula tex="n" /> empresas, cada uma entrega <Formula tex="t(V_i - C_i)" />. Como a compra de uma é a venda da outra, a soma é <Formula tex="t\,V_n" />: o imposto sobre o preço final. Por isso o número de etapas não muda o imposto total.
+
+**Duas isenções muito diferentes.**
+
+- **Isenção sem dedução.** A empresa não cobra IVA nas vendas, mas suporta o das compras. É o caso de quem fica abaixo do limite, e em regra o dos serviços de saúde. O IVA fica escondido nos custos.
+- **Isenção com dedução**, ou taxa zero. É o caso das exportações. O produto sai do país sem nenhum IVA dentro.
+
+**Exemplo.** Compras com 2 000 € de IVA. Um profissional isento sem dedução tem um custo de 2 000 €. Um exportador recebe-os de volta.
+
+**Vale a pena a isenção pequena?** Se os clientes são pessoas, sim, muitas vezes: o preço fica mais baixo. Se são empresas, deduzem o IVA e tanto lhes faz. E tu ficavas a ganhar por recuperar o das compras.
+
+**Autoliquidação.** Nalguns casos, como certos serviços de construção entre empresas, é o comprador que declara o IVA. Evita que o vendedor o receba e desapareça.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Calcular 23% sobre o preço com IVA.** Divide por 1,23.
+
+**Tratar o IVA cobrado como dinheiro da empresa.** Falta na altura de o entregar.
+
+**Achar que "isento" é sempre melhor.** Quem não cobra IVA também não o recupera.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Faz a conta">
+
+<Pergunta id="8-08-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="O desconto do IVA">
+
+<Pergunta id="8-08-e" />
+
+</Cartao>

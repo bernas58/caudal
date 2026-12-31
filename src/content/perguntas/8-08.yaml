@@ -1,0 +1,95 @@
+perguntas:
+  - id: 8-08-a
+    aula: 8-08
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Quem suporta o IVA no fim?
+    opcoes:
+      - texto: A loja
+        certa: false
+        porque: A loja entrega-o, mas foi o cliente que o pagou.
+      - texto: O fabricante
+        certa: false
+        porque: Entrega a sua parte, e recupera o IVA das compras.
+      - texto: O consumidor final
+        certa: true
+        porque: As empresas cobram-no e entregam-no.
+  - id: 8-08-b
+    aula: 8-08
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Um produto custa 61,50 € com IVA a 23%. Qual é o preço sem IVA?
+    resposta: 50
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 61,50 ÷ 1,23 = 50 €.
+  - id: 8-08-c
+    aula: 8-08
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Porque é que uma empresa pede fatura de tudo o que compra?
+    opcoes:
+      - texto: Porque assim não paga IVA nas vendas
+        certa: false
+        porque: Continua a cobrá-lo e a entregá-lo. Só desconta o das compras.
+      - texto: Porque o IVA conta como lucro
+        certa: false
+        porque: O IVA não é da empresa.
+      - texto: Para deduzir o IVA das compras
+        certa: true
+        porque: Sem fatura válida, esse IVA passa a ser um custo.
+  - id: 8-08-d
+    aula: 8-08
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Uma empresa vendeu 5 000 € e comprou 2 000 €, sem IVA. A taxa é 23% nas duas. Quanto IVA entrega?
+    resposta: 690
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 1 150 − 460 = 690 €.
+  - id: 8-08-e
+    aula: 8-08
+    uso: aula
+    tipo: escolha
+    dificuldade: 3
+    enunciado: Uma loja anuncia "oferecemos o IVA" num produto de 123 €, com 23% de IVA. Que desconto é este, mais ou menos?
+    opcoes:
+      - texto: 23%
+        certa: false
+        porque: Os 23% são sobre 100 €, e não sobre 123 €.
+      - texto: 100% do imposto, porque a loja não o entrega
+        certa: false
+        porque: A loja tem de entregar IVA na mesma, sobre o preço que recebeu.
+      - texto: Cerca de 19%
+        certa: true
+        porque: 23 ÷ 123 = 18,7%. O preço desce para 100 €.
+  - id: 8-08-x
+    aula: 8-08
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Um serviço custa 200 € mais IVA a 23%. Quanto paga o cliente?
+    resposta: 246
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 200 × 1,23 = 246 €.
+  - id: 8-08-y
+    aula: 8-08
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma empresa cobrou 500 € de IVA e pagou 300 € nas compras. Quanto entrega?
+    opcoes:
+      - texto: 500 €
+        certa: false
+        porque: Pode descontar o que pagou nas compras.
+      - texto: 800 €
+        certa: false
+        porque: Os dois não se somam.
+      - texto: 200 €
+        certa: true
+        porque: Entrega a diferença.

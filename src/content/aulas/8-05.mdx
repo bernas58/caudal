@@ -1,0 +1,122 @@
+---
+id: 8-05
+modulo: 8
+ordem: 5
+titulo: IRS para quem começa
+minutos: 6
+objetivos:
+  - Usar o IRS Jovem
+  - Saber quando deixas de ser dependente dos teus pais
+  - Simular vários anos em vez de um só
+prerequisitos:
+  - 8-04
+valoresLegais:
+  - irs-jovem-idade
+  - irs-jovem
+  - irs-jovem-limite
+  - irs-dependente-idade
+fontes:
+  - titulo: Código do IRS
+    entidade: Autoridade Tributária e Aduaneira
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs12b.aspx
+    seccao: Artigo 12.º-B
+    consultadaEm: '2026-12-31'
+  - titulo: Código do IRS
+    entidade: Autoridade Tributária e Aduaneira
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs13.aspx
+    seccao: Artigo 13.º
+    consultadaEm: '2026-12-31'
+  - titulo: Código do IRS
+    entidade: Autoridade Tributária e Aduaneira
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs58.aspx
+    seccao: Artigo 58.º
+    consultadaEm: '2026-12-31'
+  - titulo: Código do IRS
+    entidade: Autoridade Tributária e Aduaneira
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs22.aspx
+    seccao: Artigo 22.º
+    consultadaEm: '2026-12-31'
+---
+
+<Cartao tipo="explicacao" titulo="Um desconto para o início">
+
+Quem começa a trabalhar pode pagar menos IRS durante dez anos. Chama-se <Termo id="irs-jovem">IRS Jovem</Termo>.
+
+As condições: ter até <Valor id="irs-jovem-idade" />, e não ser <Termo id="dependente">dependente</Termo> de ninguém no IRS. Vale para trabalho por conta de outrem e para recibos verdes.
+
+<Escaloes id="irs-jovem" eixo="anos" coluna="Isento" />
+
+A isenção tem um limite de <Valor id="irs-jovem-limite" /> por ano. **Não é automática no acerto final: escolhe-se na declaração.**
+
+<Pergunta id="8-05-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="A Rita, ano a ano">
+
+Ganha 16 800 € por ano. Sem IRS Jovem paga 1 356,10 €, já com as despesas gerais deduzidas.
+
+**1.º ano**, 100% isento: **0 €**.
+
+**2.º ano**, 75% isento: a coleta desce para um quarto, 401,53 €. Menos 250 € de despesas: **151,53 €**.
+
+**5.º ano**, 50% isento: **553,05 €**.
+
+**8.º ano**, 25% isento: **954,58 €**.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+<Interacao nome="irs-jovem" />
+
+<Pergunta id="8-05-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Deixar de ser dependente">
+
+Um filho que estuda pode contar na declaração dos pais até aos <Valor id="irs-dependente-idade" />, se no ano não ganhar mais do que 14 salários mínimos.
+
+Não dá para as duas coisas. Se és dependente dos teus pais, não tens IRS Jovem. A família deve fazer as duas contas: quanto poupam os pais contigo, e quanto poupas tu sozinho.
+
+<Pergunta id="8-05-c" />
+
+<Aprofundar titulo="Simular dez anos, e não um">
+
+Com um salário constante de 16 800 €, deduções de 250 € e as regras de 2026 sempre iguais:
+
+<Formula bloco tex="\text{IRS}_{10} = 0 + 3 \times 151{,}53 + 3 \times 553{,}05 + 3 \times 954{,}58 = 4\,977{,}48" />
+
+Sem o regime: 13 561 €. A poupança é cerca de **8 584 €** em dez anos.
+
+**Porque a coleta desce na mesma proporção.** A parte isenta entra na conta para escolher a taxa, e só depois se tira. Com uma parte isenta <Formula tex="\iota" />, a coleta fica <Formula tex="T(R)(1-\iota)" />. Se a parte isenta não contasse para a taxa, pagavas ainda menos.
+
+**O calendário vale dinheiro.** Os 100% do primeiro ano valem mais num ano inteiro de salário do que em dois meses. Os anos sem rendimentos de trabalho não gastam isenção. E depois dos 35 anos acaba, mesmo que ainda não tenhas usado os dez.
+
+As regras podem mudar. Uma simulação a dez anos com a lei de hoje é uma hipótese, e não uma promessa.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Pensar que é automático.** Confirma na declaração que escolheste o regime.
+
+**Gastar o dinheiro como se fosse para sempre.** A isenção desce aos poucos. Conta com isso no teu orçamento.
+
+**Esquecer a declaração.** Mesmo com 0 € de imposto, pode ser preciso entregar.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Faz a conta">
+
+<Pergunta id="8-05-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Preparar a subida">
+
+<Pergunta id="8-05-e" />
+
+</Cartao>

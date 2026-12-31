@@ -1,0 +1,133 @@
+---
+id: 8-13
+modulo: 8
+ordem: 13
+titulo: Reforma
+minutos: 8
+objetivos:
+  - Saber quando te podes reformar e com quantos anos de descontos
+  - Estimar uma pensão
+  - Calcular quanto falta para manteres a tua vida
+prerequisitos:
+  - 8-02
+  - 1-04
+valoresLegais:
+  - reforma-idade
+  - reforma-idade-2027
+  - reforma-minimo
+  - reforma-antecipada
+  - reforma-sustentabilidade
+fontes:
+  - titulo: "Guia prático: pensão de velhice"
+    entidade: Segurança Social
+    url: https://www.seg-social.pt/ptss/pssd/documento/cmc1zt9ae00lskl2ye2zwphdb
+    seccao: Idade, condições e cálculo
+    consultadaEm: '2026-12-31'
+  - titulo: Portaria n.º 476/2025/1
+    entidade: Diário da República
+    url: https://files.diariodarepublica.pt/1s/2025/12/24900/0005500056.pdf
+    seccao: Idade normal e fator de sustentabilidade
+    consultadaEm: '2026-12-31'
+  - titulo: Portaria n.º 480-A/2025/1
+    entidade: Diário da República
+    url: https://files.diariodarepublica.pt/1s/2025/12/25001/0000200002.pdf
+    seccao: Valor do IAS para 2026
+    consultadaEm: '2026-12-31'
+---
+
+<Cartao tipo="explicacao" titulo="Uma data que se mexe">
+
+Em 2026, a <Termo id="idade-reforma">idade normal da reforma</Termo> é de <Valor id="reforma-idade" />. Em 2027 passa a <Valor id="reforma-idade-2027" />. Segue a esperança de vida, por isso, quando chegar a tua vez, será outra.
+
+Também precisas de descontos: pelo menos <Valor id="reforma-minimo" />. E quem descontou mais de 40 anos pode sair mais cedo, sem cortes: 4 meses por cada ano a mais.
+
+<Pergunta id="8-13-a" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Como se faz a pensão">
+
+Duas coisas contam:
+
+**1. O teu salário médio.** Entram os 40 melhores anos, atualizados pela inflação.
+
+**2. Os anos de descontos.** Cada ano dá-te direito a uma fatia, entre 2% e 2,3% desse salário médio. Contam no máximo 40 anos.
+
+Um exemplo com 20 anos ou menos: 2% × 20 anos = 40% do salário médio.
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Duas carreiras">
+
+O salário médio é 1 500 € nas duas.
+
+**40 anos de descontos:** 1 353,30 € por mês.
+
+**30 anos de descontos:** 1 014,98 € por mês.
+
+Dez anos a menos custam 338 € por mês, para sempre. São valores antes de IRS e pelas regras de 2026.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+<Interacao nome="pensao" />
+
+<Pergunta id="8-13-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Sair mais cedo">
+
+Cada mês de antecipação corta <Valor id="reforma-antecipada" /> da pensão, para sempre. Um ano são 6%.
+
+Nalguns regimes há ainda o <Termo id="fator-sustentabilidade">fator de sustentabilidade</Termo>. Em 2026 é <Valor id="reforma-sustentabilidade" />: a pensão é multiplicada por este número, e perde mais de 17%.
+
+<Pergunta id="8-13-c" />
+
+<Aprofundar titulo="Quanto falta?">
+
+A <Termo id="taxa-substituicao">taxa de substituição</Termo> compara a pensão com o último salário:
+
+<Formula bloco tex="TS = \frac{\text{pensão}}{\text{último salário}}" />
+
+Com um salário médio de 1 500 € e um último salário de 2 000 €, 40 anos de descontos dão <Formula tex="1\,353{,}30 \div 2\,000 = 67{,}7\%" />. Quem viu o salário subir muito no fim tem uma taxa mais baixa, porque a pensão olha para a carreira toda.
+
+**As fatias.** A percentagem por ano desce com o salário: 2,3% até 1,1 IAS, 2,25% até 2 IAS, 2,2% até 4, 2,1% até 8 e 2% acima. Com 1 500 € e <Formula tex="IAS = 537{,}13" /> €:
+
+<Formula bloco tex="590{,}84 \times 2{,}3\% + 483{,}42 \times 2{,}25\% + 425{,}74 \times 2{,}2\% = 33{,}83 \text{ por ano de descontos}" />
+
+Vezes 40, são 1 353,30 €.
+
+**Tapar o buraco.** Faltam 646,70 € por mês. Durante 20 anos são cerca de 155 200 €, se o dinheiro só acompanhar a inflação. Para os juntar em 35 anos, com um rendimento real de 2% por ano:
+
+<Formula bloco tex="\text{poupança mensal} = \frac{155\,200}{12} \cdot \frac{0{,}02}{1{,}02^{35}-1} \approx 259" />
+
+Começando 10 anos mais tarde, são cerca de 404 €. É o juro composto outra vez.
+
+**A incerteza.** Daqui a 35 anos, as regras serão outras. Usa a conta para ver a ordem de grandeza, e refá-la de vez em quando.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Achar que não vai haver nada, e por isso não descontar.** Ficas sem pensão e sem proteção no desemprego e na doença.
+
+**Achar que a pensão é igual ao último salário.** Em regra é menos.
+
+**Deixar para os 50.** Os primeiros anos de poupança são os que mais crescem.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Faz a conta">
+
+<Pergunta id="8-13-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="Um ano a mais">
+
+<Pergunta id="8-13-e" />
+
+</Cartao>

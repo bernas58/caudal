@@ -1,0 +1,95 @@
+perguntas:
+  - id: 8-01-a
+    aula: 8-01
+    uso: aula
+    tipo: escolha
+    dificuldade: 1
+    enunciado: Num recibo, o que é a retenção de IRS?
+    opcoes:
+      - texto: Um adiantamento do imposto do ano
+        certa: true
+        porque: No ano seguinte faz-se a conta certa, e acerta-se a diferença.
+      - texto: Uma taxa que o banco cobra
+        certa: false
+        porque: O banco não entra aqui. É a empresa que desconta e entrega ao Estado.
+      - texto: O imposto final, sem acerto
+        certa: false
+        porque: O imposto final só se sabe quando se entrega a declaração.
+  - id: 8-01-b
+    aula: 8-01
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Um salário bruto de 1 000 € tem 11% para a Segurança Social e 36 € de IRS. Quanto é o líquido?
+    resposta: 854
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 1 000 − 110 − 36 = 854 €.
+  - id: 8-01-c
+    aula: 8-01
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: Uma proposta diz "1 200 € brutos". Outra diz "980 € líquidos por mês". Como as comparas?
+    opcoes:
+      - texto: Passo as duas para líquido por ano, com o mesmo número de pagamentos
+        certa: true
+        porque: Assim comparas a mesma coisa. Junta depois o subsídio de refeição e outros extras.
+      - texto: Escolho a que tem o número maior
+        certa: false
+        porque: São números de tipos diferentes. O maior pode render menos.
+      - texto: Não se podem comparar
+        certa: false
+        porque: Podem. Basta passá-las para a mesma medida.
+  - id: 8-01-d
+    aula: 8-01
+    uso: aula
+    tipo: numero
+    dificuldade: 2
+    enunciado: Um salário bruto é 1 500 €. A empresa paga mais 23,75% de Segurança Social. Quanto custa o trabalhador à empresa, por mês?
+    resposta: 1856.25
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 1 500 × 1,2375 = 1 856,25 €.
+  - id: 8-01-e
+    aula: 8-01
+    uso: aula
+    tipo: escolha
+    dificuldade: 2
+    enunciado: O teu bruto sobe 100 €. O líquido sobe só 65 €. O que se passou?
+    opcoes:
+      - texto: Os descontos também subiram, mas ficas com mais dinheiro
+        certa: true
+        porque: Uma parte do aumento vai para IRS e Segurança Social. O resto é teu.
+      - texto: Perdeste dinheiro com o aumento
+        certa: false
+        porque: Tens mais 65 € por mês do que tinhas.
+      - texto: A empresa ficou com 35 €
+        certa: false
+        porque: A empresa entrega os descontos ao Estado.
+  - id: 8-01-x
+    aula: 8-01
+    uso: diagnostico
+    tipo: escolha
+    dificuldade: 1
+    enunciado: O que é o salário líquido?
+    opcoes:
+      - texto: O que recebes depois dos descontos
+        certa: true
+        porque: É o único que podes usar no orçamento.
+      - texto: O que está escrito no contrato
+        certa: false
+        porque: Esse é normalmente o bruto.
+      - texto: O que custa à empresa
+        certa: false
+        porque: Esse é maior do que o bruto.
+  - id: 8-01-y
+    aula: 8-01
+    uso: diagnostico
+    tipo: numero
+    dificuldade: 2
+    enunciado: Salário bruto de 2 000 €, 11% de Segurança Social e 300 € de IRS. Quanto é o líquido?
+    resposta: 1480
+    tolerancia: 0.001
+    unidade: €
+    resolucao: 2 000 − 220 − 300 = 1 480 €.

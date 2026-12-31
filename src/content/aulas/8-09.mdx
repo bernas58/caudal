@@ -1,0 +1,126 @@
+---
+id: 8-09
+modulo: 8
+ordem: 9
+titulo: IRC
+minutos: 6
+objetivos:
+  - Calcular o IRC de uma pequena empresa
+  - Separar lucro das contas de lucro para o imposto
+  - Usar prejuízos de anos anteriores
+prerequisitos:
+  - 3-04
+  - 8-08
+valoresLegais:
+  - irc-normal
+  - irc-pme
+  - irc-pme-limite
+  - irc-carros
+fontes:
+  - titulo: Código do IRC
+    entidade: Autoridade Tributária e Aduaneira
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/CIRC_2R/Pages/irc87.aspx
+    seccao: Artigo 87.º
+    consultadaEm: '2026-12-31'
+  - titulo: Código do IRC
+    entidade: Autoridade Tributária e Aduaneira
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/CIRC_2R/Pages/irc87a.aspx
+    seccao: Artigo 87.º-A
+    consultadaEm: '2026-12-31'
+  - titulo: Código do IRC
+    entidade: Autoridade Tributária e Aduaneira
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/CIRC_2R/Pages/irc88.aspx
+    seccao: Artigo 88.º
+    consultadaEm: '2026-12-31'
+  - titulo: Código do IRC
+    entidade: Autoridade Tributária e Aduaneira
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/CIRC_2R/Pages/irc52.aspx
+    seccao: Artigo 52.º
+    consultadaEm: '2026-12-31'
+---
+
+<Cartao tipo="explicacao" titulo="Um imposto sobre o lucro">
+
+As pessoas pagam IRS. As empresas pagam <Termo id="irc">IRC</Termo>, e só sobre o lucro.
+
+- **Taxa normal em 2026:** <Valor id="irc-normal" />. A lei já prevê que desça nos próximos anos.
+- **Pequenas e médias empresas:** <Valor id="irc-pme" /> sobre os primeiros <Valor id="irc-pme-limite" /> de lucro. O resto paga a taxa normal.
+
+A isto junta-se muitas vezes a <Termo id="derrama">derrama</Termo> municipal. Cada município decide a sua, dentro de um limite da lei.
+
+<Pergunta id="8-09-a" />
+
+</Cartao>
+
+<Cartao tipo="exemplo" titulo="Uma pequena empresa">
+
+Lucro para efeitos fiscais: 80 000 €.
+
+**1.** Primeiros 50 000 € a 15%: **7 500 €**.
+
+**2.** Os outros 30 000 € a 19%: **5 700 €**.
+
+**3.** Total: **13 200 €**, sem contar com a derrama municipal. São 16,5% do lucro.
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Experimenta">
+
+<Interacao nome="irc-empresa" />
+
+<Pergunta id="8-09-b" />
+
+</Cartao>
+
+<Cartao tipo="explicacao" titulo="Dois lucros diferentes">
+
+O lucro das contas e o lucro para o imposto não são iguais. Há despesas que as Finanças não aceitam, como as multas.
+
+Há também despesas que pagam imposto **mesmo com prejuízo**. É a <Termo id="tributacao-autonoma">tributação autónoma</Termo>. A mais conhecida é a dos carros a combustível:
+
+<Escaloes id="irc-carros" />
+
+A tabela olha para o preço do carro. A taxa aplica-se a todos os gastos com ele no ano.
+
+<Pergunta id="8-09-c" />
+
+<Aprofundar titulo="Prejuízos e derrama estadual">
+
+**Prejuízos passados.** Podem descontar-se ao lucro dos anos seguintes, mas só até 65% desse lucro.
+
+Uma empresa perde 30 000 € no primeiro ano e ganha 40 000 € no segundo:
+
+<Formula bloco tex="\text{dedução} = \min(30\,000;\; 0{,}65 \times 40\,000) = 26\,000" />
+
+Paga sobre 14 000 €: 2 100 €, em vez de 6 000 €. Sobram 4 000 € de prejuízo para usar mais tarde.
+
+**Derrama estadual.** Para lucros grandes: 3% entre 1,5 e 7,5 milhões, 5% até 35 milhões e 9% acima. Funciona por fatias, como o IRS. Com 2 milhões de lucro, são 3% de 500 000 €, ou seja, 15 000 €.
+
+**Taxa efetiva.** É o imposto total a dividir pelo lucro das contas. É ela que serve para comparar empresas, e não a taxa da lei. Pode ser maior (tributação autónoma, despesas não aceites) ou menor (prejuízos antigos, benefícios).
+
+**Duas vezes o mesmo lucro.** A empresa paga IRC. Se distribuir o resto, o sócio paga IRS sobre os dividendos. De 100 € de lucro a 19%, sobram 81 €. Com 28% sobre esses, chegam 58,32 € ao sócio.
+</Aprofundar>
+
+</Cartao>
+
+<Cartao tipo="erros" titulo="Três erros comuns">
+
+**Confundir vendas com lucro.** O IRC é sobre o que sobra.
+
+**Usar o dinheiro da empresa como se fosse teu.** A empresa é outra pessoa. O que tiras é salário ou dividendo, e tem imposto.
+
+**Comprar só "para baixar o imposto".** Gastar 1 000 € para poupar 190 € de IRC custa 810 €.
+
+</Cartao>
+
+<Cartao tipo="exercicio" titulo="Faz a conta">
+
+<Pergunta id="8-09-d" />
+
+</Cartao>
+
+<Cartao tipo="quiz" titulo="O carro novo">
+
+<Pergunta id="8-09-e" />
+
+</Cartao>
