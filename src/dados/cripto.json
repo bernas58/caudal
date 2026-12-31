@@ -2,9 +2,9 @@
  "fontes": [
   {
    "id": "cripto",
-   "ultimaTentativa": "2026-12-30T14:23:02.121Z",
-   "ultimoSucesso": "2026-12-30T14:23:02.121Z",
-   "atualizadoPelaFonte": "2026-12-29",
+   "ultimaTentativa": "2026-12-31T14:34:53.584Z",
+   "ultimoSucesso": "2026-12-31T14:34:53.584Z",
+   "atualizadoPelaFonte": "2026-12-30",
    "erro": null
   }
  ],
@@ -4029,7 +4029,8 @@
     { "periodo": "2026-12-26", "valor": 46065.69 },
     { "periodo": "2026-12-27", "valor": 45966.68 },
     { "periodo": "2026-12-28", "valor": 45835.53 },
-    { "periodo": "2026-12-29", "valor": 45068.23 }
+    { "periodo": "2026-12-29", "valor": 45068.23 },
+    { "periodo": "2026-12-30", "valor": 47045.06 }
    ]
   },
   {
@@ -8052,7 +8053,8 @@
     { "periodo": "2026-12-26", "valor": 1474.28 },
     { "periodo": "2026-12-27", "valor": 1472 },
     { "periodo": "2026-12-28", "valor": 1471.01 },
-    { "periodo": "2026-12-29", "valor": 1440.84 }
+    { "periodo": "2026-12-29", "valor": 1440.84 },
+    { "periodo": "2026-12-30", "valor": 1498.66 }
    ]
   }
  ],
