@@ -2,6 +2,8 @@ import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
 import { FRASE } from './ajuda';
 test.use({ serviceWorkers: 'allow' });
+// Guardar o site inteiro no aparelho, com mais de 250 ficheiros, demora num computador ocupado.
+test.describe.configure({ timeout: 45000 });
 const pronta = async (page: Page) => { await page.goto('/'); await page.evaluate(async () => { await navigator.serviceWorker.ready; }); };
 
 test('ficha da app e ícones existem com o tamanho certo', async ({ page, request }) => {

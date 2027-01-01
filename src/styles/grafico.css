@@ -4,7 +4,7 @@
 .legenda i { display: inline-block; width: 1.4rem; height: 4px; border-radius: 2px; margin-inline-end: .5rem; vertical-align: middle; }
 .legenda .ponto { min-width: 5rem; color: var(--texto-suave); }
 .unidade { margin: 0; color: var(--texto-suave); font-size: .92rem; }
-.grafico svg { width: 100%; height: auto; display: block; }
+.grafico svg { width: 100%; height: auto; aspect-ratio: 640 / 280; display: block; touch-action: pan-y; }
 .grafico text { fill: var(--texto-suave); font: 15px var(--corpo); }
 .grafico path { fill: none; stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
 .grafico circle { stroke: var(--superficie); stroke-width: 2; }
@@ -17,7 +17,7 @@
 .rolar th, .rolar td { text-align: right; padding: .35rem .6rem; border-bottom: 1px solid var(--linha); }
 .rolar :is(th, td):first-child { text-align: left; }
 .grafico summary { cursor: pointer; font-weight: 650; padding: .6rem 0; }
-@media (max-width: 480px) { .grafico text { font-size: 21px; } }
+@media (max-width: 480px) { .grafico svg { height: 240px; aspect-ratio: auto; } .grafico text { font-size: 14px; } }
 
 .simulador { display: grid; gap: 2rem; margin: 1.5rem 0; }
 .simulador > * { min-width: 0; }
@@ -41,6 +41,13 @@
 .filtros { display: flex; flex-wrap: wrap; gap: .8rem 1.6rem; margin: 1.5rem 0 0; }
 .filtros label { display: inline-flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
 .destaque { font-size: 1.25rem; max-width: 40rem; }
+.valor-principal strong { display: block; margin-bottom: .6rem; font: 800 clamp(2.6rem, 9vw, 4.5rem) / 1 var(--titulo); font-stretch: 125%; overflow-wrap: anywhere; }
+.estado-dados { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; margin: 1rem 0 .6rem; }
+.estado-dados p { margin: 0; }
+.estado-dados > p:first-child { font-weight: 650; }
+.estado-dados > p:first-child::before { content: ''; display: inline-block; width: 12px; height: 12px; margin-inline-end: .6rem; border-radius: 50%; }
+.estado-dados[data-em-dia='true'] > p:first-child::before { background: var(--certo); }
+.estado-dados[data-em-dia='false'] > p:first-child::before { border: 3px solid var(--errado); }
 .coluna section + section { margin-top: 3rem; }
 .calculo { max-width: 44rem; margin-top: 2.5rem; }
 .calculo h2 { margin-bottom: .8rem; }

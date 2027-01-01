@@ -32,7 +32,7 @@ test('criptomoedas: último valor, período longo com menos pontos e licença', 
 });
 test('avisa quando os dados são antigos', async ({ page }) => {
   await page.clock.setFixedTime(new Date(Date.parse(cripto.fontes[0].ultimoSucesso) + 5 * 86400000));
-  for (const p of ['acoes', 'cripto']) { await page.goto(`/dados/${p}/`); await expect(page.getByText('podem estar desatualizados')).toHaveCount(1); }
+  for (const p of ['acoes', 'cripto']) { await page.goto(`/dados/${p}/`); await expect(page.getByText(/^Atrasado\./)).toHaveCount(1); }
 });
 for (const pagina of ['acoes', 'cripto']) for (const esquema of ['light', 'dark'] as const) test(`${pagina} acessível (${esquema})`, async ({ page }) => {
   await page.emulateMedia({ colorScheme: esquema }); await page.goto(`/dados/${pagina}/`);
@@ -45,7 +45,13 @@ test('os números do eixo cabem no gráfico em todos os períodos', async ({ pag
     await page.goto(`/dados/${p}/`);
     for (const v of periodos) {
       await page.getByLabel('Mostrar').selectOption(v);
-      expect(await page.locator('.grafico svg').evaluateAll((svgs) => svgs.flatMap((s) => [...s.querySelectorAll('text')].filter((t) => t.getBBox().x < 0 || t.getBBox().x + t.getBBox().width > 640).map((t) => t.textContent)))).toEqual([]);
+      expect(await page.locator('.grafico svg').evaluateAll((svgs) => svgs.flatMap((s) => [...s.querySelectorAll('text')].filter((t) => t.getBBox().x < 0 || t.getBBox().x + t.getBBox().width > (s as SVGSVGElement).viewBox.baseVal.width).map((t) => t.textContent)))).toEqual([]);
     }
   }
+});
+test('o valor principal vem em grande, com uma frase que descreve', async ({ page }) => {
+  await page.goto('/dados/acoes/'); const pt = pontos(acoes, 'acoes-pt'), anual = pt.at(-1).valor / pt.at(-13).valor - 1;
+  await expect(page.locator('.valor-principal strong')).toHaveText(escrito(anual, 0)); await expect(page.locator('.valor-principal')).toContainText('sem contar dividendos');
+  await page.goto('/dados/cripto/'); await expect(page.locator('.valor-principal strong')).toContainText(pontos(cripto, 'cripto-btc').at(-1).valor.toFixed(2).split('.')[1] + '\u00a0€');
+  for (const p of ['', 'acoes/', 'cripto/']) { await page.goto(`/dados/${p}`); expect(await page.locator('.valor-principal strong').evaluate((e) => parseFloat(getComputedStyle(e).fontSize))).toBeGreaterThanOrEqual(40); }
 });

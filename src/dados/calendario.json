@@ -1,0 +1,8 @@
+{
+  "eurostat": {
+    "fonte": { "titulo": "Release calendar", "entidade": "Eurostat", "url": "https://ec.europa.eu/eurostat/news/release-calendar" },
+    "verificadoEm": "2027-01-01",
+    "nota": "Dias em que o Eurostat publica a inflação: a estimativa rápida da Zona Euro e, depois, os valores de todos os países.",
+    "dias": ["2027-01-06", "2027-01-19", "2027-02-02", "2027-02-24", "2027-03-02", "2027-03-17", "2027-04-01"]
+  }
+}

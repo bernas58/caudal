@@ -1,3 +1,5 @@
+import calendario from '../../dados/calendario.json';
+import { periodoPorExtenso } from '../../lib/estado-dados';
 import { numero } from '../../lib/numeros';
 import { useEscolha } from './escolha';
 import GraficoLinhas from './GraficoLinhas';
@@ -24,20 +26,20 @@ export default function Painel({ dados }: { dados: Inflacao }) {
   const limites = (p: string[]) => `${escreverPeriodo(p[0]!)} a ${escreverPeriodo(p.at(-1)!)}`;
   const escrever = (v: number) => `${numero(v, 1)}%`, eixo = (v: number) => `${numero(v, Number.isInteger(v) ? 0 : 1)}%`;
   return <>
-    <p className="destaque">Em {escreverPeriodo(pt.periodo)}, os preços em Portugal estavam <strong>{numero(Math.abs(pt.valor), 1)}% {pt.valor < 0 ? 'mais baixos' : 'mais altos'}</strong> do que um ano antes. Na Zona Euro, a variação foi de {numero(ea.valor, 1)}%{ea.periodo === pt.periodo ? '' : ` em ${escreverPeriodo(ea.periodo)}`}.</p>
+    <p className="destaque valor-principal"><strong>{numero(Math.abs(pt.valor), 1)}%</strong> Foi quanto {pt.valor < 0 ? 'desceram' : 'subiram'} os preços em Portugal em 12 meses, até {periodoPorExtenso(pt.periodo)}. Na Zona Euro, a variação foi de {numero(ea.valor, 1)}%{ea.periodo === pt.periodo ? '' : ` em ${periodoPorExtenso(ea.periodo)}`}.</p>
     <div className="filtros">
-      <label>Mostrar <select {...caixaAnos}><option value={5}>últimos 5 anos</option><option value={10}>últimos 10 anos</option><option value={0}>tudo</option></select></label>
-      <label>Comparar Portugal com <select {...caixaArea}>{['US', 'CN', 'WLD', 'EA'].map((a) => <option key={a} value={a}>{AREAS[a]}</option>)}</select></label>
+      <label>Mostrar nos dois gráficos <select {...caixaAnos}><option value={5}>últimos 5 anos</option><option value={10}>últimos 10 anos</option><option value={0}>tudo</option></select></label>
     </div>
     <section>
-      <GraficoLinhas titulo="Mês a mês: Portugal e Zona Euro" unidade="Variação dos preços face ao mesmo mês do ano anterior" nomePonto="Mês" etiquetas={mensal.periodos.map(escreverPeriodo)} escrever={escrever} eixo={eixo}
+      <GraficoLinhas transforma titulo="Mês a mês: Portugal e Zona Euro" unidade="Variação dos preços face ao mesmo mês do ano anterior" nomePonto="Mês" etiquetas={mensal.periodos.map(escreverPeriodo)} escrever={escrever} eixo={eixo}
         series={[{ nome: 'Portugal', cor: 'var(--grafico-a)', valores: mensal.valores[0]! }, { nome: 'Zona Euro', cor: 'var(--grafico-b)', valores: mensal.valores[1]! }]} />
-      <Origem fonte={fonte('eurostat')} nome="Eurostat" url="https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table?lang=en" indicador="índice harmonizado de preços no consumidor (prc_hicp_minr)" periodo={limites(mensal.periodos)} licenca="Reutilização autorizada com indicação da fonte. O Eurostat não é responsável por esta apresentação." />
+      <Origem fonte={fonte('eurostat')} nome="Eurostat" url="https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table?lang=en" indicador="índice harmonizado de preços no consumidor (prc_hicp_minr)" periodo={limites(mensal.periodos)} ultimoPeriodo={pt.periodo} proximas={calendario.eurostat.dias} licenca="Reutilização autorizada com indicação da fonte. O Eurostat não é responsável por esta apresentação." />
     </section>
     <section>
-      <GraficoLinhas key={`${area}${anos}`} titulo={`Ano a ano: Portugal e ${AREAS[area]}`} unidade="Variação média anual dos preços" inicial={Math.max(0, anual.periodos.findLastIndex((_, i) => anual.valores.every((v) => v[i] !== null)))} nomePonto="Ano" etiquetas={anual.periodos} escrever={escrever} eixo={eixo}
+      <div className="filtros"><label>Comparar Portugal com <select {...caixaArea}>{['US', 'CN', 'WLD', 'EA'].map((a) => <option key={a} value={a}>{AREAS[a]}</option>)}</select></label></div>
+      <GraficoLinhas transforma titulo={`Ano a ano: Portugal e ${AREAS[area]}`} unidade="Variação média anual dos preços" inicial={Math.max(0, anual.periodos.findLastIndex((_, i) => anual.valores.every((v) => v[i] !== null)))} nomePonto="Ano" etiquetas={anual.periodos} escrever={escrever} eixo={eixo}
         series={[{ nome: 'Portugal', cor: 'var(--grafico-a)', valores: anual.valores[0]! }, { nome: AREAS[area]!, cor: 'var(--grafico-c)', valores: anual.valores[1]! }]} />
-      <Origem fonte={fonte('banco-mundial')} nome="Banco Mundial" url="https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG" indicador="inflação dos preços no consumidor (FP.CPI.TOTL.ZG), com origem no FMI" periodo={limites(anual.periodos)} licenca="Licença CC BY 4.0. Valores arredondados às centésimas. Para o mundo e para a Zona Euro, o Banco Mundial usa a mediana dos países." />
+      <Origem fonte={fonte('banco-mundial')} nome="Banco Mundial" url="https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG" indicador="inflação dos preços no consumidor (FP.CPI.TOTL.ZG), com origem no FMI" periodo={limites(anual.periodos)} ultimoPeriodo={serie('ipc-pt').pontos.at(-1)!.periodo} licenca="Licença CC BY 4.0. Valores arredondados às centésimas. Para o mundo e para a Zona Euro, o Banco Mundial usa a mediana dos países." />
     </section>
     <p className="ajuda">Os dois gráficos usam índices diferentes, o harmonizado europeu e o nacional de cada país. Por isso estão separados, e os valores de Portugal não coincidem exatamente.</p>
   </>;

@@ -3,8 +3,8 @@ import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-/** Os navegadores que instalam apps leem woff2, por isso as outras versões das letras não contam. */
-const FORA = /\.(ttf|woff)$|^sw\.js$/;
+/** Os navegadores que instalam apps leem woff2, por isso as outras versões das letras não contam. O estado dos dados só serve se vier da rede. */
+const FORA = /\.(ttf|woff)$|^sw\.js$|^dados\/estado\.json$/;
 /** Endereços a guardar no aparelho, a partir dos ficheiros do build. */
 export const enderecos = (ficheiros) => ficheiros.filter((f) => !FORA.test(f)).map((f) => f.replace(/(^|\/)index\.html$/, '$1')).sort();
 
