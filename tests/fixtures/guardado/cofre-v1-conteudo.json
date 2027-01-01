@@ -1,0 +1,251 @@
+{
+ "versao": 1,
+ "categorias": [
+  {
+   "id": "casa",
+   "nome": "Casa",
+   "tipo": "despesa",
+   "essencial": true
+  },
+  {
+   "id": "contas",
+   "nome": "Contas da casa",
+   "tipo": "despesa",
+   "essencial": true
+  },
+  {
+   "id": "supermercado",
+   "nome": "Supermercado",
+   "tipo": "despesa",
+   "essencial": true
+  },
+  {
+   "id": "transportes",
+   "nome": "Transportes",
+   "tipo": "despesa",
+   "essencial": true
+  },
+  {
+   "id": "saude",
+   "nome": "Saúde",
+   "tipo": "despesa",
+   "essencial": true
+  },
+  {
+   "id": "prestacoes",
+   "nome": "Prestações",
+   "tipo": "despesa",
+   "essencial": true
+  },
+  {
+   "id": "educacao",
+   "nome": "Educação",
+   "tipo": "despesa",
+   "essencial": false
+  },
+  {
+   "id": "restaurantes",
+   "nome": "Restaurantes",
+   "tipo": "despesa",
+   "essencial": false
+  },
+  {
+   "id": "lazer",
+   "nome": "Lazer",
+   "tipo": "despesa",
+   "essencial": false
+  },
+  {
+   "id": "compras",
+   "nome": "Compras",
+   "tipo": "despesa",
+   "essencial": false
+  },
+  {
+   "id": "outras-despesas",
+   "nome": "Outras despesas",
+   "tipo": "despesa",
+   "essencial": false
+  },
+  {
+   "id": "salario",
+   "nome": "Salário",
+   "tipo": "receita",
+   "essencial": false
+  },
+  {
+   "id": "bolsa",
+   "nome": "Bolsa",
+   "tipo": "receita",
+   "essencial": false
+  },
+  {
+   "id": "outras-receitas",
+   "nome": "Outras receitas",
+   "tipo": "receita",
+   "essencial": false
+  }
+ ],
+ "movimentos": [
+  {
+   "id": "s0",
+   "dia": "2026-10-01",
+   "descricao": "Ordenado",
+   "valor": 120000,
+   "tipo": "receita",
+   "categoria": "salario",
+   "importacao": null
+  },
+  {
+   "id": "r0",
+   "dia": "2026-10-03",
+   "descricao": "Renda",
+   "valor": -45000,
+   "tipo": "despesa",
+   "categoria": "casa",
+   "importacao": null
+  },
+  {
+   "id": "m0",
+   "dia": "2026-10-12",
+   "descricao": "Mercearia",
+   "valor": -21050,
+   "tipo": "despesa",
+   "categoria": "supermercado",
+   "importacao": null
+  },
+  {
+   "id": "s1",
+   "dia": "2026-11-01",
+   "descricao": "Ordenado",
+   "valor": 120000,
+   "tipo": "receita",
+   "categoria": "salario",
+   "importacao": null
+  },
+  {
+   "id": "r1",
+   "dia": "2026-11-03",
+   "descricao": "Renda",
+   "valor": -45000,
+   "tipo": "despesa",
+   "categoria": "casa",
+   "importacao": null
+  },
+  {
+   "id": "m1",
+   "dia": "2026-11-12",
+   "descricao": "Mercearia",
+   "valor": -21050,
+   "tipo": "despesa",
+   "categoria": "supermercado",
+   "importacao": null
+  },
+  {
+   "id": "s2",
+   "dia": "2026-12-01",
+   "descricao": "Ordenado",
+   "valor": 120000,
+   "tipo": "receita",
+   "categoria": "salario",
+   "importacao": null
+  },
+  {
+   "id": "r2",
+   "dia": "2026-12-03",
+   "descricao": "Renda",
+   "valor": -45000,
+   "tipo": "despesa",
+   "categoria": "casa",
+   "importacao": null
+  },
+  {
+   "id": "m2",
+   "dia": "2026-12-12",
+   "descricao": "Mercearia",
+   "valor": -21050,
+   "tipo": "despesa",
+   "categoria": "supermercado",
+   "importacao": null
+  }
+ ],
+ "saldos": [
+  {
+   "id": "c1",
+   "nome": "Conta poupança",
+   "levantavel": true,
+   "taxaLiquida": 0.015,
+   "destino": "fundo",
+   "registos": [
+    {
+     "dia": "2026-12-31",
+     "valor": 150000
+    }
+   ]
+  }
+ ],
+ "objetivos": [
+  {
+   "id": "o1",
+   "nome": "Viagem",
+   "valor": 90000,
+   "ate": "2027-07-01",
+   "reforco": 5000,
+   "taxa": 0
+  }
+ ],
+ "dividas": [
+  {
+   "id": "d1",
+   "nome": "Cartão",
+   "saldo": 30000,
+   "dia": "2026-12-31",
+   "tan": 0.15,
+   "minimo": 2500,
+   "tipo": "cartao",
+   "comissao": null
+  }
+ ],
+ "importacoes": [],
+ "formatosCsv": [],
+ "regrasCategoria": [],
+ "respostas": null,
+ "rascunho": null,
+ "planos": [
+  {
+   "id": "p1",
+   "aprovadoEm": "2026-12-31",
+   "reverEm": "2027-12-31",
+   "alocacao": {
+    "acoes": 0.3,
+    "obrigacoes": 0.3,
+    "depositos": 0.4
+   },
+   "calculada": {
+    "acoes": 0.3,
+    "obrigacoes": 0.3,
+    "depositos": 0.4
+   },
+   "motivo": null,
+   "marca": "x",
+   "seccoes": [
+    {
+     "titulo": "Objetivo",
+     "linhas": [
+      "Exemplo inventado"
+     ]
+    }
+   ]
+  }
+ ],
+ "definicoes": {
+  "mesesFundo": null,
+  "manuais": null,
+  "margemDivida": 0.05,
+  "quedas": {
+   "acoes": 0.58,
+   "obrigacoes": 0.2
+  },
+  "ultimaCopia": null
+ }
+}

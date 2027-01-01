@@ -1,0 +1,752 @@
+{
+ "aplicacao": "caudal",
+ "exportadoEm": "2027-01-01",
+ "progresso": {
+  "versao": 1,
+  "xp": {
+   "boss:1": {
+    "valor": 100,
+    "dia": "2026-12-29"
+   },
+   "aula:1-01-a": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:1-01-b": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:1-02-a": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:1-02-b": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:1-03-a": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:1-03-b": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:1-04-a": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:1-04-b": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:1-05-a": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:1-05-b": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:1-06-a": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:1-06-b": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:1-07-a": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:1-07-b": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:1-08-a": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:1-08-b": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:1-09-a": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:1-09-b": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:1-10-a": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:1-10-b": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:1-11-a": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:1-11-b": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:1-12-a": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:1-12-b": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:1-13-a": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:1-13-b": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:1-14-a": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:1-14-b": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:2-01-a": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:2-01-b": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:2-02-a": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:2-02-b": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:2-03-a": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:2-03-b": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:2-04-a": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:2-04-b": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:2-05-a": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:2-05-b": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:2-06-a": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:2-06-b": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:2-07-a": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:2-07-b": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:2-08-a": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:2-08-b": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:2-09-a": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:2-09-b": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:2-10-a": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:2-10-b": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:2-11-a": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:2-11-b": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:2-12-a": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:2-12-b": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:2-13-a": {
+    "valor": 10,
+    "dia": "2026-12-30"
+   },
+   "aula:2-13-b": {
+    "valor": 7,
+    "dia": "2026-12-30"
+   },
+   "aula:2-14-a": {
+    "valor": 7,
+    "dia": "2026-12-30"
+   },
+   "aula:2-14-b": {
+    "valor": 2,
+    "dia": "2026-12-30"
+   }
+  },
+  "revisao": {
+   "1-01-a": {
+    "etapa": 0,
+    "devida": "2026-12-31",
+    "respondidaEm": "2026-12-30"
+   },
+   "1-01-b": {
+    "etapa": 1,
+    "devida": "2026-12-31",
+    "respondidaEm": "2026-12-30"
+   },
+   "1-02-a": {
+    "etapa": 2,
+    "devida": "2026-12-31",
+    "respondidaEm": "2026-12-30"
+   },
+   "1-02-b": {
+    "etapa": 3,
+    "devida": "2026-12-31",
+    "respondidaEm": "2026-12-30"
+   },
+   "1-03-a": {
+    "etapa": 4,
+    "devida": null,
+    "respondidaEm": "2026-12-30"
+   },
+   "1-03-b": {
+    "etapa": 0,
+    "devida": "2026-12-31",
+    "respondidaEm": "2026-12-30"
+   },
+   "1-04-a": {
+    "etapa": 1,
+    "devida": "2026-12-31",
+    "respondidaEm": "2026-12-30"
+   },
+   "1-04-b": {
+    "etapa": 2,
+    "devida": "2026-12-31",
+    "respondidaEm": "2026-12-30"
+   },
+   "1-05-a": {
+    "etapa": 3,
+    "devida": "2026-12-31",
+    "respondidaEm": "2026-12-30"
+   },
+   "1-05-b": {
+    "etapa": 4,
+    "devida": null,
+    "respondidaEm": "2026-12-30"
+   },
+   "1-06-a": {
+    "etapa": 0,
+    "devida": "2026-12-31",
+    "respondidaEm": "2026-12-30"
+   },
+   "1-06-b": {
+    "etapa": 1,
+    "devida": "2026-12-31",
+    "respondidaEm": "2026-12-30"
+   },
+   "1-07-a": {
+    "etapa": 2,
+    "devida": "2026-12-31",
+    "respondidaEm": "2026-12-30"
+   },
+   "1-07-b": {
+    "etapa": 3,
+    "devida": "2026-12-31",
+    "respondidaEm": "2026-12-30"
+   },
+   "1-08-a": {
+    "etapa": 4,
+    "devida": null,
+    "respondidaEm": "2026-12-30"
+   },
+   "1-08-b": {
+    "etapa": 0,
+    "devida": "2027-02-10",
+    "respondidaEm": "2026-12-30"
+   },
+   "1-09-a": {
+    "etapa": 1,
+    "devida": "2027-02-10",
+    "respondidaEm": "2026-12-30"
+   },
+   "1-09-b": {
+    "etapa": 2,
+    "devida": "2027-02-10",
+    "respondidaEm": "2026-12-30"
+   },
+   "1-10-a": {
+    "etapa": 3,
+    "devida": "2027-02-10",
+    "respondidaEm": "2026-12-30"
+   },
+   "1-10-b": {
+    "etapa": 4,
+    "devida": null,
+    "respondidaEm": "2026-12-30"
+   },
+   "1-11-a": {
+    "etapa": 0,
+    "devida": "2027-02-10",
+    "respondidaEm": "2026-12-30"
+   },
+   "1-11-b": {
+    "etapa": 1,
+    "devida": "2027-02-10",
+    "respondidaEm": "2026-12-30"
+   },
+   "1-12-a": {
+    "etapa": 2,
+    "devida": "2027-02-10",
+    "respondidaEm": "2026-12-30"
+   },
+   "1-12-b": {
+    "etapa": 3,
+    "devida": "2027-02-10",
+    "respondidaEm": "2026-12-30"
+   },
+   "1-13-a": {
+    "etapa": 4,
+    "devida": null,
+    "respondidaEm": "2026-12-30"
+   },
+   "1-13-b": {
+    "etapa": 0,
+    "devida": "2027-02-10",
+    "respondidaEm": "2026-12-30"
+   },
+   "1-14-a": {
+    "etapa": 1,
+    "devida": "2027-02-10",
+    "respondidaEm": "2026-12-30"
+   },
+   "1-14-b": {
+    "etapa": 2,
+    "devida": "2027-02-10",
+    "respondidaEm": "2026-12-30"
+   },
+   "2-01-a": {
+    "etapa": 3,
+    "devida": "2027-02-10",
+    "respondidaEm": "2026-12-30"
+   },
+   "2-01-b": {
+    "etapa": 4,
+    "devida": null,
+    "respondidaEm": "2026-12-30"
+   },
+   "2-02-a": {
+    "etapa": 0,
+    "devida": "2027-02-10",
+    "respondidaEm": "2026-12-30"
+   },
+   "2-02-b": {
+    "etapa": 1,
+    "devida": "2027-02-10",
+    "respondidaEm": "2026-12-30"
+   },
+   "2-03-a": {
+    "etapa": 2,
+    "devida": "2027-02-10",
+    "respondidaEm": "2026-12-30"
+   },
+   "2-03-b": {
+    "etapa": 3,
+    "devida": "2027-02-10",
+    "respondidaEm": "2026-12-30"
+   },
+   "2-04-a": {
+    "etapa": 4,
+    "devida": null,
+    "respondidaEm": "2026-12-30"
+   },
+   "2-04-b": {
+    "etapa": 0,
+    "devida": "2027-02-10",
+    "respondidaEm": "2026-12-30"
+   },
+   "2-05-a": {
+    "etapa": 1,
+    "devida": "2027-02-10",
+    "respondidaEm": "2026-12-30"
+   },
+   "2-05-b": {
+    "etapa": 2,
+    "devida": "2027-02-10",
+    "respondidaEm": "2026-12-30"
+   },
+   "2-06-a": {
+    "etapa": 3,
+    "devida": "2027-02-10",
+    "respondidaEm": "2026-12-30"
+   },
+   "2-06-b": {
+    "etapa": 4,
+    "devida": null,
+    "respondidaEm": "2026-12-30"
+   },
+   "2-07-a": {
+    "etapa": 0,
+    "devida": "2027-02-10",
+    "respondidaEm": "2026-12-30"
+   },
+   "2-07-b": {
+    "etapa": 1,
+    "devida": "2027-02-10",
+    "respondidaEm": "2026-12-30"
+   },
+   "2-08-a": {
+    "etapa": 2,
+    "devida": "2027-02-10",
+    "respondidaEm": "2026-12-30"
+   },
+   "2-08-b": {
+    "etapa": 3,
+    "devida": "2027-02-10",
+    "respondidaEm": "2026-12-30"
+   },
+   "2-09-a": {
+    "etapa": 4,
+    "devida": null,
+    "respondidaEm": "2026-12-30"
+   },
+   "2-09-b": {
+    "etapa": 0,
+    "devida": "2027-02-10",
+    "respondidaEm": "2026-12-30"
+   },
+   "2-10-a": {
+    "etapa": 1,
+    "devida": "2027-02-10",
+    "respondidaEm": "2026-12-30"
+   },
+   "2-10-b": {
+    "etapa": 2,
+    "devida": "2027-02-10",
+    "respondidaEm": "2026-12-30"
+   },
+   "2-11-a": {
+    "etapa": 3,
+    "devida": "2027-02-10",
+    "respondidaEm": "2026-12-30"
+   },
+   "2-11-b": {
+    "etapa": 4,
+    "devida": null,
+    "respondidaEm": "2026-12-30"
+   },
+   "2-12-a": {
+    "etapa": 0,
+    "devida": "2027-02-10",
+    "respondidaEm": "2026-12-30"
+   },
+   "2-12-b": {
+    "etapa": 1,
+    "devida": "2027-02-10",
+    "respondidaEm": "2026-12-30"
+   },
+   "2-13-a": {
+    "etapa": 2,
+    "devida": "2027-02-10",
+    "respondidaEm": "2026-12-30"
+   },
+   "2-13-b": {
+    "etapa": 3,
+    "devida": "2027-02-10",
+    "respondidaEm": "2026-12-30"
+   },
+   "2-14-a": {
+    "etapa": 4,
+    "devida": null,
+    "respondidaEm": "2026-12-30"
+   },
+   "2-14-b": {
+    "etapa": 0,
+    "devida": "2027-02-10",
+    "respondidaEm": "2026-12-30"
+   }
+  },
+  "aulas": {
+   "1-01": {
+    "estado": "feita",
+    "cartao": 0,
+    "dia": "2026-12-30"
+   },
+   "1-02": {
+    "estado": "feita",
+    "cartao": 0,
+    "dia": "2026-12-30"
+   },
+   "1-03": {
+    "estado": "feita",
+    "cartao": 0,
+    "dia": "2026-12-30"
+   },
+   "1-04": {
+    "estado": "feita",
+    "cartao": 0,
+    "dia": "2026-12-30"
+   },
+   "1-05": {
+    "estado": "feita",
+    "cartao": 0,
+    "dia": "2026-12-30"
+   },
+   "1-06": {
+    "estado": "feita",
+    "cartao": 0,
+    "dia": "2026-12-30"
+   },
+   "1-07": {
+    "estado": "feita",
+    "cartao": 0,
+    "dia": "2026-12-30"
+   },
+   "1-08": {
+    "estado": "feita",
+    "cartao": 0,
+    "dia": "2026-12-30"
+   },
+   "1-09": {
+    "estado": "feita",
+    "cartao": 0,
+    "dia": "2026-12-30"
+   },
+   "1-10": {
+    "estado": "feita",
+    "cartao": 0,
+    "dia": "2026-12-30"
+   },
+   "1-11": {
+    "estado": "feita",
+    "cartao": 0,
+    "dia": "2026-12-30"
+   },
+   "1-12": {
+    "estado": "feita",
+    "cartao": 0,
+    "dia": "2026-12-30"
+   },
+   "1-13": {
+    "estado": "feita",
+    "cartao": 0,
+    "dia": "2026-12-30"
+   },
+   "1-14": {
+    "estado": "feita",
+    "cartao": 0,
+    "dia": "2026-12-30"
+   },
+   "2-01": {
+    "estado": "feita",
+    "cartao": 0,
+    "dia": "2026-12-30"
+   },
+   "2-02": {
+    "estado": "feita",
+    "cartao": 0,
+    "dia": "2026-12-30"
+   },
+   "2-03": {
+    "estado": "saltada",
+    "cartao": 0,
+    "dia": "2026-12-30"
+   },
+   "2-04": {
+    "estado": "feita",
+    "cartao": 0,
+    "dia": "2026-12-30"
+   },
+   "2-05": {
+    "estado": "feita",
+    "cartao": 0,
+    "dia": "2026-12-30"
+   },
+   "2-06": {
+    "estado": "feita",
+    "cartao": 0,
+    "dia": "2026-12-30"
+   },
+   "2-07": {
+    "estado": "feita",
+    "cartao": 0,
+    "dia": "2026-12-30"
+   },
+   "2-08": {
+    "estado": "feita",
+    "cartao": 0,
+    "dia": "2026-12-30"
+   },
+   "2-09": {
+    "estado": "feita",
+    "cartao": 0,
+    "dia": "2026-12-30"
+   },
+   "2-10": {
+    "estado": "feita",
+    "cartao": 0,
+    "dia": "2026-12-30"
+   },
+   "2-11": {
+    "estado": "feita",
+    "cartao": 0,
+    "dia": "2026-12-30"
+   },
+   "2-12": {
+    "estado": "feita",
+    "cartao": 0,
+    "dia": "2026-12-30"
+   },
+   "2-13": {
+    "estado": "feita",
+    "cartao": 0,
+    "dia": "2026-12-30"
+   },
+   "2-14": {
+    "estado": "feita",
+    "cartao": 0,
+    "dia": "2026-12-30"
+   },
+   "2-15": {
+    "estado": "feita",
+    "cartao": 0,
+    "dia": "2026-12-30"
+   },
+   "2-16": {
+    "estado": "feita",
+    "cartao": 0,
+    "dia": "2026-12-30"
+   },
+   "2-17": {
+    "estado": "feita",
+    "cartao": 0,
+    "dia": "2026-12-30"
+   },
+   "3-01": {
+    "estado": "em-curso",
+    "cartao": 4,
+    "dia": "2026-12-31"
+   }
+  },
+  "bosses": {
+   "1": {
+    "tentativas": 2,
+    "melhor": 90,
+    "passou": true
+   }
+  },
+  "sessoes": {
+   "aula:2-01": {
+    "tipo": "aula",
+    "dia": "2026-12-30"
+   },
+   "aula:2-02": {
+    "tipo": "aula",
+    "dia": "2026-12-30"
+   },
+   "aula:2-03": {
+    "tipo": "aula",
+    "dia": "2026-12-30"
+   },
+   "aula:2-04": {
+    "tipo": "aula",
+    "dia": "2026-12-30"
+   },
+   "aula:2-05": {
+    "tipo": "aula",
+    "dia": "2026-12-30"
+   },
+   "aula:2-06": {
+    "tipo": "aula",
+    "dia": "2026-12-30"
+   },
+   "aula:2-07": {
+    "tipo": "aula",
+    "dia": "2026-12-30"
+   },
+   "aula:2-08": {
+    "tipo": "aula",
+    "dia": "2026-12-30"
+   },
+   "aula:2-09": {
+    "tipo": "aula",
+    "dia": "2026-12-30"
+   },
+   "aula:2-10": {
+    "tipo": "aula",
+    "dia": "2026-12-30"
+   },
+   "aula:2-11": {
+    "tipo": "aula",
+    "dia": "2026-12-30"
+   },
+   "aula:2-12": {
+    "tipo": "aula",
+    "dia": "2026-12-30"
+   },
+   "aula:2-13": {
+    "tipo": "aula",
+    "dia": "2026-12-30"
+   }
+  },
+  "objetivo": {
+   "porSemana": 3,
+   "pausas": [
+    "2026-12-21"
+   ],
+   "alteradoEm": "2026-12-20"
+  },
+  "preferencias": {
+   "som": true
+  }
+ }
+}
