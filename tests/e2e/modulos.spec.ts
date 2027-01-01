@@ -17,7 +17,7 @@ test('escolher outro módulo mostra o mapa dele e fica lembrado', async ({ page 
 test('sair de uma aula volta ao módulo dela', async ({ page }) => {
   await preparar(page, {});
   await page.goto('/aula/2-01/');
-  await page.getByRole('link', { name: 'Sair da aula' }).click();
+  await page.getByRole('link', { name: 'Fechar' }).click();
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Economia');
   await expect(page.locator('[data-passo="2-02"]')).toHaveAttribute('data-estado', 'bloqueada');
 });

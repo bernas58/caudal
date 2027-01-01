@@ -58,7 +58,7 @@ function Escolha({ p, responder }: { p: De<'escolha'>; responder: Responder }) {
         ))}
       </fieldset>
       <Resultado certa={feito ? certa : null} />
-      {!feito && <button className="botao" disabled={escolhida === null}>Verificar</button>}
+      {!feito && <button className="botao verificar" disabled={escolhida === null}>Verificar</button>}
     </form>
   );
 }
@@ -85,7 +85,7 @@ function Numero({ p, responder }: { p: De<'numero'>; responder: Responder }) {
             onChange={(e) => { setTexto(e.target.value); if (estado === 'invalido') setEstado('inicio'); }} />
           <span aria-hidden="true">{p.unidade}</span>
         </span>
-        {!fechado && <button className="botao">Verificar</button>}
+        {!fechado && <button className="botao verificar">Verificar</button>}
       </div>
       <p id={`${id}-erro`} className="invalido">{estado === 'invalido' && 'Escreve um número, por exemplo 1.234,56.'}</p>
       <Resultado certa={estado === 'certo' ? true : estado === 'errado' ? false : null}>
@@ -134,7 +134,7 @@ function Ordenar({ p, responder }: { p: De<'ordenar'>; responder: Responder }) {
         {fechado && <p>{p.porque}</p>}
       </Resultado>
       {!fechado && <div className="linha">
-        <button type="button" className="botao" onClick={verificar}>Verificar</button>
+        <button type="button" className="botao verificar" onClick={verificar}>Verificar</button>
         {estado === 'errado' && <button type="button" className="botao" onClick={() => { setOrdem(p.itens); setEstado('resolucao'); }}>Ver resolução</button>}
       </div>}
     </div>

@@ -5,6 +5,7 @@ import { aulasASaltar } from '../../lib/diagnostico';
 import { saltarAulas } from '../../lib/progresso/acoes';
 import { loja } from '../../lib/progresso/navegador';
 import Pergunta from '../aula/Pergunta';
+import Topo from './Topo';
 
 type AulaD = { id: string; titulo: string; perguntas: string[] };
 type Props = { modulo: number; perguntas: TPergunta[]; aulas: AulaD[]; mapa: string };
@@ -23,7 +24,7 @@ export default function Diagnostico({ modulo, perguntas, aulas, mapa }: Props) {
     setRespostas(r);
   }, []);
   useEffect(() => { if (n >= 0) topo.current?.focus(); }, [n, saltadas]);
-  if (!respostas) return <h1>Diagnóstico</h1>;
+  if (!respostas) return <Topo>Diagnóstico</Topo>;
 
   const guardar = (r: Record<string, boolean> | null) => { try { r ? localStorage.setItem(chave, JSON.stringify(r)) : localStorage.removeItem(chave); } catch { /* fica só nesta página */ } };
   const terminar = () => {
@@ -31,20 +32,19 @@ export default function Diagnostico({ modulo, perguntas, aulas, mapa }: Props) {
     loja.mudar((p) => saltarAulas(p, Object.fromEntries(ids.map((id) => [id, aulas.find((a) => a.id === id)!.perguntas])), hojeLocal()));
     guardar(null); setSaltadas(ids);
   };
-  if (saltadas) return <><h1 ref={topo} tabIndex={-1}>Diagnóstico terminado</h1>
+  if (saltadas) return <><Topo foco={topo}>Diagnóstico terminado</Topo>
     {saltadas.length ? <><p>Podes saltar {saltadas.length === 1 ? 'esta aula' : `estas ${saltadas.length} aulas`}:</p><ul>{saltadas.map((id) => <li key={id}>{aulas.find((a) => a.id === id)!.titulo}</li>)}</ul><p>Continuam abertas. Daqui a 3 dias, algumas perguntas delas aparecem na revisão, para confirmar.</p></> : <p>Não saltas nenhuma aula, e assim começas com a base bem assente.</p>}
     <a className="botao principal" href={mapa}>Ver o mapa</a></>;
 
   const jaDadas = Object.keys(respostas).length;
-  if (n < 0) return <><h1>Diagnóstico</h1>
+  if (n < 0) return <><Topo>Diagnóstico</Topo>
     <p>São 2 perguntas por aula. Se acertares nas duas, podes saltar essa aula. Não dá XP, e as respostas erradas não contam contra ti.</p>
     <p>Podes parar a meio e voltar mais tarde.{jaDadas > 0 && ` Já respondeste a ${jaDadas}.`}</p>
     <div className="linha">{porFazer.length > 0 && <button type="button" className="botao principal" onClick={() => setN(0)}>{jaDadas ? 'Continuar' : 'Começar'}</button>}{(jaDadas > 0 || !porFazer.length) && <button type="button" className="botao" onClick={terminar}>Terminar e ver resultado</button>}</div></>;
 
   const q = porFazer[n]!, dada = q.id in respostas, ultima = n === porFazer.length - 1;
   return <>
-    <h1 ref={topo} tabIndex={-1}>Pergunta {n + 1} de {porFazer.length}</h1>
-    <div className="conduta" aria-hidden="true" style={{ '--cheio': (n + (dada ? 1 : 0)) / porFazer.length } as React.CSSProperties} />
+    <Topo foco={topo} cheio={(n + (dada ? 1 : 0)) / porFazer.length}>Pergunta {n + 1} de {porFazer.length}</Topo>
     <div className="cartao"><div className="dentro">
       <p className="origem">{aulas.find((a) => a.id === q.aula)!.titulo}</p>
       <Pergunta key={q.id} pergunta={q} aoResponder={(certa) => { if (dada) return; const r = { ...respostas, [q.id]: certa }; setRespostas(r); guardar(r); }} />

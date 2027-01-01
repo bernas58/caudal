@@ -30,9 +30,8 @@ export class AulaBaralho extends HTMLElement {
 
   ir(n: number) {
     if (n < 0 || n >= this.#cartoes.length || n === this.#indice) return;
-    // A mudança é imediata e a animação é só visual: assim, carregar depressa nunca deixa a pista a meio.
+    // A mudança é imediata: assim, carregar depressa nunca deixa a pista a meio, e nada se mexe enquanto se lê.
     this.#pista.scrollTo({ left: n * this.#pista.clientWidth, behavior: 'instant' });
-    this.#cartoes[n]!.dataset.entra = '';
     this.#marcar(n);
     this.#cartoes[n]!.querySelector<HTMLElement>('h2')?.focus({ preventScroll: true });
   }
@@ -59,7 +58,6 @@ export class AulaBaralho extends HTMLElement {
     this.querySelector<HTMLButtonElement>('[data-seguinte]')!.disabled = n === ultimo;
     if (!this.#pronto) return;
     this.dispatchEvent(new CustomEvent('cartao-mudou', { bubbles: true, detail: { indice: n } }));
-    if (n === ultimo) this.dispatchEvent(new CustomEvent('aula-terminada', { bubbles: true }));
   }
 }
 customElements.define('aula-baralho', AulaBaralho);

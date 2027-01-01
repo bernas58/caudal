@@ -15,7 +15,7 @@ test('percorre a aula inteira só com o teclado', async ({ page }) => {
     await expect(cartoes(page).nth(i)).toHaveAttribute('data-ativo', '');
     await expect(cartoes(page).nth(i)).toBeInViewport({ ratio: 0.9 });
   }
-  await expect(ativo(page).getByRole('link', { name: 'Terminar por hoje' })).toBeVisible();
+  await expect(ativo(page)).toContainText('Faltam 6 perguntas');
   await page.keyboard.press('ArrowLeft');
   await expect(cartoes(page).nth(total - 2)).toHaveAttribute('data-ativo', '');
 });

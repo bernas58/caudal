@@ -47,7 +47,7 @@ test('o botão principal abre a partir da válvula da aula, mesmo que ela não s
   expect(parseFloat(p!.y)).toBeGreaterThan(0); expect(parseFloat(p!.y)).toBeLessThanOrEqual(height);
 });
 
-for (const [como, sair] of [['Sair da aula', (p: Page) => p.getByRole('link', { name: 'Sair da aula' }).click()], ['retroceder', (p: Page) => p.goBack()]] as const) {
+for (const [como, sair] of [['Fechar', (p: Page) => p.getByRole('link', { name: 'Fechar' }).click()], ['retroceder', (p: Page) => p.goBack()]] as const) {
   test(`${como}: recolhe a cor para a mesma válvula e não conclui a aula`, async ({ page }) => {
     await comecar(page);
     await page.goto('/#modulo-1');
@@ -60,7 +60,7 @@ for (const [como, sair] of [['Sair da aula', (p: Page) => p.getByRole('link', { 
     await expect(passo(page, '1-04').locator('.valvula')).toBeInViewport({ ratio: 1 });
     expect((await progresso(page)).aulas['1-04'].estado).toBe('em-curso'); expect(await xp(page)).toBe(0);
     expect(await posicao(page)).toBe(antes); // não fica uma aula para trás no histórico
-    if (como === 'Sair da aula') {
+    if (como === 'Fechar') {
       await expect.poll(() => passagens(page)).toHaveLength(1);
       const [p] = await passagens(page), c = await centro(page, '1-04');
       expect(p!.tipo).toBe('fechar'); expect(p!.animacoes.find((a) => a.onde === '::view-transition-old(cor)')?.ms).toBe(750);
@@ -78,7 +78,7 @@ test('a cor segue a válvula se a página se mexer entretanto', async ({ page })
   }, 200))));
   await page.goto('/#modulo-1');
   await passo(page, '1-02').getByRole('link').click(); await expect(titulo(page)).toBeFocused();
-  await page.getByRole('link', { name: 'Sair da aula' }).click();
+  await page.getByRole('link', { name: 'Fechar' }).click();
   await expect.poll(() => page.evaluate(() => (window as any).desvio)).toBeLessThan(1);
 });
 
@@ -90,14 +90,14 @@ test('atualizar a página mantém a aula e o cartão', async ({ page }) => {
   await expect(page.getByText('Cartão 3 de')).toBeVisible();
   await page.reload();
   await expect(page).toHaveURL(/\/aula\/1-04\/$/); await expect(page.getByText('Cartão 3 de')).toBeVisible();
-  await page.getByRole('link', { name: 'Sair da aula' }).click();
+  await page.getByRole('link', { name: 'Fechar' }).click();
   await expect(passo(page, '1-04').getByRole('link')).toBeFocused();
 });
 
 test('aberta pelo endereço, sair vai para o mapa da fase dela', async ({ page }) => {
   await comecar(page, feitas(12, 3));
   await page.goto('/aula/3-12/');
-  await page.getByRole('link', { name: 'Sair da aula' }).click();
+  await page.getByRole('link', { name: 'Fechar' }).click();
   await expect(page).toHaveURL(/\/#modulo-3$/);
   await expect(titulo(page)).toHaveText('Contabilidade');
   await expect(passo(page, '3-12').getByRole('link')).toBeFocused();
@@ -106,9 +106,9 @@ test('aberta pelo endereço, sair vai para o mapa da fase dela', async ({ page }
 test('sair não deixa o site quando a entrada anterior não é o mapa', async ({ page }) => {
   await comecar(page);
   await page.goto('/aula/1-02/');
-  await page.getByRole('link', { name: 'Sair da aula' }).click(); await expect(titulo(page)).toHaveText('Base');
+  await page.getByRole('link', { name: 'Fechar' }).click(); await expect(titulo(page)).toHaveText('Base');
   await page.goBack(); await expect(page).toHaveURL(/1-02\/$/);
-  await page.getByRole('link', { name: 'Sair da aula' }).click(); await expect(titulo(page)).toHaveText('Base');
+  await page.getByRole('link', { name: 'Fechar' }).click(); await expect(titulo(page)).toHaveText('Base');
 });
 
 test('o caso final também abre e fecha a partir da válvula dele', async ({ page }) => {
@@ -125,11 +125,11 @@ test('o contorno do foco aparece com o teclado, e não com o rato ou o dedo', as
   await comecar(page);
   await page.goto('/#modulo-1');
   const li = passo(page, '1-02').getByRole('link'), contorno = () => li.evaluate((e) => getComputedStyle(e).outlineStyle);
-  await li.click(); await page.getByRole('link', { name: 'Sair da aula' }).click(); await expect(li).toBeFocused();
+  await li.click(); await page.getByRole('link', { name: 'Fechar' }).click(); await expect(li).toBeFocused();
   expect(await contorno()).toBe('none');
   await page.keyboard.press('Shift'); expect(await contorno()).toBe('solid');
   await page.keyboard.press('Enter'); await expect(titulo(page)).toBeFocused();
-  await page.getByRole('link', { name: 'Sair da aula' }).focus(); await page.keyboard.press('Enter');
+  await page.getByRole('link', { name: 'Fechar' }).focus(); await page.keyboard.press('Enter');
   await expect(li).toBeFocused(); expect(await contorno()).toBe('solid');
 });
 
@@ -160,7 +160,7 @@ test('com movimento reduzido muda logo, e o foco é o mesmo', async ({ page }) =
   await page.goto('/#modulo-1');
   await passo(page, '1-02').getByRole('link').click();
   await expect(titulo(page)).toBeFocused(); expect(await passagens(page)).toEqual([]);
-  await page.getByRole('link', { name: 'Sair da aula' }).click();
+  await page.getByRole('link', { name: 'Fechar' }).click();
   await expect(passo(page, '1-02').getByRole('link')).toBeFocused(); expect(await passagens(page)).toEqual([]);
 });
 
@@ -186,7 +186,7 @@ test('a água só avança depois de a cor recolher', async ({ page }) => {
     const estado = () => document.querySelector('[data-modulo="1"] [data-passo="1-04"]')!.getAttribute('data-estado');
     e.viewTransition?.ready.then(() => setTimeout(() => { (window as any).durante = estado(); }, 400));
   }));
-  await page.getByRole('link', { name: 'Sair da aula' }).click();
+  await page.getByRole('link', { name: 'Fechar' }).click();
   await expect(passo(page, '1-04')).toHaveAttribute('data-estado', 'feita');
   expect(await page.evaluate(() => (window as any).durante)).toBe('aberta');
 });

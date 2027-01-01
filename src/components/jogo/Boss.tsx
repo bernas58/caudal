@@ -6,6 +6,7 @@ import { bossAberto, type Passo } from '../../lib/desbloqueio';
 import { terminarBoss } from '../../lib/progresso/acoes';
 import { loja, useProgresso } from '../../lib/progresso/navegador';
 import { XP_BOSS } from '../../lib/xp';
+import Topo from './Topo';
 
 type Props = { modulo: string; titulo: string; passos: Passo[]; mapa: string; definicoes: string };
 export default function Boss({ modulo, titulo, passos, mapa, definicoes }: Props) {
@@ -20,8 +21,8 @@ export default function Boss({ modulo, titulo, passos, mapa, definicoes }: Props
 
   const comecar = () => { setCaso(BOSSES[modulo]!.gerarCaso(loja.ler().bosses[modulo]?.tentativas ?? 0)); setRespostas([]); setN(0); setEscolha(null); };
 
-  if (!bossAberto(passos, p, !loja.aGuardar())) return <><h1 ref={topo} tabIndex={-1}>{titulo}</h1><p>O caso final abre quando tiveres feito ou saltado as {passos.length} aulas do módulo.</p><a className="botao principal" href={mapa}>Voltar ao mapa</a></>;
-  if (!caso) return <><h1 ref={topo} tabIndex={-1}>{titulo}</h1>
+  if (!bossAberto(passos, p, !loja.aGuardar())) return <><Topo foco={topo}>{titulo}</Topo><p>O caso final abre quando tiveres feito ou saltado as {passos.length} aulas do módulo.</p><a className="botao principal" href={mapa}>Voltar ao mapa</a></>;
+  if (!caso) return <><Topo foco={topo}>{titulo}</Topo>
     <p>{BOSSES[modulo]!.introducao} Passas com {NOTA_MINIMA}%. Podes usar papel e calculadora.</p>
     <p>Se falhares, não perdes nada. Voltas a tentar quando quiseres, com outros números.{p.bosses[modulo] && ` A tua melhor nota é ${p.bosses[modulo].melhor}%.`}</p>
     <div className="linha"><button type="button" className="botao principal" onClick={comecar}>Começar</button><a className="botao" href={mapa}>Agora não</a></div></>;
@@ -30,7 +31,7 @@ export default function Boss({ modulo, titulo, passos, mapa, definicoes }: Props
   if (n >= total) {
     const { percentagem, passou } = avaliar(caso, respostas);
     const falhadas = caso.decisoes.filter((d, i) => !d.opcoes[respostas[i]!]!.certa).map((d) => d.titulo);
-    return <><h1 ref={topo} tabIndex={-1}>{passou ? 'Caso superado' : 'Ainda não foi desta'}</h1>
+    return <><Topo foco={topo}>{passou ? 'Caso superado' : 'Ainda não foi desta'}</Topo>
       <p className="destaque">{percentagem}% de decisões certas.{ganhou && <> <strong className="subida">+{XP_BOSS} XP</strong></>}</p>
       {falhadas.length > 0 && <p>A rever: {falhadas.join(', ').toLowerCase()}.</p>}
       {passou ? <p>Fechaste o módulo. É uma boa altura para <a href={definicoes}>guardar uma cópia do progresso</a>.</p> : <p>Precisas de {NOTA_MINIMA}%. O teu progresso ficou como estava.</p>}
@@ -46,9 +47,7 @@ export default function Boss({ modulo, titulo, passos, mapa, definicoes }: Props
     setEscolha(null); setN(n + 1);
   };
   return <>
-    <h1 ref={topo} tabIndex={-1}>{d.titulo}</h1>
-    <p className="origem">Decisão {n + 1} de {total}</p>
-    <div className="conduta" aria-hidden="true" style={{ '--cheio': (n + (dada ? 1 : 0)) / total } as React.CSSProperties} />
+    <Topo foco={topo} nota={`Decisão ${n + 1} de ${total}`} cheio={(n + (dada ? 1 : 0)) / total}>{d.titulo}</Topo>
     <form className="cartao" onSubmit={(e) => { e.preventDefault(); if (escolha !== null && !dada) setRespostas([...respostas, escolha]); }}><div className="dentro pergunta sem-linha">
       <p>{d.situacao}</p>
       <fieldset disabled={!!dada}><legend>{d.pergunta}</legend>

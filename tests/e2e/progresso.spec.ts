@@ -10,13 +10,57 @@ test('fazer a aula toda dá XP uma vez e muda o mapa', async ({ page }) => {
   await expect(ativo(page)).toContainText('55 XP');
   expect(await xp(page)).toBe(55); // 5 + 5 + 10 + 10 + 10 + 15
   await page.reload();
+  await ativo(page).getByRole('button', { name: 'Voltar ao início da aula' }).click();
   await fazerAula(page);
   await irPara(page, 'Aula terminada');
   expect(await xp(page)).toBe(55);
-  await ativo(page).getByRole('link', { name: 'Terminar por hoje' }).click();
+  await ativo(page).getByRole('link', { name: 'Concluir aula' }).click();
   await expect(page.locator('[data-passo="1-04"]')).toHaveAttribute('data-estado', 'feita');
   await expect(page.getByText('4 de 14 aulas feitas')).toBeVisible();
   await expect(page.getByText('1 de 3 sessões')).toBeVisible();
+});
+
+test('chegar ao fim e fechar não conclui a aula; concluir conta uma só vez', async ({ page }) => {
+  await preparar(page);
+  await page.goto('/'); await page.locator('[data-passo="1-04"] a').click();
+  await fazerAula(page); await irPara(page, 'Aula terminada');
+  const ultimo = (await cartoes(page).count()) - 1;
+  await page.locator('.topo').getByRole('link', { name: 'Fechar' }).click();
+  await expect(page.locator('[data-passo="1-04"]')).toHaveAttribute('data-estado', 'em-curso');
+  let p = await progresso(page);
+  expect(p.aulas['1-04']).toMatchObject({ estado: 'em-curso', cartao: ultimo }); expect(Object.keys(p.sessoes)).toEqual([]); expect(await xp(page)).toBe(55);
+  await page.locator('[data-passo="1-04"] a').click(); await expect(page).toHaveURL(new RegExp(AULA)); await page.evaluate(() => window.passagem.feita);
+  await ativo(page).getByRole('link', { name: 'Concluir aula' }).click();
+  await expect(page.locator('[data-passo="1-04"]')).toHaveAttribute('data-estado', 'feita');
+  p = await progresso(page); expect(Object.keys(p.sessoes)).toEqual(['aula:1-04']); expect(await xp(page)).toBe(55);
+  // Rever uma aula feita não muda nada.
+  await page.locator('[data-passo="1-04"] a').click(); await irPara(page, 'Aula terminada');
+  await expect(ativo(page).getByRole('link', { name: 'Concluir aula' })).toHaveCount(0);
+  await ativo(page).getByRole('link', { name: 'Fechar' }).click();
+  await expect(page).toHaveURL(/\/(#modulo-1)?$/); expect(await progresso(page)).toEqual(p);
+});
+
+const corDaFase = (page: import('@playwright/test').Page) => page.locator('.topo').evaluate((t) => { const d = document.createElement('i'); d.style.color = 'var(--fase)'; t.append(d); const r = [getComputedStyle(t).backgroundColor, getComputedStyle(d).color]; d.remove(); return r; });
+test('o título fica sobre a cor da fase na aula, no caso final, no diagnóstico e na revisão', async ({ page }) => {
+  await page.clock.setFixedTime(new Date('2027-01-10T10:00:00'));
+  await preparar(page, { aulas: feitas(4), revisao: { '1-04-b': { etapa: 0, devida: '2027-01-02', respondidaEm: null } } });
+  for (const url of [AULA, '/boss/1/', '/diagnostico/1/', '/rever/']) {
+    await page.goto(url); await expect(page.locator('.topo h1')).toBeVisible();
+    const [fundo, fase] = await corDaFase(page); expect(fundo, url).toBe(fase);
+    const principais = page.locator('main .botao.principal:visible:enabled');
+    if (url !== AULA) expect(await principais.count(), url).toBeLessThanOrEqual(1);
+  }
+});
+
+test('na revisão, verificar destaca-se até responder, e a barra fica por baixo do título', async ({ page }) => {
+  await page.clock.setFixedTime(new Date('2027-01-10T10:00:00'));
+  await preparar(page, { aulas: feitas(4), revisao: { '1-04-a': { etapa: 0, devida: '2027-01-02', respondidaEm: null } } });
+  await page.goto('/rever/');
+  const verificar = page.getByRole('button', { name: 'Verificar' }); await expect(verificar).toBeVisible();
+  const [, fase] = await corDaFase(page); await expect(verificar).toHaveCSS('background-color', fase!);
+  const y = async (s: string) => (await page.locator(s).boundingBox())!.y; expect(await y('.topo .conduta')).toBeGreaterThan(await y('.topo h1'));
+  await page.getByRole('textbox').fill('1'); await verificar.click();
+  await expect(page.getByRole('button', { name: 'Terminar revisão' })).toBeVisible(); await expect(verificar).not.toHaveCSS('background-color', fase!);
 });
 
 test('subir de nível é assinalado', async ({ page }) => {
@@ -54,6 +98,7 @@ test('passar à frente sem responder não termina a aula', async ({ page }) => {
   await page.goto(AULA);
   await irPara(page, 'Aula terminada');
   await expect(ativo(page)).toContainText('Faltam 6 perguntas');
+  await expect(ativo(page).getByRole('link', { name: 'Concluir aula' })).toHaveCount(0);
   expect((await progresso(page)).aulas['1-04'].estado).toBe('em-curso');
   await ativo(page).getByRole('button', { name: 'Ir para a primeira' }).click();
   await expect(ativo(page)).toContainText('Juro simples: todos os anos');

@@ -36,9 +36,9 @@ const data = (d: string) => d.split('-').reverse().join('/');
     <p>Primeiro faz a aula <a data-falta href={rota('/')}></a>. Se já sabes a matéria, o <a href={rota(`/diagnostico/${modulo.numero}`)}>teste de diagnóstico</a> deixa-te saltar o que dominas.</p>
     <a class="botao" href={mapa}>Voltar ao mapa</a>
   </section>
-  <aula-baralho data-aula={aula.data.id} data-passos={JSON.stringify(passos)} data-perguntas={JSON.stringify(perguntas.map((p) => p.id))} data-raiz={rota('/aula')} data-fase={aula.data.modulo}>
+  <aula-baralho data-aula={aula.data.id} data-passos={JSON.stringify(passos)} data-raiz={rota('/aula')} data-fase={aula.data.modulo}>
     <div class="topo">
-      <a href={mapa} class="sair">Sair da aula</a>
+      <a href={mapa} class="sair">Fechar</a>
       <h1 tabindex="-1">{aula.data.titulo}</h1>
       <p data-posicao aria-live="polite"></p>
       <div class="conduta" aria-hidden="true"></div>
@@ -63,13 +63,10 @@ const data = (d: string) => d.split('-').reverse().join('/');
         <p>Os números dos exemplos são inventados para ensinar o cálculo. Isto é educativo e não é uma recomendação financeira.</p>
       </Cartao>
       <Cartao tipo="fecho" titulo="Aula terminada">
-        <Fecho client:load perguntas={perguntas.map((p) => p.id)} />
+        <Fecho client:load aula={aula.data.id} mapa={mapa} perguntas={perguntas.map((p) => p.id)} />
         <p>O que trabalhaste:</p>
         <ul class="objetivos">{aula.data.objetivos.map((o) => <li>{o}</li>)}</ul>
-        <div class="linha">
-          <a class="botao principal" href={mapa}>Terminar por hoje</a>
-          <button type="button" class="botao" data-inicio>Voltar ao início da aula</button>
-        </div>
+        <button type="button" class="botao" data-inicio>Voltar ao início da aula</button>
       </Cartao>
     </div>
     <div class="rodape">

@@ -9,7 +9,7 @@ test('ao voltar ao mapa guardado em memória, o resumo e a válvula estão atual
   await page.evaluate(() => { addEventListener('pageshow', (e) => { (window as any).daMemoria = e.persisted; }); });
   await page.locator('[data-passo="1-04"]').getByRole('link').click();
   await expect(page).toHaveURL(new RegExp(AULA)); await fazerAula(page); await irPara(page, 'Aula terminada');
-  await page.getByRole('link', { name: 'Terminar por hoje' }).click();
+  await page.getByRole('link', { name: 'Concluir aula' }).click();
   await expect(page.locator('[data-passo="1-04"]')).toHaveAttribute('data-estado', 'feita');
   expect(await page.evaluate(() => (window as any).daMemoria)).toBe(true);
   await expect(page.getByText('Faltam 45 XP para o nível 2')).toBeVisible();

@@ -6,6 +6,7 @@ import { loja, useProgresso } from '../../lib/progresso/navegador';
 import { estaDevida, sessaoDeRevisao } from '../../lib/revisao';
 import { XP_REVISAO } from '../../lib/xp';
 import Pergunta from '../aula/Pergunta';
+import Topo from './Topo';
 
 type Item = { pergunta: TPergunta; aula: string };
 type Ronda = { ids: string[]; pratica: boolean };
@@ -26,13 +27,13 @@ export default function Rever({ itens, mapa }: { itens: Item[]; mapa: string }) 
   }, []);
   useEffect(() => { if (n > 0) topo.current?.focus(); }, [n]);
 
-  if (!montado) return <h1>Rever</h1>;
+  if (!montado) return <Topo>Rever</Topo>;
   const hoje = hojeLocal();
   if (!ronda) {
     const proxima = Object.values(p.revisao).map((c) => c.devida).filter((d) => d !== null).sort()[0];
     const praticaveis = conhecidas(Object.entries(p.revisao).sort(([, a], [, b]) => (a.respondidaEm ?? '').localeCompare(b.respondidaEm ?? '')).map(([id]) => id)).slice(0, 5);
     return <>
-      <h1>Rever</h1>
+      <Topo>Rever</Topo>
       <p>Não tens nada para rever hoje. {proxima ? <>A próxima revisão é a <strong>{porExtenso(proxima)}</strong>.</> : 'As perguntas aparecem aqui no dia a seguir a fazeres uma aula.'}</p>
       <div className="linha">
         <a className="botao principal" href={mapa}>Voltar ao mapa</a>
@@ -45,7 +46,7 @@ export default function Rever({ itens, mapa }: { itens: Item[]; mapa: string }) 
     const certas = respostas.filter(Boolean).length;
     const restantes = conhecidas(Object.entries(p.revisao).filter(([, c]) => estaDevida(c, hoje)).map(([id]) => id)).length;
     return <>
-      <h1 ref={topo} tabIndex={-1}>Revisão terminada</h1>
+      <Topo foco={topo}>Revisão terminada</Topo>
       <p>Acertaste {certas} de {respostas.length}{ronda.pratica ? ', a praticar.' : <> e ganhaste <strong>{certas * XP_REVISAO} XP</strong>.</>} {certas < respostas.length && !ronda.pratica && 'As outras voltam amanhã.'}</p>
       {restantes > 0 && !ronda.pratica && <p>Há mais {restantes} para outro dia. Podem esperar.</p>}
       <div className="linha"><a className="botao principal" href={mapa}>Terminar por hoje</a></div>
@@ -55,8 +56,7 @@ export default function Rever({ itens, mapa }: { itens: Item[]; mapa: string }) 
   const { pergunta, aula } = itens.find((i) => i.pergunta.id === ronda.ids[n])!;
   const respondida = respostas.length > n, ultima = n === ronda.ids.length - 1;
   return <>
-    <h1 ref={topo} tabIndex={-1}>{ronda.pratica ? 'Praticar' : 'Rever'}: {n + 1} de {ronda.ids.length}</h1>
-    <div className="conduta" aria-hidden="true" style={{ '--cheio': (n + (respondida ? 1 : 0)) / ronda.ids.length } as React.CSSProperties} />
+    <Topo foco={topo} cheio={(n + (respondida ? 1 : 0)) / ronda.ids.length}>{ronda.pratica ? 'Praticar' : 'Rever'}: {n + 1} de {ronda.ids.length}</Topo>
     <div className="cartao"><div className="dentro">
       <p className="origem">Da aula {aula}</p>
       <Pergunta key={pergunta.id} pergunta={pergunta} aoResponder={(certa) => {
