@@ -7,7 +7,7 @@ import inflacao from '../../dados/inflacao.json';
 import '../../styles/grafico.css';
 ---
 <Pagina titulo="Dados">
-  <div class="coluna larga" style="--cor: var(--cor-modulo-1)">
+  <div class="coluna larga">
     <Separadores aqui="/dados" />
     <h1>Inflação</h1>
     <Painel client:load dados={{ fontes: inflacao.fontes, series: inflacao.series }} />

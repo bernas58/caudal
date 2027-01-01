@@ -1,36 +1,60 @@
-/* Cores inspiradas no código de cores das tubagens industriais: uma por módulo. */
+/* Todas as cores, medidas e tempos da app. Os ecrãs usam estas variáveis, nunca valores escritos à mão. */
 :root {
   color-scheme: light dark;
-  --fundo: light-dark(#e4edf0, #0b242e);
-  --superficie: light-dark(#fbfdfd, #143643);
-  --texto: light-dark(#0f2e3a, #e8f1f3);
-  --texto-suave: light-dark(#44606b, #a9c0c8);
-  --conduta-vazia: light-dark(#b9cad0, #2c5463);
-  --linha: light-dark(#c3d2d7, #2c5463);
+  --fundo: light-dark(#f4f7f8, #15242d);
+  --superficie: light-dark(#ffffff, #20343f);
+  --texto: light-dark(#15242d, #eef3f5);
+  --texto-suave: light-dark(#4a5f6b, #c9d6dc);
+  --tubo-vazio: light-dark(#c3d0d6, #2c424e);
+  --deposito: light-dark(#9fb1ba, #3b5361);
+  --valvula-fundo: light-dark(#e3eaed, #22363f);
+  --valvula-traco: light-dark(#6b8290, #6f8a98);
+  --proxima-fundo: light-dark(#ffffff, #eef3f5);
   --certo: light-dark(#0b6b4f, #63d3a6);
   --certo-fundo: light-dark(#d5efe4, #12493c);
   --errado: light-dark(#a3231f, #ffa39a);
   --errado-fundo: light-dark(#fbe0dd, #552a2c);
   --foco: light-dark(#0a4fb0, #ffd35c);
 
-  --cor-modulo-1: light-dark(#0a7a5a, #35c794);
-  --cor-modulo-2: light-dark(#0a6fb0, #4fb0ea);
-  --cor-modulo-3: light-dark(#8a5a00, #e6ac3a);
-  --cor-modulo-4: light-dark(#b8430c, #ff9258);
-  --cor-modulo-5: light-dark(#6d3fb5, #b795f5);
-  --cor-modulo-6: light-dark(#ad2360, #f585b4);
-  --cor-modulo-7: light-dark(#8b1e1e, #f08a8a);
-  --cor-modulo-8: light-dark(#4b7010, #a9d154);
-  --cor-modulo-9: light-dark(#00707a, #45cbd6);
-  --sobre-modulo: light-dark(#ffffff, #06212b);
+  /* A cor de cada fase é a cor da água. Por cima dela, o texto é sempre escuro. */
+  --fase-1: #75c498; --fase-2: #79aee4; --fase-3: #d6ae52; --fase-4: #e69764; --fase-5: #b298ee;
+  --fase-6: #de8cb2; --fase-7: #da8f8c; --fase-8: #b2cf68; --fase-9: #7fc8d4;
+  --sobre-fase: #15242d;
+  /* A mesma cor, mais escura: para texto, barras e traços sobre fundos claros. */
+  --fase-escura-1: #31744f; --fase-escura-2: #2869ab; --fase-escura-3: #80621e; --fase-escura-4: #9e5425; --fase-escura-5: #754bd5;
+  --fase-escura-6: #b63470; --fase-escura-7: #b43f3a; --fase-escura-8: #596e23; --fase-escura-9: #2a707c;
 
+  /* As linhas dos gráficos têm cores próprias, que se distinguem também por quem é daltónico. */
   --grafico-a: light-dark(#0a6fb0, #3e9bd6);
   --grafico-b: light-dark(#b45309, #cf7a1c);
   --grafico-c: light-dark(#8a3fb8, #b57ae0);
 
   --titulo: 'Anybody Variable', system-ui, sans-serif;
   --corpo: 'Atkinson Hyperlegible Next Variable', system-ui, sans-serif;
-  --conduta: 18px;
+  --letra: 1.0625rem; --letra-s: .9375rem; --letra-xs: .8125rem;
+
+  /* Grelha de 4 px. */
+  --e1: .25rem; --e2: .5rem; --e3: .75rem; --e4: 1rem; --e5: 1.25rem; --e6: 1.5rem; --e8: 2rem; --e10: 2.5rem; --e12: 3rem; --e16: 4rem;
+  --toque: 3rem;
+  --raio-cartao: 2rem; --raio-campo: 1rem; --capsula: 999px;
+  --cano: 20px;
 }
 :root[data-tema='claro'] { color-scheme: light; }
 :root[data-tema='escuro'] { color-scheme: dark; }
+
+/* A fase de cada zona do ecrã. Sem escolha, é a última fase aberta no mapa. */
+[data-fase='1'] { --fase: var(--fase-1); --fase-escura: var(--fase-escura-1); }
+[data-fase='2'] { --fase: var(--fase-2); --fase-escura: var(--fase-escura-2); }
+[data-fase='3'] { --fase: var(--fase-3); --fase-escura: var(--fase-escura-3); }
+[data-fase='4'] { --fase: var(--fase-4); --fase-escura: var(--fase-escura-4); }
+[data-fase='5'] { --fase: var(--fase-5); --fase-escura: var(--fase-escura-5); }
+[data-fase='6'] { --fase: var(--fase-6); --fase-escura: var(--fase-escura-6); }
+[data-fase='7'] { --fase: var(--fase-7); --fase-escura: var(--fase-escura-7); }
+[data-fase='8'] { --fase: var(--fase-8); --fase-escura: var(--fase-escura-8); }
+[data-fase='9'] { --fase: var(--fase-9); --fase-escura: var(--fase-escura-9); }
+[data-fase] {
+  --fase-tinta: light-dark(var(--fase-escura), var(--fase));
+  /* Nomes antigos, até todos os ecrãs usarem os novos (fase 4 do plano). */
+  --cor: var(--fase-tinta); --sobre-modulo: light-dark(var(--superficie), var(--sobre-fase));
+  --conduta-vazia: var(--tubo-vazio); --linha: var(--tubo-vazio); --conduta: 18px;
+}

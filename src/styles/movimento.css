@@ -1,0 +1,13 @@
+/* Durações e curvas. O movimento mostra de onde veio um ecrã ou o que mudou. */
+:root {
+  --t-premir: 250ms; --c-premir: cubic-bezier(.2, .9, .3, 1.3);
+  --t-aula: 750ms; --c-aula: cubic-bezier(.4, 0, .15, 1);
+  --t-agua: 1300ms; --c-agua: cubic-bezier(.45, .05, .25, 1); --atraso-agua: 350ms;
+  --t-nivel: 1400ms; --c-nivel: cubic-bezier(.3, .9, .3, 1);
+  --t-valvula: 1000ms; --c-valvula: cubic-bezier(.3, 1.2, .4, 1);
+  --t-grafico: 800ms; --c-grafico: cubic-bezier(.4, 0, .2, 1);
+  --t-separador: 250ms; --c-separador: ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}

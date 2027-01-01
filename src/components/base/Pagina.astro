@@ -3,6 +3,7 @@ import '@fontsource-variable/anybody/standard.css';
 import '@fontsource-variable/atkinson-hyperlegible-next';
 import 'katex/dist/katex.min.css';
 import '../../styles/tokens.css';
+import '../../styles/movimento.css';
 import '../../styles/base.css';
 import Aviso from '../jogo/AvisoGuardar';
 import { rota } from '../../lib/rotas';
@@ -13,7 +14,7 @@ const seccoes = [['/', 'Aprender'], ['/rever', 'Rever'], ['/simular', 'Simular']
 const aqui = Astro.url.pathname.replace(/\/?$/, '/');
 ---
 <!doctype html>
-<html lang="pt-PT">
+<html lang="pt-PT" data-fase="1">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -22,12 +23,12 @@ const aqui = Astro.url.pathname.replace(/\/?$/, '/');
     <link rel="icon" href={`${rota('/')}favicon.svg`} type="image/svg+xml" />
     <link rel="manifest" href={`${rota('/')}manifest.webmanifest`} />
     <link rel="apple-touch-icon" href={`${rota('/')}icones/apple-touch-icon.png`} />
-    <meta name="theme-color" content="#e4edf0" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#0b242e" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f4f7f8" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#15242d" media="(prefers-color-scheme: dark)" />
     <title>{titulo === 'Caudal' ? titulo : `${titulo} | Caudal`}</title>
     <script is:inline>
-      // Antes da primeira pintura, para o tema não piscar.
-      try { const t = localStorage.getItem('caudal:tema'); if (t === 'claro' || t === 'escuro') document.documentElement.dataset.tema = t; } catch {}
+      // Antes da primeira pintura, para o tema e a cor da fase não piscarem.
+      try { const f = localStorage.getItem('caudal:modulo'); if (/^[1-9]$/.test(f)) document.documentElement.dataset.fase = f; const t = localStorage.getItem('caudal:tema'); if (t === 'claro' || t === 'escuro') document.documentElement.dataset.tema = t; } catch {}
     </script>
   </head>
   <body>

@@ -12,5 +12,5 @@ const aulas = (await getCollection('aulas')).map((a) => a.data).filter((a) => a.
 const perguntas = aulas.flatMap((a) => todas.filter((p) => p.aula === a.id && p.uso === 'diagnostico'));
 ---
 <Pagina titulo="Diagnóstico" simples>
-  <div class="coluna" style={`--cor: var(--cor-modulo-${numero})`}><Diagnostico client:load modulo={numero} perguntas={perguntas} aulas={aulas} mapa={mapaDoModulo(numero)} /></div>
+  <div class="coluna" data-fase={numero}><Diagnostico client:load modulo={numero} perguntas={perguntas} aulas={aulas} mapa={mapaDoModulo(numero)} /></div>
 </Pagina>

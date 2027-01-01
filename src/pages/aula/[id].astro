@@ -36,7 +36,7 @@ const data = (d: string) => d.split('-').reverse().join('/');
     <p>Primeiro faz a aula <a data-falta href={rota('/')}></a>. Se já sabes a matéria, o <a href={rota(`/diagnostico/${modulo.numero}`)}>teste de diagnóstico</a> deixa-te saltar o que dominas.</p>
     <a class="botao" href={mapa}>Voltar ao mapa</a>
   </section>
-  <aula-baralho data-aula={aula.data.id} data-passos={JSON.stringify(passos)} data-perguntas={JSON.stringify(perguntas.map((p) => p.id))} data-raiz={rota('/aula')} style={`--cor: var(--cor-modulo-${aula.data.modulo})`}>
+  <aula-baralho data-aula={aula.data.id} data-passos={JSON.stringify(passos)} data-perguntas={JSON.stringify(perguntas.map((p) => p.id))} data-raiz={rota('/aula')} data-fase={aula.data.modulo}>
     <div class="topo">
       <a href={mapa} class="sair">Sair da aula</a>
       <h1>{aula.data.titulo}</h1>
