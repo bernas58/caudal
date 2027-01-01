@@ -10,6 +10,6 @@ export const getStaticPaths = async () => modulosEscritos(await getCollection('m
 const modulo = (await getCollection('modulos')).find((m) => String(m.data.numero) === Astro.params.modulo)!.data;
 const escritas = new Set((await getCollection('aulas')).map((a) => a.data.id));
 ---
-<Pagina titulo={modulo.boss} simples>
+<Pagina titulo={modulo.boss} simples fase={modulo.numero}>
   <div class="coluna" data-fase={modulo.numero}><Boss client:only="react" modulo={String(modulo.numero)} titulo={modulo.boss} passos={modulo.aulas.map((a) => ({ id: a.id, escrita: escritas.has(a.id) }))} mapa={mapaDoModulo(modulo.numero)} definicoes={rota('/definicoes')} /></div>
 </Pagina>

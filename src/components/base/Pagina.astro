@@ -8,13 +8,14 @@ import '../../styles/base.css';
 import '../../styles/navegacao.css';
 import Navegacao from './Navegacao.astro';
 import Aviso from '../jogo/AvisoGuardar';
+import { CHAVE_ORIGEM, instalarPassagens, marcarCirculo } from '../../lib/passagem';
 import { rota } from '../../lib/rotas';
 import { SERVIDOR } from '../../lib/sincronizar/servidor';
-interface Props { titulo: string; descricao?: string; simples?: boolean; politica?: string }
-const { titulo, descricao = 'Aprende finanças, economia e gestão, do zero ao avançado.', simples = false, politica } = Astro.props;
+interface Props { titulo: string; descricao?: string; simples?: boolean; fase?: number; politica?: string }
+const { titulo, descricao = 'Aprende finanças, economia e gestão, do zero ao avançado.', simples = false, fase, politica } = Astro.props;
 ---
 <!doctype html>
-<html lang="pt-PT" data-fase="1">
+<html lang="pt-PT" data-fase={fase ?? 1} data-fase-fixa={fase ? '' : undefined}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
@@ -26,10 +27,13 @@ const { titulo, descricao = 'Aprende finanças, economia e gestão, do zero ao a
     <meta name="theme-color" content="#f4f7f8" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#15242d" media="(prefers-color-scheme: dark)" />
     <title>{titulo === 'Caudal' ? titulo : `${titulo} | Caudal`}</title>
+    {/* Tem de estar aqui: num ficheiro à parte, o Chrome e o Edge desistem da passagem quando a página tem scripts. */}
+    <style is:inline>@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }</style>
     <script is:inline>
       // Antes da primeira pintura, para o tema e a cor da fase não piscarem.
-      try { const f = localStorage.getItem('caudal:modulo'); if (/^[1-9]$/.test(f)) document.documentElement.dataset.fase = f; const t = localStorage.getItem('caudal:tema'); if (t === 'claro' || t === 'escuro') document.documentElement.dataset.tema = t; } catch {}
+      try { const f = localStorage.getItem('caudal:modulo'); if (/^[1-9]$/.test(f) && !('faseFixa' in document.documentElement.dataset)) document.documentElement.dataset.fase = f; const t = localStorage.getItem('caudal:tema'); if (t === 'claro' || t === 'escuro') document.documentElement.dataset.tema = t; } catch {}
     </script>
+    <script is:inline set:html={`(${instalarPassagens})(${JSON.stringify(rota('/'))}, ${JSON.stringify(CHAVE_ORIGEM)}, ${marcarCirculo});`} />
   </head>
   <body>
     <a class="saltar" href="#conteudo">Saltar para o conteúdo</a>

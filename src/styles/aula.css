@@ -2,6 +2,7 @@ aula-baralho { display: block; max-width: 46rem; margin: 0 auto; padding: 0 1rem
 .topo { display: grid; grid-template-columns: 1fr auto; gap: .2rem 1rem; align-items: baseline; }
 .topo .sair { padding: .5rem 0; }
 .topo h1 { grid-row: 2; grid-column: 1 / -1; font-size: 1.15rem; font-stretch: 110%; }
+:is(.topo, .bloqueio) h1:focus { outline: none; }
 .topo [data-posicao] { margin: 0; color: var(--texto-suave); font-variant-numeric: tabular-nums; }
 .conduta { grid-column: 1 / -1; height: 14px; margin: .5rem 0 1rem; border-radius: 7px; background: var(--conduta-vazia); overflow: hidden; }
 .conduta::after { content: ''; display: block; height: 100%; border-radius: 7px; background: var(--cor); transform-origin: left; width: max(14px, calc(var(--cheio, 0) * 100%)); transition: width .35s ease-out; }

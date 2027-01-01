@@ -30,3 +30,5 @@ if (estados[aula] === 'bloqueada') {
   baralho.addEventListener('cartao-mudou', (e) => loja.mudar((p) => guardarPosicao(p, aula, (e as CustomEvent).detail.indice, hojeLocal())));
   baralho.addEventListener('aula-terminada', () => loja.mudar((p) => terminarAula(p, aula, perguntas, hojeLocal())));
 }
+// Quem abre a aula a partir do mapa começa no título. Quem vem pelo endereço começa no início da página, como em qualquer outra.
+if (window.passagem?.tipo === 'abrir') [...document.querySelectorAll<HTMLElement>('main h1')].find((h) => h.checkVisibility())?.focus({ preventScroll: true });

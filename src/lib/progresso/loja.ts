@@ -46,6 +46,7 @@ export function criarLoja(armazem: Storage | null) {
       avisar();
     },
     subscrever(f: () => void) { ouvintes.add(f); return () => { ouvintes.delete(f); }; },
+    avisar,
     aGuardar: () => guarda,
     /** O texto original de um progresso que não se conseguiu ler. */
     porRecuperar(): string | null { sincronizar(); if (intocavel) return bruto ?? null; try { return armazem?.getItem(CHAVE_RECUPERAR) ?? null; } catch { return null; } },

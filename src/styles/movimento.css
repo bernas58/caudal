@@ -11,3 +11,29 @@
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* Passagens entre páginas. Abrir uma aula: a cor da fase sai da válvula, enche o ecrã e mostra a aula. Fechar faz o caminho inverso.
+   A regra que as liga está no HTML de Pagina.astro. */
+::view-transition { pointer-events: none; }
+/* Está na raiz porque a passagem pode começar antes de o resto da página chegar. */
+:root[data-cor]::before { content: ''; position: fixed; inset: 0; z-index: 20; background: var(--fase); view-transition-name: cor; }
+[data-passagem='separador']::view-transition-group(*), [data-passagem='separador']::view-transition-old(root), [data-passagem='separador']::view-transition-new(root) { animation-duration: var(--t-separador); animation-timing-function: var(--c-separador); }
+
+:is([data-passagem='abrir'], [data-passagem='fechar'])::view-transition-old(root), :is([data-passagem='abrir'], [data-passagem='fechar'])::view-transition-new(root) { mix-blend-mode: normal; animation: none; }
+[data-passagem='abrir']::view-transition-new(root) { animation: aparecer var(--t-aula) step-end both; }
+[data-passagem='abrir']::view-transition-new(cor) { animation: abrir var(--t-aula) both; }
+[data-passagem='fechar']::view-transition-old(root) { z-index: 1; animation: desaparecer var(--t-aula) step-end both; }
+[data-passagem='fechar']::view-transition-old(cor) { animation: fechar var(--t-aula) both; }
+/* A troca das páginas faz-se quando a cor tapa o ecrã todo. */
+@keyframes aparecer { 0% { opacity: 0; } 65%, 100% { opacity: 1; } }
+@keyframes desaparecer { 0% { opacity: 1; } 30%, 100% { opacity: 0; } }
+@keyframes abrir {
+  0% { clip-path: circle(0 at var(--x) var(--y)); animation-timing-function: var(--c-aula); }
+  65% { clip-path: circle(var(--r) at var(--x) var(--y)); opacity: 1; }
+  100% { clip-path: circle(var(--r) at var(--x) var(--y)); opacity: 0; }
+}
+@keyframes fechar {
+  0% { clip-path: circle(var(--r) at var(--x) var(--y)); opacity: 0; }
+  28% { clip-path: circle(var(--r) at var(--x) var(--y)); opacity: 1; animation-timing-function: var(--c-aula); }
+  100% { clip-path: circle(0 at var(--x) var(--y)); opacity: 1; }
+}

@@ -46,6 +46,7 @@ const passos = [
   :global([data-imediato]) :is(.cano, .roda, .visto, .disco), :global(.agua[data-imediato]) .cano { transition: none; }
 
   a { position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; text-decoration: none; border-radius: var(--e6); }
+  :global([data-entrada='ponteiro']) a:focus-visible { outline: none; }
   .valvula { width: 66px; height: 66px; flex: none; }
   .disco { fill: var(--valvula-fundo); transition: fill var(--t-valvula) var(--c-valvula); }
   .roda { fill: none; stroke: var(--valvula-traco); stroke-width: 5.5; stroke-linecap: round; transform-origin: 33px 33px; transition: transform var(--t-valvula) var(--c-valvula), opacity 300ms ease-out 500ms; }
