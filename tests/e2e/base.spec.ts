@@ -11,13 +11,17 @@ test('a página está em português e deixa saltar para o conteúdo', async ({ p
   await expect(page).toHaveURL(/#conteudo$/);
 });
 
-test('o tema escolhido mantém-se ao recarregar', async ({ page }) => {
+test('o tema escolhido mantém-se ao recarregar', async ({ page }, info) => {
+  // No telemóvel, o tema está na folha "Mais".
+  const abrir = async () => { if (info.project.name === 'telemovel') await page.getByRole('button', { name: 'Mais' }).click(); };
   await page.emulateMedia({ colorScheme: 'light' });
   await page.goto('/');
+  await abrir();
   await page.getByRole('button', { name: 'Mudar para tema escuro' }).click();
   await expect(page.locator('html')).toHaveAttribute('data-tema', 'escuro');
   await page.reload();
   await expect(page.locator('html')).toHaveAttribute('data-tema', 'escuro');
+  await abrir();
   await expect(page.getByRole('button', { name: 'Mudar para tema claro' })).toBeVisible();
 });
 

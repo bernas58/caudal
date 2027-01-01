@@ -21,3 +21,8 @@ test('no telemóvel desce a direito, mesmo com linhas de alturas diferentes', ()
   expect(tracado([{ x: 72, y: 44 }, { x: 72, y: 180 }], { x: 72, y: 0 }, { voltas: false }).ate).toEqual([44, 180]);
 });
 test('sem válvulas não há tubo', () => expect(tracado([], { x: 0, y: 0 })).toEqual({ d: '', ate: [] }));
+test('com pouco espaço ao lado, a volta tem cantos mais pequenos e um troço a direito', () => {
+  const { d, ate } = tracado(serpentina(7), { x: 130, y: 220 }, { raio: 50 });
+  expect(d).toBe('M130 220V370H995a50 50 0 0 1 50 50v90a50 50 0 0 1 -50 50H775');
+  expect(ate[5]).toBeCloseTo(1010 + 10 + Math.PI * 50 + 90, 6);
+});

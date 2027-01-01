@@ -1,0 +1,36 @@
+/* Cabeçalho, barra de baixo no telemóvel e folhas. */
+:root { --altura-barra: 0px; }
+.topo-site { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: var(--e4); min-height: 77px; padding: var(--e3) clamp(var(--e5), 4vw, var(--e12)); }
+.marca { justify-self: start; display: inline-flex; align-items: center; min-height: var(--toque); font: 800 1.5rem/1 var(--titulo); font-stretch: 150%; text-decoration: none; }
+.lado { flex-wrap: wrap; grid-column: 3; justify-self: end; display: flex; align-items: center; gap: var(--e2); }
+.icone { display: grid; place-items: center; width: var(--toque); height: var(--toque); padding: 0; border: 0; border-radius: 50%; background: var(--superficie); color: inherit; cursor: pointer; transition: transform var(--t-premir) var(--c-premir); }
+:is(.icone, .barra-baixo, .folha) svg { width: 1.5rem; height: 1.5rem; flex: none; fill: none; stroke: currentColor; stroke-width: 2.25; stroke-linecap: round; stroke-linejoin: round; }
+[data-tema-botao][hidden] { display: none; }
+.capsula { display: flex; padding: var(--e1); border-radius: var(--capsula); background: var(--superficie); }
+.capsula a { display: inline-flex; align-items: center; min-height: var(--toque); padding: 0 clamp(var(--e3), 1.6vw, var(--e5)); border-radius: var(--capsula); font-weight: 600; text-decoration: none; }
+.capsula a:hover { background: color-mix(in srgb, var(--texto) 8%, transparent); }
+.capsula a[aria-current] { background: var(--texto); color: var(--fundo); font-weight: 700; }
+.barra-baixo, .icone.estreito { display: none; }
+
+.folha { width: min(100%, 30rem); max-width: none; max-height: 85dvh; margin: auto; padding: var(--e6); border: 0; border-radius: var(--raio-cartao); background: var(--superficie); color: var(--texto); overflow-y: auto; }
+.folha::backdrop { background: color-mix(in srgb, var(--sobre-fase) 60%, transparent); }
+.folha h2 { margin-bottom: var(--e3); }
+.folha ul { list-style: none; margin: 0 0 var(--e4); padding: 0; }
+.folha li > :is(a, button) { display: flex; align-items: center; gap: var(--e4); width: 100%; min-height: 3.5rem; padding: var(--e2) var(--e3); border: 0; border-radius: var(--raio-campo); background: none; color: inherit; font-weight: 600; text-align: start; text-decoration: none; cursor: pointer; }
+.folha li > :is(a, button):is(:hover, [aria-pressed='true']) { background: var(--fundo); }
+.folha .botao { --sob: var(--fundo); width: 100%; }
+
+@media (max-width: 56.24em) {
+  :root { --altura-barra: calc(4.25rem + env(safe-area-inset-bottom)); }
+  body:has(.barra-baixo) { padding-bottom: var(--altura-barra); }
+  .topo-site { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 var(--e2); }
+  .marca { font-size: clamp(1.2rem, 5.6vw, 1.5rem); }
+  .capsula, .icone.largo { display: none; }
+  .icone.estreito { display: grid; }
+  .barra-baixo { position: fixed; z-index: 5; inset: auto 0 0; display: grid; grid-template-columns: repeat(5, 1fr); min-height: var(--altura-barra); padding-bottom: env(safe-area-inset-bottom); background: var(--superficie); }
+  /* O nome acompanha a largura do ecrã, para os cinco caberem também com letra grande. */
+  .barra-baixo a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--e1); min-width: 0; font-size: clamp(13px, 3.7vw, 15px); line-height: 1.2; text-decoration: none; color: var(--texto-suave); }
+  .barra-baixo a[aria-current] { color: var(--texto); font-weight: 700; }
+  .barra-baixo a[aria-current] svg { color: var(--fase-tinta); }
+  .folha { margin-bottom: 0; width: 100%; border-radius: var(--raio-cartao) var(--raio-cartao) 0 0; padding-bottom: calc(var(--e6) + env(safe-area-inset-bottom)); }
+}

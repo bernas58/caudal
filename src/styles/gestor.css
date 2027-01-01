@@ -106,7 +106,8 @@
 .alocacao ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .2rem 1.6rem; margin-top: .6rem; }
 .alocacao li i { display: inline-block; width: .9rem; height: .9rem; border-radius: 3px; margin-inline-end: .5rem; vertical-align: -.1em; }
 @media print {
-  body:has(.documento) > header, body:has(.documento) .aviso-global, .topo-gestor, .abas, .gestor .nota, .gestor .feito, .gestor .extra, .gestor .linha, .gestor [role='tabpanel'] > h2 { display: none !important; }
+  body { padding-bottom: 0 !important; }
+  body:has(.documento) > :is(header, .barra-baixo), body:has(.documento) .aviso-global, .topo-gestor, .abas, .gestor .nota, .gestor .feito, .gestor .extra, .gestor .linha, .gestor [role='tabpanel'] > h2 { display: none !important; }
   .documento { background: none; padding: 0; max-width: none; }
   .barra, .alocacao i { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
 }

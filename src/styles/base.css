@@ -40,12 +40,15 @@ astro-island[ssr] { pointer-events: none; }
 .aviso-global { margin: 0; padding: .8rem clamp(1rem, 4vw, 3rem); background: var(--errado-fundo); }
 .ligacao { border: 0; background: none; padding: .5rem 0; min-height: var(--toque); text-decoration: underline; text-underline-offset: .2em; cursor: pointer; }
 
-.hoje { display: grid; gap: 1.1rem; align-content: start; }
-.hoje h2 { font-size: 1.05rem; margin: 0; }
-.hoje p { margin: 0; font-variant-numeric: tabular-nums; }
+.hoje { display: grid; gap: var(--e3); align-content: start; font-size: var(--letra-s); }
+.hoje h2 { font: 700 var(--letra)/1.3 var(--corpo); }
+.hoje p { margin: 0; color: var(--texto-suave); font-variant-numeric: tabular-nums; }
+.nivel-atual { padding: var(--e4) var(--e5); border-radius: var(--raio-cartao); background: var(--superficie); }
+.semana { padding-inline: var(--e5); }
+.semana h2 { font-size: var(--letra-s); }
 .tubo { height: var(--e3); border-radius: var(--capsula); background: var(--tubo-vazio); overflow: hidden; margin: var(--e2) 0 var(--e1); }
 .tubo span { display: block; height: 100%; border-radius: inherit; background: var(--fase-tinta); transition: width var(--t-nivel) var(--c-nivel); }
-@media (max-width: 759px) { .hoje { grid-template-columns: 1fr 1fr; margin-top: 1.5rem; } .hoje .botao { grid-column: 1 / -1; } }
+@media (max-width: 56.24em) { .hoje { margin-top: var(--e8); } }
 
 .definicoes section { margin-top: 2.2rem; }
 .definicoes h2 { margin-bottom: .8rem; }

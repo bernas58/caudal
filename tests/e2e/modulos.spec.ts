@@ -2,10 +2,11 @@ import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 import { feitas, preparar } from './ajuda';
 
-test('escolher outro módulo mostra o mapa dele e fica lembrado', async ({ page }) => {
+test('escolher outro módulo mostra o mapa dele e fica lembrado', async ({ page }, info) => {
   await preparar(page, { aulas: feitas(2, 3) });
   await page.goto('/');
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Base');
+  if (info.project.name === 'telemovel') await page.getByRole('button', { name: 'Fase 1 de 9' }).click();
   await page.getByRole('button', { name: 'Contabilidade' }).click();
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Contabilidade');
   await expect(page.getByText('2 de 12 aulas feitas.')).toBeVisible();

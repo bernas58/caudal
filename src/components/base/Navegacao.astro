@@ -1,0 +1,58 @@
+---
+import { rota } from '../../lib/rotas';
+interface Props { simples?: boolean }
+const { simples = false } = Astro.props, aqui = Astro.url.pathname.replace(/\/?$/, '/');
+const atual = (c: string) => ((c === '/' ? aqui === rota(c) : aqui.startsWith(rota(c))) ? 'page' as const : undefined);
+const seccoes = [
+  ['/', 'Aprender', '<circle cx="12" cy="12" r="9"/><path d="M12 7v10M7 12h10"/>'],
+  ['/rever', 'Rever', '<path d="M4 4v5h5M4.6 9A8.5 8.5 0 1 1 3.500 13"/>'],
+  ['/simular', 'Simular', '<path d="M3 8h10M18 8h3M3 16h3M11 16h10"/><circle cx="15.500" cy="8" r="2.500"/><circle cx="8.500" cy="16" r="2.500"/>'],
+  ['/dados', 'Dados', '<path d="m3 17 5-5 4 3 8-9"/>'],
+  ['/gerir', 'Gerir', '<rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 9.500h18M16.500 14.500h.01"/>'],
+] as const;
+const lupa = '<circle cx="10.500" cy="10.500" r="6.500"/><path d="m15.500 15.500 5 5"/>';
+const ajustes = '<path d="M4 7h9m5 0h2M4 17h3m5 0h8"/><circle cx="15.500" cy="7" r="2.500"/><circle cx="9.500" cy="17" r="2.500"/>';
+const meiaLua = '<circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/>';
+---
+<header class="topo-site">
+  <a class="marca" href={rota('/')}>Caudal</a>
+  {!simples && <nav class="capsula" aria-label="Principal">{seccoes.map(([c, nome]) => <a href={rota(c)} aria-current={atual(c)}>{nome}</a>)}</nav>}
+  <div class="lado">
+    <slot />
+    <a class="icone largo" href={rota('/pesquisa')} aria-label="Procurar"><svg viewBox="0 0 24 24" aria-hidden="true" set:html={lupa} /></a>
+    <a class="icone largo" href={rota('/definicoes')} aria-label="Definições"><svg viewBox="0 0 24 24" aria-hidden="true" set:html={ajustes} /></a>
+    <button class="icone largo" type="button" data-tema-botao hidden><svg viewBox="0 0 24 24" aria-hidden="true" set:html={meiaLua} /></button>
+    <button class="icone estreito" type="button" data-abre="mais" aria-haspopup="dialog" aria-label="Mais"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h.01M12 12h.01M19 12h.01" stroke-width="4" /></svg></button>
+  </div>
+</header>
+{!simples && <nav class="barra-baixo" aria-label="Principal">{seccoes.map(([c, nome, desenho]) => <a href={rota(c)} aria-current={atual(c)}><svg viewBox="0 0 24 24" aria-hidden="true" set:html={desenho} />{nome}</a>)}</nav>}
+<dialog class="folha" id="mais" aria-label="Mais">
+  <ul>
+    <li><a href={rota('/pesquisa')}><svg viewBox="0 0 24 24" aria-hidden="true" set:html={lupa} />Procurar</a></li>
+    <li><a href={rota('/definicoes')}><svg viewBox="0 0 24 24" aria-hidden="true" set:html={ajustes} />Definições</a></li>
+    <li><button type="button" data-tema-botao data-com-texto hidden><svg viewBox="0 0 24 24" aria-hidden="true" set:html={meiaLua} /><span></span></button></li>
+  </ul>
+  <form method="dialog"><button class="botao">Fechar</button></form>
+</dialog>
+<script>
+  const raiz = document.documentElement, sistema = matchMedia('(prefers-color-scheme: dark)');
+  const botoes = document.querySelectorAll<HTMLButtonElement>('[data-tema-botao]');
+  const escuro = () => (raiz.dataset.tema ? raiz.dataset.tema === 'escuro' : sistema.matches);
+  const rotular = () => botoes.forEach((b) => {
+    const nome = escuro() ? 'Mudar para tema claro' : 'Mudar para tema escuro', texto = b.querySelector('span');
+    if (texto) texto.textContent = nome; else b.setAttribute('aria-label', nome);
+  });
+  botoes.forEach((b) => b.addEventListener('click', () => {
+    raiz.dataset.tema = escuro() ? 'claro' : 'escuro';
+    try { localStorage.setItem('caudal:tema', raiz.dataset.tema); } catch { /* sem armazenamento, vale só nesta página */ }
+    rotular();
+  }));
+  sistema.addEventListener('change', rotular);
+  document.addEventListener('tema-mudou', rotular);
+  rotular();
+  botoes.forEach((b) => { b.hidden = false; });
+
+  // Folhas que sobem de baixo. O navegador trata do Esc e devolve o foco a quem as abriu.
+  for (const b of document.querySelectorAll<HTMLButtonElement>('[data-abre]')) b.addEventListener('click', () => document.querySelector<HTMLDialogElement>(`#${b.dataset.abre}`)!.showModal());
+  for (const d of document.querySelectorAll<HTMLDialogElement>('dialog.folha')) d.addEventListener('click', (e) => { if (e.target === d) d.close(); });
+</script>

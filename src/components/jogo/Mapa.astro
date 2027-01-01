@@ -3,79 +3,81 @@ import type { CollectionEntry } from 'astro:content';
 import { BOSSES } from '../../content/bosses';
 import { rota } from '../../lib/rotas';
 interface Props { modulo: CollectionEntry<'modulos'>['data']; escritas: Set<string> }
-const { modulo, escritas } = Astro.props;
+const { modulo, escritas } = Astro.props, n = modulo.numero;
 const passos = [
-  ...modulo.aulas.map((a) => ({ ...a, boss: false, aberta: escritas.has(a.id), numero: `${modulo.numero}.${Number(a.id.split('-')[1])}` })),
-  { id: 'boss', titulo: modulo.boss, boss: true, aberta: String(modulo.numero) in BOSSES && modulo.aulas.every((a) => escritas.has(a.id)), numero: 'Caso final' },
+  ...modulo.aulas.map((a) => ({ ...a, boss: false, aberta: escritas.has(a.id), numero: `${n}.${Number(a.id.split('-')[1])}` })),
+  { id: 'boss', titulo: modulo.boss, boss: true, aberta: String(n) in BOSSES && modulo.aulas.every((a) => escritas.has(a.id)), numero: 'Caso final' },
 ];
 ---
-<ol class="rede" data-modulo={modulo.numero} data-mapa={JSON.stringify(modulo.aulas.map((a) => ({ ...a, escrita: escritas.has(a.id) })))} style={`--cor: var(--cor-modulo-${modulo.numero})`}>
-  {passos.map((p) => {
-    const valvula = (
-      <svg class="valvula" viewBox="0 0 72 72" aria-hidden="true">
-        {p.boss ? <rect x="5" y="5" width="62" height="62" rx="16" /> : <circle cx="36" cy="36" r="30" />}
-        <g class="roda"><path d="M36 8v56M8 36h56" /><circle class="cubo" cx="36" cy="36" r="7" /></g>
-        <path class="visto" d="M22 37l10 10 19-22" />
-      </svg>
-    );
-    return (
-      <li class:list={{ boss: p.boss }} data-passo={p.id} data-estado={!p.aberta ? 'em-preparacao' : p.boss ? 'bloqueada' : 'aberta'}>
-        {p.aberta
-          ? <a href={rota(p.boss ? `/boss/${modulo.numero}` : `/aula/${p.id}`)}>{valvula}<span class="numero">{p.numero}</span><span class="nome">{p.titulo}</span><span class="nota"></span></a>
-          : <div class="passo">{valvula}<span class="numero">{p.numero}</span><span class="nome">{p.titulo}</span><span class="nota">Em preparação</span></div>}
+<div class="rede" data-modulo={n} data-mapa={JSON.stringify(modulo.aulas.map((a) => ({ ...a, escrita: escritas.has(a.id) })))}>
+  {/* O desenho é feito no navegador, com as posições reais das válvulas. */}
+  <svg class="agua" aria-hidden="true">
+    <defs><mask id={`cheio-${n}`} maskUnits="userSpaceOnUse"><path class="cano" data-traco stroke="white" /></mask></defs>
+    <path class="vazio" data-traco />
+    <path class="cano" data-traco stroke="var(--fase)" />
+    <g mask={`url(#cheio-${n})`}><path class="corrente" data-traco /></g>
+  </svg>
+  <ol>
+    {passos.map((p) => (
+      <li data-passo={p.id} data-estado={!p.aberta ? 'em-preparacao' : p.boss ? 'bloqueada' : 'aberta'}>
+        <a href={p.aberta ? rota(p.boss ? `/boss/${n}` : `/aula/${p.id}`) : undefined}>
+          <svg class="valvula" viewBox="0 0 66 66" aria-hidden="true">
+            {p.boss ? <rect class="disco" width="66" height="66" rx="20" /> : <circle class="disco" cx="33" cy="33" r="33" />}
+            <g class="roda"><circle cx="33" cy="33" r="21.500" /><path d="M33 16v34M16 33h34" /></g>
+            <path class="visto" d="M20 34l9 9 17-19" />
+          </svg>
+          <span class="cabeca"><span class="numero">{p.numero}</span> <span class="nota"></span></span>
+          <span class="nome">{p.titulo}</span>
+        </a>
       </li>
-    );
-  })}
-</ol>
+    ))}
+  </ol>
+</div>
 <style>
-  /* Cada passo desenha o troço de conduta que chega até ele. */
-  .rede { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); grid-auto-rows: var(--fila); --fila: 206px; --eixo: 36px; --cano: var(--conduta-vazia); }
-  li { position: relative; }
-  li::before { content: ''; position: absolute; z-index: 0; top: calc(var(--eixo) - var(--conduta) / 2); left: -50%; width: 100%; height: var(--conduta); background: var(--cano); }
-  /* O primeiro troço desce do reservatório, que está centrado sobre esta coluna. */
-  li:first-child::before { left: calc(50% - var(--conduta) / 2); width: var(--conduta); top: -70px; height: calc(var(--eixo) + 70px); background: var(--cor); }
-  li:is([data-estado='feita'], [data-estado='saltada'], [data-estado='aberta'], [data-estado='em-curso']) { --cano: var(--cor); }
-  a, .passo { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; text-align: center; text-wrap: balance; text-decoration: none; padding: 0 .4rem .4rem; border-radius: 18px; }
-  .valvula { width: 72px; height: 72px; flex: none; overflow: visible; }
-  .valvula circle, .valvula rect { fill: var(--fundo); stroke: var(--conduta-vazia); stroke-width: 10; }
-  .valvula path { fill: none; stroke: var(--conduta-vazia); stroke-width: 6; }
-  .valvula .cubo { fill: var(--conduta-vazia); stroke: none; }
-  .visto { display: none; }
-  .numero { font: 700 1rem/1.2 var(--titulo); margin-top: .5rem; }
-  .nome { line-height: 1.25; max-width: 11.5rem; }
-  .nota { color: var(--texto-suave); font-size: .92rem; }
-  :is([data-estado='aberta'], [data-estado='em-curso']) .nome { font-weight: 700; text-decoration: underline; text-underline-offset: .2em; }
-  a:hover .nome { text-decoration: underline; }
-  :is([data-estado='aberta'], [data-estado='em-curso']) .valvula :is(circle, rect) { fill: var(--superficie); stroke: var(--cor); }
-  :is([data-estado='aberta'], [data-estado='em-curso']) .roda path { stroke: var(--cor); }
-  :is([data-estado='aberta'], [data-estado='em-curso']) .valvula .cubo { fill: var(--cor); stroke: none; }
-  a:hover .roda { transform: rotate(45deg); }
-  .roda { transform-origin: 36px 36px; transition: transform .35s ease-out; }
-  :is([data-estado='feita'], [data-estado='saltada']) .valvula :is(circle, rect) { fill: var(--cor); stroke: var(--cor); }
-  :is([data-estado='feita'], [data-estado='saltada']) .roda { display: none; }
-  :is([data-estado='feita'], [data-estado='saltada']) .valvula .visto { display: block; stroke: var(--sobre-modulo); stroke-width: 7; }
+  .rede { position: relative; --lado: clamp(var(--e4), 2.5vw, var(--e8)); }
+  ol { list-style: none; margin: 0; padding: 0; }
+  .agua { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; fill: none; stroke-width: var(--cano); }
+  .vazio { stroke: var(--tubo-vazio); }
+  .cano { stroke-dasharray: var(--agua, 0) 99999; transition: stroke-dasharray var(--t-agua) var(--c-agua) var(--atraso-agua); }
+  .corrente { stroke: white; stroke-opacity: .6; stroke-width: 5; stroke-linecap: round; stroke-dasharray: 22 58; animation: corrente 1.6s linear infinite; }
+  @keyframes corrente { from { stroke-dashoffset: 80; } to { stroke-dashoffset: 0; } }
+  :global([data-parado]) .corrente { animation-play-state: paused; }
+  /* Ao medir ou ao trocar de fase, o desenho aparece logo no sítio. */
+  :global([data-imediato]) :is(.cano, .roda, .visto, .disco), :global(.agua[data-imediato]) .cano { transition: none; }
 
-  @media (min-width: 760px) {
+  a { position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; text-decoration: none; border-radius: var(--e6); }
+  .valvula { width: 66px; height: 66px; flex: none; }
+  .disco { fill: var(--valvula-fundo); transition: fill var(--t-valvula) var(--c-valvula); }
+  .roda { fill: none; stroke: var(--valvula-traco); stroke-width: 5.5; stroke-linecap: round; transform-origin: 33px 33px; transition: transform var(--t-valvula) var(--c-valvula), opacity 300ms ease-out 500ms; }
+  .visto { fill: none; stroke: var(--sobre-fase); stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; opacity: 0; transition: opacity 300ms ease-out 600ms; }
+  .cabeca { margin-top: var(--e2); line-height: 1.3; }
+  .numero { font-weight: 700; color: var(--texto-suave); }
+  .nota { color: var(--texto-suave); font-size: var(--letra-s); }
+  .nome { line-height: 1.3; color: var(--texto-suave); hyphens: auto; overflow-wrap: anywhere; }
+  a:hover .nome { text-decoration: underline; text-underline-offset: .2em; }
+  li:not(:is([data-estado='bloqueada'], [data-estado='em-preparacao'])) :is(.nome, .numero) { color: var(--texto); }
+
+  li:is([data-estado='aberta'], [data-estado='em-curso']) .disco { fill: var(--proxima-fundo); }
+  li:is([data-estado='aberta'], [data-estado='em-curso']) .roda { stroke: var(--fase-escura); }
+  /* Uma válvula feita roda e mostra um visto: o estado nunca depende só da cor. */
+  li:is([data-estado='feita'], [data-estado='saltada']) .disco { fill: var(--fase); }
+  li:is([data-estado='feita'], [data-estado='saltada']) .roda { transform: rotate(90deg); opacity: 0; }
+  li:is([data-estado='feita'], [data-estado='saltada']) .visto { opacity: 1; }
+
+  @media (min-width: 56.25em) {
+    ol { display: grid; grid-template-columns: repeat(5, 1fr); grid-auto-rows: minmax(190px, auto); padding-inline: var(--lado); }
+    .nome { max-width: min(100%, 11.5rem); }
+    li:nth-child(5n) .nome { max-width: min(100%, 9.5rem); } /* ao lado destas passa a volta do tubo */
+    a { padding-bottom: var(--e8); }
     /* As filas pares correm da direita para a esquerda, como uma serpentina. */
-    li:nth-child(6) { grid-area: 2 / 5; } li:nth-child(7) { grid-area: 2 / 4; } li:nth-child(8) { grid-area: 2 / 3; }
-    li:nth-child(9) { grid-area: 2 / 2; } li:nth-child(10) { grid-area: 2 / 1; }
-    li:nth-child(16) { grid-area: 4 / 5; } li:nth-child(17) { grid-area: 4 / 4; } li:nth-child(18) { grid-area: 4 / 3; }
-    li:nth-child(19) { grid-area: 4 / 2; } li:nth-child(20) { grid-area: 4 / 1; }
-    li:is(:nth-child(n + 7):nth-child(-n + 10), :nth-child(n + 17):nth-child(-n + 20))::before { left: 50%; }
-    li:is(:nth-child(6), :nth-child(11), :nth-child(16))::before {
-      top: calc(var(--eixo) - var(--conduta) / 2 - var(--fila)); height: calc(var(--fila) + var(--conduta)); width: 50%;
-      background: none; border: var(--conduta) solid var(--cano);
-    }
-    li:is(:nth-child(6), :nth-child(16))::before { left: 50%; border-left: 0; border-radius: 0 54px 54px 0; }
-    li:nth-child(11)::before { left: 0; border-right: 0; border-radius: 54px 0 0 54px; }
+    li:nth-child(6) { grid-area: 2 / 5; } li:nth-child(7) { grid-area: 2 / 4; } li:nth-child(8) { grid-area: 2 / 3; } li:nth-child(9) { grid-area: 2 / 2; } li:nth-child(10) { grid-area: 2 / 1; }
+    li:nth-child(16) { grid-area: 4 / 5; } li:nth-child(17) { grid-area: 4 / 4; } li:nth-child(18) { grid-area: 4 / 3; } li:nth-child(19) { grid-area: 4 / 2; } li:nth-child(20) { grid-area: 4 / 1; }
   }
-  @media (max-width: 759px) {
-    .rede { display: block; }
-    li { min-height: 104px; }
-    li::before, li:first-child::before { left: calc(36px - var(--conduta) / 2); width: var(--conduta); top: -68px; height: 104px; }
-    li:first-child::before { top: -12px; height: 48px; }
-    a, .passo { display: grid; grid-template-columns: 72px 1fr; column-gap: 1rem; text-align: start; padding: 0; align-items: start; }
-    .valvula { grid-row: 1 / 4; }
-    .numero { margin-top: .6rem; } .nome { max-width: none; }
+  @media (max-width: 56.24em) {
+    .rede { --cano: 16px; padding-top: var(--e4); }
+    li { min-height: 88px; }
+    a { display: grid; grid-template-columns: 60px minmax(0, 1fr); column-gap: var(--e5); align-items: center; min-height: 60px; margin-inline-start: 22px; text-align: start; }
+    .valvula { width: 60px; height: 60px; grid-row: 1 / 3; align-self: start; }
+    .cabeca { margin: 0; align-self: end; } .nome { align-self: start; padding-bottom: var(--e4); }
   }
 </style>
