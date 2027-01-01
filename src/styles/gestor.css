@@ -2,7 +2,7 @@
 .gestor h1 { margin-bottom: 1rem; }
 .garantias { padding-inline-start: 1.2rem; }
 .garantias li { margin-bottom: .5rem; }
-.cartao-cofre { margin: 1.5rem 0; padding: clamp(1.1rem, 4vw, 1.8rem); background: var(--superficie); border-radius: 22px; }
+.cartao-cofre { margin: 1.5rem 0; padding: clamp(1.1rem, 4vw, 1.8rem); background: var(--superficie); border-radius: var(--raio-cartao); }
 .com-botao { display: flex; align-items: center; gap: .8rem; }
 .gestor .entrada { width: 100%; }
 .com-botao .entrada { flex: 1; min-width: 0; }
@@ -11,16 +11,16 @@
 .cartao-cofre .botao { margin-top: 1rem; }
 .gestor input[type='file'] { max-width: 100%; min-height: 48px; padding: .6rem 0; }
 .gestor summary { cursor: pointer; font-weight: 650; padding: .8rem 0; }
-.extra { border-top: 2px solid var(--linha); margin-top: 2rem; }
+.extra { border-top: 2px solid var(--tubo-vazio); margin-top: 2rem; }
 .extra section { max-width: 40rem; }
 .extra section + section { margin-top: 1.8rem; }
 .extra h3 { margin-bottom: .5rem; }
 
 .topo-gestor { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 1.5rem; }
-.abas { display: flex; gap: clamp(1rem, 5vw, 2rem); border-bottom: 2px solid var(--linha); margin-bottom: 1.5rem; }
+.abas { display: flex; gap: clamp(1rem, 5vw, 2rem); border-bottom: 2px solid var(--tubo-vazio); margin-bottom: 1.5rem; }
 .abas button { min-height: 48px; padding: 0; border: 0; background: none; cursor: pointer; font: 650 1.1rem var(--titulo); font-stretch: 115%; color: var(--texto-suave); }
-.abas button[aria-selected='true'] { color: var(--texto); box-shadow: inset 0 -5px 0 var(--cor); }
-.nota { margin: 0 0 1.5rem; padding: 1rem 1.2rem; border-radius: 18px; background: var(--superficie); }
+.abas button[aria-selected='true'] { color: var(--texto); box-shadow: inset 0 -5px 0 var(--fase-tinta); }
+.nota { margin: 0 0 1.5rem; padding: 1rem 1.2rem; border-radius: var(--raio-cartao); background: var(--superficie); }
 .nota p { margin: 0 0 .7rem; max-width: 44rem; }
 .nota .linha { margin: 0; }
 .nota.problema { background: var(--errado-fundo); }
@@ -34,13 +34,12 @@
 .atalhos { display: flex; flex-wrap: wrap; gap: 0 1.4rem; margin-bottom: 1.5rem; }
 .atalhos a { padding: .6rem 0; }
 .itens { list-style: none; padding: 0; margin: 1rem 0; }
-.itens > li { padding: 1rem 0 .6rem; border-bottom: 2px solid var(--linha); }
+.itens > li { padding: 1rem 0 .6rem; border-bottom: 2px solid var(--tubo-vazio); }
 .item { display: grid; grid-template-columns: 1fr auto; gap: .2rem 1.2rem; align-items: baseline; }
 .item > * { min-width: 0; }
 .item > strong { font-size: 1.15rem; font-variant-numeric: tabular-nums; text-align: right; }
 .item > :not(h3, strong) { grid-column: 1 / -1; margin: .2rem 0 0; }
 .item select { min-height: 40px; max-width: 100%; border-width: 1px; margin-inline-start: .5rem; }
-.item .tubo { margin: .5rem 0 .3rem; }
 .acoes { display: flex; flex-wrap: wrap; gap: 0 1.4rem; }
 .vazio { color: var(--texto-suave); }
 .formulario { max-width: 30rem; margin: .5rem 0 1rem; }
@@ -60,48 +59,54 @@
 
 /* Situação: o que sobra corre por uma conduta e enche três depósitos, por ordem. */
 .gestor [role='tabpanel'] > section + section { margin-top: 3rem; }
-.destaque-regra { padding: clamp(1.2rem, 4vw, 2rem); background: var(--superficie); border-radius: 22px; }
+.gestor [role='tabpanel'] > section > h2 { margin-bottom: var(--e3); }
+.percurso .estado { margin-bottom: var(--e1); }
+.destaque-regra { padding: clamp(1.2rem, 4vw, 2rem); background: var(--superficie); border-radius: var(--raio-cartao); }
+.destaque-regra[data-estado='recomenda'] > .estado { display: inline-block; margin-bottom: var(--e3); padding: var(--e1) var(--e4); border-radius: var(--capsula); background: var(--fase); color: var(--sobre-fase); font-weight: 700; }
+.destaque-regra h2 { font-size: clamp(1.6rem, 1.3rem + 1.6vw, 2.4rem); }
 .destaque-regra .porque { font-size: 1.15rem; max-width: 42rem; margin: .5rem 0 0; }
 .estado { margin: 0; color: var(--texto-suave); }
 .porques { margin-top: .5rem; max-width: 42rem; }
 .porques h3 { margin: 1rem 0 .3rem; }
 .porques ul { padding-inline-start: 1.2rem; margin: 0; }
 .contas { margin: 0; }
-.contas > div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1.5rem; padding: .35rem 0; border-bottom: 1px solid var(--linha); }
+.contas > div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1.5rem; padding: .35rem 0; border-bottom: 1px solid var(--tubo-vazio); }
 .contas dd { margin: 0; font-weight: 650; font-variant-numeric: tabular-nums; }
-.percurso { list-style: none; margin: 1.5rem 0 0; padding: 0; display: grid; gap: 0; }
-.percurso li { position: relative; display: grid; grid-template-columns: 5rem 1fr; gap: 1.2rem; padding-bottom: 2rem; }
-.percurso li::before { content: ''; position: absolute; left: calc(2.5rem - var(--conduta) / 2); top: 0; bottom: 0; width: var(--conduta); background: var(--conduta-vazia); }
-.percurso li:last-child::before { bottom: auto; height: 1rem; }
-.percurso li[data-estado='cumprida']::before { background: var(--cor); }
-.tanque { position: relative; height: 5rem; border: 4px solid var(--texto); border-radius: 12px; background: var(--fundo); overflow: hidden; display: grid; place-items: center; }
-.tanque span { position: absolute; inset: auto 0 0; background: var(--cor); }
-.tanque b { font: 750 1.6rem var(--titulo); color: var(--texto-suave); }
-.percurso li[data-estado='sem-dados'] .tanque { border-style: dashed; border-color: var(--texto-suave); }
+.percurso { --tanque: 5rem; list-style: none; margin: var(--e6) 0 0; padding: 0; display: grid; gap: 0; }
+.percurso li { position: relative; display: grid; grid-template-columns: var(--tanque) 1fr; gap: var(--e5); padding-bottom: var(--e8); }
+.percurso li:not(:last-child)::before { content: ''; position: absolute; left: calc((var(--tanque) - var(--cano)) / 2); top: var(--e4); bottom: calc(var(--e1) * -1); width: var(--cano); background: var(--tubo-vazio); }
+.percurso li[data-estado='cumprida']:not(:last-child)::before { background: var(--fase); }
+.tanque { position: relative; display: grid; place-items: center; align-self: start; width: var(--tanque); }
+.tanque > * { grid-area: 1 / 1; width: 100%; }
+.tanque b { position: relative; text-align: center; font: 750 1.6rem var(--titulo); color: var(--texto-suave); }
+.percurso li[data-estado='sem-dados'] .parede { stroke: var(--texto-suave); stroke-dasharray: 18 12; }
 .percurso li p:not(.estado) { margin: .3rem 0 0; }
 .percurso .botao { min-height: 44px; }
 @media (min-width: 860px) {
-  .percurso { grid-template-columns: repeat(3, 1fr); }
-  .percurso li { grid-template-columns: 1fr; gap: 1rem; padding: 0 1.5rem 0 0; align-content: start; }
-  .percurso li::before, .percurso li:last-child::before { left: 0; right: 0; top: calc(3.25rem - var(--conduta) / 2); bottom: auto; width: auto; height: var(--conduta); }
-  .percurso li:last-child::before { right: auto; width: 3rem; }
-  .tanque { width: 8rem; height: 6.5rem; }
+  .percurso { --tanque: 8rem; grid-template-columns: repeat(3, 1fr); }
+  .percurso li { grid-template-columns: 1fr; gap: var(--e4); padding: 0 var(--e6) 0 0; align-content: start; }
+  /* O tanque mede 182 por 168: o tubo passa a meio da altura. */
+  .percurso li:not(:last-child)::before { left: var(--e4); right: calc(var(--e1) * -1); top: calc(var(--tanque) * 168 / 364 - var(--cano) / 2); bottom: auto; width: auto; height: var(--cano); }
 }
+.item:has(> .deposito) { grid-template-columns: 4.5rem 1fr; gap: .2rem var(--e5); align-items: start; }
+.item:has(> .deposito) > :not(.deposito) { grid-column: 2; }
+.item:has(> .deposito) > strong { text-align: start; }
+.item > .deposito { grid-column: 1 !important; grid-row: 1 / span 6; width: 100%; margin-top: var(--e1); }
 .porques ul + p { margin-top: 1rem; }
 .item h3 { font: 650 1.0625rem/1.4 var(--corpo); }
 @media (min-width: 640px) { #movimentos .itens > li { display: grid; grid-template-columns: 1fr auto; align-items: end; column-gap: 1.5rem; } #movimentos .itens > li > .formulario { grid-column: 1 / -1; width: 100%; } }
 
 .opcoes-q { border: 0; padding: 0; margin: .8rem 0 1rem; }
 .opcoes-q legend { padding: 0; font-size: 1.1rem; margin-bottom: .6rem; }
-.opcao-q { display: flex; align-items: flex-start; padding: .7rem 0; border-bottom: 1px solid var(--linha); cursor: pointer; }
+.opcao-q { display: flex; align-items: flex-start; padding: .7rem 0; border-bottom: 1px solid var(--tubo-vazio); cursor: pointer; }
 .opcao-q input { flex: none; margin-top: .2rem; }
 .cartao-cofre .nota { background: var(--fundo); }
-.documento { margin: 1.2rem 0; padding: clamp(1.2rem, 4vw, 2.2rem); background: var(--superficie); border-radius: 22px; max-width: 50rem; }
+.documento { margin: 1.2rem 0; padding: clamp(1.2rem, 4vw, 2.2rem); background: var(--superficie); border-radius: var(--raio-cartao); max-width: 50rem; }
 .documento section { margin: 1.6rem 0 0 !important; }
 .documento :is(ul, ol) { padding-inline-start: 1.3rem; margin: .4rem 0 0; }
 .documento li { margin-bottom: .35rem; }
 .alocacao { margin: .8rem 0 1rem; }
-.barra { display: flex; gap: 2px; height: 28px; border-radius: 8px; overflow: hidden; }
+.barra { display: flex; gap: 2px; height: 28px; border-radius: var(--capsula); overflow: hidden; }
 .barra i { flex-basis: 0; }
 .alocacao ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .2rem 1.6rem; margin-top: .6rem; }
 .alocacao li i { display: inline-block; width: .9rem; height: .9rem; border-radius: 3px; margin-inline-end: .5rem; vertical-align: -.1em; }

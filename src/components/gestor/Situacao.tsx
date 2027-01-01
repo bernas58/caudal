@@ -4,6 +4,7 @@ import { lerSituacao } from '../../lib/gestor/regras/situacao';
 import { medias } from '../../lib/gestor/poupanca';
 import { porExtenso } from '../../lib/datas';
 import { numero, percentagem } from '../../lib/numeros';
+import Deposito from '../jogo/Deposito';
 import { Resultado as Numero } from '../simuladores/campo';
 import { useGestor } from './contexto';
 import { campos, dinheiro, Formulario } from './formulario';
@@ -38,14 +39,14 @@ export default function Situacao() {
   // Só há nível quando há contas para o calcular.
   const nivel = (r: Resultado) => (r.estado === 'sem-dados' ? null : r.regra === 'divida-cara' ? (r.estado === 'cumprida' || !devo ? 1 : 0) : semFalta ? Math.max(0, Math.min(1, s.fundo / (s.essenciais * (r.regra === 'reserva-minima' ? 1 : meses)))) : null);
   return <>
-    <section className="destaque-regra" aria-labelledby="a-seguir">
-      {destaque ? <><p className="estado">{ESTADO[destaque.estado]}</p><h2 id="a-seguir">{seguir ? seguir.titulo : 'Ainda não dá para recomendar'}</h2><p className="porque">{destaque.porque}</p><Corrigir r={destaque} /><Detalhe r={destaque} /></>
+    <section className="destaque-regra" data-estado={destaque?.estado} aria-labelledby="a-seguir">
+      {destaque ? <><p className="estado">{ESTADO[destaque.estado]}</p><h2 id="a-seguir">{seguir ? seguir.titulo : 'Ainda não dá para recomendar'}</h2><p className="porque">{destaque.porque}</p><Corrigir r={destaque} principal /><Detalhe r={destaque} /></>
         : <><h2 id="a-seguir">Nada por resolver nestas três regras</h2><p className="porque">Volta quando os teus números mudarem. O passo seguinte é o teu plano.</p></>}
     </section>
     <section aria-labelledby="ordem"><h2 id="ordem">Por onde passa o que te sobra</h2>
       <p>O dinheiro enche um depósito de cada vez, por esta ordem.</p>
       <ol className="percurso">{rs.map((r) => { const n = nivel(r); return <li key={r.regra} data-estado={r.estado}>
-        <div className="tanque" aria-hidden="true">{n === null ? <b>?</b> : <span style={{ height: `${n * 100}%` }} />}</div>
+        <div className="tanque" aria-hidden="true"><Deposito nivel={n ?? 0} />{n === null && <b>?</b>}</div>
         <div><p className="estado">{ESTADO[r.estado]}</p><h3>{r.titulo}</h3>{r !== destaque && <><p>{r.porque}</p>{r.estado === 'sem-dados' && r.corrigir.some((c) => !destaque?.corrigir.some((d) => d.texto === c.texto)) && <Corrigir r={r} />}<Detalhe r={r} /></>}</div>
       </li>; })}</ol></section>
     <section aria-labelledby="numeros"><h2 id="numeros">Em números</h2>

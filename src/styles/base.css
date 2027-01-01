@@ -21,7 +21,7 @@ button, input, select { font: inherit; color: inherit; }
   font-weight: 700; line-height: 1.25; text-decoration: none; cursor: pointer; transition: transform var(--t-premir) var(--c-premir);
 }
 /* Dentro de um cartão, o botão discreto fica com a cor do fundo da página. */
-:is(.cartao, .cartao-cofre, .nota, .previa) .botao { --sob: var(--fundo); }
+:is(.cartao, .cartao-cofre, .nota, .previa, .destaque-regra) .botao:not(.principal) { --sob: var(--fundo); }
 .botao:hover:not(:disabled) { background: color-mix(in srgb, var(--sob) 90%, var(--texto)); }
 .botao.principal { --sob: var(--fase); color: var(--sobre-fase); }
 :is(.botao, .icone, .premir):active:not(:disabled) { transform: scale(.96); }
@@ -50,8 +50,8 @@ astro-island[ssr] { pointer-events: none; }
 .tubo span { display: block; height: 100%; border-radius: inherit; background: var(--fase-tinta); transition: width var(--t-nivel) var(--c-nivel); }
 @media (max-width: 56.24em) { .hoje { margin-top: var(--e8); } }
 
-.definicoes section { margin-top: 2.2rem; }
-.definicoes h2 { margin-bottom: .8rem; }
+.definicoes section { margin-top: var(--e10); }
+.definicoes h2 { margin-bottom: var(--e3); }
 .par { display: flex; align-items: center; gap: 1rem; min-height: 48px; }
 /* Os campos distinguem-se pelo fundo e pela linha de baixo, sem moldura. */
 select, .entrada { min-height: var(--toque); border: 0; border-radius: var(--raio-campo) var(--raio-campo) 0 0; background: var(--superficie); box-shadow: inset 0 -2px 0 var(--texto-suave); padding: 0 var(--e4); }
@@ -70,15 +70,17 @@ input[type='radio'], input[type='checkbox'] { width: 1.25rem; height: 1.25rem; a
 .aviso-valores { margin: 1rem 0; padding: 1rem 1.2rem; border-radius: var(--raio-cartao); background: var(--errado-fundo); }
 .aviso-valores p { margin: 0; }
 .lista { list-style: none; padding: 0; }
-.lista li { padding: 1rem 0; border-bottom: 2px solid var(--linha); }
+/* Toca-se em qualquer ponto da linha, não só no título. */
+.lista li { position: relative; padding: var(--e4) 0; border-bottom: 2px solid var(--tubo-vazio); }
+.lista a::after { content: ''; position: absolute; inset: 0; }
 .lista a { font: 700 1.3rem var(--titulo); display: block; }
 .procura { width: 100%; font-size: 1.15rem; }
-.glossario > div { padding: .9rem 0; border-bottom: 2px solid var(--linha); scroll-margin-top: 1rem; }
+.glossario > div { padding: .9rem 0; border-bottom: 2px solid var(--tubo-vazio); scroll-margin-top: 1rem; }
 .glossario dt { font-weight: 750; font-size: 1.1rem; }
 .glossario dd { margin: .2rem 0 0; }
 .glossario a { white-space: nowrap; }
 @media (max-width: 480px) { .glossario a { white-space: normal; } }
-.glossario > div:target { background: var(--superficie); padding-inline: 1rem; border-radius: 14px; }
+.glossario > div:target { background: var(--superficie); padding-inline: var(--e4); border-radius: var(--raio-campo); }
 .codigo-sinc { font-size: 1.15rem; font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: .06em; overflow-wrap: anywhere; }
 [data-codigo] { user-select: all; }
 input.codigo-sinc { display: block; width: 100%; max-width: 27rem; margin-top: .5rem; }

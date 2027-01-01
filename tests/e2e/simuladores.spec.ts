@@ -67,3 +67,21 @@ for (const esquema of ['light', 'dark'] as const) test(`simuladores acessíveis 
     expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0);
   }
 });
+
+test('o resultado vem primeiro no telemóvel, e fica ao lado dos campos no PC', async ({ page }, info) => {
+  for (const url of ['/simular/juros/', '/simular/credito/']) {
+    await page.goto(url);
+    const valor = page.locator('.resultado.principal dd'), campo = page.locator('.simulador .entrada').first();
+    await expect(valor).toBeVisible();
+    const v = (await valor.boundingBox())!, c = (await campo.boundingBox())!, alto = info.project.use.viewport!.height;
+    expect(v.y + v.height, `${url} vê-se sem deslizar`).toBeLessThan(alto);
+    if (info.project.name === 'telemovel') expect(v.y + v.height).toBeLessThan(c.y); else expect(v.x).toBeGreaterThan(c.x + c.width);
+  }
+});
+
+test('um campo com erro distingue-se também pela linha de baixo', async ({ page }) => {
+  await page.goto('/simular/juros/');
+  const campo = page.getByLabel('Quantia inicial'), linha = () => campo.evaluate((e) => getComputedStyle(e).boxShadow), antes = await linha();
+  await campo.fill('mil');
+  expect(await linha()).not.toBe(antes);
+});

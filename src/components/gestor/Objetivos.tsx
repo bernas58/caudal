@@ -2,6 +2,7 @@ import type { Objetivo } from '../../lib/gestor/esquema';
 import { juntado, prever, ritmo } from '../../lib/gestor/objetivos';
 import { porExtenso } from '../../lib/datas';
 import { percentagem } from '../../lib/numeros';
+import Deposito from '../jogo/Deposito';
 import { novoId, useGestor } from './contexto';
 import { campos, dinheiro, Formulario, nomeDoMes, Seccao, tempo } from './formulario';
 
@@ -16,8 +17,7 @@ const defs = campos({
 function Previsao({ o }: { o: Objetivo }) {
   const { g, hoje } = useGestor(), tenho = juntado(g, o.id), p = prever(o, tenho, hoje), r = ritmo(g, o.id, hoje), parte = o.valor ? Math.min(1, tenho / o.valor) : 1;
   return <>
-    <h3>{o.nome}</h3><strong>{dinheiro(tenho)} de {dinheiro(o.valor)}</strong>
-    <div className="tubo" aria-hidden="true"><span style={{ width: `${parte * 100}%` }} /></div>
+    <Deposito nivel={parte} /><h3>{o.nome}</h3><strong>{dinheiro(tenho)} de {dinheiro(o.valor)}</strong>
     {p.meses === 0 ? <p>Já lá chegaste.</p> : <>
       <p>{p.chegada ? <>Com {dinheiro(o.reforco)} por mês{o.taxa > 0 && <> e a render {percentagem(o.taxa)}</>}, chegas em <b>{nomeDoMes(p.chegada)}</b>, daqui a {tempo(p.meses!)}. É uma conta com as tuas hipóteses.</> : 'Com o que pões por mês, não há data para lá chegares.'}
         {o.ate && (p.necessario === null ? ` A data que escolheste, ${porExtenso(o.ate)}, está a menos de um mês ou já passou.` : ` Para chegares até ${porExtenso(o.ate)}, são precisos ${dinheiro(p.necessario)} por mês.`)}</p>

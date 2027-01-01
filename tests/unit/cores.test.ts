@@ -29,3 +29,8 @@ test('as cores só estão nas variáveis', () => {
   expect(fora.filter((c) => !permitidas.has(c))).toEqual([]);
   expect(fora).toHaveLength(4); // theme-color claro e escuro, e duas no manifesto
 });
+
+test('já não há nomes antigos de cores e medidas', () => {
+  const antigos = ficheiros('src').filter((f) => /--(cor-modulo|sobre-modulo|conduta|linha|cor)(?![\w-])|--(cor-modulo|conduta)-/.test(readFileSync(f, 'utf8')));
+  expect(antigos).toEqual([]);
+});

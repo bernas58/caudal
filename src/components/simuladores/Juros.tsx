@@ -21,6 +21,7 @@ export default function Juros() {
     : simularPoupanca({ inicial: c!, reforcoMensal: r!, taxaAnual: t! / 100, meses: a! * 12, capitalizacoesPorAno: vezes, inflacaoAnual: i! / 100, impostoSobreJuros: comImposto ? imposto.valor / 100 : 0 });
   const porAno = s?.pontos.filter((p) => p.mes % 12 === 0) ?? [];
   return <div className="simulador">
+    <div className="resultado-principal" aria-live="polite">{s ? <dl><Resultado principal nome={`Valor ao fim de ${numero(a!)} ${a === 1 ? 'ano' : 'anos'}`} valor={euros(s.final)} /></dl> : <p>Corrige os campos assinalados para veres o resultado.</p>}</div>
     <form onSubmit={(e) => e.preventDefault()}>
       {campos.map((x, k) => <div key={k}>{x.elemento}</div>)}
       <div className="campo"><label htmlFor="cap">Juros juntam-se ao capital</label>
@@ -28,15 +29,14 @@ export default function Juros() {
       <label className="par"><span><input type="checkbox" checked={comImposto} onChange={(e) => setComImposto(e.target.checked)} /> Descontar {escrever(imposto)} de imposto aos juros</span></label>
       <p className="ajuda">Para simplificar, o imposto é descontado todo no fim. Num depósito é retido sempre que o banco paga juros, por isso o resultado real é um pouco mais baixo. <a href={imposto.fonte.url} rel="noopener">Ver a lei</a></p>
     </form>
-    <div>{s ? <>
+    {s && <div className="detalhes">
       <dl className="resultados" aria-live="polite">
-        <Resultado principal nome={`Valor ao fim de ${numero(a!)} ${a === 1 ? 'ano' : 'anos'}`} valor={euros(s.final)} />
         <Resultado nome="Posto por ti" valor={euros(s.investido)} />
         <Resultado nome={comImposto ? 'Juros depois do imposto' : 'Juros'} valor={euros(s.juros)} />
         <Resultado nome="Em poder de compra de hoje" valor={euros(s.real)} />
       </dl>
       <GraficoLinhas titulo="Como cresce, ano a ano" unidade="Valor em euros" nomePonto="Ano" etiquetas={porAno.map((p) => (p.mes === 0 ? 'Hoje' : `Ano ${p.mes / 12}`))} escrever={(v) => euros(v)} eixo={(v) => numero(v)}
         series={[{ nome: 'Total', cor: 'var(--grafico-a)', valores: porAno.map((p) => p.nominal) }, { nome: 'Posto por ti', cor: 'var(--grafico-b)', valores: porAno.map((p) => p.investido) }, { nome: 'Poder de compra', cor: 'var(--grafico-c)', valores: porAno.map((p) => p.real) }]} />
-    </> : <p>Corrige os campos assinalados para veres o resultado.</p>}</div>
+    </div>}
   </div>;
 }

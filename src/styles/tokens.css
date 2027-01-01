@@ -31,7 +31,7 @@
 
   --titulo: 'Anybody Variable', system-ui, sans-serif;
   --corpo: 'Atkinson Hyperlegible Next Variable', system-ui, sans-serif;
-  --letra: 1.0625rem; --letra-s: .9375rem; --letra-xs: .8125rem;
+  --letra: 1.0625rem; --letra-s: .9375rem;
 
   /* Grelha de 4 px. */
   --e1: .25rem; --e2: .5rem; --e3: .75rem; --e4: 1rem; --e5: 1.25rem; --e6: 1.5rem; --e8: 2rem; --e10: 2.5rem; --e12: 3rem; --e16: 4rem;
@@ -54,7 +54,4 @@
 [data-fase='9'] { --fase: var(--fase-9); --fase-escura: var(--fase-escura-9); }
 [data-fase] {
   --fase-tinta: light-dark(var(--fase-escura), var(--fase));
-  /* Nomes antigos, até todos os ecrãs usarem os novos (fase 4 do plano). */
-  --cor: var(--fase-tinta); --sobre-modulo: light-dark(var(--superficie), var(--sobre-fase));
-  --conduta-vazia: var(--tubo-vazio); --linha: var(--tubo-vazio); --conduta: 18px;
 }

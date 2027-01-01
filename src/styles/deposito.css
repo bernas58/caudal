@@ -1,0 +1,11 @@
+.deposito { display: block; overflow: visible; --cheio: max(.06, var(--nivel, 0)); }
+.deposito .parede { fill: var(--superficie); stroke: var(--deposito); stroke-width: 9; }
+/* 150 é a altura interior do depósito: a zero, a água fica toda abaixo do fundo. */
+.deposito .nivel { transform: translateY(calc(9px + (1 - var(--cheio)) * 150px)); transition: transform var(--t-nivel) var(--c-nivel); }
+.deposito .onda { fill: var(--fase); animation: onda 4s linear infinite; }
+/* Com valores reais, zero é vazio, um é cheio até aos cantos, e a água está parada para o nível se ler bem. */
+.deposito[data-real] { --cheio: var(--nivel); }
+.deposito[data-real] .nivel { transform: translateY(calc((1 - var(--cheio)) * 168px)); }
+.deposito[data-real] .onda { animation: none; }
+[data-parado] .deposito .onda { animation-play-state: paused; }
+@keyframes onda { to { transform: translateX(182px); } }

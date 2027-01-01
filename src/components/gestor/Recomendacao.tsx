@@ -7,9 +7,10 @@ export function LigacaoAula({ id }: { id: string }) {
   const { aulas } = useGestor();
   return <a href={rota(`/aula/${id}`)} target="_blank" rel="noopener">Aula {aulas[id]} (abre noutro separador)</a>;
 }
-export function Corrigir({ r }: { r: Resultado }) {
+/** Na recomendação do momento, a primeira é a ação principal. */
+export function Corrigir({ r, principal }: { r: Resultado; principal?: boolean }) {
   const { irPara } = useGestor();
-  return r.corrigir.length > 0 && <div className="linha">{r.corrigir.map((c) => <button key={c.texto} className="botao" onClick={() => irPara(c.separador, c.alvo)}>{c.texto}</button>)}</div>;
+  return r.corrigir.length > 0 && <div className="linha">{r.corrigir.map((c, i) => <button key={c.texto} className={principal && i === 0 ? 'botao principal' : 'botao'} onClick={() => irPara(c.separador, c.alvo)}>{c.texto}</button>)}</div>;
 }
 /** A regra, as contas, os riscos, as alternativas, a aula e a data dos dados. */
 export function Detalhe({ r }: { r: Resultado }) {

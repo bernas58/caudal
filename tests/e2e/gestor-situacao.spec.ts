@@ -35,3 +35,20 @@ test('cofre vazio mostra por onde começar', async ({ page }) => {
   await page.keyboard.type('700'); await page.getByLabel('O que te sobra por mês').fill('-20'); await page.keyboard.press('Enter');
   await expect(d).not.toContainText('despesas por mês'); await d.getByRole('button', { name: 'Registar quanto tens' }).click(); await expect(page.getByLabel('Onde está')).toBeFocused();
 });
+
+test('os depósitos mostram os valores reais do cofre, e "?" quando faltam', async ({ page }) => {
+  await page.clock.setFixedTime('2027-02-10T12:00:00');
+  const objetivos = [{ id: 'o', nome: 'Viagem', valor: 200000, ate: null, reforco: 5000, taxa: 0 }], viagem = { id: 'v', nome: 'Mealheiro', levantavel: true, taxaLiquida: 0, destino: 'objetivo:o', registos: [{ dia: '2027-02-10', valor: 50000 }] };
+  await abrirCofre(page, { definicoes, saldos: [...saldos('2027-02-10'), viagem], dividas, objetivos });
+  const niveis = (sitio: string) => page.locator(`${sitio} [data-deposito]`).evaluateAll((es) => es.map((e) => Number((e as SVGElement).style.getPropertyValue('--nivel'))));
+  // 900 € para um mês de 800 €, uma dívida cara por pagar, e 900 € de 3 200 €.
+  expect(await niveis('.percurso')).toEqual([1, 0, 900 / 3200]);
+  await page.getByRole('tab', { name: 'Poupanças' }).click(); expect(await niveis('#objetivos')).toEqual([0.25]);
+});
+
+test('sem dados, os depósitos ficam com "?" e a ação principal é uma só', async ({ page }) => {
+  await abrirCofre(page);
+  await expect(page.locator('.percurso li')).toHaveCount(3); await expect(page.locator('.percurso .tanque b')).toHaveText(['?', '?', '?']);
+  const principais = page.getByRole('tabpanel').locator('.botao.principal:visible');
+  await expect(principais).toHaveCount(1); await expect(page.getByRole('region', { name: 'Ainda não dá para recomendar' }).locator('.botao').first()).toHaveClass(/principal/);
+});

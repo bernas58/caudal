@@ -30,7 +30,7 @@ function Rascunho({ aoAprovar }: { aoAprovar: () => void }) {
   const [escolha, setEscolha] = useState<Alocacao | undefined>(), [motivo, setMotivo] = useState<string | null>(null), [erro, setErro] = useState('');
   const p = escreverPlano(g, hoje, escolha, motivo), q = g.definicoes.quedas;
   if ('falta' in p) return <section aria-labelledby="falta"><h2 id="falta">Ainda faltam dados para o plano</h2><p>Um plano feito com dados em falta ou antigos parecia certo sem o ser. Resolve isto primeiro:</p>
-    <div className="linha">{p.falta.map((f) => <button key={f.texto} className="botao" onClick={() => irPara(f.separador, f.alvo)}>{f.texto}</button>)}</div></section>;
+    <div className="linha">{p.falta.map((f, i) => <button key={f.texto} className={i ? 'botao' : 'botao principal'} onClick={() => irPara(f.separador, f.alvo)}>{f.texto}</button>)}</div></section>;
   const mudarQuedas = (quedas: typeof q, feito: string) => { setEscolha(undefined); setMotivo(null); mudar((x) => ({ ...x, definicoes: { ...x.definicoes, quedas } }), feito); };
   return <>
     <h2>O teu plano, por aprovar</h2><p>Lê tudo e muda o que não fizer sentido. Só passa a valer quando o aprovares.</p>
@@ -61,7 +61,7 @@ export default function Plano() {
   if (!g.respostas || g.rascunho || refazer) return <>{!g.rascunho && !g.respostas && <p>Nove passos curtos sobre prazo, rendimento, perdas e conhecimentos. No fim tens um plano escrito, que só vale se o aprovares.</p>}<Questionario aoAcabar={() => { setRefazer(false); setNovo(true); }} />{refazer && !g.rascunho && <button className="botao" onClick={() => setRefazer(false)}>Cancelar</button>}</>;
   return <>
     {mostrar ? <>
-      {razoes.length > 0 && <div className="nota"><p><strong>O teu plano pode estar desatualizado.</strong> {razoes.join(' ')} O texto aprovado não foi mexido.</p><button className="botao" onClick={() => setNovo(true)}>Preparar um plano novo</button></div>}
+      {razoes.length > 0 && <div className="nota"><p><strong>O teu plano pode estar desatualizado.</strong> {razoes.join(' ')} O texto aprovado não foi mexido.</p><button className="botao principal" onClick={() => setNovo(true)}>Preparar um plano novo</button></div>}
       <h2>O teu plano</h2><Documento p={ultimo} estado={`Aprovado a ${porExtenso(ultimo.aprovadoEm)}`} />
       <div className="linha"><button className="botao" onClick={() => print()}>Imprimir</button>{!razoes.length && <button className="botao" onClick={() => setNovo(true)}>Preparar um plano novo</button>}</div>
     </> : <><Rascunho aoAprovar={() => setNovo(false)} />{ultimo && <button className="ligacao" onClick={() => setNovo(false)}>Voltar ao plano aprovado</button>}</>}
