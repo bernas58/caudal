@@ -10,7 +10,7 @@ const valores = ['reembolso-taxa-variavel', 'reembolso-taxa-fixa'].map(valorLega
 ---
 <Pagina titulo="Crédito">
   <div class="coluna larga">
-    <p><a href={rota('/simular')}>Todos os simuladores</a></p>
+    <p class="voltar"><a href={rota('/simular')}>Todos os simuladores</a></p>
     <h1>Crédito</h1>
     <p>Vê a prestação, o custo total e o que acontece se pagares uma parte mais cedo.</p>
     <AvisoVerificacao client:load valores={valores} />

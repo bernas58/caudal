@@ -9,7 +9,8 @@ export const CHAVE_ORIGEM = 'caudal:origem';
 export function marcarCirculo(x: number, y: number) {
   const s = document.documentElement.style;
   s.setProperty('--x', `${x}px`); s.setProperty('--y', `${y}px`);
-  s.setProperty('--r', `${Math.ceil(Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y)))}px`);
+  // Quantas vezes o círculo, com 256 px de raio, tem de crescer para tapar o ecrã todo.
+  s.setProperty('--vezes', String(Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y)) / 250));
 }
 
 /**

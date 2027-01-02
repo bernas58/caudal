@@ -21,7 +21,8 @@
 .folha .botao { --sob: var(--fundo); width: 100%; }
 
 @media (max-width: 56.24em) {
-  :root { --altura-barra: calc(4.25rem + env(safe-area-inset-bottom)); }
+  /* Com o teclado, o que recebe o foco pára acima da barra. */
+  :root { --altura-barra: calc(4.25rem + env(safe-area-inset-bottom)); scroll-padding-bottom: calc(var(--altura-barra) + var(--e4)); }
   body:has(.barra-baixo) { padding-bottom: var(--altura-barra); }
   .topo-site { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 var(--e2); }
   .marca { font-size: clamp(1.2rem, 5.6vw, 1.5rem); }

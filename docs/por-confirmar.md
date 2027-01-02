@@ -94,3 +94,16 @@ Consultado a 31/12/2026.
 | Relatório americano sobre a crise de 2008 (FCIC) | O texto extraído perdeu alguns algarismos. A aula 7.14 só usa frases sem números desse relatório. |
 | Sites do FMI, OCDE, EIA, USGS, OPEP e Clube de Paris | Não abriram à leitura automática. Sobre o FMI, as aulas citam o Serviço de Investigação do Congresso dos EUA. |
 | Dados por país | São os últimos do Banco Mundial e do Eurostat nesse dia, e podem ser revistos. |
+
+## Novo desenho
+
+Verificado no Edge a 02/01/2027.
+
+| Assunto | Situação |
+|---|---|
+| Android verdadeiro | Não experimentado: fluidez, toque, cursor do gráfico com o dedo, botão e gesto de retroceder, e atualização da app já instalada. |
+| Safari, iPhone e Firefox | Não experimentados. Sem suporte para as passagens entre páginas, a aula deve abrir logo, sem animação. |
+| Desempenho | Medido num PC, com o processador abrandado 4 vezes e o site servido do próprio PC. Não prova o resultado num telemóvel nem com internet lenta. |
+| Leitor de ecrã | Só houve verificação automática (axe) e com o teclado. Ninguém ouviu as páginas com um leitor de ecrã. |
+| Progresso e cofre verdadeiros | As versões de dados foram testadas com cópias inventadas. A cópia verdadeira do dono não foi aberta. |
+| Datas do Eurostat | O calendário oficial dá os dias de publicação da inflação, mas não nomeia o conjunto `prc_hicp_minr`. Os dias vão até 01/04/2027. Depois disso, o estado deixa de indicar a próxima data, até o ficheiro ser atualizado. |

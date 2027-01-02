@@ -1,14 +1,14 @@
 import { expect, test, type Page } from '@playwright/test';
 import { ativo, feitas, preparar, progresso, xp } from './ajuda';
 
-type Registo = { tipo: string | undefined; x: string; y: string; animacoes: { onde: string; nome: string; ms: number }[] };
+type Registo = { tipo: string | undefined; x: string; y: string; animacoes: { onde: string; nome: string; ms: number; muda: string[] }[] };
 /** Anota as passagens animadas de cada página, para se poder ver o que aconteceu. */
 const observar = (page: Page) => page.addInitScript(() => {
   (window as any).passagens = [];
   addEventListener('pagereveal', (e: any) => e.viewTransition?.ready.then(() => requestAnimationFrame(() => {
     const s = getComputedStyle(document.documentElement);
     (window as any).passagens.push({ tipo: document.documentElement.dataset.passagem, x: s.getPropertyValue('--x'), y: s.getPropertyValue('--y'),
-      animacoes: document.getAnimations().filter((a: any) => a.effect.pseudoElement?.startsWith('::view-transition')).map((a: any) => ({ onde: a.effect.pseudoElement, nome: a.animationName, ms: a.effect.getTiming().duration })) });
+      animacoes: document.getAnimations().filter((a: any) => a.effect.pseudoElement?.startsWith('::view-transition')).map((a: any) => ({ onde: a.effect.pseudoElement, nome: a.animationName, ms: a.effect.getTiming().duration, muda: [...new Set(a.effect.getKeyframes().flatMap((k: any) => Object.keys(k)))].filter((k: any) => !['offset', 'computedOffset', 'easing', 'composite'].includes(k)).sort() })) });
   }), () => {}));
 });
 const passagens = (page: Page) => page.evaluate(() => (window as any).passagens as Registo[]);
@@ -31,7 +31,8 @@ test('a cor cresce a partir da válvula escolhida', async ({ page }) => {
   const [p] = await passagens(page);
   expect(p!.tipo).toBe('abrir');
   expect(parseFloat(p!.x)).toBeCloseTo(c.x, 0); expect(parseFloat(p!.y)).toBeCloseTo(c.y, 0);
-  expect(p!.animacoes.find((a) => a.onde === '::view-transition-new(cor)')?.ms).toBe(750);
+  const cor = p!.animacoes.find((a) => a.onde === '::view-transition-new(cor)');
+  expect(cor?.ms).toBe(750); expect(cor?.muda).toEqual(['opacity', 'scale']); // só o que a placa gráfica anima sozinha
   await expect(titulo(page)).toBeFocused();
   await expect(page.locator('html')).not.toHaveAttribute('data-cor');
 });

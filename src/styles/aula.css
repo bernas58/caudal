@@ -1,6 +1,6 @@
 aula-baralho { display: block; max-width: 46rem; margin: 0 auto; padding: 0 1rem 2rem; }
 .topo { --foco: var(--sobre-fase); display: grid; grid-template-columns: 1fr auto; gap: .2rem 1rem; align-items: baseline; margin-bottom: 1rem; padding: .5rem 1.25rem .9rem; border-radius: 22px; background: var(--fase); color: var(--sobre-fase); }
-.topo .sair { padding: .5rem 0; color: inherit; justify-self: start; }
+.topo .sair { padding: .7rem 0; color: inherit; justify-self: start; }
 .topo.so-titulo { padding-block: 1.25rem; }
 .topo.so-titulo h1 { font-size: clamp(1.5rem, 5vw, 2.1rem); }
 .topo .origem { margin: 0; color: inherit; }
@@ -10,7 +10,8 @@ aula-baralho { display: block; max-width: 46rem; margin: 0 auto; padding: 0 1rem
 .topo [data-posicao] { margin: 0; font-variant-numeric: tabular-nums; }
 .conduta { grid-column: 1 / -1; height: 14px; margin: .5rem 0 0; border-radius: 7px; background: color-mix(in srgb, var(--sobre-fase) 22%, var(--fase)); overflow: hidden; }
 .conduta::after { content: ''; display: block; height: 100%; border-radius: 7px; background: var(--sobre-fase); transform-origin: left; width: max(14px, calc(var(--cheio, 0) * 100%)); transition: width .35s ease-out; }
-.cartao { background: var(--superficie); border-radius: 22px; margin-bottom: 1rem; }
+/* A posição prende ao cartão o texto escondido das fórmulas, que de outro modo alargava a página. */
+.cartao { position: relative; background: var(--superficie); border-radius: 22px; margin-bottom: 1rem; }
 .cartao .dentro { padding: clamp(1.25rem, 4vw, 2.25rem); }
 .cartao h2 { margin-bottom: 1rem; outline-offset: 6px; }
 .cartao h2:focus { outline: none; }
@@ -21,7 +22,7 @@ aula-baralho { display: block; max-width: 46rem; margin: 0 auto; padding: 0 1rem
 .bloqueio { max-width: 40rem; margin: 3rem auto; padding: 0 1rem; }
 .bloqueio h1 { margin-bottom: 1rem; }
 .contagem .subida { display: inline-block; margin-top: .6rem; padding: .3rem 1rem; border-radius: 999px; background: var(--sobre-fase); color: var(--fase); font-weight: 750; animation: encher .6s ease-out; }
-.rodape { display: none; justify-content: space-between; gap: 1rem; padding-top: .75rem; }
+.rodape { display: none; flex-wrap: wrap; justify-content: space-between; gap: 1rem; padding-top: .75rem; }
 
 /* Só com JavaScript é que os cartões passam a baralho. */
 aula-baralho.ativo { display: flex; flex-direction: column; height: calc(100dvh - 77px); padding-bottom: 1rem; }
@@ -38,8 +39,8 @@ aula-baralho.ativo { display: flex; flex-direction: column; height: calc(100dvh 
 .contagem { margin-bottom: 1.25rem; }
 .contagem strong { font: 800 2.2rem/1.1 var(--titulo); font-stretch: 130%; display: block; }
 .fontes { list-style: none; padding: 0 !important; }
-.fontes li { display: grid; margin-bottom: 1.1rem; }
-.fontes a { font-weight: 650; justify-self: start; }
+.fontes li { display: grid; margin-bottom: .6rem; }
+.fontes a { display: inline-flex; align-items: center; min-height: var(--toque); font-weight: 650; justify-self: start; }
 .fontes span { color: var(--texto-suave); }
 
 .cartao table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; margin-bottom: 1rem; }
@@ -50,7 +51,7 @@ aula-baralho.ativo { display: flex; flex-direction: column; height: calc(100dvh 
 @media (max-width: 480px) { .cartao table { font-size: .92rem; } }
 
 .aprofundar { margin-top: 1.25rem; border-inline-start: 6px solid var(--fase-tinta); padding-inline-start: 1rem; }
-summary { cursor: pointer; font-weight: 650; padding: .6rem 0; }
+summary { cursor: pointer; font-weight: 650; padding: .7rem 0; }
 
 .pergunta { margin-top: 1.5rem; padding-top: 1.25rem; border-top: 2px solid var(--tubo-vazio); }
 .pergunta.sem-linha { margin-top: 0; border: 0; }
@@ -70,7 +71,7 @@ fieldset:disabled .opcao { cursor: default; }
 .linha { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; margin-top: 1rem; }
 .campo { display: inline-flex; align-items: center; gap: .5rem; border: 2px solid var(--texto); border-radius: 14px; padding: 0 1rem; min-height: 48px; }
 .campo:focus-within { outline: 3px solid var(--foco); outline-offset: 2px; }
-.campo input { border: 0; background: none; width: 8.5rem; font-size: 1.2rem; font-variant-numeric: tabular-nums; outline: none; padding: .4rem 0; }
+.campo input { border: 0; background: none; width: 8.5rem; font-size: 1.2rem; font-variant-numeric: tabular-nums; outline: none; padding: .4rem 0; min-height: var(--toque); }
 .invalido { color: var(--errado); margin: .4rem 0 0; }
 .invalido:empty { display: none; }
 .resultado { margin: 1rem 0; padding: .9rem 1.1rem; border-radius: 14px; }
@@ -91,7 +92,7 @@ fieldset:disabled .opcao { cursor: default; }
 
 .crescimento .comandos { display: grid; grid-template-columns: auto 1fr; gap: .4rem 1.2rem; align-items: center; }
 .crescimento .valor { font-weight: 750; font-variant-numeric: tabular-nums; }
-.crescimento input { width: 100%; min-height: 36px; accent-color: var(--fase-tinta); }
+.crescimento input { width: 100%; min-height: var(--toque); accent-color: var(--fase-tinta); }
 .legenda { list-style: none; padding: 0 !important; display: flex; flex-wrap: wrap; gap: .3rem 1.6rem; margin: .8rem 0 .4rem; font-variant-numeric: tabular-nums; }
 .legenda i { display: inline-block; width: 1.4rem; height: 4px; border-radius: 2px; margin-inline-end: .5rem; vertical-align: middle; }
 .unidade { margin: 0; color: var(--texto-suave); font-size: .92rem; }
@@ -107,7 +108,7 @@ fieldset:disabled .opcao { cursor: default; }
 .reguas { display: grid; gap: .6rem 2rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
 .reguas label { display: flex; justify-content: space-between; gap: 1rem; }
 .reguas .valor { font-weight: 750; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.reguas input { width: 100%; min-height: 36px; accent-color: var(--fase-tinta); }
+.reguas input { width: 100%; min-height: var(--toque); accent-color: var(--fase-tinta); }
 .leitura { margin-top: 1rem; padding: .9rem 1.1rem; border-radius: 16px; background: var(--fundo); font-variant-numeric: tabular-nums; }
 .leitura + .reguas, .leitura + p { margin-top: 1.2rem; }
 .escolha-linha { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin: .8rem 0 0; }
@@ -116,6 +117,6 @@ fieldset:disabled .opcao { cursor: default; }
 .classificar legend { font-weight: 650; padding: 0; }
 .classificar p { margin: 0; }
 .grupos { display: flex; flex-wrap: wrap; gap: 0 1.3rem; }
-.grupos label, .caixas label { display: inline-flex; align-items: center; min-height: 44px; }
+.grupos label, .caixas label { display: inline-flex; align-items: center; min-height: var(--toque); }
 .caixas { display: grid; margin-top: .6rem; }
 .valor-legal { font-weight: 700; }

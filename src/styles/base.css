@@ -16,7 +16,7 @@ button, input, select { font: inherit; color: inherit; }
 
 .botao {
   --sob: var(--superficie);
-  display: inline-flex; align-items: center; justify-content: center; text-align: center; min-height: var(--toque); padding: var(--e3) var(--e6);
+  display: inline-flex; align-items: center; justify-content: center; text-align: center; min-height: var(--toque); padding: var(--e3) min(var(--e6), 6.5vw);
   border: 0; border-radius: var(--capsula); background: var(--sob); color: var(--texto);
   font-weight: 700; line-height: 1.25; text-decoration: none; cursor: pointer; transition: transform var(--t-premir) var(--c-premir);
 }
